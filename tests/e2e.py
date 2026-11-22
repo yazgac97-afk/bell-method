@@ -147,6 +147,15 @@ async def main():
                 check(cr and abs(sum(cr['probs']) - 1) < 1e-9 and 0 <= cr['brier'] <= 2 and cr['alt'].startswith('Yorgun') and len(cr.get('rubric', [])) == 8 and sum(1 for x in cr['rubric'] if x['ok']) >= 5, 'case saves distribution, Brier, alternative explanation and the 8-point rubric')
                 txt = (await pg.text_content('body'))
                 check('Brier' in txt and 'kanıtı sayılmaz' in txt, 'case report shows Brier and the not-proof note')
+                # book test: 5 difficulty levels; picking one filters the set
+                await pg.goto(URL + '#/okuma/test/all'); await pg.wait_for_timeout(500)
+                check(await pg.locator('.qr-lvls .chip').count() == 6, 'book test shows the 5 difficulty levels plus "all"')
+                lv = pg.locator('.qr-lvls .chip:not([disabled]) .num'); want = await lv.last.text_content()
+                await lv.last.click(); await pg.wait_for_timeout(300)
+                dots = await pg.locator('.qr-diff').text_content()
+                check(dots.count('●') == int(want), f'choosing level {want} serves a level-{want} question')
+                await pg.locator('.qr-opt').first.click(); await pg.wait_for_timeout(300)
+                check(await pg.locator('.qr-opt.is-right').count() == 1, 'answering marks exactly one best-supported option')
                 # skill tree shows explicit mastery criteria
                 await pg.goto(URL + '#/lab/tree'); await pg.wait_for_timeout(400)
                 check(await pg.locator('details.crit').count() >= 5 and await pg.locator('details.crit li').count() >= 10, 'skill tree lists checkable mastery criteria per skill')

@@ -2,6 +2,7 @@
 // (same key as the Lexicon tool). Every call is grounded in the app's own source cards
 // and every output is checked before it is shown or stored.
 import { getLang } from '../i18n.js';
+import { LEVELS } from './engine.js';
 
 export const AI_KEY = 'bell-lexicon-key';
 const key = () => { try { return localStorage.getItem(AI_KEY) || ''; } catch (e) { return ''; } };
@@ -85,14 +86,15 @@ export function validateGenerated(q, cards) {
   return p;
 }
 
-export async function generateQuestions(cards, n = 4) {
+export async function generateQuestions(cards, n = 4, level = 3) {
   const tr = getLang() === 'tr';
   const sys = `You write multiple-choice training questions for a behaviour-reading app, in ${tr ? 'natural Turkish' : 'English'}. ${RULES}
 Return ONLY a JSON array. Each item: {"scene": optional short realistic situation, "q": question that names the source ("Kitaba göre…"),
 "opts": [4 options of similar length and specificity], "a": index of the best-supported option, "why": 1-3 sentence explanation from the cards,
 "wrong": {"<index>": "why this option is weaker, from the cards"} for every wrong option, "remember": one short line, "card": number of the main source card}.
 No "all/none of the above". Distractors must be plausible but clearly contradicted or unsupported by the cards.`;
-  const r = await call(sys, `Write ${n} questions from these source cards:\n${cardText(cards)}`, 2600);
+  const L = LEVELS[Math.min(5, Math.max(1, level)) - 1];
+  const r = await call(sys, `Write ${n} questions at difficulty ${L.n}/5 (${L.l}: ${L.d}) from these source cards:\n${cardText(cards)}`, 2600);
   if (!r.ok) return { ok: false, text: r.text, accepted: [], rejected: [] };
   let arr = [];
   try { arr = JSON.parse(r.text.slice(r.text.indexOf('['), r.text.lastIndexOf(']') + 1)); } catch (e) { return { ok: false, text: 'The AI did not return valid JSON.', accepted: [], rejected: [] }; }
@@ -101,7 +103,7 @@ No "all/none of the above". Distractors must be plausible but clearly contradict
     const main = cards[(q.card || 1) - 1] || cards[0];
     const probs = validateGenerated(q, cards);
     if (probs.length) rejected.push({ q, probs });
-    else accepted.push({ ...q, id: 'gen-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 6), book: main.book, topic: main.topic, src: main.src, cardIds: cards.map((c) => c.id), origin: 'ai', t: new Date().toISOString() });
+    else accepted.push({ ...q, id: 'gen-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 6), book: main.book, topic: main.topic, src: main.src, cardIds: cards.map((c) => c.id), origin: 'ai', difficulty: L.n, t: new Date().toISOString() });
   }
   return { ok: true, accepted, rejected };
 }

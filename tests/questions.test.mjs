@@ -39,3 +39,9 @@ test('rewritten items explain every wrong option', () => {
   const bad = items.filter((q) => q.rewritten && q.options.some((o) => !o.ok && !o.why)).map((q) => q.id);
   assert.deepEqual(bad, []);
 });
+
+test('every one of the 5 difficulty levels has questions', () => {
+  const c = {};
+  for (const q of items) c[q.difficulty] = (c[q.difficulty] || 0) + 1;
+  for (const n of [1, 2, 3, 4, 5]) assert.ok(c[n] > 10, `level ${n}: ${c[n] || 0}`);
+});

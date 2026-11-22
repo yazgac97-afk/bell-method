@@ -38,6 +38,26 @@ export function orderFor(id, n, attempt = 0) {
 
 const SKILL = { temel: 'foundations', yuz: 'face', goz: 'eyes', el: 'hands', kol: 'arms', bacak: 'legs', bolge: 'space', kume: 'clusters', yalan: 'deception', flort: 'attraction' };
 
+/** Five difficulty levels shared by book items, generated items and the picker. */
+export const LEVELS = [
+  { n: 1, l: 'Recall', d: 'Remember a fact or a term from the book.' },
+  { n: 2, l: 'Concept', d: 'Explain what a cue or idea means.' },
+  { n: 3, l: 'Apply', d: 'Read one situation with the book’s rule.' },
+  { n: 4, l: 'Judge', d: 'Weigh context or rule out an over-confident reading.' },
+  { n: 5, l: 'Expert', d: 'Several cues, context and a caution at once.' },
+];
+const words = (s) => (s || '').trim().split(/\s+/).filter(Boolean).length;
+/** Transparent heuristic: stand-alone recall < concept < one-cue scene < scene that needs judgement. */
+export function levelOf(q, rw = {}, opts = q.opts, a = q.a) {
+  if (!(rw.scene || q.scene)) return words(rw.q || q.q) <= 10 && words(opts[a]) <= 4 ? 1 : 2;
+  const errs = Object.values(rw.err || {});
+  let n = 3;
+  if (errs.includes('context') || errs.includes('certainty')) n++;
+  if (rw.caution) n++;
+  if (words(rw.scene || q.scene) > 22) n++; // longer scenes carry more cues to weigh
+  return Math.min(5, n);
+}
+
 /** Book question (okuma_data QUIZ / SCEN) -> structured question, with authored rewrites applied. */
 export function fromBook(q) {
   const rw = REWRITES[q.id] || {};
@@ -49,7 +69,7 @@ export function fromBook(q) {
     module: 'book:' + q.book,
     topic: q.topic,
     skill: SKILL[q.topic] || q.topic,
-    difficulty: rw.difficulty || (q.scene ? 3 : 2),
+    difficulty: rw.difficulty || q.difficulty || levelOf(q, rw, opts, a),
     context: rw.scene || q.scene || null,
     question: rw.q || q.q,
     format: 'mcq',

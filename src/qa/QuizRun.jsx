@@ -5,13 +5,18 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { buzz } from '../components/ui.jsx';
 import { sfx, confetti } from '../components/fx.js';
 import { saveTest, shuffle } from '../okuma.js';
-import { fromBook, orderFor, classify, record, ERR } from './engine.js';
+import { fromBook, orderFor, classify, record, ERR, LEVELS } from './engine.js';
 import Reveal from './Reveal.jsx';
 
 export default function QuizRun({ items, n = 10, scope = 'all', mode = 'quiz', onExit, title, keepOrder = false }) {
   const [seed, setSeed] = useState(0);
   const [pool, setPool] = useState(items);
-  const list = useMemo(() => (keepOrder ? pool : shuffle(pool)).slice(0, n).map(fromBook), [seed]);
+  const [lvl, setLvl] = useState(0); // 0 = every level
+  const counts = useMemo(() => { const c = {}; items.forEach((q) => { const d = fromBook(q).difficulty; c[d] = (c[d] || 0) + 1; }); return c; }, [items]);
+  const list = useMemo(() => {
+    const src = lvl ? pool.filter((q) => fromBook(q).difficulty === lvl) : pool;
+    return (keepOrder ? src : shuffle(src)).slice(0, n).map(fromBook);
+  }, [seed, lvl]);
   const [i, setI] = useState(0);
   const [attempt, setAttempt] = useState(0);
   const [pick, setPick] = useState(null);
@@ -49,7 +54,18 @@ export default function QuizRun({ items, n = 10, scope = 'all', mode = 'quiz', o
     window.addEventListener('keydown', k, true);
     return () => window.removeEventListener('keydown', k, true);
   });
-  if (!list.length) return <div class="qr"><p class="empty">No questions here yet.</p>{onExit && <button class="btn ghost" onClick={onExit}>Back</button>}</div>;
+  const levelPick = (
+    <div class="qr-lvls" role="group" aria-label="Difficulty level">
+      <button class={'chip' + (lvl === 0 ? ' on' : '')} aria-pressed={lvl === 0} onClick={() => { setLvl(0); setPool(items); setRes([]); setI(0); setSeed(seed + 1); }}>All levels</button>
+      {LEVELS.map((L) => (
+        <button class={'chip' + (lvl === L.n ? ' on' : '')} aria-pressed={lvl === L.n} title={L.d} disabled={!counts[L.n]}
+          onClick={() => { setLvl(L.n); setPool(items); setRes([]); setI(0); setPick(null); setAttempt(0); setSeed(seed + 1); }}>
+          <span class="num">{L.n}</span> {L.l}
+        </button>
+      ))}
+    </div>
+  );
+  if (!list.length) return <div class="qr">{levelPick}<p class="empty">No questions at this level here yet.</p>{onExit && <button class="btn ghost" onClick={onExit}>Back</button>}</div>;
   if (done) {
     const right = res.filter((x) => x.ok).length;
     const cats = {};
@@ -78,8 +94,10 @@ export default function QuizRun({ items, n = 10, scope = 'all', mode = 'quiz', o
       <div class="qr-top">
         {onExit && <button class="btn sm ghost" onClick={onExit}>Back</button>}
         <span class="muted">{title ? title + ' · ' : ''}{i + 1} / {list.length} · {res.filter((x) => x.ok).length} right</span>
-        <span class="qr-diff" title="Difficulty">{'●'.repeat(sq.difficulty)}{'○'.repeat(5 - sq.difficulty)}</span>
+        {sq.origin === 'ai' && <span class="qr-ai" title="Written by the AI from the source cards and checked before saving">AI</span>}
+        <span class="qr-diff" title={LEVELS[sq.difficulty - 1].l} aria-label={LEVELS[sq.difficulty - 1].l}>{'●'.repeat(sq.difficulty)}{'○'.repeat(5 - sq.difficulty)}</span>
       </div>
+      {i === 0 && pick == null && !res.length && levelPick}
       <div class="seg-rail" style={{ margin: '0 0 14px' }}>{list.map((_, k) => <i class={k < i ? 'on' : ''} />)}</div>
       {sq.context && <div class="qr-ctx"><small>Situation</small><p>{sq.context}</p></div>}
       <p class="qr-q">{sq.question}</p>

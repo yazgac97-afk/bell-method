@@ -3,7 +3,7 @@ import { useMemo, useState } from 'preact/hooks';
 import { useStore, update } from '../store.js';
 import { Header } from '../components/ui.jsx';
 import { QUIZ, SCEN, CARDS, BOOKS } from '../okuma.js';
-import { dueIds, errStats, qa, ERR } from '../qa/engine.js';
+import { dueIds, errStats, qa, ERR, LEVELS } from '../qa/engine.js';
 import { generateQuestions } from '../qa/tutor.js';
 import QuizRun from '../qa/QuizRun.jsx';
 
@@ -20,12 +20,13 @@ function Lab() {
   const [book, setBook] = useState('pease');
   const [query, setQuery] = useState('');
   const [busy, setBusy] = useState(false);
+  const [level, setLevel] = useState(3);
   const [res, setRes] = useState(null);
   const cards = useMemo(() => pickCardsFor(book, query), [book, query]);
   const gen = qa(s).gen || [];
   const run = async () => {
     setBusy(true); setRes(null);
-    const r = await generateQuestions(cards, 4);
+    const r = await generateQuestions(cards, 4, level);
     setRes(r);
     if (r.accepted && r.accepted.length) update((st) => { st.qa = st.qa || { log: [], rev: {}, ai: {}, gen: [] }; st.qa.gen = [...(st.qa.gen || []), ...r.accepted].slice(-500); });
     setBusy(false);
@@ -35,6 +36,7 @@ function Lab() {
       <h2>AI question lab</h2>
       <p class="small">Pick a book and a topic. The AI writes new questions only from the matching source cards; each one is checked (4 distinct options of similar length, grounded answer, a reason for every wrong option, no single-cue-as-proof claims) before it is saved. Rejected questions are shown with the reason.</p>
       <div class="chip-row">{Object.entries(BOOKS).map(([k, b]) => <button class={`chip ${book === k ? 'on' : ''}`} onClick={() => setBook(k)}>{b.short}</button>)}</div>
+      <div class="qr-lvls" role="group" aria-label="Difficulty level">{LEVELS.map((L) => <button class={'chip' + (level === L.n ? ' on' : '')} aria-pressed={level === L.n} title={L.d} onClick={() => setLevel(L.n)}><span class="num">{L.n}</span> {L.l}</button>)}</div>
       <input value={query} placeholder="Topic, e.g. kol kavuşturma, Duchenne gülümsemesi" aria-label="Topic" onInput={(e) => setQuery(e.currentTarget.value)} />
       <p class="small muted">{cards.length} source cards match{cards.length ? ': ' + cards.slice(0, 4).map((c) => c.title).join(' · ') : ''}</p>
       <button class="btn primary" disabled={busy || cards.length < 2} onClick={run}>{busy ? 'Writing and checking…' : 'Generate 4 questions'}</button>

@@ -441,3 +441,11 @@ html[data-theme='light'] .rv-remember small { color: var(--accent); }
 .st-check-q ul { list-style: none; padding: 0; margin: 6px 0; }
 .st-check-q li { padding: 2px 0; font-size: 15px; color: var(--text2); }
 .st-check-q li.ok { color: var(--success); }
+
+/* difficulty picker in the quiz runner */
+html[data-ds] .qr-lvls { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+html[data-ds] .qr-lvls .chip { min-height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink2, inherit); font: inherit; font-size: 13px; cursor: pointer; }
+html[data-ds] .qr-lvls .chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+html[data-ds] .qr-lvls .chip:disabled { opacity: .4; cursor: default; }
+html[data-ds] .qr-lvls .chip .num { font-weight: 700; margin-right: 2px; }
+html[data-ds] .qr-ai { font-size: 11px; font-weight: 700; letter-spacing: .06em; padding: 2px 7px; border-radius: 6px; border: 1px solid var(--accent); color: var(--accent); }

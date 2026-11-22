@@ -37,7 +37,8 @@ for (const q of all) {
   if (others.length && cl > 1.8 * Math.max(...others)) f.push('correct-option-longest-giveaway');
   // scenario items carry their context in the scene, so only stand-alone questions need a longer stem
   if ((q.q || '').length < 25 && !(q.scene && q.scene.length > 60)) f.push('question-too-short');
-  if (q.kind === 'quiz' && !/kitab|göre|yazar|pease|ekman|hughes|dicarlo|navarro/i.test(q.q + ' ' + (q.why || ''))) f.push('source-not-named-in-question-or-why');
+  // the reveal always prints q.src (book + section), so only items without a reference need the source in the text
+  if (q.kind === 'quiz' && !q.src && !/kitab|göre|yazar|pease|ekman|hughes|dicarlo|navarro/i.test(q.q + ' ' + (q.why || ''))) f.push('source-not-named-in-question-or-why');
   // a short `why` is fine when every wrong option carries its own reason (the reveal shows those too)
   if ((!q.why || q.why.length < 40) && !(q.wrong && Object.keys(q.wrong).length >= opts.length - 1)) f.push('explanation-too-short');
   if (!q.src) f.push('no-source');

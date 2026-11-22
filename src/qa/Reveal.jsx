@@ -87,7 +87,7 @@ export default function Reveal({ sq, pick, cat, onNext, onRetry, last }) {
       {lvl >= 6 && (
         <>
           <H n={6}>Reasoning error</H>
-          {ok ? <p class="rv-p">No error this time.</p> : cat && ERR[cat] ? <p class="rv-p"><b>{ERR[cat].l}.</b> {ERR[cat].fix}</p> : <p class="rv-p">Not classified.</p>}
+          {ok ? <p class="rv-p">No error this time.</p> : cat && ERR[cat] ? <p class="rv-p"><b>{ERR[cat].l}</b> · {ERR[cat].fix}</p> : <p class="rv-p">Not classified.</p>}
           {sq.explanation.misconception && <p class="rv-p"><b>Common misconception: </b>{sq.explanation.misconception}</p>}
         </>
       )}

@@ -277,7 +277,7 @@ export const TR10 = {
   'Mistake review': 'Hata tekrarı',
   'Spaced repetition of wrong answers': 'Yanlış cevapların aralıklı tekrarı',
   '{n} due today': 'Bugün {n} soru',
-  '{n} questions in review. A wrong answer comes back after 1 day, then 3, 7, 16 and 35 days while you keep getting it right.': 'Tekrarda {n} soru var. Yanlış cevaplanan soru 1 gün sonra, doğru bildikçe 3, 7, 16 ve 35 gün sonra yeniden gelir.',
+  '{n} questions in review. A wrong answer comes back after {n} day, then {n}, {n}, {n} and {n} days while you keep getting it right.': 'Tekrarda {n} soru var. Yanlış cevaplanan soru {n} gün sonra, doğru bildikçe {n}, {n}, {n} ve {n} gün sonra yeniden gelir.',
   'Start review': 'Tekrara başla',
   'Your reasoning-error profile': 'Akıl yürütme hatası profilin',
   'No mistakes logged yet.': 'Henüz kayıtlı hata yok.',
@@ -354,4 +354,5 @@ export const TR10 = {
   Play: 'Oynat',
   Replay: 'Yeniden oynat',
   'Drawn from the card text': 'Kart metninden çizildi',
+  case: 'senaryo',
 };

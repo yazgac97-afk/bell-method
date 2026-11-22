@@ -66,7 +66,7 @@ export default function Review10() {
       <Header kicker="Spaced repetition of wrong answers" title="Mistake review" />
       <section class="card">
         <h2>{due.length} due today</h2>
-        <p class="small">{Object.keys(rev).length} questions in review. A wrong answer comes back after 1 day, then 3, 7, 16 and 35 days while you keep getting it right.</p>
+        <p class="small">{`${Object.keys(rev).length} questions in review. A wrong answer comes back after 1 day, then 3, 7, 16 and 35 days while you keep getting it right.`}</p>
         <button class="btn primary" data-primary disabled={!due.length} onClick={() => setRun(Date.now())}>Start review</button>
       </section>
       <section class="card">

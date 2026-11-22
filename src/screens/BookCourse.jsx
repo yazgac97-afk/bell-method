@@ -9,6 +9,7 @@ import { sfx } from '../components/fx.js';
 import { CARDS, QUIZ, SCEN, srsOf, isLearned, rate, saveTest, shuffle } from '../okuma.js';
 import { CLIPS } from '../videos.js';
 import { Player, FIG10 } from './Videos.jsx';
+import Explainer from '../components/Explainer.jsx';
 
 export function parseSrc(src) {
   const m0 = (src || '').match(/^(Etkili Beden Dili) — (.+)$/) || (src || '').match(/^(.*?),\s*(.*)$/) || (src || '').match(/^(.+?) — (.+)$/);
@@ -43,6 +44,11 @@ function buildChapters(cards, parts) {
   const pi = (x) => { const i = (parts || []).indexOf(x); return i < 0 ? 99 : i; };
   // keep book order: by part order, then first appearance (cards are in book order)
   return [...map.values()].sort((a, b) => pi(a.part) - pi(b.part) || cards.indexOf(a.cards[0]) - cards.indexOf(b.cards[0]));
+}
+
+/** Real-person clip when one exists, otherwise the code-drawn explainer. */
+export function CardMedia({ card, compact }) {
+  return (CLIPS_OF[card.id] || []).length ? <CardClips card={card} /> : <Explainer card={card} compact={compact} />;
 }
 
 export function CardClips({ card }) {
@@ -82,6 +88,7 @@ function Learn({ ch, startAt, onExit }) {
       {!shown && <button class="btn primary block" data-primary onClick={() => setShown(true)}>{vid ? 'Videoyu izledim — cevabı göster' : 'Cevabı göster'}</button>}
       {shown && <>
         <p class="hx-a">{c.back}</p>
+        {!vid && <Explainer card={c} />}
         {c.hook && <p class="hx-hook"><b>Akılda tut:</b> {c.hook}</p>}
         {c.context && <p class="small muted hx-ctx">{c.context}</p>}
         <div class="btn-row three">

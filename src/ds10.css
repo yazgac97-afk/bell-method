@@ -449,3 +449,47 @@ html[data-ds] .qr-lvls .chip.on { background: var(--accent); border-color: var(-
 html[data-ds] .qr-lvls .chip:disabled { opacity: .4; cursor: default; }
 html[data-ds] .qr-lvls .chip .num { font-weight: 700; margin-right: 2px; }
 html[data-ds] .qr-ai { font-size: 11px; font-weight: 700; letter-spacing: .06em; padding: 2px 7px; border-radius: 6px; border: 1px solid var(--accent); color: var(--accent); }
+
+/* ---- animated explainer (cards without a video clip) ---- */
+html[data-ds] .ex { margin: 12px 0; border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: var(--surface-2, transparent); }
+html[data-ds] .ex-stage { display: grid; grid-template-columns: 96px 1fr; gap: 14px; align-items: center; min-height: 112px; }
+html[data-ds] .ex-compact .ex-stage { grid-template-columns: 64px 1fr; min-height: 80px; }
+html[data-ds] .ex svg { width: 100%; height: auto; overflow: visible; }
+html[data-ds] .ex-stroke { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+html[data-ds] .ex-fill { fill: var(--accent); }
+html[data-ds] .ex-kicker { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, inherit); margin-bottom: 4px; }
+html[data-ds] .ex-line { margin: 0; font-size: 16px; line-height: 1.5; animation: exIn .45s ease both; }
+html[data-ds] .ex-ctl { display: flex; align-items: center; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+html[data-ds] .ex-ctl .btn { min-width: 44px; min-height: 36px; }
+html[data-ds] .ex-dots { display: inline-flex; gap: 5px; margin-left: auto; }
+html[data-ds] .ex-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
+html[data-ds] .ex-dots i.on { background: var(--accent); }
+html[data-ds] .ex figcaption { margin-top: 6px; }
+html[data-ds] .ex-draw { stroke-dasharray: 220; stroke-dashoffset: 220; animation: exDraw 1.2s ease forwards; }
+html[data-ds] .ex-blink { animation: exBlink 3.2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+html[data-ds] .ex-pupil { animation: exPupil 2.6s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+html[data-ds] .ex-wave { animation: exWave 2.4s ease-in-out infinite; transform-origin: 60px 100px; }
+html[data-ds] .ex-arms { animation: exArms 2.8s ease-in-out infinite; transform-origin: 60px 46px; }
+html[data-ds] .ex-ring { opacity: .25; animation: exRing 2.4s ease-in-out infinite; }
+html[data-ds] .ex-ring.r2 { animation-delay: .3s; } html[data-ds] .ex-ring.r3 { animation-delay: .6s; } html[data-ds] .ex-ring.r4 { animation-delay: .9s; }
+html[data-ds] .ex-pop { animation: exPop .5s ease both; transform-origin: center; transform-box: fill-box; }
+html[data-ds] .ex-pop.p2 { animation-delay: .35s; } html[data-ds] .ex-pop.p3 { animation-delay: .7s; }
+html[data-ds] .ex-tilt { animation: exTilt 3s ease-in-out infinite; transform-origin: 60px 24px; }
+html[data-ds] .ex-glow { animation: exGlow 1.8s ease-in-out infinite; }
+html[data-ds] .ex-lean-l { animation: exLeanL 2.6s ease-in-out infinite; } html[data-ds] .ex-lean-r { animation: exLeanR 2.6s ease-in-out infinite; }
+@keyframes exIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes exDraw { to { stroke-dashoffset: 0; } }
+@keyframes exBlink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes exPupil { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+@keyframes exWave { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+@keyframes exArms { 0%, 100% { transform: rotate(0); } 50% { transform: scaleY(.6); } }
+@keyframes exRing { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+@keyframes exPop { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes exTilt { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+@keyframes exGlow { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+@keyframes exLeanL { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+@keyframes exLeanR { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-5px); } }
+@media (prefers-reduced-motion: reduce) {
+  html[data-ds] .ex * { animation: none !important; }
+  html[data-ds] .ex-draw { stroke-dashoffset: 0; }
+}

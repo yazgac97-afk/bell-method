@@ -156,6 +156,13 @@ async def main():
                 check(dots.count('●') == int(want), f'choosing level {want} serves a level-{want} question')
                 await pg.locator('.qr-opt').first.click(); await pg.wait_for_timeout(300)
                 check(await pg.locator('.qr-opt.is-right').count() == 1, 'answering marks exactly one best-supported option')
+                # a card without a clip gets the code-drawn explainer, which steps forward
+                await pg.goto(URL + '#/okuma/browse/all'); await pg.wait_for_timeout(500)
+                await pg.locator('.ok-item .ag-row').first.click(); await pg.wait_for_timeout(200)
+                ex = pg.locator('.ok-item.open .ex')
+                check(await ex.count() == 1, 'card without a clip shows the animated explainer')
+                await ex.locator('button[aria-label="Next step"], button[aria-label="Sonraki adım"]').click(); await pg.wait_for_timeout(150)
+                check(await ex.locator('.ex-dots i.on').count() == 2, 'explainer steps forward on Next')
                 # skill tree shows explicit mastery criteria
                 await pg.goto(URL + '#/lab/tree'); await pg.wait_for_timeout(400)
                 check(await pg.locator('details.crit').count() >= 5 and await pg.locator('details.crit li').count() >= 10, 'skill tree lists checkable mastery criteria per skill')

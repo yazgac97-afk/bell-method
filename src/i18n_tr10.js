@@ -344,4 +344,14 @@ export const TR10 = {
   'No questions at this level here yet.': 'Bu seviyede henüz soru yok.',
   'Written by the AI from the source cards and checked before saving': 'Yapay zekâ kaynak kartlardan yazdı; kaydedilmeden önce denetlendi',
   AI: 'YZ',
+  // ---- animated explainer ----
+  'Animated explainer': 'Animasyonlu anlatım',
+  Question: 'Soru',
+  'Step {n} / {n}': 'Adım {n} / {n}',
+  'Previous step': 'Önceki adım',
+  'Next step': 'Sonraki adım',
+  Pause: 'Duraklat',
+  Play: 'Oynat',
+  Replay: 'Yeniden oynat',
+  'Drawn from the card text': 'Kart metninden çizildi',
 };

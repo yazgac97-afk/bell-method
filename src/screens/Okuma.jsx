@@ -1,4 +1,5 @@
 import QuizRun from '../qa/QuizRun.jsx';
+import { CardMedia } from './BookCourse.jsx';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { useStore } from '../store.js';
 import { Header, Icon, go, buzz, toast } from '../components/ui.jsx';
@@ -189,6 +190,7 @@ function Study({ scope, book = 'all' }) {
         <>
           <div class="seg-rail" style={{ marginBottom: 14 }}>{queue.slice(0, 40).map((_, k) => <i class={k < i ? 'on' : ''} />)}</div>
           <CardFace c={c} flipped={flipped} onFlip={() => setFlipped(!flipped)} />
+          {flipped && <CardMedia card={c} compact />}
           <div class="sticky-cta rate-row">
             {flipped ? (
               <>
@@ -253,6 +255,7 @@ function Browse({ topic }) {
                   <p>{c.back}</p>
                   {c.context && <p class="fc-ctx">{c.context}</p>}
                   <p class="fc-src">{c.src}</p>
+                  <CardMedia card={c} compact />
                 </div>
               )}
             </div>

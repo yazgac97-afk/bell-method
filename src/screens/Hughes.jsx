@@ -10,6 +10,7 @@ import { sfx } from '../components/fx.js';
 import { CARDS, QUIZ, SCEN, srsOf, isLearned, rate, saveTest, shuffle } from '../okuma.js';
 import { CLIPS } from '../videos.js';
 import { Player, FIG10 } from './Videos.jsx';
+import Explainer from '../components/Explainer.jsx';
 import { BookTest, AskAI } from './BookCourse.jsx';
 
 const SIX = CARDS.filter((c) => c.book === '6mx');
@@ -77,6 +78,7 @@ function Learn({ ch, startAt, onExit }) {
       <p class="hx-a">{c.back}</p>
       {c.context && <p class="small muted hx-ctx">{c.context}</p>}
       <CardClips card={c} />
+      {!(CLIPS_OF[c.id] || []).length && <Explainer card={c} />}
       <div class="btn-row three">
         <button class="btn ghost" onClick={() => mark(0)}>Tekrar göster</button>
         <button class="btn ghost" onClick={() => mark(1)}>Zor</button>

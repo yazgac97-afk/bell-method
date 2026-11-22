@@ -6,6 +6,7 @@ import { useStore, update } from '../store.js';
 import { CARDS } from '../okuma.js';
 import { CLIPS } from '../videos.js';
 import { Player } from '../screens/Videos.jsx';
+import Explainer from '../components/Explainer.jsx';
 import { ERR, saveForReview, qa } from './engine.js';
 import { askTutor } from './tutor.js';
 
@@ -65,6 +66,7 @@ export default function Reveal({ sq, pick, cat, onNext, onRetry, last }) {
               {clips.length > 1 && <small class="muted">{clips.length} clips show this — more in the clip library.</small>}
             </div>
           )}
+          {!clips.length && cards.length > 0 && <Explainer card={cards[0]} compact />}
           {!cards.length && <p class="small muted">No source card is linked to this question yet; the reference above is the book section.</p>}
         </>
       )}

@@ -1,0 +1,441 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl04-01",
+   "topic": "yalan",
+   "title": "Pinokyo burnu yoktur",
+   "front": "Yalanın kesin bir işareti var mıdır?",
+   "back": "Hayır: kendi başına “yalan söylüyor” anlamına gelen bir jest, yüz ifadesi ya da kas seğirmesi yoktur. Yalnızca kişinin kötü hazırlandığına dair ipuçları ve söylediğine uymayan duyguların ipuçları vardır: sızıntı ve aldatma ipuçlarını bunlar verir. Yalan yakalayıcı duygunun söze, sese, bedene ve yüze nasıl yansıdığını, gizleme çabasına rağmen nelerin iz bırakabileceğini, sahte duygu gösterimini neyin ele verdiğini ve kişinin hikâyeyi anlatırken uydurduğunu neyin gösterdiğini öğrenmelidir.",
+   "context": "",
+   "hook": "Yalanın değil, duygunun ve hazırlıksızlığın izi var.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Neye bakmalı"
+  },
+  {
+   "id": "ek-tl04-02",
+   "topic": "yalan",
+   "title": "İnsanlar en güvenilmez kaynaklara bakar",
+   "front": "Hangi kaynaklar en çok, hangileri en az dikkat çeker ve neden?",
+   "back": "Bilgi bombardımanı: sözler, duraklar, ses, ifadeler, baş hareketleri, jestler, duruş, nefes, kızarma-solma, terleme. Her kaynak eşit güvenilir değildir; çoğu insan en güvenilmez kaynaklara, sözlere ve yüze bakar. Yalancılar da en çok izleneceğini bildikleri şeyleri denetler. Sözler en zengin iletişim yoludur, insanlar sözlerinden ses tonu ya da yüz ifadesinden çok sorumlu tutulur (“Sesimde öfke yoktu, sen öyle duydun” denebilir; söylenmiş öfkeli bir kelime inkâr edilemez); önceden yazılıp prova edilebilir ve konuşan kendini duyarak sürekli ayar yapar. Ardından yüz: kişiliğin simgesidir, beynin bir bölgesi yüz tanımaya özelleşmiştir; duyguların başlıca gösterim yeridir; dudak okumaya ve dinlendiğini anlamaya yarar (ama sıkılmış kibar dinleyici de yüze bakar, baş sallar).",
+   "context": "",
+   "hook": "Herkes söze ve yüze bakar; yalancı da en çok onları denetler.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Neye bakmalı"
+  },
+  {
+   "id": "ek-tl04-03",
+   "topic": "yalan",
+   "title": "Yüz çift sistemdir",
+   "front": "Yüz neden sözlerden daha çok ipucu verir?",
+   "back": "Sözlerde hem sahtelemek hem gizlemek daha kolaydır: ne söylediğini bilmek kolay, yüzünün ne gösterdiğini bilmek zordur; her ifadeyi gösteren sürekli bir ayna yoktur. Yüzde kasların gerildiğine dair duyumlar olsa da çoğu insan bunları pek kullanmaz; ifadeler aşırı olana kadar fark edilmez. Daha önemlisi yüz duyguyla ilgili beyin bölgelerine doğrudan bağlıdır, sözler değil: duygu uyanınca yüz kasları istemsiz çalışmaya başlar; insanlar ancak seçimle ya da alışkanlıkla bu ifadelere müdahale etmeyi öğrenir. Yüz ifadeleri hem istemli hem istemsiz, hem yalan hem doğru söyleyen bir çift sistemdir, çoğu zaman aynı anda.",
+   "context": "",
+   "hook": "Yüz aynı anda hem yalan hem doğru söyler.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Neye bakmalı"
+  },
+  {
+   "id": "ek-tl04-04",
+   "topic": "yalan",
+   "title": "Ses ve beden ihmal edilir",
+   "front": "Şüpheci biri neden sese ve bedene daha çok bakmalıdır?",
+   "back": "Ses de yüz gibi duygu bölgelerine bağlıdır; duyguyla gelen bazı ses değişimlerini gizlemek çok zordur; ses için geri bildirim de sözler kadar iyi değildir (kendi sesimizi kemik iletimiyle duyduğumuz için kayıttan dinleyince şaşırırız). Beden hareketlerinin çoğu duygu bölgelerine doğrudan bağlı değildir ve denetlemek zor olmayabilir: kişi bedeninin ne yaptığını hisseder, çoğu zaman görür; ama çoğu insan zahmet etmez, çünkü beden hareketlerinden nadiren sorumlu tutulur. Beden görmezden gelindiği için sızdırır: herkes yüzü izlemek ve sözleri değerlendirmekle meşguldür.",
+   "context": "",
+   "hook": "Beden, kimse bakmadığı için sızdırır.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Neye bakmalı"
+  },
+  {
+   "id": "ek-tl04-05",
+   "topic": "yalan",
+   "title": "Hemşire videolarını kimler yakaladı",
+   "front": "Ekman’ın izleyici çalışmasında kim yalanları en iyi yakaladı?",
+   "back": "Hemşirelik öğrencilerinin dürüst (okyanus filmi) ve yalan (kanlı film, “çiçek izliyorum”) görüşmeleri izleyicilere yalnız yüz, yalnız beden, sözleri anlaşılmaz yapan filtreli ses ya da yalnız sözler olarak gösterildi. Şüphelenmeyen grupta dürüstlük yargısı arkadaşlık, dışadönüklük gibi uzun bir listeye gömüldü. Birkaç kötü yalancı dışında öğrencilerin çoğu şüphelenmeyenleri kandırdı; yalnız yüzü görenler ya da yalnız sözleri duyanlar en kötüsünü yaptı: yalan söyleyenleri daha dürüst buldular. Şüpheli yapılan grup da pek iyi değildi; çok azı şanstan iyi yaptı. En iyisi yalnız bedeni görenlerdi ama onlar da yaklaşık %65 (şans %50). Birkaç kişi %85 doğru yaptı: bazıları ünlü deneyimli psikoterapistler, bazıları başka mesleklerden olağanüstü duyarlı kişiler. Bu ve sonraki bölümün içeriği anlatılanlar en deneyimli terapistler kadar başarılı oldu.",
+   "context": "",
+   "hook": "Yüze ve söze bakan kandırıldı; bedene bakan biraz daha iyi.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Neye bakmalı"
+  },
+  {
+   "id": "ek-tl04-06",
+   "topic": "yalan",
+   "title": "Yalan yakalayıcının üç hedefi",
+   "front": "Ekman yalan yakalayıcıya hangi hedefleri koyar?",
+   "back": "Yalan duygu içeriyorsa ve yalancı psikopat, çok pratikli ya da doğal yalancı değilse şans daha yüksektir. Üç hedef: yalancıyı daha sık yakalamak; dürüst olanı daha az yanlış yargılamak; ve en önemlisi, ikisinin de mümkün olmayabileceği durumları fark etmek.",
+   "context": "",
+   "hook": "Bazen en iyi yargı “bilemem” demektir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Neye bakmalı"
+  },
+  {
+   "id": "ek-tl04-07",
+   "topic": "yalan",
+   "title": "Dikkatsiz sözler",
+   "front": "Yalancılar sözleriyle en çok nasıl ele verilir?",
+   "back": "Şaşırtıcı biçimde çoğu zaman dikkatsizlikten: sözlerini gizleyemedikleri için değil, özenle uydurmayı ihmal ettikleri için. Bir yönetici arama şirketine aynı yıl iki farklı adla başvuran aday (Leslie D’Ainter, sonra Lester Dainter): kadınsı geldiği için ilk adını, telaffuz kolay olsun diye soyadını değiştirdiğini söyledi; ama üç parlak referans mektubunun hepsinde aynı kelime aynı şekilde yanlış yazılmıştı.",
+   "context": "",
+   "hook": "Üç referansta aynı yazım hatası.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Sözler"
+  },
+  {
+   "id": "ek-tl04-08",
+   "topic": "yalan",
+   "title": "Dil sürçmesi: Dr. R.",
+   "front": "Freud’un dil sürçmesi örneği yalanı nasıl ele verdi?",
+   "back": "Freud’a göre sürçmeler tesadüf değil, söylenmek istenmeyenin dışa vurulduğu anlamlı olaylardır; koşulu konuşanın bir şey söyleme niyetini bastırmasıdır (kasıtlı olabilir ya da kişi farkında olmayabilir). Dr. Brill eski bir meslektaşla karşılaştı; Dr. R. evli olmadığını söyledi; ayrılırken boşanma davasında adı geçen bir hemşireyi anlatırken “karısı dava açtı ve o (koca) boşandı” dedi; Brill düzeltince hemen düzeltti. Brill sürçmenin nedenini sordu; Dr. R. aşırı bir duygusal tepkiyle (belirgin heyecan ve ardından kahkaha) reddetti, başka randevusunu hatırlayıp gitti. Birkaç gün sonra ortak bir arkadaş boşanmanın haftalar önce olduğunu ve hemşirenin davada adı geçen kişi olduğunu doğruladı.",
+   "context": "",
+   "hook": "“O boşandı” yerine “o boşandı”: sürçme.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Sözler"
+  },
+  {
+   "id": "ek-tl04-09",
+   "topic": "yalan",
+   "title": "Sürçmeye dikkat ve öfke patlaması",
+   "front": "Dil sürçmesi ve öfke patlaması nasıl yorumlanmalı?",
+   "back": "Her sürçme yalan kanıtı değildir; bağlam yorumlamaya yardım eder; sürçme olmaması da dürüstlük kanıtı değildir: çoğu yalanda yoktur; neden bazı yalanların sürçmeyle ele verildiği bilinmez (yalancının suçluluktan yakalanmak istemesi cazip ama araştırılmamış bir açıklamadır). Öfke patlaması (tirad) sürçmeden farklıdır: bilgi kayıp kaçmaz, dökülür; yalancı hiddet, dehşet, korku ya da sıkıntı gibi ezici bir duyguya kapılır ve söylediklerinin sonucunu sonra fark eder; sakin kalsa söylemezdi.",
+   "context": "",
+   "hook": "Sürçme kayar; tirad dökülür.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Sözler"
+  },
+  {
+   "id": "ek-tl04-10",
+   "topic": "yalan",
+   "title": "Dolambaçlı cevaplar ve Brokaw tehlikesi",
+   "front": "Tom Brokaw’un ipucu nedir ve “Brokaw tehlikesi” neyi anlatır?",
+   "back": "NBC’nin sunucusu Brokaw yüzden çok sözel ipuçlarına, dolambaçlı cevaplara ve ustalıklı kaçamaklara baktığını söyledi. Bazı çalışmalar yalan söyleyenlerin dolaylı, dolambaçlı ve istenenden fazla bilgi verdiğini buldu; başkaları tersini: çoğu insan kaçamak cevap vermeyecek kadar akıllıdır. Daha kötüsü, her zaman böyle konuşan dürüst birini yanlış yargılamaktır: yararlı her ipucu bazı kişilerin olağan davranışıdır. Bu bireysel farkları gözden kaçırma riski Brokaw tehlikesidir; yalan yakalayıcı şüpheliyi tanımıyorsa, alışılmış davranışlarını bilmiyorsa bu tehlikeye açıktır. Sözlerdeki ipuçları: dikkatsiz hatalar, sürçmeler, tiradlar ve dolambaçlı ya da dolaylı konuşma; Ekman daha fazlasının bulunacağını sanmaz.",
+   "context": "",
+   "hook": "Her zaman dolambaçlı konuşan biri için dolambaç ipucu değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Sözler"
+  },
+  {
+   "id": "ek-tl04-11",
+   "topic": "yalan",
+   "title": "Duraklar ve konuşma hataları",
+   "front": "Sesteki en yaygın aldatma ipuçları nelerdir ve neden ortaya çıkar?",
+   "back": "Çok uzun ya da çok sık duraklar; özellikle bir soruya cevaba başlarken tereddüt; konuşma boyunca sık kısa duraklar. Konuşma hataları: “ıı, eee” gibi kelime olmayanlar; tekrarlar (“ben, ben, yani ben gerçekten…”); yarım kelimeler (“gerçek-gerçekten beğendim”). İki nedeni var: yalancı hikâyesini önceden kurmamış ya da belirli bir soruyu beklememiştir; ya da hazırlıklı olsa bile yüksek yakalanma korkusu tökezletir, hikâyeyi unutturur. Kötü duyulduğunu fark etmek korkuyu artırır, bu da durak ve hataları çoğaltır.",
+   "context": "",
+   "hook": "“Iı… ben, ben…”: hazırlıksızlık ya da korku.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-12",
+   "topic": "yalan",
+   "title": "Ses perdesi",
+   "front": "Duygu sese nasıl yansır?",
+   "back": "En iyi belgelenmiş işaret perdedir: incelenenlerin yaklaşık %70’inde kişi üzgün/sıkıntılıyken (muhtemelen en çok öfke ya da korkuda) perde yükselir. Üzüntüde düştüğüne dair kanıt var ama kesin değil; heyecan, sıkıntı, iğrenme ve aşağılamada değişip değişmediği bilinmiyor. Umut verici ama daha az kanıtlı: öfke ya da korkuda daha yüksek ve hızlı konuşma, üzüntüde daha yumuşak ve yavaş. Ses bilimciler hoş ve hoş olmayan sesleri ayırabiliyor ama her olumsuz duygunun sesinin farklı olup olmadığını henüz bilmiyor. Bu değişimleri gizlemek kolay değildir: korku ya da öfke gizleniyorsa ses daha yüksek ve tiz, konuşma hızlı; üzüntü gizleniyorsa tersi. Yakalanma korkusu korkunun sesini üretir; suçluluğun üzüntü gibi duyulabileceği bir tahmindir.",
+   "context": "",
+   "hook": "Korku ve öfke sesi tizleştirir; üzüntü alçaltır.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-13",
+   "topic": "yalan",
+   "title": "Hemşirelerde perde yükseldi: Othello hatası",
+   "front": "Hemşire deneyinde ses perdesi neden yükseldi ve bu neden yalan işareti değildir?",
+   "back": "Perde yalan sırasında yükseldi; Ekman bunu korkuya bağlar: risk yüksekti (yakalanma korkusu) ve kanlı sahneler empatik korku uyandırdı; kariyerleri söz konusu olmasaydı ya da üzüntü uyandıran bir film (ölen çocuk) gösterilseydi sonuç çıkmayabilirdi: üzüntü perdeyi düşürüp korkunun etkisini iptal edebilirdi. Yükselen perde yalanın değil korku ya da öfkenin (belki heyecanın) işaretidir; hemşirelerde “çiçek izleyip hoşnutum” iddiasına uymadığı için ele verdi. İnanılmayacağından korkan dürüst biri de aynı yükselmeyi gösterebilir. Masumun duygusal uyarılmasını yalan sanma hatasına Ekman Othello hatası der.",
+   "context": "",
+   "hook": "Tiz ses korkunun işareti, yalanın değil.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-14",
+   "topic": "yalan",
+   "title": "John Dean’in düz sesi",
+   "front": "Dean’in duygusuz sesi neden bir ders niteliğindedir?",
+   "back": "Watergate Senato oturumlarında Dean, Nixon’a sanıkları susturmak için bir milyon dolar gerektiğini söylediğini ve Nixon’ın paranın bulunabileceğini cevapladığını ifade etti; Beyaz Saray karşı çıktı. Yargıç Sirica başta kuşkuluydu ama günlerce düşmanca sorulara rağmen hikâyesinden şaşmayan, üzgün görünmeyen Dean’in düz, duygusuz sesi onu inandırıcı kıldı. Başkaları için düz ses kendini denetlemek ve bir şey saklamak gibi görünebilir. Duygu işaretinin yokluğu dürüstlük kanıtı değildir: bazıları sesinde hiç duygu göstermez. Brokaw dolambacı yalan sandı; Sirica tersini yaptı: ipucu göstermediği için doğru sandı. İkisi de bireysel farklardan doğar; Dean’in eşi, arkadaşları bunu bilirdi, Sirica bilmiyordu.",
+   "context": "",
+   "hook": "İpucu yokluğu da dürüstlük kanıtı değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-15",
+   "topic": "yalan",
+   "title": "Dean’in kurgulanmış performansı",
+   "front": "Dean kendi tanıklığını nasıl planladığını anlattı?",
+   "back": "Kendi anlatımına göre abartmamak ya da fazla umursamaz görünmemek için ifadesini düz, duygusuz, olabildiğince soğuk okumaya ve soruları da öyle cevaplamaya karar verdi: insanlar doğruyu söyleyenin sakin olacağını düşünür. Çapraz sorguda boğazı düğümlendi; düşünüyormuş gibi görünmek için derin nefes aldı, kontrol için savaştı: basın duygu gösterisini zayıflık sayacaktı. Bu kadar yetenekli bir oyuncu olması yalancı olduğu anlamına gelmez, yalnızca davranışının yorumlanmasında dikkatli olunmalıydı; sonraki kanıtlar ifadesinin büyük ölçüde doğru, iyi bir oyuncu olmayan Nixon’ın yalan söylediğini gösterdi.",
+   "context": "",
+   "hook": "Usta oyuncunun davranışı hiçbir şey söylemeyebilir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-16",
+   "topic": "yalan",
+   "title": "Ses stres analizörleri",
+   "front": "Sesten yalan yakaladığı iddia edilen makineler işe yarar mı?",
+   "back": "Psikolojik Stres Değerlendiricisi (PSE), Mark II, Ses Stres Analizörü, Hagoth gibi cihazlar telefonda bile yalanı yakaladıklarını iddia eder; adlarının da gösterdiği gibi yalanı değil stresi ölçerler; seste yalanın kendi işareti yoktur, yalnızca olumsuz duyguların işareti vardır. Üreticiler olumsuz duygu hissetmeyen yalancıları kaçırma ve üzgün masumları yanlış yargılama riskini açıkça belirtmez. Ses uzmanları ve başka yöntemlerin uzmanları bunların yalan yakalamada şanstan iyi olmadığını, kişinin üzgün olup olmadığını anlamada bile iyi olmadığını buldu; satışlar etkilenmedi.",
+   "context": "",
+   "hook": "Ses analizörü yalanı değil, stresi bile tam ölçemez.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-17",
+   "topic": "yalan",
+   "title": "Hırçın profesör deneyi ve gizli orta parmak",
+   "front": "Ekman’ın öğrencilik deneyi neyi gösterdi?",
+   "back": "1914–1954 arası çalışmalar sözsüz davranışın duygu ve kişilik hakkında doğru bilgi verdiğini doğrulayamamıştı; akademik psikoloji beden hareketiyle ilgilenenleri saf ya da şarlatan sayıyordu. Ekman bir profesörün, gizli kamera önünde arkadaşlarını kazanamayacakları sorularla sıkıştırmasını ayarladı (araştırma diyenlere laboratuvara saklanmak, terapi diyenlere para peşinde koşmak; terapi gördüysen başkasını nasıl iyileştireceksin, görmediysen kendini tanımadan) ve cevaplarını bitirmelerine izin vermemesini istedi. İlk görüşmede üçüncü saldırıdan sonra öğrenci profesöre yaklaşık bir dakika orta parmak gösterdi; kızgın görünmüyordu, profesör de görmedi; ikisi de Ekman’ın uydurduğunu söyledi; film kanıtladı. Kızgın olduğunu biliyordu ama bu ifadenin farkında değildi: gizlemeye çalıştığı duygu sızmıştı.",
+   "context": "Beş dakikadan önce profesör ne yaptığını açıklayıp öğrenciyi stresi iyi taşıdığı için övdü.",
+   "hook": "Dizinin üstünde, hareketsiz bir orta parmak.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-18",
+   "topic": "yalan",
+   "title": "Amblemler",
+   "front": "Amblem nedir ve sızıntı amblemine örnek nedir?",
+   "back": "Bir kültürdeki herkesin bildiği çok kesin anlamlı hareketler; kelimenin yerine ya da kelime kullanılamadığında kullanılabilir. ABD’de yaygın yaklaşık altmış amblem vardır (her ülkenin, hatta bölgelerin ayrı sözlüğü): orta parmak, omuz silkme (“bilmiyorum, çaresizim, ne fark eder”), baş sallayarak evet ve hayır, gel işareti, el sallama, ayıp işareti, “daha yüksek” için el kulağa, otostop başparmağı. Amblemler istemli yapılır; ama dil sürçmesi gibi amblem sürçmesi de vardır. On beş yıl sonra hemşire deneyinde görüşmeci “Daha fazla görmek ister misin?” ya da “Bu filmi küçük bir çocuğa gösterir misin?” diye sorunca öğrenciler birbiri ardına hafif bir omuz silkmeyle yalanlarını ele verdi.",
+   "context": "Amblemler evrensel değildir: başparmak-işaret parmağı “tamam” işareti bazı Güney Avrupa ülkelerinde müstehcendir.",
+   "hook": "Amblem = kelime yerine geçen jest.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-19",
+   "topic": "yalan",
+   "title": "Sızıntı amblemini tanımak",
+   "front": "Bir amblemin kasıtlı değil sızıntı olduğu nasıl anlaşılır?",
+   "back": "1) Yalnızca bir parçası yapılır: omuz silkme iki omuzu kaldırmak, avuçları yukarı çevirmek, kaşları kaldırıp üst kapağı düşürüp at nalı ağız yapmak ve bazen başı yana eğmekle yapılır; sızıntıda yalnız bir öğe, o da eksik: tek omuz, az; ya da yalnız alt dudak itilir; ya da avuçlar hafifçe döner. Orta parmakta hareket bileşeni (öne ve yukarı itme) yoktu, yalnız parmak düzeni. 2) Sunum pozisyonu dışında yapılır: amblemler genelde bel ile boyun arasında, önde yapılır; sızıntı amblemi asla orada olmaz: parmak dizin üstündeydi; hemşirelerin omuz silkmesi kucaktaki ellerin küçük dönüşüydü. Öyle olmasa yalancı fark edip sansürlerdi; bu özellikler başkalarının fark etmesini de zorlaştırır: ne yalancı ne kurban fark eder.",
+   "context": "",
+   "hook": "Parçalı ve kucakta yapılan jest: sızıntı.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-20",
+   "topic": "yalan",
+   "title": "Amblem sürçmesi güvenilirdir",
+   "front": "Amblem sürçmeleri ne sıklıkta görülür ve neden değerlidir?",
+   "back": "Her yalancı göstermez: hırçın profesör deneyinde beş öğrenciden ikisi, hemşirelerin yarısından biraz fazlası gösterdi; nedenini bilmiyoruz. Ama görüldüğünde oldukça güvenilirdir: kişinin açığa vurmak istemediği bir mesajın gerçek işaretidir; Brokaw tehlikesine ve Othello hatasına diğer işaretlerden daha az açıktır: çok az kişi düzenli amblem sürçmesi yapar ve mesajı kelimeler gibi kesindir (“siktir”, “kızgınım”, “ciddi değilim”, “şurada”). Sızan amblem gizlenen şeye bağlıdır: öfkeyi gizleyen öğrencilerde orta parmak ve yumruk; duygularını yeterince gizleyemediğini hisseden hemşirelerde çaresiz omuz silkme. Yetişkinlere amblem sözlüğü öğretilmez; öğrenilmesi gereken amblemlerin sürçme olarak da çıkabileceğidir. İlk karşılaşmalarda yalan yakalamanın az sayıdaki olanaklarından biridir: önceden tanımak gerekmez.",
+   "context": "Başka araştırmacılar bulguyu tekrarlamaya çalışmadı; Ekman yirmi beş yılda iki kez buldu.",
+   "hook": "Amblem sürçmesi nadir ama güvenilir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-21",
+   "topic": "yalan",
+   "title": "Açıklayıcılar (illustratör)",
+   "front": "Açıklayıcı nedir ve kültürel olarak nasıl farklılaşır?",
+   "back": "Konuşmayı konuşulurken resimleyen hareketler: bir kelimeyi vurgulamak (altını çizer gibi), düşüncenin akışını havada çizmek (konuşmayı yönetir gibi), havada bir resim çizmek ya da bir eylemi göstermek; genelde eller, ama kaş ve üst kapak hareketleri de vurgu yapar. Nazi sosyal bilimcileri “aşağı ırkların” daha büyük jest yaptığını iddia ediyordu (İtalyan müttefikten hiç söz etmeden). Boas’ın öğrencisi David Efron New York’ta Sicilyalı göçmenlerin resim çizen ya da eylem gösteren, Litvanyalı Yahudi göçmenlerin vurgu yapan ya da düşünce akışını izleyen açıklayıcılar kullandığını; karma okullara giden çocuklarının ise farklılaşmadığını buldu: üslup doğuştan değil, öğrenilmiştir. Bazı göçmen aileler çocuklarına “eski memleketten gibi görünürsün” diye elleriyle konuşmamayı öğretir.",
+   "context": "",
+   "hook": "Elle konuşma öğrenilir, doğuştan değil.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-22",
+   "topic": "yalan",
+   "title": "Açıklayıcıların azalması",
+   "front": "Açıklayıcılar ne zaman artar, ne zaman azalır ve yalanla ilişkisi nedir?",
+   "back": "Sayısı ya da türü değil, kişinin olağan düzeyinin altına düşmesi ipucudur. Zor ifade edilen fikirlerde (“sandalye”den çok “zikzak” tanımında, meslek seçiminden çok postaneye yol tarifinde), kelime ararken (parmak şıklatma, havaya uzanma) ve konuşulana katılım arttıkça (öfke, dehşet, ajitasyon, coşku) artar. Azalır: duygusal yatırım yoksa (ilgisizlik, sıkılma, derin üzüntü; sahte ilgi ya da coşku gösteren artan açıklayıcı eksikliğiyle ele verilir); ne söyleyeceğine karar vermekte zorlanırken, her kelimeyi tartarken (ilk kez verilen konuşma, yüksek risk: patrona ilk izlenim, ödüllü soru, uzaktan tapılan birine ilk sözler; kararsızlık). Hazırlıksız yalancı da her kelimeyi tartar; hazırlıklı olsa bile güçlü duygu (özellikle korku) konuşmayı bozar. Hemşireler yalan söylerken daha az açıklayıcı yaptı; başka araştırmalar da bulmuştur.",
+   "context": "",
+   "hook": "Elleri susan konuşmacı kelimelerini tartıyor olabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-23",
+   "topic": "yalan",
+   "title": "Amblem ile açıklayıcının farkı",
+   "front": "Amblem ile açıklayıcı neden ayırt edilmelidir?",
+   "back": "Yalanda ters yönde değişebilirler: amblem sürçmeleri artar, açıklayıcılar azalır. Amblemde hem hareket hem mesaj kesindir (“tamam” işaretinin tek bir yapılışı ve belirli anlamı var); açıklayıcılar çok çeşitli hareketlerle belirsiz mesajlar taşır, sözler olmadan pek anlam ifade etmez. Amblemler kelime yerine ya da konuşmadan da kullanılır; açıklayıcılar tanım gereği yalnız konuşma sırasında olur. Açıklayıcı yorumu Othello hatasına ve Brokaw tehlikesine açıktır: azalmada yalan dışındaki tüm “kelime tartma” nedenleri elenmeli; ve kişinin olağan düzeyiyle karşılaştırmak için önceden tanımak gerekir.",
+   "context": "",
+   "hook": "Amblem artar, açıklayıcı azalır.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-24",
+   "topic": "yalan",
+   "title": "Manipülatörler yanıltır",
+   "front": "Kendine dokunma hareketleri neden güvenilir bir yalan işareti değildir?",
+   "back": "Bedenin bir kısmının diğerini tımar ettiği, ovduğu, tuttuğu, çimdiklediği, kaşıdığı her hareket (saç burmak, parmak ovmak, ayak tıklatmak, yanağa dil, dudak ısırmak; kalem, ataş gibi aksesuarlar). İnsanlar bunları yapmayı bırakmayı değil fark etmemeyi öğrenmiştir; bilinç kıyısındadırlar; izlendiğini fark edince kesilir ya da büyük bir hareketle örtülür. Gözlemci kibar davranıp başını çevirir (ayıp olan izlemektir). Herkesin favorisi olabilir (yüzük çevirmek, tırnak eti koparmak, bıyık burmak); psikiyatri hastalarında öfkeyi ifade etmeyenlerde koparma, utananlarda gözleri kapatma görüldü (öncül kanıt). Genel bulgu: rahatsızlıkla artarlar; ama Ekman’a göre çok rahatken, arkadaşlar arasında da artar. Herkes yalancının kıpırdandığına inanır (“kıvranma ve kaçamak bakış” en çok verilen cevap); bu yüzden motive yalancı bastırır ve bastırabilir. Hemşirelerde yalanda artış yoktu (yüksek risk); düşük riskli deneylerde arttı. İzleyiciler çok manipülatör yapanları doğru söyleseler de yalancı saydı.",
+   "context": "",
+   "hook": "Kıpırdanmak yalan değildir: herkesin bildiği ipucu güvenilmez.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-25",
+   "topic": "yalan",
+   "title": "Duruş",
+   "front": "Duruş yalanı ele verir mi?",
+   "back": "Pek kanıt bulunmadı: insanlar resmî bir görüşmede nasıl oturup durulacağını bilir; duruş yalan sırasında iyi denetlenir; Ekman ve diğerleri yalan ve doğruda duruş farkı bulmadı (belki değişen yönü ölçülmedi: ilgi ya da öfkeyle öne, korku ya da iğrenmeyle geriye eğilme; ama motive yalancı en ince işaretler dışında bunları bastırabilir). Bir çalışmada insanlar sık duruş değiştirenleri yalancı sandı; oysa duruş dürüstlükle ilişkisizdi (Kraut ve Poe, gümrük memurları).",
+   "context": "",
+   "hook": "Sık oturuş değiştiren yalancı değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-26",
+   "topic": "yalan",
+   "title": "Otonom işaretler",
+   "front": "Otonom sinir sistemi hangi görünür işaretleri üretir ve neden güvenilirdir?",
+   "back": "Duygu uyanınca istemsizce: nefes örüntüsünde değişim, sık yutkunma, terleme (yüzde kızarma, solma ve göz bebeği büyümesi bir sonraki bölümde). Bastırmak çok zordur; bu yüzden çok güvenilir ipuçları olabilir. Poligraf bunları ölçer ama çoğu cihazsız da görülebilir: yalancı korku, öfke, heyecan, sıkıntı, suçluluk ya da utanç duyarsa hızlı nefes, inip kalkan göğüs, sık yutkunma, terin kokusu ya da görüntüsü. Psikologların çoğu bu değişimlerin hangi duygu olduğunu değil yalnızca gücünü gösterdiğini düşünür; farklı duyumları aynı bedensel uyarılmayı farklı yorumlamamıza bağlarlar.",
+   "context": "",
+   "hook": "Nefes, yutkunma, ter: bastırılması zor.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Otonom sinir sistemi"
+  },
+  {
+   "id": "ek-tl04-27",
+   "topic": "yalan",
+   "title": "Her duygunun kendi bedeni: oyuncu deneyi",
+   "front": "Ekman duyguların farklı otonom örüntüleri olduğunu nasıl gösterdi?",
+   "back": "İki sorun: saf duygu örnekleri elde etmek (karışımlar saf duygulardan yaygındır; soyguncuyu hayal eden kişi kendine ya da soyguncuya da öfkelenebilir; Psycho’nun duş sahnesi öfke, iğrenme, sıkıntı, şaşkınlık da uyandırır) ve laboratuvarda kablolara bağlanmanın yarattığı mahcubiyet (her örneğe bulaşır). Çözüm: Stanislavski tekniğiyle eğitilmiş, izlenmekten utanmayan profesyonel oyuncular. Yöntem 1: hayatlarındaki en öfkeli, korkulu, üzgün, şaşkın, mutlu ve iğrenmiş anı yeniden yaşamak; başka bir duyguyu neredeyse aynı güçte bildirenler çıkarıldı. Yöntem 2 (kazayla bulundu: binlerce yüz ifadesini yaparken bedenlerinde değişim hissettiler): hangi yüz kaslarını hareket ettireceklerini söylemek (duygu adı vermeden); videoda doğru yapılanlar kullanıldı. Bulgu: kalp atışı, deri sıcaklığı ve terleme her duyguda aynı değil; öfke ve korku kas hareketlerinde kalp hızlandı ama deri öfkede ısındı, korkuda soğudu; farklı deneklerle tekrarlandı. Tartışmalı ama doğrulanırsa poligraf hangi duygu olduğunu, hatta gözlemci bakarak bir ölçüde anlayabilir.",
+   "context": "",
+   "hook": "Öfkede deri ısınır, korkuda soğur.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Otonom sinir sistemi"
+  },
+  {
+   "id": "ek-tl04-28",
+   "topic": "yalan",
+   "title": "Sahte duyguyu ne ele verir",
+   "front": "Söz, ses ve beden sahte bir duygu gösterimini ele verebilir mi?",
+   "back": "Kimse kesin bilmiyor; sızıntıdan daha az araştırılmış. Örnek: kayınbiraderinin işi batınca üzgün görünen adam; hiç etkilenmediyse uygun yüz ifadesidir, gizlice seviniyorsa maskedir. Duyguyu sözle anlatmak dürüst olan için de zordur (nüansları yalnız şair aktarır). Ekman’ın tahmini: çoğu insan öfke, korku, sıkıntı, mutluluk, iğrenme ya da şaşkınlık sesini başkalarını kandıracak kadar takınabilir; gizlemek zor ama sahtelemek kolaydır. Nefes ve yutkunmayı sahtelemek kolay, terlemeyi hem gizlemek hem sahtelemek zordur. Huzursuz görünmek için manipülatör eklemeyi çoğu kişi unutur: yokluğu ele verebilir. Açıklayıcılar takınılabilir ama pek başarılı olmaz: Nixon ve Ford’un açıklayıcılarını artırmak için koçluk aldığı yazıldı; Ekman’a sahte göründü: kelimeye göre çok erken ya da geç gelir, fazla kalır; her hareketi düşünerek kayak yapmak gibi.",
+   "context": "",
+   "hook": "Koçlu jest kelimeye geç kalır.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Sahte duygu ve özet"
+  },
+  {
+   "id": "ek-tl04-29",
+   "topic": "yalan",
+   "title": "Bölüm özeti: hangi ipucu ne der",
+   "front": "Söz, ses ve bedendeki ipuçları neyi gösterir?",
+   "back": "Dil sürçmeleri, amblem sürçmeleri ve tiradlar her türlü gizlenen bilgiyi sızdırabilir: duygular, geçmiş eylemler, planlar, niyetler, fanteziler, fikirler. Dolaylı konuşma, duraklar, konuşma hataları ve açıklayıcıların azalması kişinin söylediğine çok dikkat ettiğini, hikâyesini hazırlamadığını gösterebilir; herhangi bir olumsuz duygunun işaretidir; açıklayıcı azalması sıkılmada da olur. Yükselen perde ve daha yüksek, hızlı konuşma korku, öfke ve belki heyecanda; üzüntüde ve belki suçlulukta ters yönde. Nefes ve terleme değişimleri, sık yutkunma ve çok kuru ağız güçlü duygu işaretleridir; gelecekte örüntüden hangi duygu olduğu anlaşılabilir.",
+   "context": "",
+   "hook": "Sızıntı, hazırlıksızlık ve duygu: üç tür ipucu.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Sahte duygu ve özet"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl04-q01",
+   "topic": "yalan",
+   "q": "Ekman’ın çalışmasında yalanları en iyi kimler yakaladı?",
+   "opts": [
+    "Yalnız yüzü görenler",
+    "Yalnız sözleri duyanlar",
+    "Yalnız bedeni görenler (yaklaşık %65)",
+    "Şüpheli yapılanlar"
+   ],
+   "a": 2,
+   "why": "Yüz ve söz en kötü sonuçları verdi.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Neye bakmalı"
+  },
+  {
+   "id": "ek-tl04-q02",
+   "topic": "yalan",
+   "q": "“Brokaw tehlikesi” nedir?",
+   "opts": [
+    "Sunucuların yalan söylemesi",
+    "Bir ipucunun bazı kişilerde olağan davranış olmasını gözden kaçırmak",
+    "Dolambaçlı cevabın kesin yalan olması",
+    "Televizyonda yalan yakalamak"
+   ],
+   "a": 1,
+   "why": "Bireysel farklar; kişiyi tanımak gerekir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Sözler"
+  },
+  {
+   "id": "ek-tl04-q03",
+   "topic": "yalan",
+   "q": "Hemşire deneyinde ses perdesi neden yükseldi?",
+   "opts": [
+    "Yalan söyledikleri için",
+    "Korku: yüksek risk ve kanlı sahnelere empatik korku",
+    "Yorgunluk",
+    "Mutluluk"
+   ],
+   "a": 1,
+   "why": "Perde duygunun işaretidir, yalanın değil.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-q04",
+   "topic": "yalan",
+   "q": "Othello hatası nedir?",
+   "opts": [
+    "Kıskançlık",
+    "Masumun duygusal uyarılmasını yalan işareti saymak",
+    "Yalancıya inanmak",
+    "Ses analizörü kullanmak"
+   ],
+   "a": 1,
+   "why": "İnanılmama korkusu da korkudur.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  },
+  {
+   "id": "ek-tl04-q05",
+   "topic": "yalan",
+   "q": "Sızıntı amblemini kasıtlı amblemden ne ayırır?",
+   "opts": [
+    "Daha büyük olması",
+    "Parçalı olması ve sunum pozisyonu dışında yapılması",
+    "Tekrarlanması",
+    "Sesle birlikte yapılması"
+   ],
+   "a": 1,
+   "why": "Dizindeki parmak, kucaktaki eller.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-q06",
+   "topic": "yalan",
+   "q": "Yalan sırasında açıklayıcılar genellikle nasıl değişir?",
+   "opts": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "Kaybolur ve yerine amblem gelir"
+   ],
+   "a": 1,
+   "why": "Kişi kelimelerini tartar ya da duygu araya girer.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-q07",
+   "topic": "yalan",
+   "q": "Manipülatörler neden güvenilmez yalan işaretidir?",
+   "opts": [
+    "Hiç görülmezler",
+    "Rahatsızlıkta da rahatlıkta da artarlar, herkes bildiği için bastırılırlar",
+    "Yalnız çocuklarda olur",
+    "Yalnız amblemle birlikte olur"
+   ],
+   "a": 1,
+   "why": "İzleyiciler yine de manipülatör yapanı yalancı sandı.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-q08",
+   "topic": "yalan",
+   "q": "Ekman’ın oyuncu deneyinde öfke ve korku nasıl ayrıştı?",
+   "opts": [
+    "Kalp atışıyla",
+    "Deri sıcaklığıyla: öfkede sıcak, korkuda soğuk",
+    "Terlemeyle",
+    "Ayrışmadı"
+   ],
+   "a": 1,
+   "why": "Kalp ikisinde de hızlandı.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Otonom sinir sistemi"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl04-s01",
+   "topic": "yalan",
+   "scene": "Bir iş görüşmesinde aday, eski şirketinden neden ayrıldığını anlatırken “her şey çok iyiydi” diyor; elleri kucağında, bir eli bir anlığına avuç yukarı hafifçe dönüyor ve tek omzu belli belirsiz kalkıyor.",
+   "q": "Ekman’a göre bu ne olabilir?",
+   "opts": [
+    "Rahatlama",
+    "Parçalı, sunum pozisyonu dışında bir omuz silkme: “bilmiyorum/çaresizim” amblem sürçmesi, söylediğiyle çelişiyor",
+    "Kesin yalan kanıtı",
+    "Manipülatör"
+   ],
+   "a": 1,
+   "why": "Amblem sürçmesi güvenilir bir sızıntıdır; yine de konuyu açarak araştır.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Beden"
+  },
+  {
+   "id": "ek-tl04-s02",
+   "topic": "yalan",
+   "scene": "Uzun süredir tanımadığın bir tanık sorularına çok düz, duygusuz bir sesle ve şaşmadan cevap veriyor.",
+   "q": "Bu dürüstlük kanıtı mıdır?",
+   "opts": [
+    "Evet, sakin olan doğruyu söyler",
+    "Hayır: bazı kişiler hiç duygu göstermez ya da usta oyuncudur (Dean); tanımadan yorum Brokaw tehlikesine açıktır",
+    "Kesin yalan",
+    "Kesin korku"
+   ],
+   "a": 1,
+   "why": "İpucu yokluğu dürüstlük kanıtı değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 4 — Söz, ses ve bedenden yalan yakalamak / Ses"
+  }
+ ]
+}

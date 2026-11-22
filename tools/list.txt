@@ -1,0 +1,1312 @@
+0|The commuter
+1|A man in a suit sits on the {n}:{n} train. His left trouser cuff is wet up to the ankle, the right is dry. His umbrella is folded and dry. Outside it stopped raining an hour ago.
+2|What most likely happened?
+3|He stepped into a puddle with his left foot
+4|He walked in heavy rain
+5|He spilled a drink
+6|He came from a swimming pool
+7|Only one cuff is wet and the umbrella is dry, so it was not rain falling on him. A single wet ankle points to one foot going into standing water.
+8|The pen marks
+9|A colleague has a smear of blue ink on the outer edge of her left hand, from the little finger down to the wrist. She is holding a fountain pen.
+10|What does the smear suggest?
+11|She writes with her left hand
+12|She just refilled the pen
+13|She is right-handed and tired
+14|She writes on a whiteboard
+15|A left-handed writer drags the side of the hand over fresh ink as it moves left to right. The smear sits exactly where the hand trails over the page.
+16|The tan line
+17|A man's left wrist has a pale band of skin about {n} cm wide. He is not wearing a watch. The rest of his forearm is tanned.
+18|Best conclusion?
+19|He usually wears a watch on that wrist and took it off recently
+20|He has a skin condition
+21|He never wears jewellery
+22|He works night shifts
+23|A sharp pale band the width of a strap means something covered the skin for a long time in the sun. Its absence now means it was removed recently.
+24|Two coffees
+25|A woman sits alone at a café. In front of her: one empty cup with lipstick on the rim, one half-full cup with no marks, a folded newspaper on the other chair. She checks the door twice.
+26|Most likely situation?
+27|Someone was with her and has stepped away
+28|She ordered two coffees for herself
+29|The waiter forgot to clear a table
+30|She is waiting for her first date
+31|A second half-finished drink and an item placed on the other chair to hold it say someone else is coming back. Checking the door fits waiting for their return.
+32|The keys
+33|A visitor puts his keys on the table: a car key with a Volvo logo, a small padlock key, and a large old-fashioned iron key. His fingertips are slightly stained green-brown, and there is soil under two nails.
+34|Which hobby fits best?
+35|Gardening at an allotment or shed
+36|Car mechanics
+37|Painting
+38|Playing guitar
+39|Soil under the nails and plant-coloured staining point to handling plants. A padlock key and an old iron key fit a shed or allotment gate rather than a house.
+40|The sleeve
+41|A man's jacket is worn shiny on the right sleeve from the wrist to the elbow, but not on the left. The right cuff is slightly frayed. He is right-handed.
+42|What does the wear suggest?
+43|He spends long hours with his right forearm resting on a desk
+44|He carries a heavy bag on his right shoulder
+45|He rides a bicycle
+46|He bought the jacket second-hand
+47|Shine and fraying along the underside of the forearm come from rubbing on a hard surface. On the writing or mouse side, that means desk work.
+48|The stranger's shoes
+49|A man in an expensive suit wears good leather shoes. The heels are worn down heavily on the outer edges, and there is fine pale dust in the welt. It has not rained in weeks.
+50|Which conclusion is best supported?
+51|He walks a lot, and recently on a dusty or unpaved site
+52|He bought the shoes yesterday
+53|He drives everywhere
+54|He is wearing borrowed shoes
+55|Heavy heel wear means many miles of walking in them. Pale dust packed into the welt in dry weather fits a construction site, gravel path or similar ground.
+56|The interview
+57|A job candidate answers easy questions with long, relaxed answers and steady eye contact. When asked why he left his last job, he answers in one short sentence, touches his collar, and changes the subject to his skills.
+58|What is the most defensible reading?
+59|That topic is uncomfortable for him — worth a gentle follow-up question
+60|He is lying about his last job
+61|He is nervous about the whole interview
+62|He was fired for misconduct
+63|The change from his own baseline marks a hot spot, but discomfort has many causes. The honest move is to ask more, not to conclude he is lying.
+64|The ring
+65|A woman twists a ring on her right hand while talking. On her left ring finger there is a slight indentation and paler skin, but no ring.
+66|Best supported conclusion?
+67|She wore a ring on that finger for a long time and recently stopped
+68|She is engaged
+69|She has never been married
+70|She lost weight
+71|An indentation and pale skin need years of wear. Its absence now means a recent change; the reason (divorce, repair, work rule) is not something the clues decide.
+72|The muddy dog
+73|A neighbour arrives with a lead in her hand but no dog. Her trainers are muddy to the laces, there are grass seeds on her leggings and she is out of breath.
+74|Most likely?
+75|Her dog ran off in a field and she is looking for it
+76|She has just come back from a gym
+77|She sold her dog
+78|She is going to buy a dog
+79|An empty lead, fresh field mud and seeds, and breathlessness together fit chasing a loose dog through grass. Each clue alone would be weak; together they converge.
+80|The receipt
+81|A receipt on the floor of a car: two large coffees, one hot chocolate, three croissants, {n}:{n}, at a motorway service station {n} km from the city.
+82|What does it most suggest?
+83|An early long drive, probably two adults and a child
+84|A business lunch
+85|Someone living near the motorway
+86|A late-night snack
+87|Morning time and a service station far away mean a long early drive. Two coffees plus a hot chocolate and three croissants suggest three people, one likely a child.
+88|The handshake
+89|A man has hard calluses at the base of the fingers on both palms, short nails, and a faint smell of chalk. His forearms are thick but his shirt is tidy and expensive.
+90|Which activity fits best?
+91|Climbing or weightlifting as a regular hobby
+92|Manual labour as his main job
+93|Playing piano
+94|Long-distance running
+95|Calluses at the finger base and chalk point to gripping a bar or holds. The expensive tidy clothes make a hobby more likely than a manual job — but keep both open.
+96|The flat
+97|In a rented flat: one toothbrush, a man's razor, a women's cardigan on the chair, two wine glasses in the sink, one plate. The bed is made only on one side.
+98|What is the most careful conclusion?
+99|One man lives here; a woman visited recently
+100|A couple lives here
+101|A woman lives here alone
+102|Nobody lives here
+103|One toothbrush and one plate say one resident; the razor says male. The cardigan and second glass show a guest. A resident partner would leave more traces than one item.
+104|The phone
+105|A man's phone screen has a spider crack in the bottom left corner. The case is new and still has the plastic film on the back.
+106|Most likely sequence?
+107|He dropped and cracked it, then bought a case
+108|He bought it second-hand already cracked
+109|The case cracked the screen
+110|He never uses a case
+111|A brand-new case on an already-damaged phone is the classic order: damage first, protection after. Second-hand is possible but less likely with fresh film.
+112|The traveller
+113|At the airport a woman wears a down jacket though it is {n} °C. Her luggage tag shows a flight from Oslo. Her lips are chapped and her face is red only on the cheeks and nose.
+114|What do the clues add up to?
+115|She just arrived from somewhere cold, likely with snow or skiing
+116|She is ill with a fever
+117|She is going to Oslo
+118|She is sunburnt from a beach
+119|The jacket and the Oslo tag fit a cold origin. Redness only on exposed high points plus chapped lips fit wind and snow glare more than a beach tan.
+120|The empty desk
+121|A coworker's desk: photos removed (clean rectangles on the dusty shelf), drawer empty, plant still there and watered. Chair pushed in. Calendar shows meetings next week.
+122|Best reading?
+123|Something is changing but not finished — e.g. moving desks soon, not already gone
+124|He quit yesterday
+125|He is on holiday
+126|He was fired today
+127|Personal items cleared shows a planned move, but a watered plant and future meetings mean he is still active. Jumping to "quit" ignores the evidence against it.
+128|The tea
+129|You visit a friend. Her tea mug is full, cold and has a skin on top. The TV remote is in her hand and the TV is off. Her eyes are slightly red.
+130|What is the gentlest, best-supported read?
+131|She has been sitting lost in thought for a while; worth asking how she is
+132|She does not like tea
+133|She has an eye infection
+134|She just woke up
+135|A cold, untouched drink means time passed without her noticing. With red eyes, that fits being upset or absorbed — a reason to ask, not to diagnose.
+136|The bicycle
+137|A man in office clothes has a light grease mark on the inside of his right trouser leg above the ankle, and his right trouser hem is slightly rolled.
+138|He cycled to work
+139|He fixed a car
+140|He works in a kitchen
+141|He tripped on the stairs
+142|A chain sits on the right side of most bicycles. A grease mark on the inner right calf and a rolled hem are the classic cyclist pair.
+143|The note
+144|An anonymous typed note says: "I seen what you done last summer." The paper is expensive watermarked stationery and the typing is perfectly aligned with no errors elsewhere.
+145|What is worth suspecting?
+146|The bad grammar may be deliberate — the writer may be educated and disguising it
+147|The writer is certainly uneducated
+148|It was written by a child
+149|The note is a joke
+150|Expensive paper and clean typing clash with the dialect errors. When clues conflict, one of them may be planted — keep that hypothesis and test it.
+151|The dinner guest
+152|At dinner a guest leaves the meat untouched but eats the vegetables, refuses the gravy, and asks whether the soup was made with stock. He eats the fish course happily.
+153|He avoids meat but eats fish (pescatarian)
+154|He is vegan
+155|He is not hungry
+156|He dislikes the host's cooking
+157|Refusing meat, gravy and meat stock while eating fish fits a pescatarian. A vegan would refuse the fish too.
+158|The parking ticket
+159|A car has three parking tickets under the wiper with dates on three consecutive days. Its windscreen is covered in a layer of yellow pollen except where the wipers swept.
+160|The car has not been moved for days; the owner is away
+161|The owner parks there every day on purpose
+162|The car was just stolen
+163|The car belongs to a traffic warden
+164|Tickets on consecutive days plus an undisturbed pollen layer mean nobody has used the car. The swept arc comes from the last time it was driven in rain or wiped.
+165|The meeting
+166|In a meeting the boss says "Any objections?" Three people say nothing. One of them, whose baseline is chatty and animated, has his arms crossed, lips pressed, and his feet pointed at the door.
+167|What is the most useful conclusion?
+168|He likely disagrees or wants out — ask him privately
+169|He agrees with the plan
+170|He is cold
+171|He is planning to resign
+172|Silence from someone who is normally talkative, plus compressed lips and an exit-oriented stance, is a cluster of change. It justifies a question, not a verdict.
+173|The bookshelf
+174|A study's shelves are dusty everywhere except one row of thick law textbooks, which are dust-free and have coloured tabs. A coffee ring sits on the newest one.
+175|What does this tell you?
+176|Someone is actively studying law right now
+177|The owner is a retired lawyer
+178|The shelves were just cleaned
+179|The books are decorative
+180|Only the used books stay dust-free. Fresh tabs and a coffee ring on the newest edition point to current study, not a past career.
+181|The voicemail
+182|A voicemail: a woman says she is "at home, all evening". In the background you hear a train announcement and the beep of closing doors.
+183|What should you conclude?
+184|Her words and the background conflict — she was likely not at home when recording
+185|She lives inside a station
+186|The phone added noise
+187|She is definitely lying about everything
+188|A train announcement and door beeps contradict "at home". That is one clear inconsistency to ask about — it does not prove everything else she said is false.
+189|Optional extras · +
+190|XP each
+191|— do any, all, or none
+192|Shuffle the ones not done
+193|New extras dealt — finished ones kept
+194|ex-row {n}
+195|+{n} XP · {n}
+196|Mine
+197|What did you notice? (optional)
+198|/day/{n}/{n}
+199|Open in today's page
+200|Close list
+201|Browse all {n}
+202|+ My own habit
+203|e.g. Describe {n} strangers' shoes on the bus
+204|How (optional)
+205|Saved to your extras
+206|Save and add to today
+207|All
+208|chip {n}
+209|Added to today
+210|Add
+211|Delete
+212|Nothing here yet.
+213|Rank ·
+214|XP
+215|{n} XP to {n}
+216|Top rank reached
+217|Ladder
+218|English
+219|Français
+220|Español
+221|Italiano
+222|Türkçe
+223|French
+224|Spanish
+225|Italian
+226|Turkish
+227|EN
+228|FR
+229|ES
+230|IT
+231|TR
+232|Translate
+233|Dictionary
+234|Grammar
+235|Conjugate
+236|claude-haiku-{n}-{n}
+237|Fast
+238|claude-sonnet-{n}-{n}
+239|Best
+245|POST
+246|HTTP {n}
+247|en-GB
+248|fr-FR
+249|es-ES
+250|it-IT
+251|tr-TR
+252|speechSynthesis
+253|Copied
+254|Listen
+255|Copy
+256|Synonyms:
+257|Corrected
+258|No mistakes found.
+259|Auxiliary:
+260|· Participle:
+261|Type {n} text to translate into {n}…
+262|A {n} word or expression…
+263|Write in {n} — I'll correct it…
+264|A verb (e.g. aller, tener, andare, gitmek, to go)…
+265|Your API key was rejected. Check it in the key settings.
+266|Rate limit reached — wait a moment and try again.
+267|Claude API error: {n}
+268|No connection to the Claude API. Check your internet and try again.
+269|Open translator
+270|Aa
+271|AI language desk
+272|Lexicon
+273|History
+274|Settings
+275|Close
+276|Claude API key
+278|•••• saved — paste to replace
+279|sk-ant-…
+280|API key saved
+281|Save
+282|Key removed
+283|Remove key
+284|Model
+285|seg {n}
+286|Explanations in
+287|tab {n}
+288|Swap
+289|Correct my
+290|Conjugate in
+291|Enter
+292|Clear
+293|Thinking…
+294|Look up
+295|Correct
+296|Add your Claude API key once (⚙) to start.
+297|Add key
+298|Recent
+299|Nothing yet.
+300|Clear history
+301|?width={n}
+302|% · pinch or double-tap
+303|pv {n} {n}
+304|Loading painting…
+305|Couldn't load the painting
+306|Check your connection, then tap to retry.
+307|Zoom
+308|Public domain · Wikimedia Commons
+309|/drill/{n}/{n}/{n}
+310|Today's assignment
+311|Workout: {n}
+312|/gym/{n}/w
+313|All done today — review your stats
+314|Theme: {n}
+315|Next up: {n}
+316|Today
+317|Program — weeks & days
+318|Gym — observation games
+319|Logs
+320|Stats
+321|Guide — why it works
+322|Open today: Day {n} · {n}
+323|Start: {n}
+324|Open reads to resolve
+325|Start today's gym workout ({n} games)
+326|Trophies — badges, quests, stars
+327|Game sounds on / off
+328|Sounds off
+329|Sounds on
+330|Today's optional extras
+331|Shuffle today's optional extras
+332|New extras dealt
+333|Random gym game
+334|/gym/{n}
+335|Gym: {n}
+336|Extra: {n}
+337|Lexicon — translate / dictionary / grammar / conjugate
+338|Switch theme (dark / light / system)
+339|Backup & restore
+340|Keyboard shortcuts
+341|Type a command…
+342|ArrowDown
+343|ArrowUp
+344|Escape
+345|pal-item {n}
+346|{n}px
+347|No matching command.
+348|Ctrl + K or /
+349|Command palette
+350|Next up (first unfinished task)
+351|Today · Program · Gym · Logs · Stats
+352|Guide / Settings
+353|Lexicon (translator, dictionary…)
+354|Switch theme
+355|Today's gym workout
+356|Trophies (badges, quests, stars)
+357|In N-back / Go-No-go: answer
+358|Gym: play again (on a result screen)
+359|Space
+360|Start / pause the timer
+361|Focus mode for the timer
+362|Ctrl + Enter
+363|Main button on the screen (save, next…)
+364|Esc
+365|Close panel / go back
+366|This list
+367|{n}px {n}px {n}px
+368|Shortcuts work when you are not typing in a box. On the phone, use the ⚡ button on the Today screen.
+369|INPUT
+370|TEXTAREA
+371|SELECT
+372|[data-primary], .btn.primary
+373|.lx-sheet, .viewer, .focus-timer
+374|(prefers-reduced-motion: reduce)
+375|#f{n}cf{n}e
+376|#{n}cc{n}b{n}
+377|#{n}fcf{n}f
+378|currentColor
+379|Back
+380|card {n} {n}
+381|stroke-dasharray .{n}s ease
+382|Pause
+383|Start
+384|Exit focus
+385|Space = start/pause · F or tap = exit
+386|timer {n} {n}
+387|Start / pause (Space)
+388|Focus mode
+389|Focus mode (F)
+390|Reset
+391|Add a plain fact…
+392|count {n}
+393|Remove
+394|Hypothesis, e.g. works in finance
+395|Add hypothesis
+396|Right
+397|Wrong
+398|Eyes
+399|People
+400|Memory
+401|Places
+402|Reasoning
+403|Hands & body
+404|Voice & words
+405|shoes{n}
+406|Five pairs of shoes
+407|Look only at the shoes of five strangers. For each, note wear, cleanliness and one guess about their day. Keep the guess separate from what you saw.
+408|hands{n}
+409|Three pairs of hands
+410|Study three people's hands: calluses, nails, rings, ink, tan lines, scars. Write what each pair suggests about work or habits.
+411|room{n}
+412|Room in {n} seconds
+413|Enter a room you don't know well, look for {n} s, leave, and list everything you remember. Go back and check what you missed.
+414|Exits and corners
+415|In every new place today, find every exit and where you'd sit to see the whole room. Say them to yourself within {n} s.
+416|Three plates, one hour
+417|Memorise three licence plates you pass. One hour later, write them down without looking.
+418|Café story
+419|Pick one table at a café or on transit. Watch for five minutes and write who they are to each other and why. Mark each clue you used.
+420|Coat colours
+421|For the next {n} people you pass, name the coat colour in your head the moment you see them. Speed first, then accuracy.
+422|Baseline a friend
+423|During a relaxed chat, note one person's normal: how fast they speak, how much they move their hands, where they look. Only baseline — no reading.
+424|What changed?
+425|Photograph a busy street or shelf. Come back in an hour and spot what is different before comparing with the photo.
+426|Sound map
+427|Close your eyes for two minutes somewhere public. List every sound and where it came from. Try to identify one person only by voice.
+428|Phone grip
+429|Notice how five people hold their phones: one hand or two, thumb or finger, case or no case, screen cracks. What could each say about them?
+430|Gait reading
+431|Watch three people walk. Note speed, stride, arm swing, where their eyes go. Guess: in a hurry, tired, at ease? Then look for confirming clues.
+432|Read a desk
+433|Look at a desk, car interior or bag (yours or with permission). Describe its owner using only what you see. Write three facts and two inferences.
+434|Name + feature
+435|For each new person you meet today, link their name to one distinctive feature. Recall all names tonight.
+436|One-glance list
+437|Glance at a menu, sign or receipt for {n} seconds. Look away and recall as many items and prices as you can.
+438|Argue the other side
+439|Take one inference you made today. Write the best alternative explanation for the same clues and what would tell them apart.
+440|predict{n}
+441|Three tiny predictions
+442|Make three small predictions with a % (Will the bus be late? Will she order coffee?). Check them later today.
+443|Where are they from?
+444|Listen to one stranger's accent and word choice. Guess region or background, and the cues behind the guess. Only check if it comes up naturally.
+445|Wear patterns
+446|Find wear on clothing: shiny elbows, faded knees, stretched pockets, a sleeve worn on one side. What repeated action made it?
+447|Colour count
+448|In one minute, count every red object in view. Then switch to blue. Notice how much you missed before you were looking.
+449|Draw your route
+450|Tonight, sketch a route you walked today with the shops, signs and landmarks you remember. Check it next time.
+451|Watch the feet
+452|In a conversation, notice where the other person's feet point. Toward you, the door, someone else? Does it change when the topic does?
+453|Listen for the change
+454|In one conversation, notice when someone's speed, pitch or detail level changes. Ask yourself what topic triggered it — don't conclude it means lying.
+455|Silent video
+456|Watch {n} minutes of a talk show or interview with the sound off. Write what you think each person feels, then rewatch with sound.
+457|Read a car
+458|Look at a parked car: stickers, dents, child seat, tidiness, parking permit, mud. Write a {n}-line owner profile.
+459|Fact vs story audit
+460|Re-read today's notes and underline every sentence that is an inference, not a fact. Count them. Aim to keep facts first.
+461|One object, ten facts
+462|Pick an everyday object (a mug, a key). Write ten observable facts about it in three minutes. No guesses.
+463|Read the queue
+464|While waiting in line, rank the people by how impatient they are, using only body cues. What were the cues?
+465|Yesterday's strangers
+466|Without notes, describe three strangers you saw yesterday: clothing, age, what they carried. How much is left?
+467|Other senses
+468|Walk into a place and name what you smell, the temperature and the light before you look at anything else.
+469|Which wrist?
+470|Note which wrist people wear watches on and which hand they use for their phone or pen. Left-handers are often revealed this way.
+471|What's in the bag?
+472|Pick three people carrying bags. From shape, wear and how they hold it, guess one thing inside each. Note the clue for every guess.
+473|Glasses and screens
+474|Notice who squints, who holds their phone far away, who has marks on the nose from glasses. What does each suggest about their eyesight or work?
+475|Who is late?
+476|At a station or crossing, pick the three people most in a hurry. List the cues: pace, checking time, phone, route choice.
+477|Read a pair
+478|Watch two people talking. Who leads the conversation? Who mirrors whom? Are they colleagues, friends, family, a couple? Write the clues.
+479|Handwriting look
+480|Look at a handwritten note or sign. Pressure, slant, neatness, pen type. What can you infer and what is only a guess?
+481|Read a kitchen
+482|In a kitchen (yours or a friend's), find three clues about how the owner really eats — not what they would say.
+483|Shop detective
+484|In a shop, guess which items sell best from gaps on the shelves, worn floor paths and what is placed at eye level.
+485|Count the fillers
+486|In one conversation, count the "um", "like", "you know". When did they increase? What topic was it?
+487|Open questions only
+488|In one chat, ask only open questions (how, what, tell me about) for five minutes. Notice how much more you learn.
+489|Work backwards
+490|Pick an ordinary scene (a broken cup, a crowded bin). Write three different stories that could have produced it.
+491|Put a number on it
+492|Make one inference about a stranger today and give it a %. Write down what would raise or lower that %.
+493|Catch a first impression
+494|Notice the first thing you assumed about someone today. Write it, then list three facts that do not fit it.
+495|Posture copy
+496|In a friendly chat, notice whether the other person copies your posture or you copy theirs. Who started it?
+497|Real or polite smile
+498|Watch smiles today. Do the eyes crinkle, or only the mouth moves? Note when each kind happens.
+499|Hands in conversation
+500|Watch where someone's hands go when they talk about something easy vs. something difficult. Pockets, face, objects?
+501|kim{n}
+502|Pocket Kim's game
+503|Empty your pockets or bag onto a table, look for {n} seconds, cover it and list everything. Then check.
+504|Window memory
+505|Look out of a window for {n} seconds. Turn away and describe it: cars, people, signs, weather. Turn back and score yourself.
+506|faces{n}
+507|Three faces tonight
+508|Pick three strangers today and memorise one face each in detail. Tonight, describe each face as if for a sketch artist.
+509|colours{n}
+510|Shade hunt
+511|Pick one colour and find five different shades of it around you in two minutes. Name each shade precisely.
+512|Smallest detail
+513|In any room, find the smallest detail you can: a chip, a hair, a typo, a scratch. Then find a smaller one.
+514|Break the pattern
+515|Find three things around you that break a pattern: one tile out of line, one book upside down, one odd button.
+516|Blind map
+517|Draw the floor plan of a place you visited today from memory: doors, windows, furniture. Check it next visit.
+518|Crowd census
+519|In a busy place, estimate the number of people, the share under {n}, and the share on phones. Then count to check.
+520|Reconstruct the morning
+521|Look at a friend's or colleague's desk or car in the afternoon. Reconstruct their morning from the clues. Ask later if it fits.
+522|detail{n}
+523|Story detail check
+524|When someone tells you a story, notice where it has rich detail and where it goes vague. Ask one gentle question about the vague part.
+525|Words vs. tone
+526|Notice one moment when someone's words and tone did not match ("I'm fine"). What did the tone say?
+527|Nature tracker
+528|In a park, find signs of animals or people who are no longer there: footprints, trampled grass, crumbs, worn paths.
+529|deduce{n}
+530|One full deduction
+531|Write one complete chain about a stranger: Fact → Fact → Fact → Conclusion (with %). Mark the weakest link.
+532|Explain one read
+533|Tell someone (or write) one deduction you made today, step by step from facts to conclusion. Where is the weakest link?
+534|Recruit
+535|Constable
+536|II
+537|Sergeant
+538|III
+539|Inspector
+540|IV
+541|Chief Inspector
+542|Detective
+543|VI
+544|Consulting Detective
+545|VII
+546|Daily core tasks
+547|Special tasks
+548|Optional extras
+549|Gym games
+550|{n} + {n} per ★
+551|Quests & chests
+552|Badges
+553|Resolved reads
+554|Museum details caught
+555|play{n}
+556|Play {n} gym games
+557|star{n}
+558|Earn ★★★ in any game
+559|stars{n}
+560|Collect {n} stars today
+561|cats{n}
+562|Play games from {n} different skills
+563|extras{n}
+564|Do {n} optional extras
+565|Do {n} optional extra and write a note
+566|core{n}
+567|Finish all {n} core drills
+568|cases{n}
+569|Solve {n} case files
+570|memory{n}
+571|Play {n} memory games
+572|people{n}
+573|Play {n} people & scenes games
+574|Play any game on Hard
+575|Beat one of your personal bests
+576|Finish today's {n}-game workout
+577|First shot
+578|Play any gym game
+579|Regular
+580|Gym rat
+581|Machine
+582|Explorer
+583|Try every game at least once
+584|Rising star
+585|Collect {n} stars
+586|Constellation
+587|Galaxy
+588|hard{n}
+589|Hard boiled
+590|Get ★★★ on Hard in any game
+591|Case solver
+592|Closed files
+593|Elementary
+594|Solve {n}+ cases in one run without a miss
+595|corsi{n}
+596|Memory palace
+597|Remember a {n}-square sequence
+598|nb{n}
+599|Three steps back
+600|Score {n}%+ on {n}-back (Hard)
+601|Iron brakes
+602|Go / No-go with zero taps on STOP (Hard)
+603|Face reader
+604|Emotion flash {n}%+ on Hard
+605|Star witness
+606|Witness {n}%
+607|Quest taker
+608|Complete a daily quest
+609|Treasure
+610|Complete all {n} daily quests in a day
+611|chest{n}
+612|Week of gold
+613|Open the daily chest on {n} days
+614|ex{n}
+615|Field work
+616|Do your first optional extra
+617|Field agent
+618|Field marshal
+619|House rules
+620|Create your own habit
+621|st{n}
+622|Three in a row
+623|{n}-day streak of core drills
+624|Full week
+625|paint{n}
+626|Gallery eye
+627|Log {n} paintings
+628|reads{n}
+629|Calibrated
+630|Resolve {n} predictions or hypotheses
+631|Night owl
+632|Play a game after {n}:{n}
+633|Early bird
+634|Play a game before {n}:{n}
+635|Quest done: {n} · +{n} XP
+636|🧰 Daily chest opened · +{n} XP
+637|{n} Badge: {n} · +{n} XP
+638|Program
+639|Gym
+640|(prefers-color-scheme: light)
+641|…and {n} more — see Trophies
+642|🎖️ Promoted: {n}!
+643|Quick actions
+644|Quick actions (Ctrl+K)
+645|Settings (S)
+646|Hands
+647|Clothes
+648|Posture
+649|Speech
+650|Face
+651|Other
+652|Painting drill
+653|People log
+654|Predictions
+655|Evening review
+656|Foundations
+657|Facts before stories
+658|Frederic Leighton
+659|Mrs. James Guthrie
+660|Yale Center for British Art, New Haven
+661|Frederic_Leighton_-_Mrs._James_Guthrie_-_Google_Art_Project.jpg
+662|Is she putting the flower in the vase or taking it out? How can you tell?
+663|Baseline
+664|Run the painting drill on Leighton’s Mrs. James Guthrie. Then take the {n}-minute pre-test: pick any street photo of a stranger and write every observation you can in {n} minutes. That count is your baseline.
+665|Joseph Wright of Derby
+666|An Experiment on a Bird in the Air Pump
+667|National Gallery, London
+668|Joseph_Wright_of_Derby_-_Experiment_with_the_Air_Pump_-_WGA{n}.jpg
+669|Hands focus: list what every hand in the scene is doing.
+670|At least {n} of each person’s {n} facts must be about hands: rings, nails, calluses, ink, scars, watch, how they hold things.
+671|focusRule
+672|William Hogarth
+673|Marriage A-la-Mode: {n}, The Tête à Tête
+674|Marriage_A-la-Mode_{n},_The_Tête_à_Tête_-_William_Hogarth.jpg
+675|Clothes focus: list every garment and its state — worn, new, straightened, out of place.
+676|Clothes & shoes
+677|Read wear patterns, fit, what is new and what is old, quality versus care. Make one hypothesis per person about their daily routine.
+678|Caravaggio
+679|The Calling of Saint Matthew
+680|San Luigi dei Francesi, Rome
+681|The_Calling_of_Saint_Matthew_by_Carvaggio.jpg
+682|Posture focus: describe each person's posture first, then decide who is reacting to whom.
+683|Baselines
+684|Pick one person you see often. Record how they normally sit, talk, pace and react. From now on a read only counts as a change from that baseline.
+685|Georges de La Tour
+686|The Cheat with the Ace of Diamonds
+687|Louvre, Paris
+688|Georges_de_La_Tour_-_Cheater_with_the_Ace_of_Diamonds_-_WGA{n}.jpg
+689|Follow every pair of eyes. Who is looking at whom, and who is looking away?
+690|Note vocabulary, accent, jargon and what people ask about. Make one hypothesis about each person’s job or hometown, then check it by asking naturally.
+691|Jan van Eyck
+692|The Arnolfini Portrait
+693|Van_Eyck_-_Arnolfini_Portrait.jpg
+694|List every object in the room before you say anything about the people.
+695|Spaces
+696|Study one room, desk, car or bag you have normal access to. List {n} facts, then make {n} inferences about the owner with probabilities. Check what you can.
+697|William Powell Frith
+698|The Railway Station
+699|Royal Holloway, University of London
+700|William_Powell_Frith_({n}-{n})_-_The_Railway_Station_-_THC{n}_-_Royal_Holloway,_University_of_London.jpg
+701|Pick five people. For each, who are they travelling with, and what tells you?
+702|Post-test & score
+703|Repeat the {n}-minute test on a new photo and compare with Day {n}. Review your Brier score and hit rate, then write {n} lessons for Week {n}.
+704|The sitter is Ellinor Guthrie ({n}–{n}), born in Perth, Australia, daughter of James Stirling, first governor of Western Australia.
+705|In {n} she married James Alexander Guthrie, a wealthy Scottish merchant banker.
+706|Her father died in April {n} and she went into mourning — the museum suggests this explains the dress: black and sombre, yet luxurious.
+707|Leighton was selective about portraits; the museum notes he was sympathetic to her.
+708|There may be a monogram signature at lower right, on top of the chair leg.
+709|Yale’s own teaching question has no printed answer: decide for yourself whether the flower is going into the vase or coming out, and why.
+710|Yale Center for British Art — collection record
+711|YCBA gallery label (Google Arts & Culture)
+712|It is night: one candle, hidden behind a glass bowl holding a skull, lights the whole room; the moon shows through the window behind a cloud.
+713|A travelling lecturer looks straight out at us, one hand on the air valve — the bird’s fate seems left to the viewer.
+714|A white cockatoo struggles inside the glass as the air is pumped out; the painting never tells you whether it lives.
+715|A gentleman times the experiment on a pocket watch while the youth beside him leans in.
+716|The little girl watches closely; her older sister hides her eyes and their father puts an arm round her.
+717|The boy at the window holds a rope, ready to lower the bird’s cage if it survives.
+718|The young couple look only at each other — friends of the artist, Thomas Coltman and Mary Barlow.
+719|An old man on the right stares at the skull, lost in thought.
+720|Colours change with distance from the candle: the lecturer’s red robe darkens towards magenta, the girls’ dresses go from lilac to purple to black.
+721|It is a few months after the wedding; the wall clock reads just after noon.
+722|The husband slumps in his chair, hands in his pockets, after a night out; the dog is pulling a woman’s cap from his pocket.
+723|His sword lies broken (still in its scabbard), and the black spot on his neck signals syphilis.
+724|The wife stretches after a night of cards: a copy of Hoyle on whist lies at her feet, cards are scattered, a chair is knocked over and two fiddle cases lie stacked.
+725|She holds a small pocket mirror, and a man’s head is carved on the chimneypiece next to her — hints of a third person in this “tête à tête”.
+726|The curtained picture in the far room shows only a bare foot; X-rays show it was first painted as a religious Adoration.
+727|The steward leaves rolling his eyes, holding unpaid bills; the one paper on his spike is dated {n}. A servant in hair curlers wanders in the back room.
+728|The clock is absurd on purpose: fish, a cat and a Buddha tangled in metal foliage.
+729|National Gallery catalogue (Egerton)
+730|Christ stands on the right, almost hidden behind Saint Peter — you see only his head (with a very faint halo) and his outstretched right arm.
+731|Peter points too, but less forcefully than Christ.
+732|Matthew sits among tax collectors and points to himself, while his other hand is still reaching for the money.
+733|The others are absorbed in the coins: one examines them at the upper left, another counts with his right hand at the near left.
+734|Light falls diagonally from an unseen source above Christ’s head down onto Matthew.
+735|Everyone at the table wears the clothes of Caravaggio’s own time, not biblical dress.
+736|Smarthistory (Harris & Zucker)
+737|Three card players and a serving woman; the Louvre says the scene reads from left to right, like a line of text.
+738|The glances and gestures give away a planned deception aimed at one young victim.
+739|The victim is the richly dressed youth on the right — the museum reads his over-rich clothes as a sign of vanity.
+740|The cheat on the left is seen from behind at an angle, with his face turned towards us. Find the ace of diamonds of the title.
+741|The game is probably “prime” (primiera), an Italian ancestor of poker.
+742|Some faces are shown frontally, others in profile, arranged in two parallel planes.
+743|The painting attacks three vices at once: gambling, wine and luxury.
+744|Hidden detail: analysis shows the servant’s bodice was first painted red, then changed to dark blue-green.
+745|Musée du Louvre — collection record
+746|Louvre — Georges de La Tour
+747|The couple are probably Giovanni di Nicolao Arnolfini, an Italian merchant working in Bruges, and his wife.
+748|This is a reception room, not a bedroom: the bed, the most expensive piece of furniture in the house, was shown off there.
+749|Through the open shutters you can see a cherry tree in a garden. Find the oranges too, a costly luxury in northern Europe at the time.
+750|His wooden overshoes lie discarded at the left, splashed with mud.
+751|A small dog stands between them, staring out at us.
+752|The convex mirror reflects two more figures in the doorway, one in red and one in blue.
+753|Above the mirror is written “Johannes de eyck fuit hic {n}” — Jan van Eyck was here. Prayer beads hang beside it.
+754|The room is convincing but not literal: the museum notes that van Eyck altered things to suit the picture.
+755|National Gallery catalogue (Campbell)
+756|The scene is Paddington Station in London, terminus of the Great Western Railway.
+757|Frith packed it with small scenes of everyday life — from schoolboys leaving London for a new term to a bridal party seeing off the newlyweds.
+758|Somewhere in the crowd, a man with handcuffs is a detective about to arrest a fugitive.
+759|The theme is meetings and partings; the original catalogue called the platform the place where life’s comedy and tragedy are best seen.
+760|Frith used photographs while painting it, and the original took a year to finish.
+761|It was shown in a private gallery rather than the Royal Academy; {n} people paid a shilling each to see it.
+762|UK Government Art Collection
+763|Royal Collection Trust
+764|Wikimedia Commons (detective detail)
+765|Not found
+766|Week {n} · Day {n} · {n}
+767|/drill/painting/{n}/{n}
+768|Today's painting:
+769|Focus tag:
+770|Daily core ·
+771|The four drills
+772|check-row {n}
+773|On your own time
+774|Optional · Gym
+775|Today's {n}-game workout (~{n} min)
+776|Mark assignment done
+777|btn {n} block
+778|Marked not done
+779|Assignment done
+780|Done — tap to undo
+781|Test saved
+782|Pre-test
+783|Post-test
+784|Pick a photo of a stranger in a street scene (
+785|a new one, not Day {n}’s
+786|any news or street photo
+787|). Start the timer and write every observation on paper or in the notes box. Then enter your count.
+788|Observation window
+789|Observations written
+790|Notes (optional)
+791|Your observations or what you noticed about your process
+792|Week report
+793|How you did
+794|Observations (pre → post)
+795|Brier (
+796|reads; {n} = coin flip)
+797|Hit rate
+798|Painting facts, first → last
+799|Three lessons for next week
+800|Lesson {n}
+801|Lessons saved
+802|Save lessons
+803|Focus rule ·
+804|In today's people log, tag at least
+805|facts per person as
+806|. The People log pre-selects this tag for you today.
+807|No people logged today yet.
+808|/drill/people/{n}/{n}
+809|Open people log
+810|Who (a descriptor, not a full name)
+811|e.g. colleague at the desk
+812|How they normally sit and stand
+813|posture, where hands rest, leg position
+814|How they normally talk
+815|speed, volume, eye contact, filler words
+816|Pace and energy
+817|walk, typing, how fast they reply
+818|Typical reactions
+819|to good news, bad news, being interrupted
+820|Anything else habitual
+821|habits, tics, routines
+822|Baseline profile
+823|Baseline saved
+824|Save baseline
+825|Space study
+826|Which space?
+827|e.g. a friend's car, a meeting room
+828|Facts (aim for
+829|Inferences about the owner (
+830|Facts before stories: list {n} more fact{n} to unlock inferences.
+831|Inference, e.g. owner has young kids
+832|Space saved
+833|Save space study
+834|Attention & search
+835|Speed of seeing
+836|Memory for detail
+837|People & scenes
+838|Judgment
+839|Schulte table
+840|Find the numbers in order as fast as you can. Trains wide, steady visual search.
+841|Odd one out
+842|A grid of identical characters hides one look-alike (E/F, b/d, {n}/{n}…). Find it fast.
+843|Find every T
+844|Rotated Ts hide among rotated Ls. Tap every T without false taps.
+845|Ink, not word
+846|Colour words printed in the wrong ink. Tap the ink colour. Trains overriding your first reading.
+847|Flash count
+848|Dots appear for a split second. How many were there? Trains fast, accurate first impressions.
+849|Corner of the eye
+850|Keep your eyes on the centre; a shape flashes at the edge. Which was it? Trains peripheral awareness.
+851|Plate recall
+852|A licence plate flashes past. Type it back. Trains grabbing exact details in a glance.
+853|Kim's Game
+854|Study a tray of objects, then pick out exactly what was there. Trains deliberate memory for detail.
+855|What's missing?
+856|Study a tray; it is shuffled and one object vanishes. Which one?
+857|Position memory
+858|Squares light up in order; repeat the sequence. It grows until you miss twice.
+859|Sequence order
+860|Objects appear one at a time. Put them back in the right order.
+861|Witness
+862|Study a person for a few seconds, then answer questions about clothes, hands and what they carry.
+863|Spot the change
+864|Two versions of a scene flicker. One thing is different — find it. Trains noticing what changed.
+865|Mirror or turn?
+866|Is the second shape the same one rotated, or its mirror image? Trains mental rotation.
+867|Go / No-go
+868|Tap fast on every circle — but never on a square. Trains impulse control.
+869|Shadow match
+870|A silhouette appears. Which object casts it? Trains recognising things from outline alone.
+871|Clock glance
+872|An analogue clock flashes. What time was it? Trains reading a detail in one glance.
+873|Quick count
+874|A busy scene flashes. How many of one object were there? Trains fast, exact counting.
+875|N-back
+876|A square lights up each step. Tap Match when it is in the same place as N steps ago. Trains working memory.
+877|Faces & names
+878|Meet a group of people, learn their names, then name each face. Trains remembering who is who.
+879|Emotion flash
+880|A face flashes with an expression. Which emotion? Trains reading expressions quickly.
+881|Case files
+882|Short mysteries in the Bell style. Pick the conclusion the clues support best, then read why.
+883|Estimation range
+884|Glimpse a crowd of dots and give a range you are {n}% sure contains the count. Trains calibrated judgment.
+885|Observation gym · {n} games
+886|🎲 Random game
+887|🏆 Trophies
+888|Today's workout · ~{n} min
+889|wo-chip {n}
+890|Start workout
+891|Continue ({n}/{n})
+892|Workout done — play again
+893|{n}px {n} {n}
+894|games played today.
+895|gym-ic {n}
+896|stars on Easy / Medium / Hard
+897|· last
+898|Easy
+899|Medium
+900|Hard
+901|Level
+902|Rounds
+903|Workout: game
+904|of {n}
+905|Best so far:
+906|· played
+907|Result ·
+908|New personal best
+909|New star record
+910|Personal best:
+911|Again
+912|Next:
+913|Workout done ✓
+914|All drills
+915|Play again
+916|Next star: {n} {n} or faster.
+917|Next star: within ±{n} of {n}%.
+918|Next star: {n}{n} or more.
+919|Read the scene, then pick the conclusion the clues support best. After each answer you see the reasoning. Easy = simple cases, Hard = all cases. Cases you have not seen come first.
+920|Learn the names of a group, then each face appears alone — pick the right name. More people on harder levels.
+921|Look at the + ; a face flashes with an expression and is hidden. Pick the emotion. Flashes get shorter on harder levels.
+922|Left is the original. Is the right one the same shape turned around, or a mirror image? Answer fast.
+923|Pick the object that matches the black silhouette. On Medium and Hard the shadow disappears quickly.
+924|Read the clock before it is hidden, then pick the time. Easy uses half hours, Medium {n} minutes, Hard exact minutes.
+925|Count only the object shown in the top bar before the scene disappears, then type the number.
+926|Every {n} s a square lights. Press Match (or M) when it is in the same place as {n} step ago (Easy), {n} steps (Medium) or {n} steps (Hard).
+927|{n} signals. Tap the pad (or Space) for every round dot as fast as you can. Do NOT tap for squares (on Hard they are rounded with a red rim — look closely). Faster on harder levels.
+928|Each round shows a grid of one character with a single look-alike hidden in it. Tap it. Score = average seconds (wrong taps +{n} s).
+929|Tap every T — they can be rotated. Ls are distractors. Tap "I found them all" when done. Score = targets found minus false taps.
+930|{n} seconds. Ignore what the word says; tap the button matching the colour of the ink. Score = correct − wrong.
+931|Stare at the + in the middle. A shape flashes somewhere near the edge and is masked. Pick the shape you saw.
+932|A licence plate flashes for a moment. Type it exactly (spaces do not matter). Score = share of characters correct.
+933|Memorise the tray. It comes back shuffled with one object gone. Choose the missing one from four options.
+934|Watch the squares light up, then tap the same squares in the same order. Each success adds one square; two misses in a row end the game. Score = longest sequence.
+935|Objects appear one at a time. Then tap them in the order they appeared. Score = share of positions right.
+936|A person appears for a few seconds. Study clothes, colours, hands, what they carry. Then answer {n} questions. Left and right are from your point of view.
+937|Keep your eyes on the centre of the grid and let your peripheral vision find the next number. Tap {n}, {n}, {n}… in order. Wrong taps add {n} second.
+938|Dots flash once; type how many you saw. Score = share of rounds within ±{n}% (exact counts on Easy).
+939|Study the tray until the timer ends (or tap Done), then select every object you saw from the larger set. Wrong picks cost points.
+940|The scene flickers between two versions; tap the shape that changes. Score = average seconds to find it (misses add {n} s).
+941|Dots flash briefly; enter a low and high number you are {n}% sure brackets the true count. A well-calibrated score is close to {n}%.
+942|{n}×{n} in {n} s with {n} wrong tap{n}.
+943|Find
+944|repeat({n}, {n}fr)
+945|sc-cell {n} {n}
+946|{n}/{n} on target · average miss {n} dots.
+947|Round
+948|How many?
+949|Watch…
+950|OK
+951|{n}/{n} recalled · {n} false pick{n}. Missed: {n}
+952|Study the tray
+953|Done studying
+954|Tray covered…
+955|Pick what was on the tray
+956|kim-item {n}
+957|Check
+958|#{n}f{n}cf{n}
+959|Found in {n} s — it was the {n}.
+960|Missed — it was the {n}. (+{n} s)
+961|Average {n} s per change over {n} rounds.
+962|Give up this round
+963|Enter a low and a high number
+964|Your ranges were too narrow — you are overconfident. Widen them.
+965|Your ranges were very safe — you can afford to tighten them.
+966|Well calibrated — close to the {n}% target.
+967|{n}/{n} ranges contained the truth (target {n}). Average range width {n}% of the count. {n}
+968|Correct.
+969|It was {n}.
+970|{n}/{n} missing items spotted.
+971|{n}s · memorise
+972|One item vanished
+973|Ready
+974|Which one is missing?
+975|Longest sequence remembered: {n} squares.
+976|The {n}-square sequence did not stick this time — watch the order, not the squares.
+977|Wrong — same length again
+978|Span
+979|· best
+980|Watch the order…
+981|Tap them in order
+982|corsi-cell {n} {n}
+983|Yes
+984|It was {n}
+985|{n}/{n} caught in the corner of your eye ({n} ms flashes).
+986|Keep your eyes on the +
+987|Average {n} s to find the odd one ({n}×{n} grid; wrong taps +{n} s).
+988|Found {n}% of targets on average, {n} s per field.
+989|Field
+990|Tap every T (any rotation) · {n} found · {n} ✕
+991|I found them all
+992|RED
+993|BLUE
+994|#{n}b{n}ef{n}
+995|GREEN
+996|#{n}fb{n}
+997|YELLOW
+998|{n} correct, {n} wrong in {n} s (score = correct − wrong).
+999|Tap the
+1000|ink colour
+1001|, not the word
+1002|ABCDEFGHJKLMNPRSTUVYZ
+1003|Perfect
+1004|Was {n}
+1005|{n}/{n} plates exactly right · {n}% of characters correct.
+1006|Plate
+1007|Type the plate
+1008|{n}% of positions correct over {n} sequences of {n}.
+1009|Sequence
+1010|Remember the order
+1011|Tap in order · {n}/{n}
+1012|kim-item opt {n}
+1013|#f{n}ede{n}
+1014|shoulder bag
+1015|coffee cup
+1016|Colour of the {n}?
+1017|Wearing glasses?
+1018|Beard?
+1019|What kind of hat?
+1020|What were they carrying (bag)?
+1021|Watch on which wrist (their side as you face them)?
+1022|your right side
+1023|your left side
+1024|no watch
+1025|What was in their hand?
+1026|Badge number?
+1027|no badge
+1028|{n}/{n} details right across {n} witnesses.
+1029|{n}s · study them
+1030|Question {n}/{n}
+1031|Score so far:
+1032|{n}/{n} cases solved. The best answer is the one the clues support — not the most dramatic one.
+1033|No cases at this level yet.
+1034|Case
+1035|{n} · solved {n}
+1036|Case file ·
+1037|btn ghost case-opt {n}
+1038|Well reasoned.
+1039|Not quite.
+1040|Close the files
+1041|Next case →
+1042|#e{n}ac{n}
+1043|Alice
+1044|Bruno
+1045|Clara
+1046|Daniel
+1047|Elif
+1048|Farid
+1049|Greta
+1050|Hugo
+1051|Ines
+1052|Jonas
+1053|Kemal
+1054|Lena
+1055|Marco
+1056|Nadia
+1057|Oscar
+1058|Pia
+1059|Rafael
+1060|Selin
+1061|Tomas
+1062|Una
+1063|Victor
+1064|Wanda
+1065|Yusuf
+1066|Zoe
+1067|{n}/{n} names matched to faces.
+1068|Group
+1069|{n}s · learn the names
+1070|Face {n}/{n}
+1071|btn ghost {n}
+1072|Happy
+1073|Sad
+1074|Angry
+1075|Surprised
+1076|Afraid
+1077|Disgusted
+1078|{n}/{n} expressions read correctly ({n} ms flashes).
+1079|What did the face show?
+1080|✗ it was mirrored
+1081|✗ it was the same
+1082|{n}/{n} right · {n} s per shape.
+1083|Shape
+1084|Same shape turned — or a mirror image?
+1085|Same (rotated)
+1086|Mirror image
+1087|{n}/{n} shadows matched.
+1088|Shadow
+1089|Glimpse the shadow…
+1090|Which object casts this shadow?
+1091|shadow {n}
+1092|✗ it was {n}
+1093|{n}/{n} clocks read in {n} ms.
+1094|Clock
+1095|What time was it?
+1096|{n}/{n} matches caught · {n} false alarms · {n}% of decisions right ({n}-back).
+1097|Step
+1098|Same place as {n} step{n} ago? Tap Match
+1099|nb-cell {n}
+1100|btn block nb-btn {n}
+1101|Match
+1102|{n}% right · {n} taps on STOP · {n} missed · {n} ms average reaction.
+1103|Signal
+1104|gng-pad {n}
+1105|gng stop {n}
+1106|✓ exact
+1107|✗ there were {n}
+1108|{n}/{n} exact counts (each off-by-one costs {n}%).
+1109|Scene
+1110|Count every
+1111|Look…
+1112|Week {n} · {n}
+1113|The Bell Method
+1114|Your program starts
+1115|. You can preview Day {n} now.
+1116|You've finished every module installed. Next week's module arrives with the next update.
+1117|Day
+1118|Open today
+1119|Next up
+1120|tile {n}
+1121|Brier
+1122|Streak
+1123|open reads
+1124|Resolve them as you learn the answers.
+1125|Gym · today's workout
+1126|Next: {n}
+1127|Workout done ✓ — {n} games in the gym
+1128|“The vast importance of little distinctions, the endless significance of trifles.”
+1129|— Dr Joseph Bell, {n} interview
+1130|Guide
+1131|⌨ Shortcuts
+1132|Open
+1133|Paintings
+1134|Reviews
+1135|Tests & more
+1136|Deleted
+1137|Undo
+1138|CSV copied
+1139|Copy failed
+1140|BellMethod-{n}.csv
+1141|{n}.csv saved
+1142|Search your logs…
+1143|Export CSV
+1144|No open reads. Nice.
+1145|Hypotheses & inferences
+1146|No predictions yet.
+1147|No people logged yet.
+1148|· caught {n}/{n} museum details
+1149|Untitled
+1150|Missed:
+1151|No paintings yet.
+1152|No reviews yet.
+1153|Baseline ·
+1154|Space ·
+1155|Linda Hall Library — Joseph Bell
+1156|Yale Medicine — How looking at paintings became a required course
+1157|Yale / EurekAlert — Artwork can sharpen medical diagnostic skills
+1158|Chang, Chen, Mellers & Tetlock ({n}) — training and forecasting accuracy
+1159|Kahneman & Klein ({n}) — Conditions for intuitive expertise
+1160|Bond & DePaulo ({n}) — Accuracy of deception judgments
+1161|Painting images — Wikimedia Commons (public-domain works)
+1162|The model is real
+1163|Holmes was patterned on Joseph Bell, an Edinburgh surgeon who would pick a stranger and deduce his occupation and recent activities. Conan Doyle wrote to him: “It is most certainly to you that I owe Sherlock Holmes.”
+1164|Seeing is trainable
+1165|Yale's observation workshop gives each student {n} minutes alone with a painting. Trained first-year medical students improved observational skills by {n}%.
+1166|Inferring is trainable
+1167|Under one hour of probability training improved forecasting accuracy (Brier scores) by {n} to {n}%. Tracking your record boosts it further.
+1168|Feedback is the engine
+1169|Real intuition needs a predictable environment and the chance to learn it through practice with feedback. That is why every read gets a probability and a check.
+1170|Know the ceiling
+1171|Across {n} studies, people spot lies {n}% of the time against {n}% by chance. This program trains reads you can verify, not mind-reading.
+1172|Ground rules
+1173|Facts before stories.
+1174|No hypothesis until you have {n} facts. The app enforces this.
+1175|Observe, don't pry.
+1176|Check reads only through normal conversation. No following, no photographing strangers, no looking people up.
+1177|One cue proves nothing.
+1178|Log reads about interest or honesty as probabilities, never verdicts.
+1179|Keep deductions to yourself.
+1180|Saying a read out loud makes people guarded and spoils your feedback.
+1181|Sources
+1182|Appearance
+1183|Dark
+1184|Light
+1185|System
+1186|Game sounds
+1187|On
+1188|Off
+1189|Trophies
+1190|Program start date (Week {n}, Day {n})
+1191|Day numbers follow this date. Your logs are kept if you change it.
+1192|Backup
+1193|Everything lives on this phone. Before reinstalling, copy a backup and paste it into Notes or WhatsApp to yourself.
+1194|Everything lives on this computer. Save a backup file before big changes; updates keep your logs either way.
+1195|BellMethod-backup-{n}.json
+1196|Backup file saved to Downloads
+1197|Save backup file
+1198|Load backup file
+1199|Backup restored
+1200|That doesn't look like a Bell Method backup
+1201|Backup copied
+1202|Select the text below and copy it
+1203|Copy backup
+1204|Copy backup as text
+1205|Restore from backup
+1206|Paste a backup here
+1207|Restore
+1208|Paintings download the first time you open them and stay cached. On Wi-Fi, download the whole week now so the drills work offline.
+1209|All {n} paintings saved
+1210|{n} of {n} saved — try again on a better connection
+1211|Downloading… {n}
+1212|Download all paintings
+1213|Modules installed
+1214|Week
+1215|App version {n} · new weekly modules arrive as app updates and keep all your logs.
+1216|btn block {n}
+1217|All data erased
+1218|Tap again to erase everything
+1219|Erase all data
+1220|Painting drill saved
+1221|Day {n} · {n} min
+1222|Artist — title
+1223|Yale collection
+1224|Facts
+1225|Story
+1226|phase {n} {n}
+1227|Phase {n} · facts only · {n} min
+1228|One line each. “Left glove is off” is a fact; “she is nervous” is not.
+1229|Facts window
+1230|Time — move to the story
+1231|Next: the story
+1232|Phase {n} · the story · {n} min
+1233|What is happening? Every claim must point to at least two facts by number, e.g. “She is leaving ({n}, {n}).”
+1234|Story window
+1235|Your reading of the scene…
+1236|Your
+1237|Next: check
+1238|Phase {n} · check
+1239|The museum notes. Tick every detail you had already caught in your facts or story.
+1240|note-row {n}
+1241|museum details caught
+1242|Notes paraphrased from:
+1243|What did you miss? (one line)
+1244|Read the title and the museum's note. What did you miss?
+1245|One thing I missed…
+1246|facts listed
+1247|Save drill
+1248|Add a short descriptor first
+1249|People log complete for today
+1250|Saved — one more person today
+1251|Day {n} · person {n}
+1252|Descriptor
+1253|e.g. taxi driver, ~{n}
+1254|{n} plain facts
+1255|{n} hypotheses with probabilities
+1256|Facts before stories: {n} more fact{n} to unlock hypotheses.
+1257|Cancel
+1258|Save person
+1259|Day {n} · {n} people · {n} min
+1260|Choose people whose answers can come up in normal conversation: a taxi driver, a waiter, a new contact at a meeting.
+1261|facts ·
+1262|Log a person
+1263|· score {n}
+1264|Happened
+1265|Didn't
+1266|Write the prediction first
+1267|Three predictions — done for today
+1268|{n}/{n} predictions
+1269|Day {n} · {n} predictions · {n} min
+1270|Prediction about a person in your week
+1271|e.g. Counterparty replies by Tuesday
+1272|How likely?
+1273|Resolves by
+1274|Add prediction (
+1275|Made today
+1276|Resolve what you can
+1277|Nothing waiting to resolve.
+1278|One line
+1279|What did I miss today?
+1280|The detail I walked past…
+1281|Review saved
+1282|Close the day
+1283|Two or more painting drills draw your trend line.
+1284|Brier score · all resolved reads
+1285|{n} perfect
+1286|{n} coin flip
+1287|resolved (
+1288|predictions,
+1289|hypotheses). Below {n} means your reads carry real information.
+1290|{n}-min test, pre → post
+1291|Gym · personal bests · optional extras done:
+1292|Game
+1293|Last
+1294|Played
+1295|Trend
+1296|Painting drill · facts listed
+1297|Museum details caught:
+1298|Calibration · what you said vs what happened
+1299|Resolve {n} or more reads to see calibration.
+1300|Dashed line = perfectly calibrated. Circles above it: you were too cautious; below it: overconfident.
+1301|You said
+1302|Reads
+1303|Daily quests ·
+1304|chest {n}
+1305|All {n} = +{n} XP
+1306|quest {n}
+1307|New quests every day. Finish all three to open the chest.
+1308|Badges ·
+1309|badge {n}
+1310|Stars ·
+1311|{n}px {n} {n}px
+1312|Weeks & days
+1313|day-row {n}
+1314|day-num {n}
+1315|· today
+1316|New modules are added weekly. Each update keeps all your logs.
+1317|bell-method-v{n}

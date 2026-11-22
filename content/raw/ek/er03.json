@@ -1,0 +1,308 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er03-01",
+   "topic": "duygu",
+   "title": "Uçurum kenarı",
+   "front": "Uçurum kenarındaki çitli patika örneği ne gösterir?",
+   "back": "Sağlam bir çit düşmeyi önleyecek olsa ve yol kaygan olmasa bile kalp hızlanır, avuçlar terler; korkacak bir şey olmadığını bilmek korkuyu silmez. Çoğu kişi yoldan sapmaz ama manzaraya ancak bir göz atabilir. Bilgi, otomatik değerlendiricilerin kararını her zaman geçersiz kılamaz; özellikle tetikleyici evrimsel bir temaysa ya da temaya çok yakınsa. Tetikleyici temadan uzaklaştıkça bilinçli bilgi duyguyu daha kolay kesebilir.",
+   "context": "",
+   "hook": "Çit sağlam, kalp yine de çarpıyor.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-02",
+   "topic": "duygu",
+   "title": "Refrakter dönem",
+   "front": "Refrakter dönem nedir ve neden tehlikelidir?",
+   "back": "Bir duygunun pençesindeyken olanı duyguya uyacak şekilde yorumlar, uymayan bilgiyi (hem yeni gelen hem zaten bildiğimiz) yok sayarız; duyguyu sorgulamak yerine doğrulamaya çalışırız. Bu sürede düşüncemiz duyguyu desteklemeyen bilgiyi alamaz. Bir iki saniye sürerse yararlıdır: dikkati soruna odaklar, en ilgili bilgiyle ilk hareketleri yönlendirir. Dakikalar ya da saatler sürerse dünyayı ve kendimizi görüşümüzü çarpıtır. Toplum içinde hakarete uğradığını düşünen öfkeli kişi o kişinin özrünü bile hemen hesaba katamaz.",
+   "context": "Psikolog Jerry Fodor’un bilginin “kapsüllenmesi” fikrine benzer: bildiğin şey bir süre ulaşılamaz olur.",
+   "hook": "Öfkeliyken özür duyulmaz: refrakter dönem.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-03",
+   "topic": "duygu",
+   "title": "Sırt ağrısı ve kanser",
+   "front": "Hızla çürütülemeyen bir korkuda refrakter dönem nasıl işler?",
+   "back": "Kıl payı kazadan sonra tehlikenin geçtiğini hemen anlar, 5-15 saniyede normale döneriz. Ama belinin ağrısının karaciğer kanseri belirtisi olduğundan korkan kişi refrakter dönemde çelişen bilgiyi reddeder: dün arkadaşının mobilyalarını taşıdığını ve ağrının bundan olduğunu unutur.",
+   "context": "",
+   "hook": "Dünkü taşınmayı unutturan korku.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-04",
+   "topic": "duygu",
+   "title": "Helen ve Jim",
+   "front": "Helen ve Jim örneğinde öfke nasıl büyüdü ve nasıl sönebilirdi?",
+   "back": "Jim sabah işten çıkamayacağını, kızlarını Helen’in alması gerektiğini söyledi. Helen düşünmeden, sesinde bir sertlik ve yüzünde öfkeyle “Neden daha önce söylemedin? O saatte toplantım var!” dedi: otomatik değerlendiriciler bunu hedeflerine onu düşünmeden müdahale olarak yorumladı. Jim öfkeyi sesinden ve yüzünden sezip öfkeye öfkeyle karşılık verdi: patronunun az önce acil toplantı çağırdığını söyledi. Helen artık kızmak için neden olmadığını bilir; refrakter dönemdeyse yine de zorlanır, son sözü söylemek ister (“Bunu baştan söyleseydin!”) ama kendini tutabilir. Yeni bilgiyi kabul ederse “düşüncesiz” yorumunu bırakır ve kızgınlığı kaybolur.",
+   "context": "",
+   "hook": "Öfke öfkeyi çağırır; yeni bilgi ancak refrakter dönem bitince girer.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-05",
+   "topic": "duygu",
+   "title": "Refrakter dönemi uzatanlar",
+   "front": "Helen’in öfkesi neden uzun sürebilir?",
+   "back": "Uykusuzluk; işte başa çıkamadığı baskıyı Jim’e yansıtması; aylardır süren ciddi bir anlaşmazlık (ikinci çocuk gibi) ve Jim’in bencil görünen tutumuna biriken öfke; öfkenin baskın olduğu bir kişilik; ya da hayatının başka bir yerinden, defalarca tekrar oynadığı duygu yüklü bir senaryoyu bu duruma taşıması.",
+   "context": "",
+   "hook": "Uykusuz gece, iş stresi, eski kavga, kişilik, eski senaryo.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-06",
+   "topic": "duygu",
+   "title": "Taşınan senaryolar",
+   "front": "Duygusal “senaryo” nedir ve nasıl çarpıtır?",
+   "back": "Bir oyuncu kadrosu (taşıyan kişi ve önemli diğerleri) ve geçmişte olanların konusu olan bir hikâye. Psikanalitik görüşe göre tam ifade edilmemiş ya da istenen sonuca varmamış çözülmemiş duygular varsa taşınır; gerçeği çarpıtır, uygunsuz tepkilere yol açar ve refrakter dönemi uzatır. Helen’in zorba ağabeyi Bill hep ona hükmettiyse ve ailesi Bill’in tarafını tutup onu abartmakla suçladıysa, Helen azıcık benzeyen durumlara “bana hükmediliyor” senaryosunu taşır. Akıllıdır, bu eğilimini yakınlarından bilir; ama refrakter dönemde farkında bile değildir, ancak sonradan pişman olur.",
+   "context": "",
+   "hook": "“Bana hükmediliyor” senaryosu her tartışmaya sızar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-07",
+   "topic": "duygu",
+   "title": "Duyguları tamamen kapatmak istemeyiz",
+   "front": "Duyguları tamamen kapatabilsek ister miydik?",
+   "back": "Hayır; hayat daha sıkıcı, daha az ilginç ve muhtemelen daha az güvenli olurdu. Korku tehditlere düşünmeden korunarak tepki vermemizi sağlar; iğrenme gerçek ya da mecazi zehirli şeylerden uzak tutar; kayıp karşısında üzüntü ve umutsuzluk başkalarının yardımını getirir; çoğu kişinin kapatmak isteyeceği öfke bile bizi ve başkalarını engellendiğimiz konusunda uyarır, değişimi (ve bazen karşı öfkeyi) getirir, sosyal adalet ve insan hakları için mücadeleye güdüler. Heyecan, duyusal haz, kendi ve çocuklarımızın başarısından gurur ve eğlence olmadan hayat yaşanır mı? Duygular apandis gibi gereksiz bir organ değildir; hayatın merkezindedir.",
+   "context": "",
+   "hook": "Duygu apandis değil: kesip atılmaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-08",
+   "topic": "duygu",
+   "title": "LeDoux: korku öğrenmesi silinmez",
+   "front": "Joseph LeDoux koşullanmış korku hakkında ne söyler?",
+   "back": "Koşullanmış korku öğrenmesi çok dirençlidir, belki silinmez bir öğrenmedir. Bunun iyi yanı: beyin geçmişte tehlikeyle ilişkili uyaran ve durumların kaydını tutar. Kötü yanı: genelde travmatik koşullarda oluşan bu güçlü anılar işe yaramadıkları günlük durumlara sızabilir. Evrimsel temalar zaten silinmez: laboratuvarda doğup hiç kedi görmemiş fareler ilk kez kedi görünce korkar. Temanın gücü zayıflatılabilir ama tamamen kaldırılamaz.",
+   "context": "",
+   "hook": "Kedi görmemiş fare bile kediden korkar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-09",
+   "topic": "duygu",
+   "title": "Hücre toplulukları ve bağlantıyı kırmak",
+   "front": "Öğrenilmiş bir tetikleyici beyinde nasıl saklanır ve neyi değiştirebiliriz?",
+   "back": "Bir şeyden korkmayı öğrenince bir grup beyin hücresi arasında yeni bağlantılar kurulur: LeDoux’un “hücre topluluğu”; Ekman’ın duygu uyarı veritabanı. Bu kayıtlar kalıcı görünür. Ama iki bağlantıyı kırmayı öğrenebiliriz: hücre topluluğu ile duygusal davranış arasını (korkarız ama korkmuş gibi davranmayız) ya da tetikleyici ile hücre topluluğu arasını (duygu tetiklenmez). İkisinde de kayıt silinmez; stres altında tetikleyici yeniden bağlanabilir ve tepki geri gelir. LeDoux’un araştırması korku üzerinedir; Ekman bunun öfke ve ıstırap için de geçerli olduğunu varsayar.",
+   "context": "",
+   "hook": "Kayıt kalır; kablo sökülür, stres altında yeniden takılır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-10",
+   "topic": "duygu",
+   "title": "Sistem tutmak için kurulmuş",
+   "front": "Neyin bizi duygusallaştırdığını değiştirmek neden zordur?",
+   "back": "Duygu uyarı veritabanı açık bir sistemdir: sürekli yeni varyasyonlar eklenir; ama girilen veriyi kolayca çıkarmaya izin vermez. Duygu sistemi tetikleyicileri içeride tutmak, tepkileri düşünmeden harekete geçirmek için kurulmuştur; biyolojik olarak kolayca kesilemeyecek şekilde yapılmışız.",
+   "context": "",
+   "hook": "Giriş kapısı geniş, çıkış kapısı dar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-11",
+   "topic": "duygu",
+   "title": "Yolcu koltuğundaki fren",
+   "front": "Yolcu koltuğunda olmayan frene basmak tetikleyiciler hakkında ne öğretir?",
+   "back": "Başka bir araba üstümüze geliyor gibi görünce ayağımız istemeden olmayan pedala uzanır. Hem tepki (frene basmak) hem tetikleyici öğrenilmiştir: arabalar atalarımızın çevresinde yoktu; ama tetikleyici bir korku temasına (görüş alanımıza hızla girip bize çarpacakmış gibi yaklaşan bir şey) çok yakın olduğu için hızla öğrenilir. Sürüş eğitmenleri bunu yapmamayı öğrenir: ya tepkiyi keserler (korkarlar ama hareket etmezler; Ekman yüzde ya da seste yine bir iz kalacağını tahmin eder) ya da tetikleyici ile hücre topluluğu bağlantısını ince ayarlayıp yalnızca tehlike çok olasıysa korkarlar. Ama kötü uyudularsa ya da sabahki tartışmayı düşünüyorlarsa ayakları yine fırlar: bağ silinmemiş, zayıflamıştır.",
+   "context": "",
+   "hook": "Eğitmenin ayağı da uykusuz sabah frene gider.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-12",
+   "topic": "duygu",
+   "title": "Tim ve alay",
+   "front": "Tim örneği nedir?",
+   "back": "Babası Tim’le şaka görünümünde ama acımasız bir kenarı olan, başarısızlıklarıyla dalga geçen alaylar yapardı. Muhtemelen beş yaşından önce “güçlü biri alayla beni küçümsüyor” senaryosu veritabanına girdi. Büyüdükçe kötü niyetli olmayan alaylara bile hemen öfkeyle karşılık verdi; bu da babasını eğlendirdi ve şakaya sinirlendiği için daha çok alay etti. Yirmi yıl sonra Tim alayın ilk işaretinde öfkelenir; her zaman öfkesine göre davranmaz ama karşılık verme dürtüsüyle boğuşmak zorunda kalmasa daha iyi olurdu.",
+   "context": "",
+   "hook": "Babanın “şaka”sı, yetişkinin sıcak düğmesi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-13",
+   "topic": "duygu",
+   "title": "Tetikleyicinin gücünü belirleyen altı etken",
+   "front": "Bir tetikleyicinin ne kadar zor zayıflatılacağını hangi altı etken belirler?",
+   "back": "1) Evrimsel temaya yakınlık: tema ne kadar yakınsa o kadar zor. 2) Bugünkü olayın ilk öğrenme durumuna benzerliği (Tim için otoritesi olan bir erkeğin alayı, bir kadın, akran ya da astın alayından daha sıcaktır). 3) Ne kadar erken öğrenildiği: erken öğrenilen daha güçlüdür; duygu kontrolü henüz gelişmemiştir ve erken çocukluk kişiliğin oluştuğu kritik dönem olabilir. 4) İlk duygusal yük: o sırada hissedilen duygu ne kadar güçlüyse o kadar zor. 5) Yoğunluk (density): kısa sürede tekrarlanan, kişiyi bunaltan yüklü olaylar. 6) Duygusal stil: tepkileri daha hızlı ve güçlü olanlar sıcak tetikleyiciyi soğutmakta daha çok zorlanır. Çok güçlü ilk yük tek başına refrakter dönemi uzatmaya yetebilir.",
+   "context": "",
+   "hook": "Yakınlık, benzerlik, erkenlik, yük, sıklık, mizaç.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-14",
+   "topic": "duygu",
+   "title": "Trafikte araya girene öfke",
+   "front": "Bölüm başkanı neden trafikte araya girene çok öfkelenir de planını eleştiren meslektaşına öfkelenmez?",
+   "back": "Araya giren sürücünün eylemi evrimsel öfke temasına (birinin fiziksel eylemiyle hedefimize ulaşmamızın engellenmesi) çok yakındır; yazılı bir eleştiri sözlüdür ve temadan uzaktır. Gecikme yalnızca birkaç saniye olsa da öfke büyüktür. Ekman yol öfkesinin hep var olduğunu, trafiğin artması ve medyanın ona ad koymasıyla daha görünür olduğunu düşünür. Aynı mantıkla Tim’in tetikleyicisi alay sözlü olduğu için, fiziksel olarak kollarının tutulmasından daha kolay soğutulabilir.",
+   "context": "",
+   "hook": "Bedenle engellenmek, sözle eleştirilmekten daha sıcak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-15",
+   "topic": "duygu",
+   "title": "Tetikleyiciyi soğutma adımları",
+   "front": "Tim alay tetikleyicisini nasıl soğutabilir?",
+   "back": "Önce öfkelendiğini fark etmeli: bedenindeki duyumları tanımalı (6. bölüm) ve başkalarına etkisini anlamalı; savunmacı olabilir ya da babasının acımasızlığıyla yüzleşmeye hazır olmayabilir. Sonra bir öfke günlüğü tutmalı: öfkelendiğini fark ettiği ya da başkalarının söylediği her an, öncesinde ne olduğu. Bir arkadaş ya da terapist sıcak tetikleyicinin “aşağılama olarak yorumlanan alay” olduğunu bulmasına yardım edebilir; belki taşıdığı senaryoyu (babası) da fark eder (bunu bilmenin şart olup olmadığından Ekman emin değildir). Kaçınmak (şirket yemeklerine gitmemek) kötü bir çözümdür. Daha iyisi: her alay olayından sonra aşağılama dışındaki açıklamaları dikkatle düşünmek; zamanla bu yeniden değerlendirmeyi olay sırasında yapmak; alay olasılığını sezip onu hakaret olarak yorumlamamaya hazırlanmak. İşe yaramazsa psikoterapi (çoğu zaman yalnızca farkındalık sağlar), davranış terapisi ya da meditasyon eğitimi denenebilir.",
+   "context": "",
+   "hook": "Fark et, günlük tut, kalıbı bul, yeniden yorumla, önceden hazırlan.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-16",
+   "topic": "duygu",
+   "title": "Duygu ile ruh hâli farkı",
+   "front": "Ruh hâli (mood) duygudan nasıl ayrılır?",
+   "back": "Daha uzundur: bir gün, bazen iki gün; duygular dakikalar hatta saniyeler içinde gelip gider. Hafif ama sürekli bir duygusal hâle benzer: huysuzlukta hep hafif kızgın ve öfkelenmeye hazır, hüzünlü hâlde hafif üzgün ve çok üzülmeye hazır olursun; küçümseyici hâl iğrenme ve aşağılamayı, coşkulu hâl heyecan ve hazzı, tedirgin hâl korkuyu içerir. Ruh hâlinin yüzde ya da seste kendine ait sinyali yoktur; içine sindiği duygunun işaretleriyle anlaşılır.",
+   "context": "Unmasking the Face’in 2. bölümüyle uyumlu: ruh hâli uzun süren ya da sık tekrarlanan duygudur.",
+   "hook": "Ruh hâli: dibine çökmüş, bekleyen bir duygu.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Ruh hâlleri"
+  },
+  {
+   "id": "ek-er03-17",
+   "topic": "duygu",
+   "title": "Ruh hâli duygu arar",
+   "front": "Ruh hâli duyguları nasıl etkiler?",
+   "back": "Belirli duyguları harekete geçirir: huysuzken öfkelenmek için fırsat ararız; dünyayı öfkelenmeye izin verecek, hatta gerektirecek şekilde yorumlarız; normalde kızmadığımız şeylere kızarız ve öfke daha güçlü, daha uzun olur. Ruh hâli değişen nüanslara tepkimizi azaltarak esnekliğimizi düşürür; duygular da bunu yapar ama refrakter dönem uzamadıkça yalnızca birkaç an; ruh hâli saatlerce.",
+   "context": "",
+   "hook": "Huysuz gün: her şey öfke bahanesi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Ruh hâlleri"
+  },
+  {
+   "id": "ek-er03-18",
+   "topic": "duygu",
+   "title": "Ruh hâlinin nedeni bilinmez",
+   "front": "Ruh hâli ile duygunun nedenini bilmek bakımından fark nedir?",
+   "back": "Duygu başlayıp fark edince genelde onu neyin başlattığını gösterebiliriz; ruh hâlinin nedenini nadiren biliriz, bir sabah öyle uyanırız. Özerk nörokimyasal değişiklikler olmalı; ama Ekman yoğun (dense) duygusal deneyimlerin de ruh hâli yaratabileceğini düşünür: yoğun öfke huysuz bir hâl, yoğun sevinç coşkulu bir hâl; o zaman nedenini biliriz.",
+   "context": "",
+   "hook": "Duygunun adresi var, ruh hâlinin çoğu zaman yok.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Ruh hâlleri"
+  },
+  {
+   "id": "ek-er03-19",
+   "topic": "duygu",
+   "title": "Ekman ruh hâllerinden vazgeçerdi",
+   "front": "Ekman ruh hâllerinin yararlı olduğunu düşünür mü?",
+   "back": "Pek değil. Duygular gereklidir ama ruh hâlleri duygu yapılarımızın evrimin uyum sağladığı için seçmediği istenmeyen bir yan ürünü olabilir: seçenekleri daraltır, düşünceyi çarpıtır, ne yaptığımızı kontrol etmeyi zorlaştırır, çoğu zaman anlamlı bir neden olmadan. Yoğun deneyimden doğan ruh hâlinin bizi daha fazlasına hazır tuttuğu savunulabilir ama bu küçük bir faydadır. Ekman huysuz ve hüzünlü hâllerden kurtulmak için coşkulu hâllerden de seve seve vazgeçerdi; ama kimsenin böyle bir seçeneği yoktur.",
+   "context": "",
+   "hook": "Coşkuyu verir, huysuzluktan kurtulurdu.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Ruh hâlleri"
+  },
+  {
+   "id": "ek-er03-20",
+   "topic": "duygu",
+   "title": "Ruh hâli soğumuş tetikleyiciyi ısıtır",
+   "front": "Zahmetle soğutulmuş bir tetikleyici ne zaman yeniden ısınır?",
+   "back": "Yalnızca stresli bir durumda değil (LeDoux’un dediği gibi), o tetikleyiciyle ilgili bir ruh hâlindeyken de. Tim huysuz bir gününde alay yine öfkesini tetikleyebilir. Ruh hâli bizi özellikle savunmasız bırakmasa bile çoğumuzda zaman zaman göre davranmak istemediğimiz duygular tetiklenir (4. bölüm).",
+   "context": "",
+   "hook": "Huysuz gün eski düğmeleri yeniden ısıtır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Ruh hâlleri"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er03-q01",
+   "topic": "duygu",
+   "q": "Refrakter dönem nedir?",
+   "opts": [
+    "Duygunun bittiği an",
+    "Duyguyu destekleyen bilgi dışındakileri alamadığımız süre",
+    "Uyku dönemi",
+    "Ruh hâlinin başı"
+   ],
+   "a": 1,
+   "why": "Bu sürede bilgi duyguyu doğrulayacak şekilde seçilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-q02",
+   "topic": "duygu",
+   "q": "Refrakter dönem ne zaman yararlıdır?",
+   "opts": [
+    "Saatler sürdüğünde",
+    "Bir iki saniye sürdüğünde",
+    "Hiçbir zaman",
+    "Uyurken"
+   ],
+   "a": 1,
+   "why": "Kısa olduğunda dikkati odaklar; uzarsa çarpıtır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  },
+  {
+   "id": "ek-er03-q03",
+   "topic": "duygu",
+   "q": "Hangisi bir tetikleyiciyi soğutmayı zorlaştırır?",
+   "opts": [
+    "Temadan uzak olması",
+    "Geç öğrenilmiş olması",
+    "Kısa sürede tekrarlanan yoğun deneyimlerle öğrenilmiş olması",
+    "Hafif bir duyguyla öğrenilmiş olması"
+   ],
+   "a": 2,
+   "why": "Yoğunluk (density) tetikleyiciyi güçlendirir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-q04",
+   "topic": "duygu",
+   "q": "LeDoux’a göre öğrenilmiş korku kaydına ne olur?",
+   "opts": [
+    "Tamamen silinir",
+    "Kayıt kalır; bağlantılar zayıflatılabilir ama stresle geri gelebilir",
+    "Hiç oluşmaz",
+    "Uykuda silinir"
+   ],
+   "a": 1,
+   "why": "Hücre toplulukları kalıcı görünür; bağlantılar kırılabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Tetikleyiciyi zayıflatmak"
+  },
+  {
+   "id": "ek-er03-q05",
+   "topic": "duygu",
+   "q": "Ruh hâlinin yüzde kendine ait bir sinyali var mı?",
+   "opts": [
+    "Evet",
+    "Hayır; içine sindiği duygunun işaretleriyle anlaşılır",
+    "Yalnızca gözlerde",
+    "Yalnızca seste"
+   ],
+   "a": 1,
+   "why": "Ruh hâli yüzde ayrı bir ifade taşımaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Ruh hâlleri"
+  },
+  {
+   "id": "ek-er03-q06",
+   "topic": "duygu",
+   "q": "Zahmetle soğutulmuş bir tetikleyici ne zaman yeniden ısınabilir?",
+   "opts": [
+    "Asla",
+    "İlgili bir ruh hâlinde ya da stres altında",
+    "Yalnızca çocuklukta",
+    "Yalnızca uykuda"
+   ],
+   "a": 1,
+   "why": "Huysuz bir gün eski öfke düğmelerini yeniden ısıtır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Ruh hâlleri"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er03-s01",
+   "topic": "duygu",
+   "scene": "Eşin acil bir toplantı yüzünden çocuğu alamayacağını söylüyor; sen hemen sert bir sesle cevap veriyorsun. Sonra gerçek nedeni öğreniyorsun ama içindeki kızgınlık geçmiyor ve “baştan söyleseydin!” demek istiyorsun.",
+   "q": "Ekman’a göre ne yaşıyorsun ve ne yapabilirsin?",
+   "opts": [
+    "Haklısın, söyle",
+    "Refrakter dönemdesin: son sözü söyleme dürtüsünü tut, yeni bilgiyi kabul et; kızgınlık söner",
+    "Konuyu kapat ve küs",
+    "Bunu hiç fark etmemen gerekir"
+   ],
+   "a": 1,
+   "why": "Helen örneği: yeni bilgi “düşüncesiz” yorumunu değiştirir; refrakter dönemde son sözü söyleme isteğine direnmek gerekir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 3 — Neye duygusallaştığımızı değiştirmek / Bilgi duyguyu silmez"
+  }
+ ]
+}

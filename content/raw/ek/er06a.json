@@ -1,0 +1,244 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er06a-01",
+   "topic": "duygu",
+   "title": "Engellenme: bebeklerde öfke",
+   "front": "Öfkenin merkezî bir teması var mı? Bebeklerde öfke en etkili nasıl uyandırılır?",
+   "back": "Kuramcılar farklı temalar önermiştir; birinin merkezî olduğuna dair kanıt yoktur, birden fazla tema olabilir. Gelişim psikologları bebeklerde öfkeyi en etkili biçimde fiziksel engellemeyle, bebeğin kollarını kurtaramayacağı şekilde tutarak uyandırır. Bu, çocuk ve yetişkinlerde en sık öfke nedeninin metaforudur: birinin yapmaya niyetlendiğimiz şeye müdahale etmesi; kasıtlı görünürse öfke artar. Cansız bir nesneye, hatta kendi hafızamızın ya da yeteneğimizin aksamasına bile öfkelenebiliriz.",
+   "context": "",
+   "hook": "Tutulan kollar: öfkenin ilk dersi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin tetikleyicileri"
+  },
+  {
+   "id": "ek-er06a-02",
+   "topic": "duygu",
+   "title": "Diğer öfke tetikleyicileri",
+   "front": "Engellenme dışında öfkeyi neler tetikler?",
+   "back": "Fiziksel zarar verme girişimi (öfke ve korku); hakaret, görünüşümüzü ya da performansımızı küçümseme gibi psikolojik zarar (öfke ve korku); sevilen birinin reddi (üzüntünün yanında öfke; bazı reddedilen eşler ya da sevgililer öfkeyle eşlerini döver); başkasının öfkesi (öfke öfkeyi çağırır ve döngü hızla tırmanır; özellikle haksız ve kendini haklı gören bir öfkeye öfkeyle karşılık vermemek neredeyse ermişlik ister); sevdiğimiz birinin davranışında hayal kırıklığı; bizi rahatsız eden eylem ya da inançları savunan, hiç tanımadığımız biri (gazetede okumak bile yeter).",
+   "context": "",
+   "hook": "Engel, saldırı, hakaret, ret, karşı öfke, hayal kırıklığı, aykırı inanç.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin tetikleyicileri"
+  },
+  {
+   "id": "ek-er06a-03",
+   "topic": "duygu",
+   "title": "En çok sevdiklerimize öfkeleniriz",
+   "front": "Neden en çok sevdiğimiz insanlara en çok öfkeleniriz?",
+   "back": "Bizi en çok onlar incitebilir ve hayal kırıklığına uğratabilir; romantik ilişkinin başında sevilene dair birçok hayal kurarız ve hayalimizdeki ideale uymayınca öfkeleniriz; öfkeyi bir yakına göstermek bir yabancıya göstermekten daha güvenli görünebilir; ve yakınlarımız korkularımızı, zayıflıklarımızı, bizi en çok neyin incittiğini bilir.",
+   "context": "",
+   "hook": "Bıçağın yerini en iyi yakınlar bilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin tetikleyicileri"
+  },
+  {
+   "id": "ek-er06a-04",
+   "topic": "duygu",
+   "title": "Farklı nedenlere farklı stratejiler",
+   "front": "Evrimsel kuramcılar McGuire ve Troisi öfke hakkında ne önerir?",
+   "back": "İnsanların öfkenin farklı nedenlerine farklı davranış stratejileriyle karşılık verdiğini: ret ya da hayal kırıklığında karşıdakini incitmeye çalışabiliriz, ama olası bir gaspçıyı incitmeye çalışmak hayatımıza mal olabilir. Ekman bu nedenlerin hepsinin “engellenme” temasının varyasyonları sayılabileceğini kabul eder ama herkesin bunları ayrı tetikleyiciler olarak görüp kendi en sıcak tetikleyicisini bulmasının önemli olduğunu söyler.",
+   "context": "",
+   "hook": "Kendi en sıcak öfke düğmeni bul.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin tetikleyicileri"
+  },
+  {
+   "id": "ek-er06a-05",
+   "topic": "duygu",
+   "title": "Öfke ailesinin üyeleri",
+   "front": "Öfke ailesinde hangi duygular vardır?",
+   "back": "Yoğunlukta hafif kızgınlıktan hiddete; türde: öfkeli-haklılık (indignation), kendini haklı gören öfke; surat asma, edilgen öfke; bezginlik (exasperation), sabrın aşırı zorlanması; intikam, saldırıdan sonra düşünülerek yapılan, bazen kışkırtmadan daha şiddetli öfkeli eylem; kısa sürerse içerleme (resentment).",
+   "context": "",
+   "hook": "Kızgınlık, hiddet, haklı öfke, küslük, bezginlik, intikam, içerleme.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfke ailesi"
+  },
+  {
+   "id": "ek-er06a-06",
+   "topic": "duygu",
+   "title": "Kin ve nefret",
+   "front": "Kin (uzun süreli içerleme) ve nefret öfkeden nasıl ayrılır?",
+   "back": "Kin: haksız davrandığını düşündüğün birini affetmeyip içerlemeyi uzun süre, bazen ömür boyu taşımak; sürekli öfkeli değilsindir ama onu düşündükçe ya da görünce öfke yeniden doğar; kin kangrenleşebilir: kişi saldırıyı aklından çıkaramaz, aşırı geviş getirir; bu durumda intikam olasılığı artar. Nefret: kalıcı, yoğun bir hoşlanmama; kişiyle karşılaşınca ya da onu duyunca öfke kolayca uyanır; iğrenme ve aşağılama da hissedilir; kin belirli bir şikâyete, nefret kişinin geneline bağlıdır; o da kangrenleşip hayatı ele geçirebilir. İkisi duygu değildir (çok uzundur), ruh hâli de değildir (hem uzun hem nedenini biliriz). Ekman kine “duygusal tutum”, nefrete (romantik ve ebeveyn sevgisi gibi) “duygusal bağlanma” demeyi düşünür: öfkeyle yüklüdür ama öfkeyle aynı değildir.",
+   "context": "",
+   "hook": "Kin bir yaraya, nefret bir kişiye bağlı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfke ailesi"
+  },
+  {
+   "id": "ek-er06a-07",
+   "topic": "duygu",
+   "title": "Öfkenin mesajı ve eşlikçileri",
+   "front": "Öfkenin tek bir mesajı var mı ve öfkeye hangi duygular eşlik eder?",
+   "back": "Üzüntünün mesajı yardım çağrısıydı; öfkeninkini tek cümleyle söylemek zordur. “Yolumdan çekil” bir kısmını yakalar ama başkasının öfkesine ya da gazetede okuduğumuz rezalete duyulan öfkeye uymaz; bazen öfke kişiyi yoldan çekmek değil incitmek ister. Öfke nadiren uzun süre yalnızdır: hedefin vereceği zarardan ya da kendi öfkemizden, kontrolü kaybetmekten korku öncesinde ve sonrasında gelir; bazıları saldırdıkları hedeften iğrenir ya da öfkelendikleri için kendilerinden iğrenir; bazıları öfke hissettikleri için suçluluk ya da utanç duyar.",
+   "context": "",
+   "hook": "“Yolumdan çekil” ya da “canını yakacağım”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfke ailesi"
+  },
+  {
+   "id": "ek-er06a-08",
+   "topic": "duygu",
+   "title": "Zarar verme dürtüsü doğuştan mı",
+   "front": "Öfkede zarar verme dürtüsü doğuştan mı, öğrenilmiş mi?",
+   "back": "Önemlidir: doğuştan değilse çocukları öfkelenince vurmayacak şekilde yetiştirmek mümkün olabilir. İki önde gelen araştırmacı güçlü kanıt olmadığını söyledi. Joe Campos yenidoğanlarda engeli kaldırmaya yönelik “savurup çırpınma” ve emzirirken meme çekildiğinde “ön öfke” gözledi; bunların zarar verme girişimi mi yoksa engeli durdurma girişimi mi olduğu belirsiz. Vurma, ısırma ve tekmeleme çoğu bebekte çok erken görülür, iki yaş civarında kontrol altına girmeye başlar ve her yıl azalır. Melvin Konner şiddet kapasitesinin hiç ortadan kalkmadığını yazar. Ekman iki çocuğunu büyütürken de erken yaşta zarar vermek için saldırmanın yerinde olduğunu gördü; zarar verme dürtüsünün neredeyse herkes için öfkenin merkezî parçası olduğundan, ama gücünün kişiden kişiye çok değiştiğinden şüphelenir.",
+   "context": "",
+   "hook": "Vurma iki yaşında başlar azalmaya; kapasite hiç yok olmaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-09",
+   "topic": "duygu",
+   "title": "Öfkesiz zarar verenler ürkütücüdür",
+   "front": "Öfkeyle zarar veren ile öfkesiz zarar veren nasıl algılanır?",
+   "back": "Öfkeyle söylediği ya da yaptığı için birini kınasak da anlarız; öfkesiz zarar veren kişi anlaşılmaz ve gerçekten korkutucu bulunur. İnsanlar öfkeyle söylediklerine pişman olur; özürde öfkenin pençesinde olduklarını, gerçek düşüncelerinin bu duyguyla çarpıldığını söyler (“aklımı kaybettim”). Öfkenin izi sürdükçe özür kolay gelmez ve verilen zararı her zaman geri almaz.",
+   "context": "",
+   "hook": "Öfkeyle vurana kızarız; öfkesiz vurandan korkarız.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-10",
+   "topic": "duygu",
+   "title": "Duruşma salonundaki anne",
+   "front": "Maxine Kenny örneği öfke hakkında ne gösterir?",
+   "back": "Kızı tecavüze uğrayıp öldürülen Maxine Kenny, ceza duruşmasında pişmanlık göstermeyen faile doğrudan seslenip onu korkak ve iğrenç bir böceğe benzetti; fail ona gülümseyince yerine dönerken başına vurdu; kocası Don ve şerifler onu tuttu. Ekman onu kınamanın zor olduğunu söyler. Öfkeyi kontrol etmemizin en güçlü nedeni genelde kişiyle ilişkimizi sürdürme isteğidir; burada ne geçmiş ne gelecek bir ilişki vardı. Maxine saldıracağını önceden bilmiyordu; yalnızca sözle saldıracağını sanıyordu; ama sözlü saldırı öfkenin kendini beslemesine kapı açtı. Sonra bunu “geçici delilik” olarak anlattı: öfke o kadar yoğundu ki sonuçlarını düşünmedi.",
+   "context": "",
+   "hook": "Sözle başlayan saldırı, öfkeyi besleyip yumruğa çevirebilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-11",
+   "topic": "duygu",
+   "title": "Fitil ve dinamit",
+   "front": "Maxine ve Don aynı durumda neden farklı davrandı?",
+   "back": "Maxine fitilinin kısa olmadığını ama ailesi tehdit edilince patlayıcı olabileceğini, duyguları hep çok yoğun yaşadığını söyler. Don yavaş öfkelenir, tüm duygularını içinde tutar, duyguları çok yavaş yükselir. Öfke eğimi dik olanlar (hızlı ve ani öfkelenenler) öfkeyi bastırmakta ve hiddete dönüşmesini önlemekte çok daha zorlanır. Fark yalnızca fitilin kısalığında değil ne kadar “dinamit”, ne kadar patlayıcı kapasite olduğundadır; bazı insanlarda aşırı öfke kapasitesi hiç olmayabilir. Kaynağı (genetik mi çevre mi) bilinmiyor; muhtemelen ikisi de.",
+   "context": "",
+   "hook": "Kısa fitil + çok dinamit = hiddet.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-12",
+   "topic": "duygu",
+   "title": "Herkesin bir kırılma noktası yok",
+   "front": "Ekman herkesin bir kırılma noktası olduğuna inanır mı?",
+   "back": "Hayır. Neredeyse herkes öfkeliyken, hatta hiddetliyken bile konuşmamayı ya da hareket etmemeyi seçebilir; birkaç söz kaçabilir, bir kol havaya kalkabilir ama kontrol neredeyse herkes için mümkündür. İstisnalar: öfkesini ömür boyu kontrol edemeyenler ya da belirli bir beyin bölgesi hasar görmüş kişiler; Maxine bunlardan değildir. Çoğu insan çocuğunun öldürülmesini önleyebilecekse şiddete başvururdu; bu kontrol kaybı değildir, planlı da olabilir; Dalai Lama bile böyle bir durumda şiddeti haklı görür. Ekman’ın araştırmasında insanların hayal edebildiği en öfkeli durum en sık bir aile üyesinin ölümle tehdit edilmesidir; o durumda bile bazıları korkudan ya da hiç şiddet kullanmama ilkesinden dolayı harekete geçmez. Maxine’in saldırısı ise intikamdı; çoğu ebeveyn mahkemede çocuğunun katiliyle yüzleşip şiddete başvurmaz.",
+   "context": "",
+   "hook": "Koruma için şiddet ile intikam için şiddet ayrıdır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-13",
+   "topic": "duygu",
+   "title": "İntikam ve korkaklık",
+   "front": "Ekman, Don’a kendini korkak sanmaması için ne söyledi?",
+   "back": "Don eski bir güreşçi olarak fırsat varken faili öldürmediği için kendini korkak sayıyordu. Ekman ona saldırının intikam olacağını, intikam almamanın korkaklık olmadığını söyledi; korkaklık kızını saldırı anında korumamak olurdu ve fırsatı olsa koruyacağından emindi. Kendini korkak hissetmesi belki kızının öldüğünü ve onu koruyamadığını henüz gerçekten kabul edememesindendir.",
+   "context": "",
+   "hook": "İntikam almamak korkaklık değildir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-14",
+   "topic": "duygu",
+   "title": "Nefret her zaman yıkıcı mı",
+   "front": "Maxine’le tanıştıktan sonra Ekman nefret hakkında ne düşünmeye başladı?",
+   "back": "Önceden nefretin hep yıkıcı olduğunu yazmıştı; artık o kadar emin değil. Çocuğuna tecavüz edip onu öldüren birine nefret duymamayı beklemek gerçekçi mi? Maxine’in süren nefreti kangrenleşmiş görünmüyordu; hayatını üretken biçimde sürdürüyordu; belki kendi yaralarını sarmaya hizmet ediyordu.",
+   "context": "",
+   "hook": "Bazı nefretler yara bandı olabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-15",
+   "topic": "duygu",
+   "title": "Öfkeyi dışa vurmak işe yarar mı",
+   "front": "Carol Tavris öfkeyi “dışarı atmak” hakkında ne bulur?",
+   "back": "Öfkeyi dışa vurmanın genelde işleri kötüleştirdiğini. Araştırmaları gözden geçirerek bastırılmış öfkenin öngörülebilir biçimde depresyon, ülser, hipertansiyon, tıkınma ya da kalp krizine yol açmadığını; özellikle durumu kontrol ettiğimizi hissediyorsak, öfkeyi küsüp korunacak bir duygu değil düzeltilecek bir şikâyetin işareti olarak yorumluyorsak ve hayatımızdaki işe ve insanlara bağlıysak tıbbi sonucu olmadığını savunur.",
+   "context": "",
+   "hook": "Patlamak rahatlatmaz; şikâyeti düzeltmek rahatlatır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  },
+  {
+   "id": "ek-er06a-16",
+   "topic": "duygu",
+   "title": "Öfkeyi göstermenin bedeli",
+   "front": "Öfkeyi göstermenin bedelleri nelerdir?",
+   "back": "Öfkeli eylem ve sözler ilişkiyi anlık ya da kalıcı olarak zedeler, çoğu zaman öfkeli karşılık getirir. Söz ve eylem olmasa bile öfkeli yüz ya da ses tonu hedefe sinyal verir; o öfke ya da aşağılamayla karşılık verirse kontrolü korumak zorlaşır. Öfkeli insanlar pek sevilmez: öfkeli çocuklar diğer çocukların onayını kaybeder, öfkeli yetişkinler sosyal olarak itici bulunur. Ekman öfkeye göre davranmamanın ya da saldırmadan yapıcı davranmanın genelde daha iyi olduğunu, şikâyetin çoğu zaman öfke yatıştıktan sonra daha kolay çözüldüğünü söyler.",
+   "context": "",
+   "hook": "Öfkeli yüz bile karşı öfkeyi çağırır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  },
+  {
+   "id": "ek-er06a-17",
+   "topic": "duygu",
+   "title": "Öfkeli olduğunu bilmemek",
+   "front": "İnsanlar bazen neden öfkeli olduklarını fark etmez?",
+   "back": "Burada dikkatli olmamaktan değil, öfkeli sözler söyleyip öfkeli davranırken öfkeli olduğunun hiç farkında olmamaktan söz edilir. Nedeni çok belirsizdir: bilmek kendini kınamak mı demek? Bazıları daha mı yatkın? Öfkede diğer duygulardan daha mı sık? Bilimsel araştırma yoktur. Farkında olmanın yararı tepkileri düzenleme, durumu yeniden değerlendirme ve öfkenin kaynağını en iyi giderecek eylemi planlama fırsatıdır. Genelde uzun sürmez: başkaları söyler, kendi sesimizde duyarız ya da düşüncelerimizden anlarız. Bazıları için ona kadar saymak işe yarar, bazıları ortamı geçici olarak terk etmelidir.",
+   "context": "",
+   "hook": "Ona kadar say ya da odadan çık.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  },
+  {
+   "id": "ek-er06a-18",
+   "topic": "duygu",
+   "title": "Taş duvar yerine erteleme",
+   "front": "Gottman’ın “taş duvar örme” bulgusu ve daha iyi alternatif nedir?",
+   "back": "Mutlu ve mutsuz evlilik çalışmalarında, daha çok erkeklerde görülen, eşin duygularına yanıt vermeyen soğuk bir geri çekilme; genelde eşin öfkesine ya da şikâyetine, kendi ve eşinin duygularıyla başa çıkamadığı hissiyle verilir. İlişkiye daha az zarar veren yol: şikâyeti duyduğunu ve öfkesini fark ettiğini belirtip daha hazır ve kontrollü olacağın bir zamanda konuşmayı istemek.",
+   "context": "",
+   "hook": "“Seni duyuyorum; birazdan konuşalım.”",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er06a-q01",
+   "topic": "duygu",
+   "q": "Bebeklerde öfkeyi en etkili hangi durum uyandırır?",
+   "opts": [
+    "Yüksek ses",
+    "Kollarının tutulup engellenmesi",
+    "Yalnız bırakılmak",
+    "Açlık"
+   ],
+   "a": 1,
+   "why": "Fiziksel engelleme öfkenin metaforudur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin tetikleyicileri"
+  },
+  {
+   "id": "ek-er06a-q02",
+   "topic": "duygu",
+   "q": "Kin ile nefret arasındaki fark nedir?",
+   "opts": [
+    "Aynıdır",
+    "Kin belirli bir şikâyete, nefret kişinin geneline bağlıdır",
+    "Nefret kısa sürer",
+    "Kin bir duygudur"
+   ],
+   "a": 1,
+   "why": "İkisi de uzun sürdüğü için duygu sayılmaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfke ailesi"
+  },
+  {
+   "id": "ek-er06a-q03",
+   "topic": "duygu",
+   "q": "Maxine ve Don’un farklı tepkisini Ekman nasıl açıklar?",
+   "opts": [
+    "Biri daha çok seviyordu",
+    "Öfke eğimi (fitil) ve öfke kapasitesindeki (dinamit) bireysel farklar",
+    "Cinsiyet",
+    "Şans"
+   ],
+   "a": 1,
+   "why": "Hızlı ve yoğun öfkelenenler kontrolde daha çok zorlanır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Zarar verme dürtüsü"
+  },
+  {
+   "id": "ek-er06a-q04",
+   "topic": "duygu",
+   "q": "Tavris’e göre bastırılmış öfke?",
+   "opts": [
+    "Her zaman hastalık yapar",
+    "Kontrol hissi, şikâyet odaklılık ve bağlılık varsa öngörülebilir tıbbi zarar vermez",
+    "Depresyona yol açar",
+    "Hemen dışa vurulmalıdır"
+   ],
+   "a": 1,
+   "why": "Öfkeyi dışa vurmak genelde işleri kötüleştirir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  }
+ ],
+ "scenarios": []
+}

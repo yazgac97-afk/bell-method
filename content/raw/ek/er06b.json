@@ -1,0 +1,471 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er06b-01",
+   "topic": "duygu",
+   "title": "Eyleme kız, kişiye değil",
+   "front": "Lazarus ve Dalai Lama öfkeyi yatıştırmak için hangi yaklaşımı önerir?",
+   "back": "Lazarus: eşin ya da sevgilin seni kırdığında, yaralı özsaygını onarmak için karşılık vermek yerine büyük stres altında olduğunu, kendini kontrol edemediğini ve temel niyetinin kötü olmadığını varsayıp empati kurmak ve patlamayı mazur görmek; söylemesi kolay, yapması zor. Dalai Lama: kırıcı eylemi ile onu yapan kişiyi ayırmak; neden öyle davrandığını anlamaya, onu öfkelendirmiş olabilecek şeye sempatiyle bakmaya çalışmak; memnun olmadığını yine söylersin ama öfken eyleme yönelir, kişiye değil; amaç onu incitmek değil öyle davranmamasına yardım etmektir. Kasten kötü niyetli olanlar (hükmetmek isteyen zorba, zarar vermekten zevk alan acımasız kişi) yardım istemez; onları ancak kişiye yönelik öfke durdurabilir. Öfke yoğun değilse, yavaş büyüyorsa ve tam farkındaysak daha kolaydır; refrakter dönemde çok zordur; pratikle bazen mümkün olur.",
+   "context": "",
+   "hook": "Kırıcı olan eylem; kişi değil.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  },
+  {
+   "id": "ek-er06b-02",
+   "topic": "duygu",
+   "title": "Ralph’ın yapıcı öfkesi",
+   "front": "Ekman’ın tanık olduğu yapıcı öfke örneği nedir?",
+   "back": "Beş kişilik bir proje toplantısında John onları saflıkla, tekerleği yeniden icat etmekle, dolaylı olarak kötü akademisyenlikle suçladı; Ralph cevap verdi; John duymamış gibi aynı şeyi daha sert tekrarladı. Ralph ona duyduklarını, katılmadıklarını ve daha fazla engel olmasına izin veremeyeceklerini; ya sessiz kalıp ya yardım edip kalabileceğini, olmazsa onları rahat bırakmasını söyledi. Ekman Ralph’ın sesinde ve yüzünde kararlılık, güç, belki hafif sabırsızlık, bir öfke izi gördü; John’a saldırı ya da “kural bozuyorsun” suçlaması yoktu. Saldırıya uğramayan John savunmaya geçmedi, birkaç dakika sonra kırgınlık göstermeden odadan çıktı. Ralph hafif öfkeli olduğunu, önceden planlamadığını söyledi; uzmanlık alanı çocuklara öfkeyle başa çıkmayı öğretmektir.",
+   "context": "",
+   "hook": "Kararlı, sınır koyan, saldırmayan öfke.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  },
+  {
+   "id": "ek-er06b-03",
+   "topic": "duygu",
+   "title": "Huysuz ruh hâlinde öfke",
+   "front": "Huysuz ruh hâli öfkeyi nasıl etkiler ve ne yapılabilir?",
+   "back": "Huysuzken normalde rahatsız etmeyecek şeylere öfkeleniriz; öfkelenmek için fırsat ararız; kızgınlık öfkeye, orta öfke hiddete döner; öfke daha uzun sürer ve yönetmesi zorlaşır. Kimse ruh hâlinden nasıl çıkılacağını bilmez; çok sevdiğin şeyleri yapmak bazen yardım eder. Ekman’ın tavsiyesi: huysuz olduğunu fark edebiliyorsan insanlardan uzak dur; çoğu zaman bu ancak ilk öfke patlamasından sonra anlaşılır.",
+   "context": "",
+   "hook": "Huysuz günde insanlardan uzak dur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  },
+  {
+   "id": "ek-er06b-04",
+   "topic": "duygu",
+   "title": "Öfkenin yararları",
+   "front": "Öfke bugün de işe yarar mı?",
+   "back": "Evet. Bizi öfkelendiren şeyi durdurmaya ya da değiştirmeye güdüler; adaletsizliğe öfke değişim için harekete geçirir. Başkasının öfkesini sessizce yutmak ya da hiç tepki vermemek yararlı değildir: davranışının bizi rahatsız ettiğini öğrenmesi gerekir. Öfke ve korku çoğu zaman aynı tehditlere yanıt olarak gelir; öfke korkuyu azaltıp tehditle başa çıkacak enerjiyi sağlayabilir. Öfkenin depresyona bir alternatif olduğu (kendini değil başkalarını suçlamak) düşünülmüştür ama emin değiliz, öfke depresyonla birlikte de görülür. Öfke yüzde ve seste güçlü bir sinyaldir: hedefe yaptığının sakıncalı olduğunu söyler; her zaman değil ama çoğu zaman bunu bilmesi bize yararlıdır.",
+   "context": "",
+   "hook": "Öfke: “bir şey değişmeli” alarmı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-05",
+   "topic": "duygu",
+   "title": "Matthew ve Martin",
+   "front": "Matthew ve Martin örneği öfkeyi yapıcı kullanmayı nasıl gösterir?",
+   "back": "İki kardeş kariyerlerine yardım edebilecek Sam’le konuşur; Matthew sürekli konuşur, Martin’in sözünü keser. Martin öfkeyle “Bütün zamanı sen yiyorsun!” derse Sam’de kötü izlenim bırakır, “zaman yemek” bir hakarettir, Matthew iğneleyici bir karşılık verebilir ve ikisi de Sam’in yardımını kaybeder. Öfkesini fark edip Matthew’un niyetinin onu incitmek olmadığını görürse Sam’e: “Matthew’un ilgi alanlarını çok dinlediniz; gitmeden benim durumumu da anlatma fırsatım olsun” diyebilir; sonra Matthew’a toplantının onun için önemini anladığını ama kendisinin de zamana ihtiyacı olduğunu unuttuğunu, mümkünse hafif ve biraz espriyle söyleyebilir. Düşüncesizlik Matthew’a özgü değilse hiç açmayabilir; tipikse açmalıdır; öfkeyle söylerse ciddiyeti anlatır ama öfkeli bir savunma doğurup ilerlemeyi engelleyebilir.",
+   "context": "",
+   "hook": "Öfkeyi hakaretsiz bir talebe çevir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-06",
+   "topic": "duygu",
+   "title": "Öfkenin kaynağını sor",
+   "front": "Öfkemizden alınması gereken ilk mesaj nedir?",
+   "back": "“Beni öfkelendiren ne?” Her zaman açık değildir, düşündüğümüz şey olmayabilir: engellendiğimiz için bizi kırmamış birine öfkelenmek (“köpeği tekmelemek”) ya da bizi öfkelendirene gösteremediğimiz öfkeyi daha güvenli birine yöneltmek. Öfke bir şeyin değişmesi gerektiğini söyler; en etkili değişim için kaynağı bilmeliyiz: engelleme mi, zarar tehdidi mi, özsaygıya hakaret mi, ret mi, karşıdakinin öfkesi mi, haksız bir eylem mi? Algımız doğru muydu yoksa huysuz muyduk? Şikâyeti azaltmak için gerçekten bir şey yapabilir miyiz ve öfkeyi ifade etmek nedenini ortadan kaldırır mı?",
+   "context": "",
+   "hook": "Köpeği tekmeleme: öfkenin adresini bul.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-07",
+   "topic": "duygu",
+   "title": "Öfkeden keyif almak",
+   "front": "Bazıları neden öfkeden keyif alır?",
+   "back": "Bazıları iyi bir tartışma arar; düşmanca alışverişler ve sözlü saldırılar heyecan ve doyum verir; bazıları yumruk yumruğa kavgadan bile hoşlanır. Şiddetli bir öfke alışverişinden sonra yakınlık kurulabilir ya da yeniden kurulabilir; bazı çiftler öfkeli bir tartışmadan, hatta şiddetli bir kavgadan sonra cinselliği daha heyecanlı bulur. Tersine, bazıları öfkeyi son derece zehirli bulur ve hiç öfkelenmemek için her şeyi yapar.",
+   "context": "",
+   "hook": "Kavgasız barışamayan çiftler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-08",
+   "topic": "duygu",
+   "title": "Düşmanlık kişiliği ve “öfkeli bakış”",
+   "front": "Ekman’ın A tipi kişilik araştırması ne buldu?",
+   "back": "Her duygunun merkezde olduğu bir kişilik özelliği vardır; öfkede bu düşmanlıktır. A tipi (saldırgan, düşmanca, sabırsız; koroner arter hastalığına aday) ve B tipi (rahat) olarak sınıflanmış orta düzey yöneticiler, hafifçe engelleyici bir görüşmeden geçirildi; kimin hangi tip olduğunu bilmeyen teknisyenler FACS ile yüz hareketlerini kodladı. A’lar, yalnızca kaşların indiği ve üst kapakların kalktığı kısmi bir öfke ifadesini, “öfkeli bakış”ı (glare) daha sık gösterdi: muhtemelen öfkelerini azaltmaya çalışıyorlardı ya da yalnızca kızgındılar. Sonraki araştırmalar riskin asıl kaynağının düşmanlık olduğunu gösterdi.",
+   "context": "",
+   "hook": "A tipinin imzası: indik kaş + kalkık üst kapak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-09",
+   "topic": "duygu",
+   "title": "Öfke ve iskemi",
+   "front": "Ekman ve Rosenberg’in kalp hastalarıyla çalışması ne gösterdi?",
+   "back": "Ağrısız (sessiz) iskemisi olan ciddi koroner arter hastaları, kalplerinin oksijen alımı sürekli görüntülenirken hafifçe zorlayıcı bir görüşmede hayatlarında öfkeyle nasıl başa çıktıklarını anlattı. İskemiye girenler, girmeyenlere göre yüzlerinde çok daha sık tam ya da kısmi öfke gösterdi: geçmiş öfkelerini yalnızca anlatmıyor, yeniden yaşıyorlardı; öfke kalp hızını ve tansiyonu artırır (koroner hastası için merdiven koşmak gibi). Bu çalışma öfkenin kalp hastalığına neden olduğunu göstermedi; zaten hasta olanlarda öfkelenmenin iskemi riskini artırdığını gösterdi. Başka araştırmalar düşmanlık kişiliğinin ya da öfke duygusunun (hangisi olduğu belirsiz) bir risk etkeni olduğunu bulmuştur.",
+   "context": "",
+   "hook": "Eski öfkeyi anlatırken yeniden yaşamak kalbi zorlar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-10",
+   "topic": "duygu",
+   "title": "Bitmemiş öfke yeniden yaşanır",
+   "front": "Neden bazıları geçmiş öfkelerini anlatırken yeniden öfkelenir?",
+   "back": "Düşmanca kişilikte öfke kolay uyanır ve her fırsatta yüzeye çıkar. Diğerlerinde olay bitmemişse olur: kocasının yine haber vermeden geç gelmesine kızan kadın, tartışma tatmin edici bitmediyse (özür, açıklama ya da söz yoksa) sonra sakin konuşabileceğini düşünüp yeniden öfkelenebilir; olay çözülmüş olsa bile çözülmemiş öfke birikimi varsa aynı şey olur. Birikim yoksa ve olay çözüldüyse geçmiş öfkeyi öfkelenmeden anlatmak mümkündür.",
+   "context": "",
+   "hook": "Çözülmemiş kavga, anlatınca yeniden başlar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-11",
+   "topic": "yuz",
+   "title": "Göndergesel ifade",
+   "front": "Göndergesel (referential) ifade nedir?",
+   "back": "Şu an hissedilmeyen bir duyguya gönderme yapan ifade; “öfke” kelimesini yüzle söylemek gibi. Ekman’ın vergi dairesinde telesekreterden telesekretere aktarılıp sonunda memura öfkesini gösterdiği ve özür aldığı günü eşine anlatırken yüzünde öfkenin bir öğesini göstermesi gibi. Karşıdaki şu an öfkeli olduğunu sanmasın diye ifade dönüştürülür: yalnızca bir kısmı (yalnız kalkık üst kapak, yalnız bastırılmış dudak ya da yalnız inik kaş) ve çok kısa. Birden fazla öğe kullanmak karşıyı şaşırtabilir ve öfkeyi yeniden başlatabilir: bir duygunun bütün kas hareketlerini yüze koyunca duygu genelde başlar.",
+   "context": "Unmasking the Face’teki duygu amblemleri kavramının aynısı.",
+   "hook": "Bir öğe, kısa süre: “o an öyle kızmıştım”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-12",
+   "topic": "duygu",
+   "title": "Şiddet türleri ayrılmalı",
+   "front": "Ekman şiddet araştırmasında hangi ayrımların yapılması gerektiğini savunur?",
+   "back": "Bazı bilim insanları sözlü saldırı, hakaret ve alayı da şiddet sayar; aşırı iddialı ya da baskın olmak gibi fiziksel olmayan saldırganlıkları ayırmaz; mal mülke zarar vermeyi de karıştırır. Bunların aynı nedenlerden (yetiştirilme, beyin etkinliği) kaynaklanıp kaynaklanmadığı bilinmez; bazıları birini gösterip diğerini hiç göstermez. Bu yüzden yalnızca sözlü istismar, yalnızca saldırganlık ve fiziksel şiddet ayrı ayrı incelenmelidir; ancak böylece nedenleri ve birinin diğerine basamak olup olmadığı anlaşılabilir.",
+   "context": "",
+   "hook": "Söz, baskınlık, eşya kırmak, vurmak: ayrı ayrı incele.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Şiddet"
+  },
+  {
+   "id": "ek-er06b-13",
+   "topic": "duygu",
+   "title": "Toplumca onaylanan şiddet",
+   "front": "Hangi şiddet türleri toplumca haklı görülür?",
+   "back": "Pasifistler dışında herkes savaşı bazen haklı bulur; rehine aldığı çocukların hayatını tehdit eden kişiyi vuran polis keskin nişancı; aile üyelerinin, hatta yabancıların hayatını kurtarmak için şiddet. Daha kötü şiddeti önlemeyen, intikam ya da öç güdülü şiddet anlaşılır ama daha az onaylanır. Helena Cronin’e göre bilinen tüm kültür ve dönemlerde bazı şiddet biçimleri haklı görülmüştür. Sadakatsizlik, sadakatsizlik şüphesi ve cinsel partnerin reddi en yaygın cinayet nedenleridir; erkekler kadınları kadınların erkekleri öldürdüğünden çok daha sık öldürür (evrimsel açıklama: babalık belirsizliği); büyük bir çalışmada çözülmüş cinayetlerin altıda biri eş cinayetiydi ve kurbanların dörtte üçü kadındı; ilişkinin her aşamasında ve her sosyoekonomik kesimde eşit olasılıkla. Patronun haksızlığının intikamı için cinayet de statü hiyerarşilerinin erkeklerde daha önemli olması nedeniyle çok daha çok erkeklerce işlenir. Evrimsel değeri olmuş şiddet büyük olasılıkla bir duygusal bozukluğun sonucu değildir.",
+   "context": "",
+   "hook": "Koruma için şiddet ≠ bozukluktan doğan şiddet.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Şiddet"
+  },
+  {
+   "id": "ek-er06b-14",
+   "topic": "duygu",
+   "title": "Planlı ve dürtüsel şiddet",
+   "front": "Şiddette planlı ve dürtüsel ayrımı neden önemlidir? Ekman’ın kızına vurması neyi gösterir?",
+   "back": "İkisi de normal, hatta toplumca onaylı olabilir. Planlı ama patolojik olmayan: başka bir esiri öldürmüş birine karşı saldırı planlayan esir. Dürtüsel ama onaylanabilir: Ekman’ın küçük kızı Eve arabalara bakmadan sokağa koşmayı neredeyse babasını kızdırmak için bir oyun hâline getirmişti; bir gün onu son anda çekip kurtaran Ekman düşünmeden ona vurdu ve bir daha asla yapmamasını söyleyerek bağırdı; ona ilk ve tek vuruşuydu; Eve bir daha sokağa koşmadı (ebeveynlerin %90’ından fazlası küçük çocuklarını fiziksel cezalandırdığını bildirir). Anormal türler de vardır: kurbanını, zamanını ve yöntemini dikkatle seçen katiller, tecavüzcüler ve işkenceciler; uyarısız, plansız vuran dürtüsel eş dövenler. Kişilik ve beyin araştırmaları ikisi arasında fark bulmuştur.",
+   "context": "",
+   "hook": "Plan da dürtü de normal olabilir; ayıran başka şeyler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Şiddet"
+  },
+  {
+   "id": "ek-er06b-15",
+   "topic": "duygu",
+   "title": "Bozukluktan doğan şiddet",
+   "front": "Ekman’a göre hangi şiddet bir duygusal bozukluğun ürünüdür?",
+   "back": "Antisosyal (toplumca onaylanmayan) olmak gerekir ama yetmez: ergenlikte grup içi antisosyal şiddet çoğu zaman yetişkinlikte sürmez; bir alt kültürün desteklediği para için şiddet de Antisosyal Kişilik Bozukluğu sayılmayabilir. Ekman şunları ekler: hiçbir sosyal desteği olmamalı (çete şiddeti hariç) ve kışkırtmaya göre orantısız ya da kışkırtmasız olmalı. Kronik ya da tek seferlik olabilir; pişmanlık olabilir ya da olmayabilir; soğukkanlı ya da öfke ve hiddet içinde; hedef seçilmiş ya da rastgele; işkenceli ya da değil: araştırma bunların hepsini ayrı ayrı ele almalıdır. DSM-IV’teki Aralıklı Patlayıcı Bozukluk (kışkırtmayla orantısız, saldırgan dürtülere direnememe; öncesinde gerginlik, sonrasında rahatlama) tanımını över, ama insanlara ve eşyaya şiddeti kanıt olmadan birleştirmesini eleştirir. Erken yaşamdaki çevresel stres, kötü ebeveynlik, kafa travması ve genetik etkenler birçok şiddet türüyle ilişkilidir; ince ayrımlar yapılsa bile tek neden bulunması olası değildir.",
+   "context": "",
+   "hook": "Antisosyal + desteksiz + orantısız.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Şiddet"
+  },
+  {
+   "id": "ek-er06b-16",
+   "topic": "duygu",
+   "title": "Öfke fotoğraftan bulaşmaz",
+   "front": "Öfkeyi hissetmek neden üzüntüyü hissetmekten daha zordur?",
+   "back": "Bir yabancının ıstırabının fotoğrafı bile ilgimizi uyandırır; öfke fotoğrafı uyandırmaz. Orada olsan ve öfke sana yönelse korku ya da öfke hissederdin. Acı ya da ıstırap çeken birine nedenini bilmeden sempati duyarız; öfkeli birine sempati duymak için öfkenin kaynağını bilmemiz gerekir.",
+   "context": "",
+   "hook": "Ağlayana nedensiz acırız; kızana nedenini bilince katılırız.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi kendinde tanımak"
+  },
+  {
+   "id": "ek-er06b-17",
+   "topic": "duygu",
+   "title": "Öfkeyi uyandırma alıştırması",
+   "front": "Ekman öfkeyi kendinde tanımak için hangi iki yolu önerir?",
+   "back": "Anı: neredeyse birine vurduğun (ya da vurduğun) bir anı; hiç olmadıysa sesinin yükseldiği ve sonra pişman olduğun bir şey söylediğin bir anı. Öfkeyle birlikte korku (karşıdakinden ya da kontrolü kaybetmekten), iğrenme ya da zafer hissi de olmuş olabilir; yalnızca öfkeli anlara odaklan, sahneyi gözünde canlandır, büyümesine izin ver, otuz saniye sonra gevşeyip ne hissettiğini düşün. Yüz: kaşlarını aşağı ve birbirine çek, iç uçlar burna doğru insin; kaşları aşağıda tutarken gözlerini kocaman aç, üst kapaklar inik kaşlara bastırsın, sert bak; sonra üst yüzü gevşet, dudaklarını sıkıca bastır ve ger (büzme, bastır); sonra üst yüzü yeniden ekle.",
+   "context": "",
+   "hook": "Kaş aşağı-içeri, üst kapak yukarı, dudaklar bastırılmış.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi kendinde tanımak"
+  },
+  {
+   "id": "ek-er06b-18",
+   "topic": "duygu",
+   "title": "Öfkenin beden duyumları",
+   "front": "Öfkede bedende neler hissedilir?",
+   "back": "Baskı, gerginlik ve sıcaklık; kalp atışı ve nefes hızlanır, tansiyon yükselir, yüz kızarabilir. Konuşmuyorsan dişleri sıkıca birbirine bastırma ve çeneyi öne itme eğilimi; öfkenin hedefine doğru ilerleme dürtüsü.",
+   "context": "",
+   "hook": "Sıcaklık, basınç, sıkılan dişler, öne çıkan çene.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi kendinde tanımak"
+  },
+  {
+   "id": "ek-er06b-19",
+   "topic": "yuz",
+   "title": "Kapalı mı açık mı dudak: kültür farkı",
+   "front": "Öfkede dudakların iki konumu nedir ve kültürler bunu nasıl farklı kullanır?",
+   "back": "Dudaklar kare ya da dikdörtgen biçimde açık ya da sıkıca bastırılmış olabilir. Yeni Gine’de birine vurmak üzereyken yüzlerini göstermeleri istenince insanlar balta sallarken dudaklarını sıkıca bastırdı; Darwin de her güçlü fiziksel eforda dudakları bastırdığımızı not etmişti. Öfkelerini kontrol ederken ise konuşacakmış gibi dudaklarını araladılar. Orta sınıf Amerikalılarda tersi: kontrol edilen öfkede dudaklar bastırılır, kontrolsüz öfkede açılır; çünkü onlar için kontrolsüz öfke yumrukla değil sözle incitmektir ve dudaklar sözü engellemek için bastırılır.",
+   "context": "",
+   "hook": "Yeni Gine’de vuran bastırır; Amerika’da susan bastırır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-20",
+   "topic": "yuz",
+   "title": "İnceleşen dudaklar: en erken işaret",
+   "front": "Öfkenin en erken ve bastırılması en zor işareti nedir?",
+   "back": "Dudakların kırmızı kenarının daralması, dudakların incelmesi. Bastırılması çok zordur ve başka hiçbir işaret yokken öfkeyi ele verebilir; Ekman bunu öfkenin en erken işaretlerinden biri olarak bulmuştur: kişi öfkeli olduğunu henüz fark etmeden görünür. Herkes öfkeli olduğunu kendinden önce başkasının fark ettiği bir an yaşamıştır (yüzdeki ince bir işaret ya da sesin gerilmesi veya yükselmesi). Dudaklar öfkede inceldiği için doğal olarak ince dudaklı insanları yanlışlıkla somurtkan, soğuk ya da düşmanca algılayabiliriz.",
+   "context": "Unmasking the Face’teki durağan sinyal uyarısının güncel örneği.",
+   "hook": "Dudağın kırmızısı daralırsa öfke başlıyor.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-21",
+   "topic": "yuz",
+   "title": "Öne itilen çene",
+   "front": "Maxine Kenny’nin yüzündeki hangi işaret öfkede sık görülür?",
+   "back": "Kaşlar aşağı ve birbirine çekik, gözler öfkeyle bakıyor, dudaklar aralık ve çene öne itilmiş. Çenenin öne itilmesi öfkenin oldukça yaygın bir işaretidir; boksörlere yapılan “çeneyle öne çıkma” uyarısı buradan gelebilir. Ekman neden olduğunu bilmez ama öfkenin parçası olduğundan emindir.",
+   "context": "",
+   "hook": "Öne çıkan çene: öfkenin meydan okuması.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-22",
+   "topic": "yuz",
+   "title": "Zorluk kası",
+   "front": "Yalnızca inip birbirine çekilen kaşlar neden belirsizdir?",
+   "back": "Darwin’in “zorluk kası” dediği kasın işidir: zihinsel ya da fiziksel her türlü zorluk bu kası kasar. Kafa karışıklığı, şaşkınlık, yoğunlaşma, kararlılık; parlak ışıkta güneşlik gibi de iner. Öfkeli bakış (kalkık üst kapak) olmadan pek çok anlamı olabilir. Konuşurken karşındakinde bir an görürsen söylediğini anlamadığını ya da takip etmekte zorlandığını gösterebilir: başka türlü anlatmak için yararlı bir işarettir.",
+   "context": "",
+   "hook": "Çatık kaş = zorluk; ağır kutu da matematik problemi de.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-23",
+   "topic": "yuz",
+   "title": "Kası gerip oynatmamak",
+   "front": "Ekman kendi yüzüyle hangi deneyi yaptı?",
+   "back": "Yüz hatlarını oynatmadan öfke ifadesi üretmeye çalıştı: kasları deriyi çekecek kadar kasmadan yalnızca gerdi. Önce kaşları indirip çekecek kası, sonra üst kapakları kaldıracak kasları, son olarak dudak kasını gerdi (dudaklar inceldi). Sonuç dostça olmayan bir yüz: belki çok kontrollü bir öfke ya da yalnızca kızgınlık. Hafif değişiklikler bile güçlü öfke kanıtı olabilir.",
+   "context": "",
+   "hook": "Kıpırdamayan ama gergin yüz de öfke söyler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-24",
+   "topic": "yuz",
+   "title": "Göz bölgesinde ince öfke",
+   "front": "Eve’in fotoğraflarına göre göz bölgesindeki öfke işaretleri nasıl derecelenir?",
+   "back": "Alt ve üst kapakların gerilmesi: kontrol edilen öfke ya da hafif kızgınlık; ama gerçek ya da mecazi bir şeye odaklanmak ya da yoğunlaşmak da olabilir. Yalnız hafifçe inip birbirine çekilen kaşlar: kontrol edilen öfke, hafif kızgınlık, hafif şaşkınlık, yoğunlaşma ya da zorlanma; bağlam belirler. İkisi birlikte (alt kapaklar irisin alt kenarını kesmeye başlar): hâlâ şaşkınlık ya da yoğunlaşma olabilir ama daha olası kontrol edilen ya da çok hafif öfke. Üst kapakların kalkması eklenirse öfkeli bakış (glare): artık neredeyse kesin öfke, muhtemelen kontrol edilen. Üçü güçlü biçimde birlikte (inik kaş, gergin alt kapak, kalkık üst kapak): açık öfke.",
+   "context": "",
+   "hook": "Gergin kapak → çatık kaş → ikisi → + kalkık üst kapak = öfke.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-25",
+   "topic": "yuz",
+   "title": "Ağız ve çenede ince öfke",
+   "front": "Alt yüzdeki ince öfke işaretleri nelerdir ve hangileri belirsizdir?",
+   "back": "Öne itilen çene. Dudakları bastırıp alt kapakları hafif germek: çok hafif ya da başlayan öfke; düşünürken de olur; bazılarında anlamsız bir alışkanlıktır; alt kapak hareketi olmadan yalnız dudak bastırma çok belirsizdir. Dudakları bastırıp alt dudağı yukarı itmek: kontrol edilen öfke ya da teslimiyet; bazıları düşünme işareti olarak, bazıları alışkanlıkla yapar (Başkan Clinton). Dudak köşelerini germek + alt dudağı itmek: tek başına belirsiz; hafif asimetrikse aşağılama öğesi olabilir. Dudakların kırmızı kenarının daralması (aralık dudaklarla da): çok güvenilir, çoğu zaman çok erken ya da çok kontrollü öfke. Son biçim: üst dudak kalkık, alt dudak inik, dudaklar daralmış, kare görünümlü ağız.",
+   "context": "",
+   "hook": "İnce dudak güvenilir; bastırılmış dudak tek başına belirsiz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-26",
+   "topic": "yuz",
+   "title": "İfadenin süresi ne söyler",
+   "front": "Duygu ifadeleri genelde ne kadar sürer ve süre neyi gösterir?",
+   "back": "Çoğu yaklaşık iki saniye sürer; bazıları yarım saniye, bazıları dört saniye; nadiren daha kısa ya da uzun. Süre genelde güçle ilişkilidir: uzun ifade daha yoğun bir hissi gösterir. İstisnalar: çok kısa ama yoğun bir ifade kişinin duyguyu gizlediğini gösterir (bilinçli çaba ya da bilinçdışı bastırma; ifade hangisi olduğunu söylemez). Uzun süren hafif bir ifade bilinçli kontrol edilen duygunun işaretidir. Aynı hafif ifade yalnızca yarım ya da bir saniye sürerse kontrol değil hafif ya da yeni başlayan duygu olasılığı yüksektir. Bu kural yalnızca öfke için değil tüm duygular için geçerlidir.",
+   "context": "11. bölüm (Unmasking) zamanlama ilkesinin sayısal hâli.",
+   "hook": "Kısa ve güçlü = gizleme; uzun ve hafif = kontrol.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er06b-27",
+   "topic": "duygu",
+   "title": "Öfkenin hedefi belirsizdir",
+   "front": "Biriyle konuşurken onun yüzünde öfke görürsen ne bilebilirsin?",
+   "back": "Yalnızca öfkenin olduğunu; neyin yarattığını değil. Sana mı (şimdi ya da geçmişte yaptığın ya da yapacağını düşündüğü bir şey), kendine mi, konuşmada geçen ya da aklına gelen üçüncü birine mi? İfadeden anlaşılmaz; bazen bağlamdan anlaşılır. Yine de öfkeyi bilmek çok önemlidir çünkü başkaları için en tehlikeli duygudur.",
+   "context": "",
+   "hook": "Öfkeyi gördün; hedefini tahmin ediyorsun.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er06b-28",
+   "topic": "duygu",
+   "title": "Terfi haberi ve öfkeli çalışan",
+   "front": "Terfi alamadığını söylediğin çalışan açıkça öfkeli görünürse ne yapmalısın?",
+   "back": "Muhtemelen farkındadır; büyük olasılıkla hedef sensin ama kendine de öfkeli olabilir; kararı haksız bulup bulmadığını cevap verse bile bilemeyebilirsin. Çoğu insanda dikkatli farkındalık gelişmiş bir yeti değildir. Öfkeyi yok sayıp ne söylediğine ve nasıl söylediğine dikkat edebilirsin. “Neden bana kızgınsın?” ya da “Kızgın mısın?” gibi sorular kötü bir söz ya da öfkeli bir davranışa davettir; şikâyetler öfke anı geçince daha kolay ele alınır. Daha iyisi öfkeyi sorgulamadan kabul etmek: “Kararım seni öfkelendirmiş olabilir, üzgünüm; yardımcı olabileceğim başka bir şey varsa söyle.” Ya da ertesi gün “öfke” kelimesini kullanmadan: “Kötü bir haberdi, hayal kırıklığı yarattığını tahmin ediyorum; canını sıkmış gibiydi, konuşmak ister misin?” ya da “Şimdi ya da daha sonra nasıl hissettiğini konuşmaktan memnun olurum.”",
+   "context": "",
+   "hook": "Etiketleme, sorgulama; kabul et ve kapıyı aç.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er06b-29",
+   "topic": "duygu",
+   "title": "Öfkeli ergen kız",
+   "front": "Kardeşine bakması gerektiği için arkadaşına gidemeyecek ergen kızın öfkeli görünürse ne yapmalısın?",
+   "back": "İş ortamından daha çok onun öfkesiyle ilgilenmek için neden vardır; ama öfkesini yorumlamak ya da öfkelenme hakkını sorgulamak değil: hayal kırıklığına sempati gösterip toplantının neden önemli olduğunu ve önceden haber alamadığın için bu yükü verdiğini açıklayabilir, telafi edeceğin bir yol söyleyebilirsin. Böylece öfkesi işini yapmış olur: bir haksızlığı dikkatine getirdi, önemli olduğunu gösterdi ve açıklama yapmanı sağladı. Öfkesiyle başa çıkmakta zorlanan biriyse konuşma zamanını ona bırak.",
+   "context": "",
+   "hook": "Öfke işini yaptı: açıklama aldı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er06b-30",
+   "topic": "duygu",
+   "title": "Öfkeyi ertelemek, gömmek değil",
+   "front": "Öfkeye yol açan şikâyetler ne zaman konuşulmalı?",
+   "back": "Kişi sözle ifade etmediği bir duyguyu gösterdiğinde, onun üstlenmediği bir bilgiyi alırsın. Çiftler öfkeyi fark ettiklerini belirtip konuşmayı daha serin, belirli bir zamana erteleyebilir. Öfkeye yol açanı sürekli geçiştirmek birikmiş kırgınlık yaratır; ama konu iki taraftan biri öfkenin sıcağındayken nadiren ele alınmalıdır. Hemen konuşmak zorunluysa iki tarafın da refrakter dönemi geçtiğinden emin olmaya çalışın; yoksa tartışma sorunu değil öfkeyi besler. Ekman yıllar önce yaygın olan “adil kavga etmeyi öğren ama kavgadan kaçma” görüşüne karşı çıkar: bu çoğu insandan beklenemeyecek kadar fazladır.",
+   "context": "",
+   "hook": "Şikâyet konuşulmalı; ama soğuyunca.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er06b-31",
+   "topic": "duygu",
+   "title": "Öfkeli üst",
+   "front": "Terfi alamadığını söyleyen üstün öfkeli görünürse ne yapabilirsin?",
+   "back": "Muhtemelen sana öfkelidir, ama kötü haber vermek zorunda kaldığı için kendine ya da kurumda başka birine de öfkeli olabilir. Çoğu kurumda ast üstün öfkesine yorum yapma hakkına sahip değildir. Hayal kırıklığını dile getirdikten sonra en fazla şunu söyleyebilirsin: “Uygun gördüğünüz bir zamanda, sizi ya da kurumu memnun etmeyen bir şey yaptıysam bunu öğrenmek isterim.” Öfkeyi adlandırmadan kabul etmek, geri bildirime ilgi göstermek ve öfkeli değilken konuşmayı ertelemesini kolaylaştırmak.",
+   "context": "",
+   "hook": "Üste etiket yok: geri bildirim iste, zamanı ona bırak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er06b-32",
+   "topic": "duygu",
+   "title": "Başlayan öfkeyi kesmek",
+   "front": "Öfkenin yeni başladığını düşündüğünde (örneğin yalnızca incelen dudaklar) ne fırsatın vardır?",
+   "back": "Öfke güçlenmeden onu kesecek bir şey söyleyip söyleyemeyeceğini düşünme fırsatı. Bunlar yalnızca örneklerdir; neyin uygun olduğu kim olduğuna, karşındakine ve durumun ayrıntılarına bağlıdır; çoğu araştırmayla kesinleşmiş değildir.",
+   "context": "",
+   "hook": "İnce dudağı görünce yönü değiştir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er06b-q01",
+   "topic": "duygu",
+   "q": "Lazarus ve Dalai Lama’nın önerisinin özü nedir?",
+   "opts": [
+    "Öfkeyi dışa vurmak",
+    "Öfkeyi eyleme yöneltip kişiye yöneltmemek, niyetini anlamaya çalışmak",
+    "Hiç konuşmamak",
+    "İntikam almak"
+   ],
+   "a": 1,
+   "why": "Kişiyi incitmek değil davranışı değiştirmesine yardım etmek amaçlanır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi yönetmek"
+  },
+  {
+   "id": "ek-er06b-q02",
+   "topic": "duygu",
+   "q": "A tipi yöneticilerin daha sık gösterdiği ifade hangisiydi?",
+   "opts": [
+    "Tam öfke",
+    "İnik kaş + kalkık üst kapak (öfkeli bakış)",
+    "Gülümseme",
+    "Dudak ısırma"
+   ],
+   "a": 1,
+   "why": "Muhtemelen öfkelerini azaltmaya çalışıyorlardı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-q03",
+   "topic": "duygu",
+   "q": "Göndergesel öfke ifadesi nasıl yapılır?",
+   "opts": [
+    "Tam ifadeyle, uzun süre",
+    "Tek bir öğeyle ve çok kısa",
+    "Sesle",
+    "Gülümseyerek"
+   ],
+   "a": 1,
+   "why": "Birden fazla öğe hem karıştırır hem öfkeyi yeniden başlatabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkenin işlevleri ve düşmanlık"
+  },
+  {
+   "id": "ek-er06b-q04",
+   "topic": "duygu",
+   "q": "Öfkenin en erken ve bastırılması en zor işareti hangisidir?",
+   "opts": [
+    "Çatık kaş",
+    "Dudakların kırmızı kenarının daralması",
+    "Yumruk",
+    "Bağırmak"
+   ],
+   "a": 1,
+   "why": "Kişi henüz farkında değilken görülebilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-q05",
+   "topic": "duygu",
+   "q": "Orta sınıf Amerikalılarda kontrol edilen öfkede dudaklar nasıldır?",
+   "opts": [
+    "Açık",
+    "Sıkıca bastırılmış",
+    "Gülümseyen",
+    "Titreyen"
+   ],
+   "a": 1,
+   "why": "Söz yoluyla incitmeyi engellemek için; Yeni Gine’de tersi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-q06",
+   "topic": "duygu",
+   "q": "Yalnızca inip birbirine çekilen kaşlar neyi gösterebilir?",
+   "opts": [
+    "Yalnızca öfke",
+    "Zorluk: kafa karışıklığı, yoğunlaşma, kararlılık, parlak ışık ya da hafif öfke",
+    "Mutluluk",
+    "Korku"
+   ],
+   "a": 1,
+   "why": "Darwin’in “zorluk kası”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-q07",
+   "topic": "duygu",
+   "q": "Çok kısa ama yoğun bir ifade neye işarettir?",
+   "opts": [
+    "Hafif duyguya",
+    "Duygunun gizlendiğine",
+    "Sahte duyguya",
+    "Ruh hâline"
+   ],
+   "a": 1,
+   "why": "Uzun süren hafif ifade ise bilinçli kontrolü gösterir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er06b-q08",
+   "topic": "duygu",
+   "q": "Öfkeli bir çalışana en az kışkırtıcı yaklaşım hangisidir?",
+   "opts": [
+    "“Neden bana kızgınsın?”",
+    "“Kararım seni öfkelendirmiş olabilir, üzgünüm; yardımcı olabileceğim bir şey varsa söyle.”",
+    "Hiçbir şey dememek ve kapıyı çarpmak",
+    "Öfkesini başkalarının önünde dile getirmek"
+   ],
+   "a": 1,
+   "why": "Öfkeyi sorgulamadan kabul eder ve yardım kapısı açar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er06b-s01",
+   "topic": "duygu",
+   "scene": "Bir sunum sırasında dinleyicilerden birinin kaşları bir an iniyor ve birbirine yaklaşıyor; gözleri ve ağzı sakin.",
+   "q": "Ekman’a göre bu işareti nasıl kullanabilirsin?",
+   "opts": [
+    "Öfkelendi, sunumu kes",
+    "Anlamakta zorlanıyor olabilir: o noktayı başka türlü açıkla",
+    "Görmezden gel",
+    "Ona kızgın olup olmadığını sor"
+   ],
+   "a": 1,
+   "why": "Zorluk kası anlamakta zorlanmayı da gösterebilir; açıklamayı değiştirmek için yararlı bir sinyaldir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Öfkeyi başkasında tanımak"
+  },
+  {
+   "id": "ek-er06b-s02",
+   "topic": "duygu",
+   "scene": "Eşinle tartışırken onun dudaklarının inceldiğini ve sesinin hafifçe gerildiğini fark ediyorsun.",
+   "q": "En yapıcı hamle hangisidir?",
+   "opts": [
+    "Aynı tonda devam etmek",
+    "Öfke henüz başlıyorken tonunu yumuşatmak ya da konuyu serin bir zamana ertelemeyi önermek",
+    "“Kızgın mısın?” diye üstüne gitmek",
+    "Haklı olduğunu kanıtlamak"
+   ],
+   "a": 1,
+   "why": "Başlayan öfkeyi kesmek için fırsattır; şikâyetler soğuyunca daha iyi konuşulur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 6 — Öfke / Bilgiyi kullanmak"
+  }
+ ]
+}

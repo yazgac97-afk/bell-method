@@ -1,0 +1,200 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c10-01",
+   "topic": "flort",
+   "title": "Sınav: gerçek örneklerle tip okuma",
+   "front": "Yazar tip okuma sınavını neden önerir ve en zor boyut hangisidir?",
+   "back": "Gerçek hayattan örneklerle denemek modeli zihne yerleştirir ve kafası karışık olanlar için netleştirir. En zor boyut test eden/yatırım yapandır: test edenler yatırım yapan gibi davranıp bunu gizlediği için anlaşılması zaman alabilir. Sınav maddeleri: sosyal medyadaki flörtöz yorumlar, çevredeki dedikodular, yalnız kadın arkadaşlar, yanındayken sürekli mesajlaşma, birkaç uzun ilişki, “mükemmel erkekten çok eğlence”, şikâyet ettiği ama bırakmadığı sevgili, yörüngedeki erkekler; seks konuşmasına rahatlık, giyim tarzı, risk alma, dinî baskı, kötü bir notu bastırmak ya da “zaten gereksiz ders” diye gerekçelendirmek, çok partnerli kadınları yargılamak, erkeği sınamak; kariyer gururu, başkalarına dayanma, planlanmış düğün, eşitlik ya da farklı roller, şımartılmış ya da çalışarak büyümüş gençlik, işe giden bölüm ya da tutku için okunan bölüm.",
+   "context": "Tek ipucuyla değil, ipuçlarının birlikteliğiyle düşün.",
+   "hook": "Tek ipucu değil, küme.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c10-q01",
+   "topic": "flort",
+   "q": "Sosyal medya sayfasında birçok erkek flörtöz yorum bırakıyor. Modele göre hangisi daha olası?",
+   "opts": [
+    "Yatırım yapan",
+    "Test eden",
+    "İnkâr eden",
+    "İdealist"
+   ],
+   "a": 1,
+   "why": "Çevresinde çok erkek: test eden ipucu.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Test eden/yatırım yapan"
+  },
+  {
+   "id": "pb-c10-q02",
+   "topic": "flort",
+   "q": "Yalnızca kadın arkadaşları var gibi görünüyor. Hangisi daha olası?",
+   "opts": [
+    "Test eden",
+    "Yatırım yapan",
+    "Gerekçelendiren",
+    "Gerçekçi"
+   ],
+   "a": 1,
+   "why": "Test edenin çevresinde daha çok erkek olur.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Test eden/yatırım yapan"
+  },
+  {
+   "id": "pb-c10-q03",
+   "topic": "flort",
+   "q": "Birkaç, yıllarca süren uzun ilişkisi olmuş. Hangisinin işareti?",
+   "opts": [
+    "Test eden",
+    "Yatırım yapan",
+    "Gerekçelendiren",
+    "Gerçekçi"
+   ],
+   "a": 1,
+   "why": "Az ama uzun ilişki.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Test eden/yatırım yapan"
+  },
+  {
+   "id": "pb-c10-q04",
+   "topic": "flort",
+   "q": "Sevgilisinden sürekli şikâyet ediyor ama ayrılmıyor. Hangisi?",
+   "opts": [
+    "Yatırım yapan",
+    "Test eden",
+    "Gerçekçi",
+    "İdealist"
+   ],
+   "a": 0,
+   "why": "İkna olana kadar kalır, “düzeltmeye” çalışır.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Test eden/yatırım yapan"
+  },
+  {
+   "id": "pb-c10-q05",
+   "topic": "flort",
+   "q": "Mükemmel erkeği bulmaktan çok eğlenmeyi önemsiyor. Hangisi?",
+   "opts": [
+    "Test eden",
+    "Yatırım yapan",
+    "İdealist",
+    "İnkâr eden"
+   ],
+   "a": 0,
+   "why": "Test eden tek mükemmeli aramaz.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Test eden/yatırım yapan"
+  },
+  {
+   "id": "pb-c10-q06",
+   "topic": "flort",
+   "q": "Seksten hiç utanmadan açıkça konuşuyor. Hangisi?",
+   "opts": [
+    "İnkâr eden",
+    "Gerekçelendiren",
+    "Yatırım yapan",
+    "İdealist"
+   ],
+   "a": 1,
+   "why": "İnkâr eden çekingen olur.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / İnkâr eden/gerekçelendiren"
+  },
+  {
+   "id": "pb-c10-q07",
+   "topic": "flort",
+   "q": "Kötü bir not alınca biri konuyu hiç açmak istemiyor, diğeri “zaten o dersi kullanmayacağım” diyor. Hangisi gerekçelendiren?",
+   "opts": [
+    "Konuyu açmayan",
+    "“Zaten kullanmayacağım” diyen",
+    "İkisi de",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "why": "Önemi küçültmek gerekçelendirmedir; bastırmak inkârdır.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / İnkâr eden/gerekçelendiren"
+  },
+  {
+   "id": "pb-c10-q08",
+   "topic": "flort",
+   "q": "Çok partnerli kadınları sert dille yargılıyor. Hangisi daha olası?",
+   "opts": [
+    "Gerekçelendiren",
+    "İnkâr eden",
+    "Test eden",
+    "Gerçekçi"
+   ],
+   "a": 1,
+   "why": "Aşırı inkâr edenin işareti.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / İnkâr eden/gerekçelendiren"
+  },
+  {
+   "id": "pb-c10-q09",
+   "topic": "flort",
+   "q": "Erkeğin “ne kadar adam olduğunu” sık sık sınıyor. Hangisi?",
+   "opts": [
+    "İnkâr eden",
+    "Gerekçelendiren",
+    "Yatırım yapan",
+    "İdealist"
+   ],
+   "a": 1,
+   "why": "Yazara göre gerekçelendirenler sınar.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / İnkâr eden/gerekçelendiren"
+  },
+  {
+   "id": "pb-c10-q10",
+   "topic": "flort",
+   "q": "Okulundan ve gelecekteki kariyerinden gururla söz ediyor. Hangisi?",
+   "opts": [
+    "İdealist",
+    "Gerçekçi",
+    "Test eden",
+    "İnkâr eden"
+   ],
+   "a": 1,
+   "why": "Kariyer önceliği.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Gerçekçi/idealist"
+  },
+  {
+   "id": "pb-c10-q11",
+   "topic": "flort",
+   "q": "Düğününü, çocuk sayısını, hatta evcil hayvanlarını planlamış. Hangisi?",
+   "opts": [
+    "Gerçekçi",
+    "İdealist",
+    "Test eden",
+    "Gerekçelendiren"
+   ],
+   "a": 1,
+   "why": "Geleceğe dair net vizyon.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Gerçekçi/idealist"
+  },
+  {
+   "id": "pb-c10-q12",
+   "topic": "flort",
+   "q": "Biri kadının erkek kadar güçlü olabileceğini, diğeri farklı rolleri olduğunu savunuyor. Hangisi gerçekçi?",
+   "opts": [
+    "Farklı roller diyen",
+    "Eşitlik diyen",
+    "İkisi de",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "why": "İdealist farklı rollere inanır.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Gerçekçi/idealist"
+  },
+  {
+   "id": "pb-c10-q13",
+   "topic": "flort",
+   "q": "Biri şımartılarak büyümüş, diğeri lise boyunca çalışmış. Hangisi idealist olmaya daha yatkın?",
+   "opts": [
+    "Çalışarak büyüyen",
+    "Şımartılarak büyüyen",
+    "İkisi de",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "why": "Bakılacağına dair güçlü his.",
+   "src": "DiCarlo, Bölüm 10 — Sınav: tip okuma alıştırması / Gerçekçi/idealist"
+  }
+ ],
+ "scenarios": []
+}

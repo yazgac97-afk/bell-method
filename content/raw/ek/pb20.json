@@ -1,0 +1,184 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c20-01",
+   "topic": "flort",
+   "title": "Cold read: tanım",
+   "front": "Yazara göre “cold read” nedir?",
+   "back": "Karşındakinde duygusal bir sonuç yaratmak için kullanılan bir konuşma aracı: kişinin sana açıkça söylemediği, kolay gözlenmeyen bir şey hakkında yaptığın bir gözlem; ona çok derinden anlaşıldığı hissini verir. Yazar bunu iş, romantik ve sosyal her ortamda en güçlü konuşma araçlarından biri sayar; en iyisi, kişinin daha önce farkında olmadığı ama doğru olduğunu fark ettiği bir şeydir.",
+   "context": "Bunu bilmek iki yönlü işe yarar: başkası sana (satışta, dolandırıcılıkta, falcılıkta) uyguladığında da tanırsın. “Beni benden iyi tanıyor” hissi çoğu zaman genel ifadelerden doğar.",
+   "hook": "Söylenmemiş bir şeyi “görmek”.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Cold read nedir"
+  },
+  {
+   "id": "pb-c20-02",
+   "topic": "flort",
+   "title": "Yazarın üç gerekçesi",
+   "front": "Yazar cold read kullanmak için hangi üç nedeni sayar?",
+   "back": "1) Otorite algısı: seni etkili kılar (yazara göre etki her ilişkide güçtür). 2) Derin anlaşılma algısı: kişi seninle rahatlar; bu “kimya” hissine, “birbirimizi anlıyoruz” tıkına yol açar. 3) Pratik: kişiliğine dayalı bir gerekçe yaratarak fiziksel yakınlaşmaya fırsat yaratır.",
+   "context": "ELEŞTİREL: üç gerekçe de kişinin algısını yönetmeye dönük. Aynı gözlem gücü dürüst kullanıldığında gerçek merak ve bağ yaratır; “otorite” ve “fırsat” için kullanıldığında manipülasyondur. Fark niyettedir ve karşı taraf bunu er geç fark eder.",
+   "hook": "Otorite, kimya, fırsat: niyete dikkat.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Cold read nedir"
+  },
+  {
+   "id": "pb-c20-03",
+   "topic": "flort",
+   "title": "Doğrudan ve dolaylı okuma",
+   "front": "Doğrudan ve dolaylı cold read arasındaki fark nedir?",
+   "back": "Doğrudan okuma: “Sen ___ birisin” (onun hakkında bildiğini söylersin). Dolaylı okuma: “Ben ___ biriyim”: kendinden, onun hemen özdeşleşeceği şekilde bahsedersin ve “ben de öyleyim, bu adam beni anlıyor” dedirtirsin (NLP’deki “pacing”e benzer ama daha doğal). Doğal bir okuma ikisini harmanlar: birine kendini çok fazla anlatırsan direnir; ama kendi tuhaflıklarını ve kırılganlıklarını gözlemlerinin arasına serpiştirirsen sadece “sohbet ediyormuşsunuz” gibi gelir.",
+   "context": "Dürüst versiyonu: gözlemini bir soru olarak sun (“…gibi geldin, doğru mu?”) ve kendinden yalnızca gerçek olanı anlat. Uydurulmuş “ben de öyleyim” yalandır.",
+   "hook": "“Sen” ve “ben”: ikisi de gerçek olmalı.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Cold read nedir"
+  },
+  {
+   "id": "pb-c20-04",
+   "topic": "flort",
+   "title": "Üç eksene göre okuma",
+   "front": "Yazar okumaları üç eksene göre nasıl ayarlar?",
+   "back": "I. Zaman/eş optimizasyonu: test edenlerle dolaylı (“ben”) okuma, kendinden bahsederek dünyasına eşlik et; yatırım yapanlarla çok doğrudan ol, okumayı ondan hoşlanma nedenin olarak kullan. II. Cinsellik ve duygularla başa çıkma: gerekçelendirenlerde okumayı kişiliğine odakla (kimsenin görmediğini görüyormuş gibi); inkâr edenlerde duyusallığına/kadınsılığına odakla. III. Dünya görüşü ve katkı tarzı: gerçekçilerde kişiliği “şimdi”de değerlendir; idealistlerde gelecek projeksiyonu, oyunlu rol yapma.",
+   "context": "",
+   "hook": "T: ben / N: sen; J: zihin / D: duyusallık; R: şimdi / I: gelecek.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Eksenlere göre"
+  },
+  {
+   "id": "pb-c20-05",
+   "topic": "flort",
+   "title": "“Şekillendirme” = davranışsal koşullandırma",
+   "front": "Yazar okumaları ne için kullanmayı önerir?",
+   "back": "Okumaların “şekillendirme” (yazarın ifadesiyle akademideki davranışsal koşullandırmanın daha anlaşılır adı) için kullanılmasını söyler. Üç ilke: 1) Algı: şekillendireni otorite olarak görmek; 2) Motivasyon: olası uyum (karşılıklı anlaşılma) algısına dayalı şekillendirilme isteği; 3) Koşullandırma: istenen davranışı pekiştirecek bir ödül. Yazar bunların cold read’in üç gerekçesiyle örtüştüğüne dikkat çeker. Uygun yerde “biz” çerçevesi: siz aynı taraftasınız, ortak başarı için birlikte çalışan partnerlersiniz; başkalarını rakip ya da fetih değil takım arkadaşı olarak görürsün.",
+   "context": "ELEŞTİREL: bir partnerin davranışını ödül-ceza ile “koşullandırmak” onu bir özne değil nesne olarak görmektir; bu, ilişkilerde kontrol ve manipülasyonun tarif edilen biçimlerinden biridir. “Biz” çerçevesinin sağlıklı versiyonu gerçek ortaklıktır, bir koşullandırma aracı değil.",
+   "hook": "Koşullandırma değil ortaklık.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Şekillendirme"
+  },
+  {
+   "id": "pb-c20-06",
+   "topic": "flort",
+   "title": "Eleştirel not: “sadakat karşılığı cinsellik” formülü",
+   "front": "Yazar şekillendirmenin hedefini nasıl tanımlar, neden sorunludur?",
+   "back": "Yazar hedefi açıkça “her kadını, senin cinsel ilginin karşılığında sana tamamen bağlı olacak şekilde şekillendirmek” olarak koyar; bunu “sevgili kategorisi”nde kalmak olarak adlandırır ve gerekçelerini sayar: ilişkinin yönünü senin belirlemen, onun hep istekli kalması, yerine başka bir erkeği koyma olasılığının ortadan kalkması.",
+   "context": "SORUN: bu, karşılıklı olmayan, kontrol odaklı bir ilişki modeli: birinin bağlılığını bilinçli olarak yaratıp karşılığında yalnızca cinsel ilgi sunmak duygusal sömürüdür ve kitabın kendi Connoisseur/Hopeful Romantic bölümlerinde yazdığı gibi karşı tarafı derinden incitir. Bu kartı bir model olarak değil, tanınması gereken bir manipülasyon kalıbı olarak öğren. Sağlıklı alternatif: niyetini açık söylemek, karşılıklılık, karşı tarafın da yönü belirleme hakkı.",
+   "hook": "Bu bir hedef değil, bir uyarı işareti.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Şekillendirme"
+  },
+  {
+   "id": "pb-c20-07",
+   "topic": "flort",
+   "title": "Eksenlere göre “zihniyetler”",
+   "front": "Yazar üç eksene hangi zihniyetleri bağlar?",
+   "back": "I. Zaman: “her zaman eleme yap”: test edende kovalanan sensin; yatırım yapanda peşinden gitmeye karar veren sensin. II. Cinsellik/kırılganlık: “onu yalnızca sen anlıyorsun”: gerekçelendirende onu zihni, zekâsı, cinsel olmayan yeteneği için istediğini; inkâr edende başkalarının göremediği iç kadınsılığını gördüğünü vurgula. III. Katkı: “katkı tarzı sayesinde harika bir takımsınız”: gerçekçide birlikte başardığınız somut bir iş için “biz”; idealistte geleceğe yansıtılmış hayali, şakacı roller.",
+   "context": "“Onu yalnızca sen anlıyorsun” zihniyeti karşıdakini diğer insanlardan yalıtmaya kayabilir: bu, kontrolcü ilişkilerin erken bir işaretidir. Sağlıklısı: “seni anlamaya çalışıyorum” ve onun başka ilişkilerine saygı.",
+   "hook": "“Yalnızca ben” değil “ben de”.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Şekillendirme"
+  },
+  {
+   "id": "pb-c20-08",
+   "topic": "flort",
+   "title": "Tip örneklerinin kalıpları (özet)",
+   "front": "Yazar her tip için hangi okuma kalıplarını örnekler?",
+   "back": "Kitap her tip için üçer uzun örnek okuma verir (gerçek hayatta kısaltılması gerektiğini, amaç NEDEN’i anlamak olduğunu söyler). Kalıplar: Test edenlerde (Playette, Social Butterfly, Private Dancer, Seductress) “ben de kolay güvenmem / ciddi bir şey aramıyorum” türü dolaylı okumalar; inkâr edenlerde (Playette, Hopeful Romantic, Private Dancer, Connoisseur) dışarıdaki serinliğin altındaki duyarlılığı/kadınsılığı “gördüğünü” söyleyen okumalar; gerekçelendirenlerde zekâsını ve görünüş dışındaki yanını öne çıkaran okumalar; idealistlerde gelecekte geçen şakacı “takım” senaryoları; gerçekçilerde birlikte yemek yapmak gibi somut ortak işler.",
+   "context": "Hazır replik ezberlemek yerine kalıbın neden çalıştığını anla; ama bilerek yanlış bir “ben de öyleyim” söyleme. Kitaptaki bazı örnekler (ör. tecavüz şakası içeren bir Seductress replik örneği) kesinlikle kullanılmamalı: bu derlemeye alınmadı.",
+   "hook": "Kalıbı anla; yalan söyleme.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Tip örnekleri"
+  },
+  {
+   "id": "pb-c20-09",
+   "topic": "flort",
+   "title": "Dürüst gözlem: okuma yerine merak",
+   "front": "Cold read’in etik alternatifi nedir?",
+   "back": "Kitabın öğrettiği gözlem gücünü (beden dili, tarz, enerji) dürüst merakla kullan: gördüğünü bir soru olarak söyle (“kalabalıkta biraz geride durmayı seviyormuşsun gibi geldi, öyle mi?”), cevabını dinle, yanılırsan düzelt. Kendinden yalnızca gerçek olanı anlat. Bu hem bu uygulamanın gözlem eğitimine uyar hem de karşındakine bir tahmin değil, gerçek ilgi sunar.",
+   "context": "Bu kart bizim derlememizin önerisidir; kitaptaki bir alıntı değildir.",
+   "hook": "Okuma değil soru; tahmin değil merak.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Tip örnekleri"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c20-q01",
+   "topic": "flort",
+   "q": "Yazara göre “cold read” nedir?",
+   "opts": [
+    "Bir pick-up hattı",
+    "Kişinin söylemediği bir şeye dair, ona derinden anlaşıldığını hissettiren gözlem",
+    "Mesajlaşma tekniği",
+    "Bir oyun"
+   ],
+   "a": 1,
+   "why": "Söylenmemiş bir şeyi “görmek”.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Cold read nedir"
+  },
+  {
+   "id": "pb-c20-q02",
+   "topic": "flort",
+   "q": "“Ben ___ biriyim” biçimindeki okuma hangisidir?",
+   "opts": [
+    "Doğrudan okuma",
+    "Dolaylı okuma",
+    "Gelecek projeksiyonu",
+    "Şekillendirme"
+   ],
+   "a": 1,
+   "why": "Karşıdakinin “ben de öyleyim” demesini hedefler.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Cold read nedir"
+  },
+  {
+   "id": "pb-c20-q03",
+   "topic": "flort",
+   "q": "Yazar test edenlerle hangi tür okumayı önerir?",
+   "opts": [
+    "Doğrudan (“sen”)",
+    "Dolaylı (“ben”)",
+    "Hiç okuma",
+    "Cinsel okuma"
+   ],
+   "a": 1,
+   "why": "Yatırım yapanlarla çok doğrudan.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Eksenlere göre"
+  },
+  {
+   "id": "pb-c20-q04",
+   "topic": "flort",
+   "q": "Yazarın “şekillendirme” dediği şey hangi kavramın yeniden adlandırılmasıdır?",
+   "opts": [
+    "Empati",
+    "Davranışsal koşullandırma",
+    "Aktif dinleme",
+    "Mentorluk"
+   ],
+   "a": 1,
+   "why": "Algı, motivasyon, ödül.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Şekillendirme"
+  },
+  {
+   "id": "pb-c20-q05",
+   "topic": "flort",
+   "q": "“Sadakat karşılığı cinsellik” formülü neden sorunludur?",
+   "opts": [
+    "Sorunlu değildir",
+    "Karşılıklı olmayan, kontrol odaklı bir modeldir; karşı tarafın bağlılığını bilerek yaratıp sömürür",
+    "Çok romantiktir",
+    "Zaman alır"
+   ],
+   "a": 1,
+   "why": "Tanınması gereken bir manipülasyon kalıbı.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Şekillendirme"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c20-s01",
+   "topic": "flort",
+   "scene": "Yeni tanıştığın biri sana birkaç dakika içinde “sen aslında dışarıdan güçlü görünüp içinden çok hassas birisin, herkes bunu görmez ama ben görüyorum” diyor.",
+   "q": "Bu cümle hakkında en sağlıklı okuma hangisi?",
+   "opts": [
+    "Kesin beni çok iyi anladı",
+    "Pek çok kişiye uyabilecek genel bir “okuma” olabilir; ilgiyle dinle ama hızlı güven verme",
+    "Hemen uzaklaş",
+    "Ona hayatını anlat"
+   ],
+   "a": 1,
+   "why": "Genel ifadeler “tam beni anlatıyor” hissi verebilir: davranışlara zamanla bak.",
+   "src": "DiCarlo, Bölüm 20 — İleri cold read (soğuk okuma) — eleştirel / Cold read nedir"
+  }
+ ]
+}

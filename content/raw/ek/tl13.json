@@ -1,0 +1,164 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl13-01",
+   "topic": "yalan",
+   "title": "Kitap yalan yakalayıcıya daha çok yarar",
+   "front": "Ekman neden kitabının yalancıdan çok yalan yakalayıcıya yardım edeceğini düşünür?",
+   "back": "Yalan yakalamayı geliştirmek yalan söylemeyi geliştirmekten kolaydır: anlaşılması gerekenler öğrenilebilir, özel yetenek gerekmez; kontrol listesini özenli herkes kullanabilir; ipuçlarını görmek ise pratikle gelişen bir beceridir ve eğitilenlerin çoğu gelişir. Yalancılar okulu anlamsız olurdu: doğal yalancıların ihtiyacı yok (bildiklerini farkında olmadan zaten kullanıyorlar); geri kalanımızda yetenek yok. İyi yalan söylemek doğal oyunculuk, sevimli ve çekici bir tavır ve ifadeleri düşünmeden yönetebilmek ister; ne yapılacağını bilmek yalanı iyileştirmez, hatta kötüleştirebilir: her hamlesini planlayan yalancı her adımını düşünen kayakçıya benzer. İki istisna ders: yanlış hikâyeyi tam geliştirip ezberlemek ve karşılaşılabilecekten çok daha fazla duruma hazır, prova edilmiş cevaplar bulundurmak (anında tutarlı ve inandırıcı cevap uydurmak çok az kişide olan zihinsel yetenek ve soğukkanlılık ister); ve hiç hata yapmadan yalan söylemenin ne kadar zor olduğu: çoğu kişi yalnızca hedefleri yakalamak için uğraşmadığı için kurtulur. Ekman bunu kanıta değil akıl yürütmeye dayandırır.",
+   "context": "",
+   "hook": "Yalancı okulu olmaz; yalan yakalayıcı okulu olur.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Sonsöz"
+  },
+  {
+   "id": "ek-tl13-02",
+   "topic": "yalan",
+   "title": "Yalan yakalamak her zaman erdem değildir",
+   "front": "Ekman yalan yakalamanın sınırları hakkında ne der?",
+   "back": "Ekman yalanı doğası gereği kötü saymaz (bazı yalanlar ahlaken savunulabilir, dürüstlük bazen acımasızdır); sempatisi yalan yakalayıcıdandır çünkü bilimi kişinin gerçekte ne hissettiğine dair ipuçlarını aramaktır: aldatma çalışması istemli ve istemsiz yanlarımız arasındaki olağanüstü iç mücadeleyi görme fırsatıdır. Ama sıkıntısını nazikçe gizleyen arkadaş maskesi indirilirse haklı olarak gücenir; karısının kötü anlattığı fıkraya gülüyormuş gibi yapan koca, kocasının alet tamirine ilgili görünen kadın, rolleri sorgulanırsa kendini istismar edilmiş hissedebilir. Askerî aldatmada ulusal çıkar yalancının yanında olabilir (Normandiya mı Calais mi). Yalan yakalamak mahremiyeti, bazı düşünce ve duyguları kendine saklama hakkını çiğner; ceza soruşturması, araba almak, sözleşme pazarlığı gibi durumlarda haklıdır; ama insanların ortaya koyduklarının kabul edilmesini bekledikleri alanlar vardır. Bazen yanıltılmak daha iyidir: ev sahibi misafirin keyif aldığını sansın; marangozun “iyiyim”i işini yapacağını doğru biçimde bildirir. Bedeli de vardır (patron iş dağıtımını ayarlayabilirdi); ama ipucu yakalamak bir varsayımdır: karşıdakinin isteğine rağmen izinsiz alır.",
+   "context": "",
+   "hook": "Yalan yakalamak, verilmeyen bilgiyi izinsiz almaktır.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Sonsöz"
+  },
+  {
+   "id": "ek-tl13-03",
+   "topic": "yalan",
+   "title": "Ne mükemmel yalancıyız ne şeffaf",
+   "front": "Ekman kitabı hangi düşünceyle bitirir?",
+   "back": "Freud kimsenin sır tutamayacağını, dudaklar sussa parmak uçlarının konuşacağını, ihanetin her gözenekten sızacağını iddia etti; oysa başarılı yalanlar çoktur ve ilk çalışmalar insanların şanstan iyi yapamadığını gösterdi (psikiyatristler ve psikologlar dahil). Cevap: ne mükemmel ne kusurlu yalancıyız; yalan yakalamak ne Freud’un dediği kadar kolay ne imkânsız. Herkes kusursuz yalan söyleyebilseydi her duygu gösterisi memnun etmek, manipüle etmek ya da yanıltmak için olabilirdi; bağlar zayıflardı; bir aylık bebek yetişkin kadar duygularını gizleyebilseydi her ağlayış “kurt var” yalanı olabilirdi; çoğu insanın duyguları hakkında bizi yanıltamayacağı ya da yanıltmayacağı bir duygusal gerçeklik çekirdeğine inanarak yaşarız. Hiç yalan söyleyemeseydik, gülümseme hep güvenilir olsaydı nezaket, işleri yumuşatma, istemediğimiz duyguları gizleme kalmazdı; yaralarımızı ancak yalnızken sarabilirdik; duygusal denetimi üç aylık bebek kadar olan bir dost, iş arkadaşı ya da sevgili acı verici bir ihtimaldir. Ne bebek kadar şeffafız ne kusursuz maskeli: yalan söyleyebilir ya da doğru söyleyebilir, aldatmayı fark edebilir ya da kaçırabiliriz. Bir seçimimiz var; doğamız bu.",
+   "context": "",
+   "hook": "Ne şeffaf bebek ne kusursuz maske: seçim bizim.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Sonsöz"
+  },
+  {
+   "id": "ek-tl13-04",
+   "topic": "yalan",
+   "title": "Tablo 1: hangi ipucu ne sızdırır",
+   "front": "Ekman’ın 1. tablosuna göre başlıca davranış ipuçları neyi gösterir?",
+   "back": "Dil sürçmesi, tirad, amblem: duyguya özgü olabilir; duyguyla ilgisiz bilgiyi de sızdırabilir. Dolaylı konuşma, duraklar ve konuşma hataları: hikâye hazırlanmamış ya da olumsuz duygu (büyük olasılıkla korku). Yükselen perde: olumsuz duygu, muhtemelen öfke ve/veya korku; alçalan perde: muhtemelen üzüntü. Daha yüksek ve hızlı konuşma: muhtemelen öfke, korku ve/veya heyecan; daha yavaş ve yumuşak: muhtemelen üzüntü ve/veya sıkılma. Açıklayıcı azalması: sıkılma, hazırlanmamış hikâye ya da her kelimeyi tartma. Manipülatör artışı: olumsuz duygu. Hızlı ya da sığ nefes, terleme, sık yutkunma, göz kırpma artışı, göz bebeği büyümesi: bir duygu, özgül değil. Mikro ifade: özgül duygulardan herhangi biri. Bastırılmış ifade: özgül duygu ya da yalnızca bir duygunun kesildiği. Güvenilir yüz kasları: korku ya da üzüntü. Gözyaşı: üzüntü, sıkıntı, kontrolsüz kahkaha. Kızarma: mahcubiyet, utanç ya da öfke; belki suçluluk. Solma: korku ya da öfke.",
+   "context": "",
+   "hook": "Her ipucunun bir söyleyebileceği, bir de söyleyemeyeceği var.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: tablolar"
+  },
+  {
+   "id": "ek-tl13-05",
+   "topic": "yalan",
+   "title": "Tablo 2: bilgi türüne göre ipuçları",
+   "front": "Belirli bir bilgiyi hangi ipuçları ele verir?",
+   "back": "Hazırlanmamış hikâye: dolaylı konuşma, duraklar, konuşma hataları, açıklayıcı azalması. Duygusal olmayan bilgi (olgular, planlar, fanteziler): dil sürçmesi, tirad, amblem (amblemler sürçme ve tirad kadar çok mesaj taşıyamaz; Amerikalılarda yaklaşık altmış). Duygular: sürçme, tirad, mikro ifade, bastırılmış ifade. Korku: dolaylı konuşma, duraklar, konuşma hataları, yükselen perde, yüksek ve hızlı konuşma, güvenilir yüz kasları, solma. Öfke: yükselen perde, yüksek ve hızlı konuşma, kızarma, solma. Üzüntü (belki suçluluk ve utanç): alçalan perde, yavaş ve yumuşak konuşma, güvenilir yüz kasları, gözyaşı, aşağı bakış, kızarma. Mahcubiyet: kızarma, aşağı ya da yana bakış. Heyecan: açıklayıcı artışı, yükselen perde, yüksek ve hızlı konuşma. Sıkılma: açıklayıcı azalması, yavaş ve yumuşak konuşma. Olumsuz duygu: dolaylı konuşma, duraklar, konuşma hataları, yükselen ya da alçalan perde, manipülatör artışı. Herhangi bir duygunun uyanması: nefes değişimi, terleme, yutkunma, bastırılmış ifade, göz kırpma artışı, göz bebeği büyümesi.",
+   "context": "",
+   "hook": "Aradığın duyguya göre neye bakacağını seç.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: tablolar"
+  },
+  {
+   "id": "ek-tl13-06",
+   "topic": "yalan",
+   "title": "Tablo 3: ifadenin sahte olduğunu gösterenler",
+   "front": "Bir duygu ifadesinin sahte olduğunu hangi ipuçları gösterir?",
+   "back": "Sahte korku ve sahte üzüntü: güvenilir alın ifadesinin yokluğu. Sahte mutluluk: göz kaslarının katılmaması. Sahte coşku ya da konuşulana katılım: açıklayıcıların artmaması ya da zamanlamalarının yanlış olması. Sahte olumsuz duygular: terleme, nefes değişimi ya da manipülatör artışının yokluğu. Herhangi bir sahte duygu: asimetrik ifade, çok ani başlama, çok ani ya da tırtıklı (basamaklı) bitiş, konuşma akışında yanlış konum.",
+   "context": "",
+   "hook": "Sahte duygu: eksik alın, eksik göz, yanlış zamanlama.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: tablolar"
+  },
+  {
+   "id": "ek-tl13-07",
+   "topic": "yalan",
+   "title": "Kontrol listesi: yalanla ilgili sorular (1–9)",
+   "front": "Yalanın kendisiyle ilgili ilk sorular nelerdir ve yakalamayı nasıl etkiler?",
+   "back": "Yakalaması zor (Z) ya da kolay (K): 1) Yalancı ne zaman yalan söyleyeceğini tam öngörebiliyor mu? Evet: hikâye hazır ve prova edilmiş (Z); hayır (K). 2) Yalan sahtelemeden yalnızca gizleme mi? Evet (Z). 3) O an hissedilen duyguları içeriyor mu? Evet (K), özellikle öfke, korku, sıkıntı gibi olumsuz duygular gizlenmeli ya da sahtelenmeliyse veya yalancı duygusuz görünmek zorunda olup maske kullanamıyorsa. 4) İtiraf ederse af var mı? Hayır: yalancının başarma isteği artar (Z); evet: itirafa teşvik şansı (K). 5) Ödül ya da ceza riski çok mu yüksek? Öngörmek zor: yakalanma korkusunu artırır ama yalancıyı daha çok çabalamaya da iter. 6) Yalanda yakalanmanın ağır cezası var mı? Hayır: korku az ama dikkatsizlik olabilir; evet: korku artar ama masum da inanılmamaktan korkabilir (yanlış alarm). 7) Yalan söylemenin kendisinin ayrıca ağır cezası var mı? Evet (K): korku artar; cezanın yalan söylememekten doğan kayıptan ağır olacağını bilirse yalandan vazgeçebilir. 8) Hedef kayıp yaşamıyor ya da yararlanıyor mu, yalan özgecil mi? Evet: yalancı buna inanırsa suçluluk azalır (Z). 9) Hedefin güvenip şüphelenmeyeceği bir durum mu? Evet (Z).",
+   "context": "",
+   "hook": "Hazırlık, gizleme ve duygusuzluk yalanı zorlaştırır.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: yalan kontrol listesi"
+  },
+  {
+   "id": "ek-tl13-08",
+   "topic": "yalan",
+   "title": "Kontrol listesi: yalanla ilgili sorular (10–18)",
+   "front": "Yalan ve durumla ilgili diğer sorular nelerdir?",
+   "back": "10) Yalancı hedefi daha önce başarıyla kandırdı mı? Evet (Z): korku azalır; kandırıldığını kabul etmek hedefi utandıracaksa istekli kurban olabilir. 11) Yalancı ve hedef değerleri paylaşıyor mu? Hayır (Z): suçluluk azalır; evet (K). 12) Yalan yetkili mi? Evet (Z): suçluluk azalır. 13) Hedef anonim mi? Evet (Z). 14) Hedef ve yalancı kişisel olarak tanışıyor mu? Evet (K): yalan yakalayıcı bireysel farklardan doğan hatalardan daha iyi kaçınır. 15) Yalan yakalayıcı şüphesini gizlemek zorunda mı? Evet (Z): kendi gizleme ihtiyacına dalıp yalancının davranışına yeterince dikkat edemeyebilir. 16) Yalan yakalayıcının yalnızca suçlunun bileceği bilgisi var mı? Evet (K): şüpheli sorgulanabiliyorsa suçlu bilgi testi denenebilir. 17) Hedefin kandırıldığını bilen ya da sezen bir seyirci var mı? Evet (K): kandırma keyfi, yakalanma korkusu ya da suçluluk artabilir. 18) Yalancı ve yakalayıcı benzer dil, ulus ve kültürden mi? Hayır (Z): ipuçlarını yargılamada daha çok hata; evet (K).",
+   "context": "",
+   "hook": "Seyirci, ortak değer ve tanışıklık yalanı kolay yakalatır.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: yalan kontrol listesi"
+  },
+  {
+   "id": "ek-tl13-09",
+   "topic": "yalan",
+   "title": "Kontrol listesi: yalancıyla ilgili sorular (19–29)",
+   "front": "Yalancıyla ilgili sorular nelerdir?",
+   "back": "Evet cevabı yakalamayı zorlaştırır: 19) Yalan söylemede pratikli mi (özellikle bu tür yalanda)? 20) Uydurmada yaratıcı ve zeki mi? 21) Hafızası iyi mi? 22) İnandırıcı tavırlı, akıcı konuşan biri mi? 23) Güvenilir yüz kaslarını konuşma vurgusu olarak kullanıyor mu (ifadeleri daha iyi gizler ya da sahteler)? 24) Stanislavski yöntemini kullanabilecek yetenekte bir oyuncu mu? 25) Söylediğinin doğru olduğuna kendini ikna etmeye yatkın mı? 26) “Doğal yalancı” ya da psikopat mı? 27) Kişiliği onu korku, suçluluk ya da kandırma keyfine açık kılıyor mu? Evet: yakalamak kolaylaşır. 28) Gizlediği şeyden utanıyor mu? Öngörmek zor: utanç itirafı engeller ama sızıntısı yalanı ele verebilir. 29) Şüpheli masum olsa ya da başka bir şey hakkında yalan söylese bile korku, suçluluk, utanç ya da keyif hissedebilir mi? Evet: duygu ipuçları yorumlanamaz; hayır: bu duyguların işaretleri yalan ipucudur.",
+   "context": "",
+   "hook": "Pratikli, hafızası güçlü, akıcı, oyuncu yalancı zor yakalanır.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: yalan kontrol listesi"
+  },
+  {
+   "id": "ek-tl13-10",
+   "topic": "yalan",
+   "title": "Kontrol listesi: yalan yakalayıcıyla ilgili sorular (30–38)",
+   "front": "Yalan yakalayıcıyla ilgili sorular nelerdir?",
+   "back": "30) Kandırılması zor diye ünlü mü? Evet (K): yakalanma korkusu artar, kandırma keyfi de artabilir; hayır, özellikle yalancı onu geçmişte kandırdıysa (Z). 31) Güvensiz diye ünlü mü? Öngörmek zor: suçluluğu azaltabilir, korkuyu artırabilir. 32) Adil diye ünlü mü? Evet (K): suçluluk artar. 33) Sorunlardan kaçan, herkes hakkında hep iyi düşünen bir inkârcı mı? Evet (Z): ipuçlarını gözden kaçırır, yalana inanmaya açıktır. 34) İfade davranışını olağandışı doğru yorumlayabiliyor mu? Evet (K). 35) Yalancıya karşı önyargısı var mı? Evet: ipuçlarına karşı uyanık olur ama yanlış alarma açıktır. 36) Yalanı yakalamamaktan bir yararı var mı? Evet (Z): bilerek ya da farkında olmadan ipuçlarını görmezden gelir. 37) Kandırılıp kandırılmadığı belirsizliğine dayanamıyor mu? Öngörmek zor: her iki hatayı da doğurabilir. 38) Duygu yangınına kapılmış mı? Evet: yalancılar yakalanır ama masumlar da yalancı sayılır (yanlış alarm).",
+   "context": "",
+   "hook": "İnkârcı yakalayıcı yalana, duygu yangınındaki masuma inanmaz.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: yalan kontrol listesi"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl13-q01",
+   "topic": "yalan",
+   "q": "Ekman’a göre bir yalancının herkesin işine yarayabilecek tek gerçek dersi nedir?",
+   "opts": [
+    "İfadeleri planlamak",
+    "Hikâyeyi tam geliştirip ezberlemek ve birçok duruma hazır cevap bulundurmak",
+    "Göz teması kurmak",
+    "Hızlı konuşmak"
+   ],
+   "a": 1,
+   "why": "Anında tutarlı cevap uydurmak çok az kişide olan bir yetenektir.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Sonsöz"
+  },
+  {
+   "id": "ek-tl13-q02",
+   "topic": "yalan",
+   "q": "Tablo 3’e göre sahte mutluluğun ipucu nedir?",
+   "opts": [
+    "Alın ifadesinin yokluğu",
+    "Göz kaslarının katılmaması",
+    "Terleme",
+    "Hızlı konuşma"
+   ],
+   "a": 1,
+   "why": "Sahte korku ve üzüntüde ise güvenilir alın ifadesi eksiktir.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: tablolar"
+  },
+  {
+   "id": "ek-tl13-q03",
+   "topic": "yalan",
+   "q": "Kontrol listesine göre yalancı ve hedefin kişisel olarak tanışması yakalamayı nasıl etkiler?",
+   "opts": [
+    "Zorlaştırır",
+    "Kolaylaştırır: bireysel farklardan doğan hatalar azalır",
+    "Etkisizdir",
+    "Yalnız suçluluğu artırır"
+   ],
+   "a": 1,
+   "why": "Madde 14.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: yalan kontrol listesi"
+  },
+  {
+   "id": "ek-tl13-q04",
+   "topic": "yalan",
+   "q": "İnkârcı, herkes hakkında hep iyi düşünen bir yalan yakalayıcı hangi hataya açıktır?",
+   "opts": [
+    "Yanlış alarm",
+    "Yalana inanma",
+    "Hiçbirine",
+    "Othello hatası"
+   ],
+   "a": 1,
+   "why": "Madde 33.",
+   "src": "Ekman · Telling Lies, Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi) / Ek: yalan kontrol listesi"
+  }
+ ],
+ "scenarios": []
+}

@@ -1,0 +1,32 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c25-01",
+   "topic": "flort",
+   "title": "Bu bölüm neden derlenmedi",
+   "front": "Kitabın “Bring Out the Freak” bölümü neyi kapsar ve bu modülde nasıl ele alındı?",
+   "back": "Yazar bölümü üç “hedef” üzerine kurar (çoklu partner, güç dinamiği/rol oyunu, “tapınılma” hissi) ve sekiz tip için tek tek açık cinsel teknik verir. Girişteki çerçeve: zaman çizgisi motivasyonu belirler (test eden için yenilik ve eğlence, yatırım yapan için yakınlık); ilişki çizgisi cinsel kimliği (gerçekçi bunu ilişkinin işlevsel bir parçası olarak görür, idealist bir macera olarak); cinsellik çizgisi tırmanmaya tepkiyi. Yazar ayrıca erkeklerin kadınların cinselliğini ifade etmesini engellediğini söyler.",
+   "context": "Açık cinsel içerik bu derlemeye alınmadı. Ayrıca bölüm, yakınlıkta yeni şeyleri “ilişkiye bağlanma” (uyum) aracı olarak kullanmayı ve tırmanmayı kadına “sen yaptın” diye çerçevelemeyi önerir; bu ikisi rızayı bulandırır. Doğrusu: her yeni şey önceden konuşulur, istekli bir “evet” ile yapılır ve her an geri alınabilir.",
+   "hook": "Konuş, sor, istekli evet.",
+   "src": "DiCarlo, Bölüm 25 — “Bring Out the Freak” — derleme dışı (açık içerik) / Giriş"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c25-q01",
+   "topic": "flort",
+   "q": "Bir partnerle yeni bir şeyi denemenin sağlıklı yolu hangisi?",
+   "opts": [
+    "Sürpriz yapıp tepkisine bakmak",
+    "Önceden konuşup istekli bir evet almak; her an durabilmek",
+    "Onu “sen istedin” diye ikna etmek",
+    "Bir kitaptaki tekniği uygulamak"
+   ],
+   "a": 1,
+   "why": "Rıza konuşulmuş, istekli ve geri alınabilirdir.",
+   "src": "DiCarlo, Bölüm 25 — “Bring Out the Freak” — derleme dışı (açık içerik) / Giriş"
+  }
+ ],
+ "scenarios": []
+}

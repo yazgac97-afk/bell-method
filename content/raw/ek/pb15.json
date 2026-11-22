@@ -1,0 +1,194 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c15-01",
+   "topic": "flort",
+   "title": "Private Dancer (TDR): iki katmanlı kadın",
+   "front": "Private Dancer kimdir?",
+   "back": "Test eden + inkâr eden + gerçekçi. Diğer TD tipi gibi iki yüzü vardır: dışarıda gizemli ve masum, içeride tutkulu ve hassas; bu iç tarafı yalnızca birkaç kişi görür. Kendini korur çünkü verici biridir: özel biri olduğunda ona her şeyini verir, bu rolü oynamadan ilişkide tatmin olmaz. Yazara göre aslında o kadar uç bir yatırım yapan ki kendini korumak için test eden olmuştur: korumasını indirince birine aşırı bağlanma eğiliminden (bilinçli ya da bilinçsiz) çekinir, bu yüzden şimdilik suyu yoklar.",
+   "context": "",
+   "hook": "Dışarıda serin, içeride sıcak.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c15-02",
+   "topic": "flort",
+   "title": "Somut bakım, karşılık beklentisi",
+   "front": "Private Dancer’ın gerçekçi tarafı nasıl görünür?",
+   "back": "Gerçekçi doğası somut yollarla bakım vermektir: sana yemek yapmak, kıyafet seçmene yardım etmek, elinden geleni yapmak. Pratik düşünür, duygularını çoğu zaman kontrol altında tutar, aşırı duygusal değildir. Verdiği emeğe karşılık bekler: onu asla hafife alma. Serin ve mesafeli görünebilir; bu, ciddi ilişki isteyen bir erkeği sinirlendirebilir.",
+   "context": "",
+   "hook": "Verdiğini gör, karşılık ver.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c15-03",
+   "topic": "flort",
+   "title": "Yoğunluktan değil, durumsal konulardan hoşlanır",
+   "front": "Private Dancer başta ne ister, neden rahatsız olur?",
+   "back": "Test eden olarak başta fazla yoğunluk ve romantizmden rahatsız olur: konuşmayı fazla kişisel değil durumsal konularda tutmayı tercih eder. Israrcı (yazarın deyimiyle) ama fazla cinsel ya da saldırgan olmayan bir erkek ister. Cinsel gerilim onu tedirgin eder: gün boyu o tarafını bastırır; yazara göre bu bir öz-koruma mekanizmasıdır ve çoğu zaman kendini cinsel biri olarak görmemesiyle ilgilidir.",
+   "context": "“Israr” burada sohbette istikrarlı ve rahat kalmak demek; bir “hayır”ı aşmak değil.",
+   "hook": "Yoğunluk yok; durumsal ve rahat.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c15-04",
+   "topic": "flort",
+   "title": "Erkek arkadaşları çok, dram sevmez",
+   "front": "Private Dancer istediğini nasıl elde eder?",
+   "back": "Erkeksi düşünme biçimini anladığı için genelde çok erkek arkadaşı vardır; dramdan nefret eder. Bu yüzden çok erkekle tanışır ve çok kişi peşindedir. Bağımsız ve kariyer odaklıdır (yazara göre aile kurmaya hazır olana kadar), kendi hayatı ve hobileri vardır. Etrafındaki erkeklerin çoğu ona yaranmaya, onu yemeğe götürüp şımartmaya çalışır; o bunu istemez: onun rolü erkeğini şımartmaktır. Erkek buna izin vermezse tatmin olmaz. Cinsel imalardan ve seks hayatıyla ilgili sorulardan hoşlanmaz, hatta soğuyabilir.",
+   "context": "",
+   "hook": "Şımartma; onun vermesine alan aç.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c15-05",
+   "topic": "flort",
+   "title": "Ateşleme: çevre yorumu ve takım",
+   "front": "Private Dancer’a nasıl yaklaşılır?",
+   "back": "Test edenlere en iyi yaklaşım ortamdaki bir şey hakkında yorumdur. İltifat edeceksen bedeniyle ilgisiz olsun: bir yatırım yapana elbisenin nasıl durduğunu söyleyebilirsin ama test eden, özellikle TDR, bundan çok rahatsız olur. Bedensel olmayan iltifatlar iyidir: güzel bir tişört için “tarzını sevdim” deyip çak bir beşlik. İdealistlerden farklı olarak ilgilenmesi için takılmaya ihtiyacı yoktur: o kovalamaca değil birlikte başarmakla ilgilidir. Takım olarak bir şey yapın: aynı takımda bilardo, ya da o barmenin dikkatini çeker sen o turu ısmarlarsın, sonraki turu o alır.",
+   "context": "“Sonraki turu o alsın”: hem eşitlik hem onun vermesine alan.",
+   "hook": "Beden değil tarz; kovalamaca değil takım.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c15-06",
+   "topic": "flort",
+   "title": "İvme: cinsellik yok, takım arkadaşı ol",
+   "front": "Private Dancer ile konuşma nasıl ilerler?",
+   "back": "Her konuyla rahattır; “erkek arkadaşlarından biri” gibidir; sadece fazla psikolojik olma: gerçekçi biri olarak somut konular (seyahat, iş, okul, spor, köpeği) daha ilginçtir. Yazara göre ivme kurmanın ana yolu cinsel hiçbir şey söylememek ya da yapmamaktır; bu onu rahatlatır ve çoğu erkek tam burada hata yapar. Onu önce bir insan, bir takım arkadaşı ve partner olarak gör. Özet: etkileşimde kal, enerjiyi yüksek ve hareketli tut, mümkünse fiziksel bir şey yapın, cinsel niyeti tamamen çıkar.",
+   "context": "",
+   "hook": "Somut konu, hareket, sıfır ima.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c15-07",
+   "topic": "flort",
+   "title": "Bağ: “biz” çerçevesi ve ortak anılar",
+   "front": "Private Dancer ile bağ nasıl kurulur?",
+   "back": "“Biz” çerçevesine çok güçlü tepki verir: siz bir takımsınız, ne yapıyorsanız onda başarılı olun. Rol yapma oyunları fantezi olduğu için o kadar etkili değildir; gerçekten birlikte bir şey YAPMAK çok daha güçlüdür. Birkaç “bölüm” (farklı ortam ve olay) yaşamak birlikte çok şey geçirdiğiniz hissini verir: yatırım yapan derinlik ister, test eden genişlik. Yazarın karşılaştırması: yatırım yapan sakin bir kanepede derin tutkuları paylaşmak ister; test eden kalkıp seninle somut ve fiziksel bir şey yapmak ister.",
+   "context": "",
+   "hook": "Derinlik değil genişlik; konuşmak değil yapmak.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c15-08",
+   "topic": "flort",
+   "title": "Beden dili: görev veren lider",
+   "front": "Private Dancer ile beden dili nasıl olmalı?",
+   "back": "Eğilim: fiziksel ama cinsel olmayan takım çalışması. Kendinden emin dur; ama sezgilere ters gelebilir: iyi bir lider ne zaman görev vereceğini bilir. Ona bir görev vermek liderlik etmenin en iyi yoludur; başta küçük bir rica ile açmak işe yarar. Bunu tutarlı ve güvenle yap: dik dur, insanların dinlemesini bekler gibi konuş, bir şey isterken gözlerine bak. Patronluk taslama: kararı “takım” için veriyormuş gibi davran.",
+   "context": "Rica ricadır: “hayır” derse sorun yok, devam et.",
+   "hook": "Emretme; takım için görev ver.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Fiziksellik"
+  },
+  {
+   "id": "pb-c15-09",
+   "topic": "flort",
+   "title": "Dokunuş: koruyucu ve cinsel olmayan",
+   "front": "Private Dancer ile dokunuş nasıl olmalı?",
+   "back": "Tüm inkâr edenlerde olduğu gibi saldırgan, cinsel dokunuş önerilmez; ama test eden olarak sıkılmaması için bir miktar fiziksellik gerekir. Çak bir beşlikler iyidir; ona yol göstermek için sırtına çok hafif dokunmak ya da koruyucu dokunuşlar (bir grup yanından geçerken çarpmaması için hafifçe kendine çekmek) iyidir. Dans da iyidir: biraz mesafe bırak, onu döndür; bu, cinsel olmayan bir şekilde kendini güzel hissettirir ve özgüvenini artırır.",
+   "context": "Bu kitaptaki en saygılı dokunuş tarifi: koruyucu, kısa, cinsel olmayan.",
+   "hook": "Beşlik, kısa koruyucu dokunuş, mesafeli dans.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Fiziksellik"
+  },
+  {
+   "id": "pb-c15-10",
+   "topic": "flort",
+   "title": "Eleştirel not: “dönerse pes etme” öğüdü",
+   "front": "Yazar ilk öpücükte başını çevirmesi için ne der, doğrusu nedir?",
+   "back": "Yazar ilk öpücük denemesinde kadının büyük olasılıkla başını hafifçe çevireceğini, sabırlı olup pes etmemeyi ve yüzünü yakın tutmayı öğütler; ayrıca bu tiple hızlı yakınlaşmayı ve onu adım adım yönlendirmeyi önerir. (Bölümün açık cinsel kısmı bu derlemeye alınmadı.)",
+   "context": "DOĞRUSU: başını çevirmek bir “hayır” ya da “henüz değil” sinyalidir. Dur, geri çekil, sohbete dön; onun açık ve istekli karşılığı olmadan yeniden deneme. Rıza belirsizse yoktur. Kitabın kendi tespiti (cinsel imadan soğur, saldırgan dokunuş istemez) da bu tipte baskının ters teptiğini gösterir.",
+   "hook": "Baş çevirmek = dur.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Fiziksellik"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c15-q01",
+   "topic": "flort",
+   "q": "Private Dancer’ın üç harfi nedir?",
+   "opts": [
+    "TDI",
+    "TDR",
+    "TJR",
+    "NDR"
+   ],
+   "a": 1,
+   "why": "Test eden, inkâr eden, gerçekçi.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c15-q02",
+   "topic": "flort",
+   "q": "Private Dancer’a hangi iltifat uygundur?",
+   "opts": [
+    "Elbisenin vücuduna oturduğunu söylemek",
+    "“Tarzını sevdim” + çak bir beşlik",
+    "Seks hayatını sormak",
+    "Hiç iltifat etmemek"
+   ],
+   "a": 1,
+   "why": "Beden değil tarz.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c15-q03",
+   "topic": "flort",
+   "q": "Yazara göre Private Dancer ile ivme kurmanın ana yolu nedir?",
+   "opts": [
+    "Cinsel ima",
+    "Cinsel niyeti tamamen çıkarıp takım arkadaşı olmak",
+    "Derin psikolojik konular",
+    "Ona içki ısmarlamak"
+   ],
+   "a": 1,
+   "why": "Çoğu erkek tam burada hata yapar.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c15-q04",
+   "topic": "flort",
+   "q": "İlk öpücük denemesinde başını çevirirse ne yapmalısın?",
+   "opts": [
+    "Pes etmeden takip et",
+    "Dur, geri çekil; açık karşılık olmadan yeniden deneme",
+    "Şakaya vur ve tekrar dene",
+    "Israr et"
+   ],
+   "a": 1,
+   "why": "Baş çevirmek bir hayır/henüz değil sinyalidir: rıza belirsizse yoktur.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Fiziksellik"
+  },
+  {
+   "id": "pb-c15-q05",
+   "topic": "flort",
+   "q": "Test eden ile yatırım yapanın bağ ihtiyacı nasıl ayrılır?",
+   "opts": [
+    "İkisi de derinlik ister",
+    "Yatırım yapan derinlik, test eden genişlik ister",
+    "Test eden derinlik ister",
+    "İkisi de genişlik ister"
+   ],
+   "a": 1,
+   "why": "Birlikte yaşanan farklı “bölümler”.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Konuşma"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c15-s01",
+   "topic": "flort",
+   "scene": "Barda bilardo masasında aynı takımdasınız. Kalabalık bir grup aranızdan geçerken o çarpmak üzere.",
+   "q": "En uygun hareket hangisi?",
+   "opts": [
+    "Hiçbir şey yapma",
+    "Hafifçe kendine çekip yer aç, sonra bırak",
+    "Belinden tutup orada bırak",
+    "Gruba bağır"
+   ],
+   "a": 1,
+   "why": "Kısa, koruyucu, cinsel olmayan dokunuş: amacı güvenlik.",
+   "src": "DiCarlo, Bölüm 15 — Private Dancer (TDR: test eden, inkâr eden, gerçekçi) / Fiziksellik"
+  }
+ ]
+}

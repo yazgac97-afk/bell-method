@@ -1,0 +1,640 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-001",
+   "topic": "temel",
+   "title": "Pandora efsanesi",
+   "front": "Sistem adını hangi efsaneden alır ve kutudan geriye ne kalır?",
+   "back": "Zeus'un yarattığı ilk kadın Pandora merakına yenilip yasak kutuyu açar; kötülükler dışarı çıkar, kutuda yalnızca umut kalır. Yazar sistemi, erkeklerin kadın zihnindeki karmaşayı anlamlandırma umudu olarak adlandırır.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Kapağı açılmış bir kutu: her şey uçup gider, dipte tek bir ışık kalır: umut."
+  },
+  {
+   "id": "pb-002",
+   "topic": "temel",
+   "title": "Sistemin dayanağı",
+   "front": "Yazar sistemin hangi kaynaklara dayandığını söyler?",
+   "back": "Yüzlerce saatlik bilimsel okuma ve sahada denemeye, kadınlarla yapılmış yüzlerce görüşmeye dayandığını iddia eder. Baş eğitmen Brian Burke'ün evrimsel, kadın ve cinsel psikoloji üzerine 50-60 kitap taradığını söyler.",
+   "context": "Bunlar yazarın kendi iddialarıdır; yöntem ve veriler bağımsız olarak yayımlanmamıştır.",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Kütüphane rafı (50-60 kitap) + yüzlerce mikrofon (görüşmeler) = sistemin iki ayağı."
+  },
+  {
+   "id": "pb-003",
+   "topic": "temel",
+   "title": "Ne olmadığı",
+   "front": "Yazar sistemin ne OLMADIĞINI söyler?",
+   "back": "Geçici bir pop-psikoloji modası, uygulanamayan akademik teori ya da kadını küçümseyen kaba bir “tavlama” yöntemi olmadığını söyler; amacın kadınlara yeni bir anlayış ve takdir getirmek olduğunu öne sürer.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Üç kapı kapalı: “moda”, “kuru teori”, “kaba tavlama”. Açık kapının üstünde “anlayış” yazıyor."
+  },
+  {
+   "id": "pb-004",
+   "topic": "temel",
+   "title": "Ekip",
+   "front": "Projede yazar dışında kimlerin rolü vardır?",
+   "back": "Brian Burke (baş eğitmen, araştırma ve görüşmeler), Matt Konig (proje yönetimi ve davranış psikolojisi katkısı) ve Chris Heart (görüşmeler, nadir karakter tipleri ve yaşla değişim araştırması).",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Üç kişilik ekip: araştıran (Burke), yöneten (Konig), nadir tipleri kovalayan (Heart)."
+  },
+  {
+   "id": "pb-005",
+   "topic": "temel",
+   "title": "“%12” iddiası",
+   "front": "Yazar diğer öğretmenlerin neden kadınların küçük bir kısmında başarılı olduğunu söyler?",
+   "back": "Onların tüm kadınlara tek bir tipe uyan aynı yöntemi uyguladığını, bu yüzden kadınların yalnızca yaklaşık %12'sinde işe yaradığını iddia eder; farklı tipleri tanımanın seçenekleri genişlettiğini söyler.",
+   "context": "Yüzde değeri yazarın iddiasıdır, bir kaynak gösterilmez.",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Herkese aynı anahtarı denemek: 100 kilitten yalnızca 12'si açılır (yazarın iddiası)."
+  },
+  {
+   "id": "pb-006",
+   "topic": "temel",
+   "title": "Sekiz karakter tipi",
+   "front": "Sistem kadınları kaç karakter tipine ayırır?",
+   "back": "Sekiz farklı karakter tipine ayırır (örnek isimler: Baştan Çıkarıcı, Uzman/Connoisseur). Amaç tipi hızla tanıyıp stratejiyi ona göre uyarlamaktır; yazar tipi 30 saniyede tanıyabildiğini söyler.",
+   "context": "Bu dosyada tiplerin ayrıntıları yer almıyor; yalnızca girişte adı geçiyor.",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Sekiz kapılı bir koridor; her kapı ayrı bir tip, kapıyı 30 saniyede seçmek hedefleniyor."
+  },
+  {
+   "id": "pb-007",
+   "topic": "temel",
+   "title": "Tipi belirleyen üç soru",
+   "front": "Yazara göre bir kadının tipini bilmek için hangi üç şeyi bilmek yeterlidir?",
+   "back": "Sınayan mı yatırım yapan mı (tester / investor), inkâr eden mi gerekçelendiren mi (denier / justifier), gerçekçi mi idealist mi (realist / idealist).",
+   "context": "Yazar bu sürece “zihin okuma” der; tiplerin nasıl ölçüldüğü bu bölümde anlatılmaz.",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Üç anahtar: Sınar mı / yatırır mı? İnkâr mı / gerekçe mi? Gerçekçi mi / idealist mi?"
+  },
+  {
+   "id": "pb-008",
+   "topic": "flort",
+   "title": "Farkın beden diline yansıması",
+   "front": "Yazar bu bilginin kişinin davranışında nerede görüneceğini söyler?",
+   "back": "Kadın zihnini daha iyi anlamanın kişinin verdiği havayı değiştirdiğini, bunun en çok yüz ifadesinde, göz temasında ve beden dilinde görüldüğünü söyler; yurt dışında kendi ülkenden birini konuşmadan tanımaya benzetir.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Yurt dışında hemşehrini konuşmadan tanırsın: anlayış yüze, göze ve duruşa yansır."
+  },
+  {
+   "id": "pb-009",
+   "topic": "flort",
+   "title": "Sinyallere dikkat",
+   "front": "Giriş bölümü sinyaller hakkında ne vaat eder?",
+   "back": "Kadınların ilgilendiklerini ve hangi tipte olduklarını sürekli sinyallerle gösterdiğini; sistemi öğrenen kişinin bu sinyalleri her yerde görmeye başlayacağını söyler.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Sinyalleri bir kere öğrenince araba almaya karar verdiğin model gibi her yerde görürsün."
+  },
+  {
+   "id": "pb-010",
+   "topic": "temel",
+   "title": "“Söylediği başka, kastettiği başka”",
+   "front": "Yazarın “kadın dili” dediği şey nedir?",
+   "back": "Kadının bir şey söyleyip başka bir şey kastetmesi ya da ilgili ve flörtöz görünüp erkek harekete geçtiği anda ilgisini kaybetmesi gibi durumları çözebilmek.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Gülümseme açık kapı gibi görünür; yanlış anda hamle yapınca kapı çarpar."
+  },
+  {
+   "id": "pb-011",
+   "topic": "temel",
+   "title": "Odak grubu ve özgüven",
+   "front": "Yazara göre odak grubunda en şaşırtıcı sonuç neydi?",
+   "back": "Katılımcıların kadınlarla tanışmaya giderken özgüvenlerinin belirgin biçimde artması; yazar bunu ormanda haritasız olmakla pusula ve rehberle olmak arasındaki farka benzetir.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Ormanda haritasız yürümek ile pusula ve rehberle yürümek."
+  },
+  {
+   "id": "pb-012",
+   "topic": "temel",
+   "title": "İki kadın örneği",
+   "front": "Yazar tek stratejinin neden işe yaramadığını hangi örnekle anlatır?",
+   "back": "Üç ciddi ilişkisi olmuş, yürüyüş ve okumayı seven, gelişigüzel buluşmayan bir kadınla; çok flört eden, sık kulübe giden ve günde birkaç kez yaklaşılan bir kadını karşılaştırır: ikisine aynı stratejiyle yaklaşılamaz.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "Kitap okuyan sakin kadın ve kulüpte kahkaha atan kadın: tek strateji ikisine birden uymaz."
+  },
+  {
+   "id": "pb-013",
+   "topic": "temel",
+   "title": "Uyarılar",
+   "front": "Yazar giriş sonunda hangi iki uyarıyı yapar?",
+   "back": "Birincisi: sistemin kadınlar üzerinde büyük güç verdiğini, bunun kötüye kullanılmaması gerektiğini, kendisinin geçmişte bu gücü özensiz kullanıp kadınları incittiğini itiraf eder. İkincisi: bundan sonrası “karanlık” şeyler içerebileceği için hazır olmayanın dinlemeyi bırakmasını söyler.",
+   "context": "Yazar gücü kötüye kullananın hesabını kapatacağını söyler. Metindeki “körü körüne itaat” gibi ifadeler sağlıklı bir ilişki ölçütü değildir; bu iddialara eleştirel bakmak gerekir.",
+   "src": "DiCarlo, Bölüm 1 — Giriş",
+   "hook": "İki uyarı levhası: “Bu güç zarar verebilir” ve “Bundan sonrası karanlık”."
+  },
+  {
+   "id": "pb-014",
+   "topic": "temel",
+   "title": "Hedefin tanımı",
+   "front": "Sistemin hedefi olarak önce hangi ikisi düşünülüp elendi?",
+   "back": "Seks (modern çağda bağlılık garanti etmediği için) ve âşık etmek (deneyimsiz kadınlar çabuk âşık olup çabuk soğuyabildiği için). Bunların yerine hedef “tam bağlılık” olarak tanımlanır.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 2 — Tam Bağlılık",
+   "hook": "Hedef tahtasında iki halka siliniyor (seks, âşık etmek); yerine yazarın “tam bağlılık”ı yazılıyor."
+  },
+  {
+   "id": "pb-015",
+   "topic": "temel",
+   "title": "“Tam bağlılık”",
+   "front": "Yazar “tam bağlılık”ı nasıl tanımlar?",
+   "back": "Kadının kendi hayat planlarını bırakıp tüm varlığını erkeği desteklemeye adaması, onu ailesi dahil her şeyin önüne koyması.",
+   "context": "Bu tanım tek taraflı bir fedakârlık ve kontrol ilişkisi tarif eder; sağlıklı ilişkilerde karşılıklılık ve iki tarafın da kendi hayatı esastır. Kartı yazarın görüşünü bilmek için okuyun, bir hedef olarak değil.",
+   "src": "DiCarlo, Bölüm 2 — Tam Bağlılık",
+   "hook": "Yazarın tarifi: kadının kendi planlarını bırakması. Eleştirel not: sağlıklı ilişki iki tarafın da hayatını korur."
+  },
+  {
+   "id": "pb-016",
+   "topic": "temel",
+   "title": "Yanlış strateji iddiası",
+   "front": "Yazara göre sadakatsizlik, ilgi kaybı ve kavgalar nereden kaynaklanır?",
+   "back": "Kadının tipine uymayan yanlış stratejiyi kullanmaktan kaynaklandığını, doğru tipe doğru stratejiyle bunun çözüldüğünü iddia eder.",
+   "context": "İlişki sorunlarını tek bir nedene bağlamak aşırı basitleştirmedir.",
+   "src": "DiCarlo, Bölüm 2 — Tam Bağlılık",
+   "hook": "Yanlış anahtar, doğru kilit: yazar sorunu kadına değil yanlış stratejiye bağlar."
+  },
+  {
+   "id": "pb-017",
+   "topic": "temel",
+   "title": "Kadınlar duygusal, erkekler mantıklı mı?",
+   "front": "Brian Burke “kadınlar duygusal, erkekler mantıklıdır” kalıbına nasıl yanıt verir?",
+   "back": "Yanlış bulur: kadınlar da en az erkekler kadar mantıklıdır ve düşünürken örüntüleri izler. Fark, biyolojik ve fiziksel olarak farklı roller nedeniyle farklı hayatta kalma stratejileri geliştirmeleridir.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Kadın = mantık + farklı hayatta kalma haritası; “duygusal kadın” klişesine kırmızı çizgi."
+  },
+  {
+   "id": "pb-018",
+   "topic": "temel",
+   "title": "Eşeysel çift biçimlilik",
+   "front": "Konuşmada farkların kaynağı olarak ne gösterilir?",
+   "back": "Kadın ve erkeğin bedenlerinin farklı olması (cinsel çift biçimlilik): doğum yapan tarafın kadın olması, daha küçük ve fiziksel olarak daha az güçlü olması farklı psikolojik stratejiler doğurmuştur.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "İki farklı beden, iki farklı strateji: doğum yapan, daha küçük ve daha az kaslı taraf."
+  },
+  {
+   "id": "pb-019",
+   "topic": "temel",
+   "title": "Bilinçaltı mantık",
+   "front": "Vin, davranışların mantığı hakkında ne söyler?",
+   "back": "Kadın ve erkeğin davranışlarının arkasında hep bir mantık olduğunu, ancak bunun çoğu zaman bilinçaltında ve gizli kaldığını söyler.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Buzdağı: davranış görünen uç, mantık su altında."
+  },
+  {
+   "id": "pb-020",
+   "topic": "temel",
+   "title": "Kadının hayatta kalma stratejisi",
+   "front": "Konuşmaya göre kadının stratejisi neye dayanır?",
+   "back": "Kaba güce değil, sayıda güce: başkalarıyla kurduğu bağlara. Ayrıca konuşamayan bebeğin ihtiyacını sezmek için yüksek bir empati geliştirmiştir.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Kadının gücü kas değil ağ: el ele tutuşmuş bir halka; ortasında konuşamayan bir bebek."
+  },
+  {
+   "id": "pb-021",
+   "topic": "temel",
+   "title": "Empati",
+   "front": "Konuşmada empati nasıl tanımlanır?",
+   "back": "Başkasının nasıl hissettiğini, aynı şeyi kendisi hissederek anlamak. Güçlü bağlar ve uyum (rapport) kurmanın temelidir; adeta zihin okumaya benzer.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Karşındakinin hissini kendi bedeninde duymak: aynada yansıyan yüz."
+  },
+  {
+   "id": "pb-022",
+   "topic": "flort",
+   "title": "Kadın erkeğin iç halini sezer",
+   "front": "Bir erkeğin yaklaşımı neden bazen işe yaramaz?",
+   "back": "Kadın empatisi sayesinde erkeğin içindeki korkuyu, gizli kırgınlığı ya da gizli niyeti, ne söylerse söylesin sezebilir. Hafif gerginlik normaldir; asıl sorun yoğun korku ya da gizli gündemdir.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Kadın radarı: söz ne olursa olsun alttaki korku ve gizli niyet ekranda belirir."
+  },
+  {
+   "id": "pb-023",
+   "topic": "flort",
+   "title": "Dikkatin ayarı",
+   "front": "Erkeklerin ve kadınların dikkati nereye ayarlıdır?",
+   "back": "Erkek, kadının bedenini uzaktan bile ayrıntılı fark eder (vücut hatları, bel-kalça oranı). Kadın ise erkeğin karakterine, kişiliğine, enerjisine ve duygularına ayarlıdır; yakından göz göze gelince içinden geçeni yüksek doğrulukla okur.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Erkek dürbünü bedene, kadın mikroskobu karaktere ayarlı."
+  },
+  {
+   "id": "pb-024",
+   "topic": "temel",
+   "title": "Kimliğin kaynağı",
+   "front": "Konuşmaya göre erkek ve kadın kimliklerini nereden alır?",
+   "back": "Erkek statüden: işi, parası, giyimi, arabası; rütbe ve rekabet peşindedir. Kadın bağlardan: öz değeri sahip olduğu ilişkilerin sayısı ve niteliğine dayanır.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Erkeğin kimliği vitrinde (iş, para, araba); kadının kimliği bağlarında."
+  },
+  {
+   "id": "pb-025",
+   "topic": "temel",
+   "title": "Kariyer ve bağlar",
+   "front": "Kariyerine odaklanan kadınlarla ilgili hangi gözlem aktarılır?",
+   "back": "Uzun yıllar ilişkilerini ihmal ederek çalışan bazı kadınların 30-40'larında bunalıp daha az çalışmak ya da insanlarla daha çok etkileşen bir işe geçmek isteyebildiği söylenir; kadınların zorlu işlerde insan ilişkileri sayesinde çoğu zaman daha başarılı olduğu da vurgulanır.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Yıllarca ilişkileri ihmal eden kariyerin 30-40'larda ağırlaşan sırt çantası."
+  },
+  {
+   "id": "pb-026",
+   "topic": "temel",
+   "title": "Şekiller benzetmesi",
+   "front": "Brian kadının kimliğini hangi imgeyle anlatır?",
+   "back": "Bir halka oluşturan küçük şekiller ve bunların ortasında oluşan, ancak çevredeki şekiller sayesinde var olan bir şekil: kadının kimliği çevresindeki bağların toplamıdır.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Simit gibi dizilmiş küçük şekiller ortada bir boşluk çizer: kimlik çevredeki bağlardan doğar."
+  },
+  {
+   "id": "pb-027",
+   "topic": "temel",
+   "title": "Beyin yarıküreleri iddiası",
+   "front": "Konuşmada kadın ve erkek beyni hakkında ne iddia edilir?",
+   "back": "Kadınlarda iki yarıküreyi bağlayan yapının daha kalın ve bağlantılı, erkeklerde daha ince olduğu; bu yüzden erkeklerin duyguyu kelimeyle bağdaştırmakta zorlanabildiği öne sürülür (komedyenin dosya dolabı ve yumak benzetmesi).",
+   "context": "Bu konudaki bilimsel bulgular tartışmalıdır; kitap kaynak göstermez.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Dosya dolabı ve yumak benzetmesi; bilimsel olarak tartışmalı iddia, eleştirel oku."
+  },
+  {
+   "id": "pb-028",
+   "topic": "temel",
+   "title": "Duyguya farklı tepki",
+   "front": "Bir arkadaş zor durumdayken kadın ve erkek nasıl farklı tepki verir?",
+   "back": "Erkek çoğu zaman zihnen meşgul olup çözüm arar; kadın arkadaşının sıkıntısını bedeninde hisseder ve onunla bağ kurmak için duyguya girer. İkisi de önemser; fark, tepkiyle ne yaptıklarındadır.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Erkek alet çantasını açar, kadın arkadaşının yanına oturur: ikisi de önemser, tepki farklıdır."
+  },
+  {
+   "id": "pb-029",
+   "topic": "temel",
+   "title": "Empati bir güçtür",
+   "front": "Brian yüksek empatinin zayıflık olduğu fikrine nasıl karşılık verir?",
+   "back": "Başkalarının acısını hissedip yine de toparlanabilmenin bir güç olduğunu, bu yüzden kadınlara yeni bir saygı duyduğunu söyler.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Acıyı hissedip yeniden ayağa kalkmak: empati kas değil, dayanıklılık."
+  },
+  {
+   "id": "pb-030",
+   "topic": "temel",
+   "title": "Suçu üstlenme",
+   "front": "İlişkisel çatışmada kadın ve erkek suçu nasıl farklı yerleştirir?",
+   "back": "Kadınlar daha çok “ben ne yanlış yaptım?” diye suçu kendinde arar; erkekler daha çabuk karşı tarafı suçlar. Bu içselleştirme zamanla duygusal bir yük ve stres yaratır.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Kadın aynaya bakar (“ben ne yaptım?”), erkek pencereden dışarı (“o ne yaptı?”)."
+  },
+  {
+   "id": "pb-031",
+   "topic": "temel",
+   "title": "Ortak noktalar: katkı",
+   "front": "Konuşmaya göre kadın ve erkeğin ortak temel ihtiyacı nedir?",
+   "back": "Maslow'un piramidinin tepesindeki kendini gerçekleştirme ve bunun özü olan katkı: ikisi de sosyaldir, gruba katkı yapmak ister (yedek kulübesinde oturmak yerine oyunda olmak isteyen oyuncu örneği).",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Yedek kulübesinde değil sahada olmak: ikisi de gruba katkı ister."
+  },
+  {
+   "id": "pb-032",
+   "topic": "temel",
+   "title": "Takdir edilme ihtiyacı",
+   "front": "Kadın ve erkek takdiri nasıl farklı deneyimler?",
+   "back": "Erkek elle tutulur bir ödül ister (Napolyon'un bir şerit kurdele için ölmeye hazır askerleri). Kadın için içten bir “harika iş çıkardın” ya da “teşekkür ederim” çok şey ifade eder.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Napolyon'un askerleri kurdele için savaşır; kadın için içten bir “teşekkür ederim” yeter."
+  },
+  {
+   "id": "pb-033",
+   "topic": "flort",
+   "title": "Takdir eksikliği ve ilişki",
+   "front": "Konuşmaya göre bir kadının ilişkiden uzaklaşmasının nedenlerinden biri nedir ve sık yapılan hata ne?",
+   "back": "Partnerinin onu artık takdir etmediğini hissetmesi. Erkeklerin sık hatası pahalı hediyelerle ilişkiyi “geri satın almaya” çalışmaktır; içten takdir ücretsizdir ve çok daha etkilidir.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark",
+   "hook": "Pahalı hediye kutusu bağı geri satın alamaz; bedava “teşekkür” alır."
+  },
+  {
+   "id": "pb-034",
+   "topic": "flort",
+   "title": "Baskın erkek kuralı",
+   "front": "Hayati bilgilerin birincisi nedir?",
+   "back": "Yazara göre kadınlar her sosyal grupta tek baskın, yüksek statülü erkeğe yönelecek şekilde programlanmıştır; farklı gruplarda (ders grubu, Cuma gecesi arkadaşları) farklı kişilere çekim duyabilir. Örneğine göre kadın bir grupta önemli bir süre (yazar “10 saat ya da daha fazla” der) geçirirse o bağlamdaki baskın erkeğe kendiliğinden çekim duymaya başlar; bu yüzden hayatı boyunca farklı ortamlarda farklı eşleri olabilir.",
+   "context": "Yazar bu kuralın tüm kadınlar için geçerli olmadığını ve “alfa” taklidi yapan kaba davranışın güvensizlik gibi göründüğünü de ekler.",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler",
+   "hook": "Her masanın tek bir kaptanı: ders grubunda biri, Cuma gecesinde başka biri; kaba “alfa” taklidi güvensiz görünür."
+  },
+  {
+   "id": "pb-035",
+   "topic": "flort",
+   "title": "Damgalanma korkusu",
+   "front": "İkinci hayati bilgi nedir?",
+   "back": "Kadınların “hafif” diye yargılanmaktan çok korktuğu; bunun ağır sosyal sonuçları olduğu ve erkeğin küçük bir yanlış hareketiyle bile tetiklenebildiği; kadının flört edip yine de ilerlemeyi reddetmesinin ana nedenlerinden biri olduğu. Yazara göre kadın arkadaşlarının, diğer erkeklerin, çevrenin ve en çok da karşısındaki erkeğin yargısından korkar; erkeğin ilgisinin bu korkuyu gidermediğini, korkunun hem “çok erken” hem de uzun süre geçtikten sonra yakınlaşmaya itiraz olarak çıktığını söyler.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler",
+   "hook": "Flört serbest, tek yanlış adım oyunu bitirir: hem erken hem geç hamlede aynı fren."
+  },
+  {
+   "id": "pb-036",
+   "topic": "temel",
+   "title": "Taciz deneyimi iddiası",
+   "front": "Üçüncü hayati bilgi nedir?",
+   "back": "Yazar kadınların büyük çoğunluğunun (iddiasına göre %95) hayatında bir düzeyde cinsel tacize maruz kaldığını, bunun spor salonunda rahatsız edici bakışlardan saldırıya kadar uzandığını ve kadınların günlük hayatta erkeklerden çok farklı bir güvenlik deneyimi yaşadığını söyler. Yazar bunu çoğu zaman kadının tanıdığı, hatta yakını olan birinin yaptığını ekler.",
+   "context": "Yüzde değeri kaynaksızdır. Yazarın bu bölümde kadınların koruma mekanizmalarını “etkisiz kılmayı” öğretme hedefi etik olarak sorunludur; bu kart yalnızca bu deneyimin yaygınlığını ve ciddiyetini anlamak içindir.",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler",
+   "hook": "Spor salonunda üstüne çevrilmiş bakışlar: kadının günlük güvenlik hissini ciddiye al."
+  },
+  {
+   "id": "pb-037",
+   "topic": "temel",
+   "title": "Toplumsal baskı",
+   "front": "Dördüncü hayati bilgi nedir?",
+   "back": "Erkek egemen bir toplumda kadınların uyum sağlamak için büyük baskı altında olduğu; eşitlik hareketiyle birlikte çelişen beklentiler arasında kaldıkları ve çok genç yaşta geleceklerini etkileyecek kararlar vermek zorunda kaldıkları.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler",
+   "hook": "Bir yanda erkek egemen düzen, öbür yanda eşitlik beklentisi: gençken verilen büyük kararlar."
+  },
+  {
+   "id": "pb-038",
+   "topic": "flort",
+   "title": "Kadın ve arzu",
+   "front": "Beşinci hayati bilgi nedir?",
+   "back": "Yazar kadınların da cinselliği istediğini ve sevdiğini; yeni biriyle yakınlaşmanın toplumsal tabu nedeniyle ek heyecan taşıdığını, biyolojik risk daha yüksek olduğu için ise belirli ölçütlerin karşılanması gerektiğini söyler; ölçütlerin kadının tipine göre değiştiğini ekler.",
+   "context": "",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler",
+   "hook": "Arzu var ama bir kapı listesi de var: ölçütler kadının tipine göre değişir (yazarın modeli)."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-q001",
+   "topic": "temel",
+   "q": "Yazara göre bir kadının tipini bilmek için hangi üç şeyi bilmek gerekir?",
+   "opts": [
+    "Yaşı, mesleği, burcu",
+    "Sınayan/yatırım yapan, inkâr eden/gerekçelendiren, gerçekçi/idealist",
+    "Kaç ilişkisi olduğu, nerede yaşadığı, ne giydiği",
+    "Sesi, yürüyüşü, gülüşü"
+   ],
+   "a": 1,
+   "why": "Giriş bölümünde tipi belirleyen üç eksen bunlar olarak verilir.",
+   "src": "DiCarlo, Bölüm 1 — Giriş"
+  },
+  {
+   "id": "pb-q002",
+   "topic": "temel",
+   "q": "Konuşmada kadınların erkeklere göre en belirgin farkı olarak ne gösterilir?",
+   "opts": [
+    "Daha mantıksız olmaları",
+    "Daha yüksek empati",
+    "Daha az duygusal olmaları",
+    "Statüye daha çok önem vermeleri"
+   ],
+   "a": 1,
+   "why": "Brian Burke kadının hayatta kalma stratejisinin yüksek empatiye dayandığını söyler.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q003",
+   "topic": "temel",
+   "q": "Konuşmaya göre bir kadın kimliğini en çok nereden alır?",
+   "opts": [
+    "Parasından",
+    "Statüsünden",
+    "Bağlarının sayısı ve niteliğinden",
+    "Görünüşünden"
+   ],
+   "a": 2,
+   "why": "Kadının öz değerinin ilişkilerinin sayısı ve niteliğine dayandığı söylenir.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q004",
+   "topic": "flort",
+   "q": "Bir ilişkide kadın uzaklaşmaya başladığında konuşmaya göre en etkili ve ücretsiz çare nedir?",
+   "opts": [
+    "Pahalı bir hediye",
+    "İçten takdir ve teşekkür",
+    "Kıskandırmak",
+    "Uzaklaşmak"
+   ],
+   "a": 1,
+   "why": "Erkeklerin hediyeyle ilişkiyi geri satın almaya çalıştığı, oysa içten takdirin çok daha etkili olduğu söylenir.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q005",
+   "topic": "flort",
+   "q": "Erkeğin yaklaşımı kadın tarafından neden çabucak reddedilebilir?",
+   "opts": [
+    "Hafif gergin olduğu için",
+    "Kadın empatisiyle içindeki korkuyu ya da gizli niyeti sezdiği için",
+    "Yeterince pahalı giyinmediği için",
+    "Çok gülümsediği için"
+   ],
+   "a": 1,
+   "why": "Hafif gerginlik normaldir; yoğun korku, gizli kırgınlık ya da gizli gündem sezilir.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q006",
+   "topic": "temel",
+   "q": "Yazar sistemi tüm kadınlara tek yöntem uygulayan öğretmenlerden neyle ayırır?",
+   "opts": [
+    "Daha fazla teknik kullanarak",
+    "Kadınları sekiz farklı karakter tipine ayırarak",
+    "Sadece görünüşe odaklanarak",
+    "Daha hızlı sonuç vererek"
+   ],
+   "a": 1,
+   "why": "Diğer yöntemlerin tek tipe uyduğu, sistemin ise sekiz tipi ayırdığı söylenir.",
+   "src": "DiCarlo, Bölüm 1 — Giriş"
+  },
+  {
+   "id": "pb-q007",
+   "topic": "temel",
+   "q": "Yazar sistemin adını hangi mitolojik hikâyeye dayandırır ve kutuda ne kalır?",
+   "opts": [
+    "Truva atı; askerler",
+    "Pandora; umut",
+    "Prometheus; ateş",
+    "Medusa; ayna"
+   ],
+   "a": 1,
+   "why": "Kutudan kötülükler çıkar, yalnızca umut kalır; yazar sistemi bu umuda bağlar.",
+   "src": "DiCarlo, Bölüm 1 — Giriş"
+  },
+  {
+   "id": "pb-q008",
+   "topic": "temel",
+   "q": "Yazara göre aynı yöntemi herkese uygulamak kadınların yaklaşık yüzde kaçında işe yarar?",
+   "opts": [
+    "%50",
+    "%12",
+    "%80",
+    "%3"
+   ],
+   "a": 1,
+   "why": "Giriş bölümünde yazar %12 iddiasını verir; kaynaksız bir rakamdır.",
+   "src": "DiCarlo, Bölüm 1 — Giriş"
+  },
+  {
+   "id": "pb-q009",
+   "topic": "temel",
+   "q": "Yazar kadın zihnini anlamanın en çok nerede görüleceğini söyler?",
+   "opts": [
+    "Ses tonunda",
+    "Yüz ifadesi, göz teması ve beden dilinde",
+    "Giyimde",
+    "Yazışmalarda"
+   ],
+   "a": 1,
+   "why": "Yazar bunu yurt dışında hemşehrini konuşmadan tanımaya benzetir.",
+   "src": "DiCarlo, Bölüm 1 — Giriş"
+  },
+  {
+   "id": "pb-q010",
+   "topic": "temel",
+   "q": "İki kadın örneğinin ana dersi nedir?",
+   "opts": [
+    "İkisi de aynı tiptir",
+    "Aynı strateji ikisine birden uymaz",
+    "Kulübe giden kadın daha kolaydır",
+    "Kitap okuyan kadınla tanışılmaz"
+   ],
+   "a": 1,
+   "why": "Sakin, seçici kadın ile çok flört eden kadın farklı yaklaşımlar gerektirir.",
+   "src": "DiCarlo, Bölüm 1 — Giriş"
+  },
+  {
+   "id": "pb-q011",
+   "topic": "temel",
+   "q": "Bölüm 3'e göre “kadınlar duygusal, erkekler mantıklıdır” yargısı için yazar ne der?",
+   "opts": [
+    "Doğrudur",
+    "Yanlıştır; fark farklı hayatta kalma stratejilerindedir",
+    "Yalnızca gençler için doğrudur",
+    "Kültüre göre değişmez"
+   ],
+   "a": 1,
+   "why": "Kadınların da mantıklı olduğunu, farkın biyolojik rollerden doğan stratejilerde olduğunu söyler.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q012",
+   "topic": "temel",
+   "q": "Şekiller benzetmesi neyi anlatır?",
+   "opts": [
+    "Kadının kimliğinin çevresindeki bağların toplamı olduğunu",
+    "Erkeklerin rekabetini",
+    "Beyin yarıkürelerini",
+    "Sekiz tipi"
+   ],
+   "a": 0,
+   "why": "Halka oluşturan küçük şekiller ortada bir şekil oluşturur; kimlik bağlardan doğar.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q013",
+   "topic": "temel",
+   "q": "Arkadaşı üzgünken erkek ve kadının tipik tepkisi yazara göre nasıl farklıdır?",
+   "opts": [
+    "İkisi de ilgilenmez",
+    "Erkek çözüm arar, kadın duyguya girip bağ kurar",
+    "Kadın çözüm arar, erkek ağlar",
+    "Fark yoktur"
+   ],
+   "a": 1,
+   "why": "İkisi de önemser; fark tepkiyle ne yaptıklarındadır.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q014",
+   "topic": "temel",
+   "q": "Napolyon örneği hangi ihtiyacı anlatır?",
+   "opts": [
+    "Para",
+    "Takdir edilme (erkek için elle tutulur ödül)",
+    "Güvenlik",
+    "Aidiyet"
+   ],
+   "a": 1,
+   "why": "Askerler bir kurdele için ölmeye hazırdır; kadın için içten bir teşekkür çok şey ifade eder.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q015",
+   "topic": "temel",
+   "q": "Yazara göre erkeklerin ilişkideki takdir eksikliğini gidermek için yaptığı sık hata nedir?",
+   "opts": [
+    "Fazla teşekkür etmek",
+    "Pahalı hediyelerle ilişkiyi geri satın almaya çalışmak",
+    "Fazla konuşmak",
+    "Arkadaşlarıyla az görüşmek"
+   ],
+   "a": 1,
+   "why": "İçten takdir ücretsizdir ve çok daha etkilidir.",
+   "src": "DiCarlo, Bölüm 3 — Kadın ve Erkek Arasındaki Fark"
+  },
+  {
+   "id": "pb-q016",
+   "topic": "temel",
+   "q": "Baskın erkek kuralında yazarın verdiği süre eşiği nedir?",
+   "opts": [
+    "1 saat",
+    "10 saat ya da daha fazla",
+    "100 saat",
+    "Bir hafta"
+   ],
+   "a": 1,
+   "why": "Kadın bir grupta önemli bir süre geçirirse o bağlamdaki baskın erkeğe yönelir (yazarın iddiası).",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler"
+  },
+  {
+   "id": "pb-q017",
+   "topic": "temel",
+   "q": "Yazara göre kaba “alfa” taklidi nasıl algılanır?",
+   "opts": [
+    "Güçlü",
+    "Güvensizlik olarak",
+    "Komik ama etkili",
+    "Her kadında işe yarar"
+   ],
+   "a": 1,
+   "why": "Yazar bunun güvensiz göründüğünü ve tüm kadınlarda işe yaramadığını söyler.",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler"
+  },
+  {
+   "id": "pb-q018",
+   "topic": "temel",
+   "q": "“Hafif” diye yargılanma korkusu ne zaman itiraz olarak çıkar?",
+   "opts": [
+    "Yalnızca ilk buluşmada",
+    "Hem çok erken hem de uzun süre geçtikten sonra",
+    "Hiçbir zaman",
+    "Yalnızca arkadaşlarının yanında"
+   ],
+   "a": 1,
+   "why": "Yazara göre erkeğin ilgisi bu korkuyu gidermez; korku her aşamada itiraz olabilir.",
+   "src": "DiCarlo, Bölüm 4 — Hayati Bilgiler"
+  }
+ ],
+ "scenarios": []
+}

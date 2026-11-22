@@ -1,0 +1,274 @@
+K|/{n} stars|/{n} yıldız
+K|{n} / {n} facts|{n} / {n} gerçek
+K|{n} facts|{n} gerçek
+K|{n} fact|{n} gerçek
+K|Your {n} facts|{n} gerçeğin
+K|Your {n} fact|{n} gerçeğin
+K|{n} days|{n} gün
+K|{s} · today|{s} · bugün
+K|App|Uygulama
+K|Brier ({n} reads; {n} = coin flip)|Brier ({n} okuma; {n} = yazı tura)
+K|Everything you've recorded|Kaydettiğin her şey
+K|Facts (aim for {n})|Gerçekler (hedef: {n})
+K|Inferences about the owner ({n})|Sahibi hakkında çıkarımlar ({n})
+K|Focus rule · {s}|Odak kuralı · {s}
+K|In today's people log, tag at least {n} facts per person as|Bugünkü insan kaydında kişi başına en az {n} gerçeği şu etiketle işaretle:
+K|Pick a photo of a stranger in a street scene (a new one, not Day {n}’s). Start the timer and write every observation on paper or in the notes box. Then enter your count.|Bir sokak sahnesinde bir yabancının fotoğrafını seç (yeni bir tane, Gün {n}'dekini değil). Zamanlayıcıyı başlat ve her gözlemi kâğıda ya da not kutusuna yaz. Sonra sayını gir.
+K|Pick a photo of a stranger in a street scene (any news or street photo). Start the timer and write every observation on paper or in the notes box. Then enter your count.|Bir sokak sahnesinde bir yabancının fotoğrafını seç (herhangi bir haber ya da sokak fotoğrafı). Zamanlayıcıyı başlat ve her gözlemi kâğıda ya da not kutusuna yaz. Sonra sayını gir.
+K|Post-test · {n} minutes|Son test · {n} dakika
+K|Pre-test · {n} minutes|Ön test · {n} dakika
+K|Save post-test|Son testi kaydet
+K|Save pre-test|Ön testi kaydet
+K|Score so far: {n}/{n}|Şu ana kadar puan: {n}/{n}
+K|Tap the one that is different|Farklı olana dokun
+K|Tap them in order · {s}|Sırayla dokun · {s}
+K|Watch the order… · {s}|Sırayı izle… · {s}
+K|Week {n}|Hafta {n}
+K|Why this works|Neden işe yarıyor
+K|Your progress|İlerlemen
+K|Your track record|Sicilin
+K|I Recruit|I Acemi
+K|II Constable|II Polis memuru
+K|III Sergeant|III Komiser yardımcısı
+K|IV Inspector|IV Komiser
+K|V Chief Inspector|V Başkomiser
+K|VI Detective|VI Dedektif
+K|VII Consulting Detective|VII Danışman Dedektif
+K|M / Space|M / Boşluk
+K|black|siyah
+K|navy|lacivert
+K|grey|gri
+K|brown|kahverengi
+K|green|yeşil
+K|red|kırmızı
+K|beige|bej
+K|white|beyaz
+K|none|yok
+K|cap|kasket
+K|beanie|bere
+K|fedora|fötr şapka
+K|backpack|sırt çantası
+K|briefcase|evrak çantası
+K|nothing|hiçbir şey
+K|phone|telefon
+K|newspaper|gazete
+K|umbrella|şemsiye
+K|yes|evet
+K|no|hayır
+K|new|yeni
+K|extras|ekstra
+K|to|ile
+K|last: {n} vs {n}|son: {n} — gerçek {n}
+K|last: {n} inside [{n}–{n}]|son: {n} içinde [{n}–{n}]
+K|last: {n} outside [{n}–{n}]|son: {n} dışında [{n}–{n}]
+K|· best {n}|· en iyi {n}
+K|Span|Uzunluk
+K|Esc|Esc
+K|Ctrl + Enter|Ctrl + Enter
+K|Aa Ink, not word|Aa Kelimeyi değil, mürekkebi
+K|T Find every T|T Her T'yi bul
+K|e.g. {n}|örn. {n}
+K|Pre-test|Ön test
+K|Post-test and week report|Son test ve hafta raporu
+K|Focus rule: {s}|Odak kuralı: {s}
+K|Baseline profile|Baz çizgisi profili
+K|Space survey|Mekân incelemesi
+K|Day special|Günün özel görevi
+K|today's page|bugünün sayfası
+K|{n}/{n} required|{n}/{n} zorunlu
+K|{n}/{n} extras · {n}/{n} gym|{n}/{n} ekstra · {n}/{n} salon
+K|Continue|Devam et
+K|Up next|Sıradaki
+K|Required today|Bugün zorunlu
+K|Optional|Opsiyonel
+K|pick any|istediğini seç
+K|Gym workout|Salon antrenmanı
+K|Done for today|Bugünlük bitti
+K|Field extras|Saha ekstraları
+K|Daily quests|Günlük görevler
+K|Open reads|Açık okumalar
+K|Resolve them as you learn the answers.|Cevapları öğrendikçe sonuçlandır.
+K|Hit rate|İsabet oranı
+K|Day streak|Gün serisi
+K|Stars|Yıldız
+K|Dr Joseph Bell, {n} interview|Dr Joseph Bell, {n} röportajı
+K|Quick actions|Hızlı işlemler
+K|Settings|Ayarlar
+K|{s}…|{s}…
+K|{s}, {s}…|{s}, {s}…
+K|How to play|Nasıl oynanır
+K|Start · {s}|Başla · {s}
+K|Start · {s} · {n} rounds|Başla · {s} · {n} tur
+K|{s} · {s}|{s} · {s}
+K|Today's workout|Bugünün antrenmanı
+K|{n} games, about {n} minutes · {n} played today|{n} oyun, yaklaşık {n} dakika · bugün {n} oynandı
+K|Attention|Dikkat
+K|Speed|Hız
+K|Memory|Hafıza
+K|People|İnsanlar
+K|Judgment|Muhakeme
+K|Not played|Oynanmadı
+K|Stars to win|Kazanılacak yıldız
+K|★ {n} of {n} stars|★ {n} / {n} yıldız
+K|Not played yet|Henüz oynanmadı
+K|best {n}{s}|en iyi {n}{s}
+K|best {n}|en iyi {n}
+K|best {n}%|en iyi %{n}
+K|best {n}s|en iyi {n} sn
+K|Every game here has all {n} stars. Pick another filter.|Buradaki her oyunun {n} yıldızı da var. Başka bir filtre seç.
+K|Random game|Rastgele oyun
+K|Trophies|Kupalar
+K|Draw on painting|Tablonun üzerine çiz
+K|✎ Draw on painting|✎ Tablonun üzerine çiz
+K|✎ Draw on painting ({n})|✎ Tablonun üzerine çiz ({n})
+K|Mark up|İşaretle
+K|{n} marks · saved automatically|{n} işaret · otomatik kaydedilir
+K|{n} marks · {n} numbered · saved automatically|{n} işaret · {n} numaralı · otomatik kaydedilir
+K|Done|Bitti
+K|Select|Seç
+K|Rectangle|Dikdörtgen
+K|Square|Kare
+K|Triangle|Üçgen
+K|Circle|Daire
+K|Arrow|Ok
+K|Line|Çizgi
+K|Pen|Kalem
+K|Number|Numara
+K|Move view|Kaydır
+K|Thin|İnce
+K|Medium|Orta
+K|Thick|Kalın
+K|Fill|Dolgu
+K|◼ Fill|◼ Dolgu
+K|◻ Fill|◻ Dolgu
+K|Any colour|Herhangi bir renk
+K|Undo (Ctrl+Z)|Geri al (Ctrl+Z)
+K|Undo|Geri al
+K|Redo|Yinele
+K|Delete selected|Seçileni sil
+K|Zoom out|Uzaklaştır
+K|Zoom in|Yakınlaştır
+K|Clear all marks|Tüm işaretleri sil
+K|All marks cleared|Tüm işaretler silindi
+K|Tap again to clear every mark|Hepsini silmek için tekrar dokun
+K|Hide marks|İşaretleri gizle
+K|Show marks|İşaretleri göster
+K|Close|Kapat
+K|Tools|Araçlar
+K|Colour|Renk
+K|People|İnsanlar
+K|Reading people|İnsan okuma
+K|{n} cards · {n} questions|{n} kart · {n} soru
+K|cards due|tekrar zamanı
+K|learned|öğrenildi
+K|new|yeni
+K|Cards|Kartlar
+K|Review {n} due + new|{n} tekrar + yeni kartlar
+K|Study new cards|Yeni kartları çalış
+K|Review all again|Hepsini tekrar et
+K|Mixed test|Karışık test
+K|{n} questions|{n} soru
+K|Scenarios|Senaryolar
+K|What is this person showing?|Bu kişi ne gösteriyor?
+K|3D scene|3D sahne
+K|Guess the gesture|Hareketi tahmin et
+K|Last test: {n}/{n}|Son test: {n}/{n}
+K|All books|Tüm kitaplar
+K|{n} due|{n} tekrar
+K|Cards are short Turkish summaries of your books with chapter references. Read the book for the full explanation.|Kartlar kitaplarının bölüm referanslı kısa Türkçe özetleridir. Tam açıklama için kitaba bak.
+K|cards|kart
+K|due|tekrar
+K|Test|Test
+K|{n} questions from the books|kitaplardan {n} soru
+K|{n} situations to read|okunacak {n} durum
+K|All cards|Tüm kartlar
+K|Browse and search|Göz at ve ara
+K|Flip card|Kartı çevir
+K|Think of the answer, then tap to flip|Cevabı düşün, sonra çevirmek için dokun
+K|Didn't know1|Bilmiyordum1
+K|Didn't know|Bilmiyordum
+K|Hard|Zor
+K|Knew it|Bildim
+K|Show answer|Cevabı göster
+K|Session done|Oturum bitti
+K|{n} knew · {n} hard · {n} to repeat|{n} bildin · {n} zor · {n} tekrar edilecek
+K|Back|Geri
+K|Take a test|Teste geç
+K|Nothing due here. Come back later or pick another topic.|Burada tekrar zamanı gelen kart yok. Sonra gel ya da başka bir konu seç.
+K|{n} / {n} · {n} right|{n} / {n} · {n} doğru
+K|All topics|Tüm konular
+K|Correct.|Doğru.
+K|See results|Sonuçları gör
+K|Next|Sıradaki
+K|Perfect run.|Kusursuz.
+K|{n} to review below.|aşağıda gözden geçirilecek {n} soru var.
+K|Answer: {s}|Cevap: {s}
+K|New set|Yeni set
+K|No questions here yet.|Burada henüz soru yok.
+K|Search cards…|Kartlarda ara…
+K|{n} gestures · {n}/{n} right|{n} hareket · {n}/{n} doğru
+K|Woman|Kadın
+K|Man|Erkek
+K|All areas|Tüm bölgeler
+K|Body area|Vücut bölgesi
+K|3D is not supported on this device (WebGL is off).|Bu cihazda 3D desteklenmiyor (WebGL kapalı).
+K|Body|Beden
+K|Upper|Üst beden
+K|Face|Yüz
+K|Side|Yan
+K|Replay|Tekrar oynat
+K|Slow motion|Ağır çekim
+K|Freeze on the gesture|Hareketin üstünde dondur
+K|Drag to turn the figure, pinch or scroll to zoom.|Figürü çevirmek için sürükle, yakınlaştırmak için iki parmakla ya da tekerlekle oyna.
+K|What did you see? (facts only)|Ne gördün? (sadece gerçekler)
+K|e.g. right hand rises to the face, index finger touches the nose briefly…|örn. sağ el yüze kalkıyor, işaret parmağı kısa bir an burna dokunuyor…
+K|Your read: what might it mean, and what else could explain it?|Senin okuman: ne anlama gelebilir, başka ne açıklayabilir?
+K|Assumptions, alternatives, what you would check next…|Varsayımlar, alternatifler, sonra neyi kontrol ederdin…
+K|Which gesture was it?|Hangi hareketti?
+K|I don't know — show me|Bilmiyorum — göster
+K|Not quite|Tam değil
+K|Answer|Cevap
+K|You saw:|Gördüğün:
+K|Your read:|Okuman:
+K|What the books say|Kitaplar ne diyor
+K|No matching card yet for this gesture.|Bu hareket için henüz eşleşen kart yok.
+K|How close was your read?|Okuman ne kadar yakındı?
+K|Missed it|Kaçırdım
+K|Partly|Kısmen
+K|Spot on|Tam isabet
+K|Reading people — cards, tests, scenarios|İnsan okuma — kartlar, testler, senaryolar
+K|Reading people: review due cards|İnsan okuma: tekrar kartları
+K|Reading people: mixed test|İnsan okuma: karışık test
+K|3D scene: guess the gesture|3D sahne: hareketi tahmin et
+K|Today · Program · Gym · People · Logs · Stats|Bugün · Program · Salon · İnsanlar · Kayıtlar · İstatistik
+K|Reading people: cards learned|İnsan okuma: öğrenilen kartlar
+K|Reading people: right answers|İnsan okuma: doğru cevaplar
+K|Reading people cards|İnsan okuma kartları
+K|{n} due · {n} learned|{n} tekrar · {n} öğrenildi
+K|Photo board|Fotoğraf panosu
+K|Mark up your own photos|Kendi fotoğraflarını işaretle
+K|Photo board: mark up your own photos|Fotoğraf panosu: kendi fotoğraflarını işaretle
+K|{n} photos|{n} fotoğraf
+K|Add your own photos (a street scene, a meeting, a person in a news picture), mark them up with boxes, circles, arrows and numbers, and write your notes next to them.|Kendi fotoğraflarını ekle (bir sokak sahnesi, bir toplantı, haber fotoğrafındaki biri), kutu, daire, ok ve numaralarla işaretle, notlarını yanına yaz.
+K|Add photos|Fotoğraf ekle
+K|Photos stay on this device only and are not part of the text backup.|Fotoğraflar sadece bu cihazda durur, metin yedeğine dahil değildir.
+K|No photos yet. Add one to start marking.|Henüz fotoğraf yok. İşaretlemeye başlamak için bir tane ekle.
+K|Delete photo|Fotoğrafı sil
+K|Tap delete again to remove the photo and its marks|Fotoğrafı ve işaretlerini silmek için tekrar dokun
+K|Could not store the photo on this device|Fotoğraf bu cihaza kaydedilemedi
+K|{n} marks|{n} işaret
+K|{n} marks · notes|{n} işaret · notlar
+K|No marks yet|Henüz işaret yok
+K|📝 Notes|📝 Notlar
+K|Text|Yazı
+K|Note|Not
+K|Text of the selected label|Seçili etiketin yazısı
+K|Notes on this picture|Bu resimle ilgili notlar
+K|What you see, what you infer, what you'd check…|Ne görüyorsun, ne çıkarıyorsun, neyi kontrol ederdin…
+K|Numbered marks|Numaralı işaretler
+K|What is at {n}?|{n} numarada ne var?
+K|Use the Number tool to drop 1, 2, 3… on the picture, then describe each one here.|Numara aracıyla resme 1, 2, 3… bırak, sonra her birini burada açıkla.
+K|Quick actions|Hızlı işlemler
+K|Ctrl K|Ctrl K
+K|Stats|İstatistik
+K|Guide|Rehber

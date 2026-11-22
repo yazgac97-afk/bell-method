@@ -1,0 +1,96 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c09-01",
+   "topic": "flort",
+   "title": "Üç şey, üç son tarih",
+   "front": "Tip belirlemek için neyi ne zaman bilmek gerekir?",
+   "back": "Sekiz tip vardır ama yalnızca üç şeyi bilmek yeter. Zaman çizgisi (test eden/yatırım yapan): ilk 30 saniye ile bir dakikada. Seks çizgisi (inkâr eden/gerekçelendiren): dokunmaya başlamadan, mekân değiştirmeden ya da bir randevu planlamadan önce. İlişki çizgisi (gerçekçi/idealist): seni bir ilişki olarak düşünmeye başlamadan önce; nasıl konumlanacağını belirler. Hepsi daha hızlı da bulunabilir ama bunlar “son tarihlerdir”. Araçlar: programın çevrimiçi profil testi ve önceki bölümlerdeki tarifler.",
+   "context": "Bu ipuçları yazarın sezgisel genellemeleridir (dövme, din, sigara gibi işaretler kişiyi yargılamak için kullanılmamalı); en iyi kaynak karşındakini dinlemektir.",
+   "hook": "Zaman 1 dk, seks dokunmadan önce, ilişki ciddileşmeden önce.",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / Tip okuma"
+  },
+  {
+   "id": "pb-c09-02",
+   "topic": "flort",
+   "title": "Test eden mi yatırım yapan mı: ipuçları",
+   "front": "Yazara göre test edenin ipuçları nelerdir?",
+   "back": "Çevresinde kadınlardan çok erkek vardır (ama bu, kadınların en çok taklit ettiği boyuttur); dikkat süresi kısadır, konuyu hızla değiştirmeyi sever, aynı anda birçok iş yapar, biriyle konuşurken başkalarına mesaj atar; iltifatlardan pek etkilenmez. Yatırım yapan iltifatı daha ciddiye alır: onun için daha büyük bir risktir, işe yararsa ödülü de büyüktür.",
+   "context": "Bu ipuçları yazarın sezgisel genellemeleridir (dövme, din, sigara gibi işaretler kişiyi yargılamak için kullanılmamalı); en iyi kaynak karşındakini dinlemektir.",
+   "hook": "Konuşurken mesaj atıyor, iltifata kayıtsız: test eden olabilir.",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / İpuçları"
+  },
+  {
+   "id": "pb-c09-03",
+   "topic": "flort",
+   "title": "İnkâr eden mi gerekçelendiren mi: ipuçları",
+   "front": "Yazara göre seks çizgisinin ipuçları nelerdir?",
+   "back": "Dinî yetiştirilme (her zaman doğru değil): inkâr eden genelde yetiştirilmesine sadık kalır; gerekçelendiren dindar değildir ya da yetiştirilmesine isyan eder. Sağlık ve güvenlik: inkâr eden daha dikkatlidir; gerekçelendiren güvenlik konusunda daha çok risk alır (az tanıdığı biriyle bir yere gitmek, ilk randevuda arabasına binmek). Seks konuşması: gerekçelendiren ilk tanışmada açıkça konuşabilir; inkâr eden utanır ve çekinir. Yazar dövme ve dokunmaya tepki gibi başka işaretler de sayar.",
+   "context": "Bu ipuçları yazarın sezgisel genellemeleridir (dövme, din, sigara gibi işaretler kişiyi yargılamak için kullanılmamalı); en iyi kaynak karşındakini dinlemektir.",
+   "hook": "Seks konuşmasına tepki: rahat mı, çekingen mi?",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / İpuçları"
+  },
+  {
+   "id": "pb-c09-04",
+   "topic": "flort",
+   "title": "Gerçekçi mi idealist mi: ipuçları",
+   "front": "Yazara göre ilişki çizgisinin ipuçları nelerdir?",
+   "back": "Gerçekçi kariyer odaklıdır: okulu ya da işi önceliğidir. İkisi de randevu ekebilir: gerçekçi iş yüzünden, idealist başka bir erkekle vakit geçirmek için. Gerçekçi kadın ve erkeğin eşit, aynı derecede güçlü ve başarılı olabileceğine inanır; idealist kadın ve erkeğin farklı rolleri olması gerektiğini düşünür. Gerçekçi ailesi ve arkadaşları gibi başkalarına bakan tiptir; idealist çoğu zaman başkalarının onu şımarttığı kişidir (“küçük prenses”).",
+   "context": "Bu ipuçları yazarın sezgisel genellemeleridir (dövme, din, sigara gibi işaretler kişiyi yargılamak için kullanılmamalı); en iyi kaynak karşındakini dinlemektir.",
+   "hook": "Bakan mı, bakılan mı?",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / İpuçları"
+  },
+  {
+   "id": "pb-c09-05",
+   "topic": "flort",
+   "title": "Merak doğal konuşma doğurur",
+   "front": "Tip belirlemeye çalışmanın konuşmaya faydası nedir?",
+   "back": "Doğal bir merak yaratır, bu da kolay konuşmaya dönüşür; kayıtsız ya da sıkılmış görünmek yerine gerçekten ilgilenip doğru dinlemeni sağlar; ipuçlarını buldukça neyi istediğini, güdülerini ve neyi çekici bulduğunu anlarsın ve kişiliğinin ona hitap eden yanlarını öne çıkarırsın. Örnek: yatırım yapan için bir erkeğin hemen yoğun flört edip onu çok özel hissettirmesi korkutucudur ve güvenini kaybettirir; test eden ise bunu kendisi gün boyu yaptığı için oyunu bilir. Yatırım yapanın yatırım yapmasına izin vermek gerekir.",
+   "context": "Bu ipuçları yazarın sezgisel genellemeleridir (dövme, din, sigara gibi işaretler kişiyi yargılamak için kullanılmamalı); en iyi kaynak karşındakini dinlemektir.",
+   "hook": "Merak et, dinle; özel olduğunu çok erken söyleme.",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / Tip okuma"
+  },
+  {
+   "id": "pb-c09-06",
+   "topic": "flort",
+   "title": "Kuş bilimci benzetmesi",
+   "front": "Yazar sınıflandırmanın değerini nasıl açıklar?",
+   "back": "Kuşları inceleyen bilim insanları önce onları türlere ayırır; bu davranışlarını öngörmelerini sağlar (bir tür kışın güneye göç eder, öbürü etmez). Şirketlerin işe alımda kişilik testi kullanması gibi. Yazara göre barda konuştuğun kadının inkâr eden olduğunu anlarsan o gece seninle gelmeyeceğini bilir, ısrar edip reddedilmek yerine numarasını alırsın; hangi tiple en iyi anlaştığını bilirsen yıllarca yanlış kişiyle yaşanacak üzüntüden kurtulabilirsin.",
+   "context": "Benzetme, insanları “tür” gibi görmeye kayabilir; tipler ancak kaba bir harita, kişi her zaman haritadan zengindir.",
+   "hook": "Haritayı bil ama kişiyi dinle.",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / Tip okuma"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c09-q01",
+   "topic": "flort",
+   "q": "Yazara göre test eden/yatırım yapan boyutunu ne zamana kadar bilmek gerekir?",
+   "opts": [
+    "İlk randevu sonunda",
+    "İlk 30 saniye–1 dakika",
+    "Bir ay sonra",
+    "İlişki başlayınca"
+   ],
+   "a": 1,
+   "why": "Zaman çizgisi ilk son tarihtir.",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / Tip okuma"
+  },
+  {
+   "id": "pb-c09-q02",
+   "topic": "flort",
+   "q": "Yatırım yapan biri hemen çok özel hissettirilirse ne olur?",
+   "opts": [
+    "Çok sevinir",
+    "Korkar ve güvenini kaybedebilir",
+    "Test edene döner",
+    "Hiçbir şey"
+   ],
+   "a": 1,
+   "why": "Yatırım yapmasına izin vermek gerekir.",
+   "src": "DiCarlo, Bölüm 9 — Zihin okuma: tipini belirlemek / İpuçları"
+  }
+ ],
+ "scenarios": []
+}

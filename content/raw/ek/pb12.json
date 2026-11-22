@@ -1,0 +1,144 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c12-01",
+   "topic": "flort",
+   "title": "Social Butterfly (TJI): parti kızı",
+   "front": "Social Butterfly kimdir?",
+   "back": "Test eden + gerekçelendiren + idealist. Herkesle konuşan, enerjik, güzel “parti kızı”: seninle de konuşur ve daha fazlasını isteyerek bırakır; seninle mi flört etti yoksa herkese mi böyle, odadaki bütün erkekler aynı şeyi düşünür ve o bunu bilir. Kelebek gibi güzel, cezbedici ve yakalaması zordur. Her test eden gibi peşindeki sayısız erkekten ayrışmak gerekir; Playette’ten farkı gerekçelendiren zihniyetidir: seninle yakınlaşmanın senin için bir “kupa” olmadığını hissettiği sürece daha atak bir yaklaşımı benimser. Rahat, eğlenceli, baskısız bir etkileşimde yakınlık kolaylaşır; fethedilecek bir şey olduğunu ve cinsel muhtaçlık sezerse uçup gider.",
+   "context": "Kitaptaki tipler yazarın gözlemleridir.",
+   "hook": "Kupa olduğunu hissederse uçar.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Profil"
+  },
+  {
+   "id": "pb-c12-02",
+   "topic": "flort",
+   "title": "Ulaşılmazın peşinde",
+   "front": "Social Butterfly’ı ne çeker?",
+   "back": "Kovalayan olmayı sever: erkeği kendisi seçmek ve kovalamak ister. İroni: çoğu zaman ya onu istemeyen erkeğin ya da “sessiz güçlü tip” sandığı ama aslında ne diyeceğini bilmeyen güvensiz birinin peşine düşer; ulaşılmaz olanı elde etme ihtiyacı o kadar güçlüdür ki bir erkeği olduğundan ilginç sanabilir; yazara göre ona en çekici gelen elde edemediğidir. Yenilik ve heyecan onu çeker: çabuk ısınır, çabuk soğur, dikkat süresi kısadır, dürtüseldir. Biriyle ilişkisi ya kısa sürer ya da evlenir. Yine de besleyici dişil dürtüleri vardır: güçlü bir vizyonun varsa ve kendine hâkimsen (yazara göre en ince düzeyde bile çevreden izin ya da onay beklemeyen) sana çekilir. Bazen güzel bir şeyi bırakmak geri gelmesini sağlar.",
+   "context": "",
+   "hook": "Elde edemediğini ister; vizyonun ve özdenetimin çeker.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Arzuları"
+  },
+  {
+   "id": "pb-c12-03",
+   "topic": "flort",
+   "title": "Baskıdan ve ağır sohbetten hoşlanmaz",
+   "front": "Social Butterfly ne istemez ve ilişki neden zor olabilir?",
+   "back": "Yazara göre bir erkekle sırf çekici diye yakınlaşabilir (iyi giyimli, kendinden emin, güzel gülümseme, diğer erkeklere liderlik eden…); farklı erkeklerden farklı şeyler alır, yeniliği sever. Baskıdan ve duygusallığın fazla vurgulanmasından hoşlanmaz: romantizmi sever ama ilk randevuda neredeyse yabancı biriyle “derin” ve içe dönük sohbetlerden kaçar; bu açıdan daha ayakları yere basandır. Genelde üniversitede ya da genç, kariyere ya da evliliğe hazır değildir; biriyle bağlanırsa adam ilgisini canlı tutmalıdır, yoksa yazara göre aldatıp kısa sürede bırakabilir. Erkekler onu kovaladıkça daha da uzaklaşır: muhtaç, boyun eğen, sıkıcı erkeklerden ayrışmak şarttır.",
+   "context": "",
+   "hook": "Kovaladıkça kaçar; derin sorgu değil, eğlence.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Arzuları"
+  },
+  {
+   "id": "pb-c12-04",
+   "topic": "flort",
+   "title": "Yüzde yüz katılım",
+   "front": "Social Butterfly’a nasıl yaklaşılır?",
+   "back": "Her yaklaşım ona eğlencelidir; yeter ki çekingen olma. Anahtar: ne yapıyorsan tamamen içten ve sonuna kadar yapmak; örneğin barda kadeh kaldırıp kadehine dokunmak ya da saçına iltifat etmek; başta kaygan ya da cinsel olmaya çalışma: mutlu, enerjik ol. Yazara göre çekingenliğin yokluğu baskınlığın en güçlü ifadesidir. İpuçları: sesli ol; dik dur ve onu zaten tanıyormuş gibi yakın konumlan; konuşurken gülümse ve gözüne bak. Buz kırıcılar: bir dövmesini görünce hikâyesini sormak; tişörtündeki bir tatil yerine “ben de oradaydım, seni neden görmedim?” demek; oynadığı bir oyuna eğlenceli bir meydan okuma.",
+   "context": "Kitap ilk tanışmada kaldırmak gibi atak dokunuşlar da önerir; tanımadığın birine dokunmadan önce rahatlığını gözle.",
+   "hook": "Çekingenlik yok; sonuna kadar, eğlenceli.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c12-05",
+   "topic": "flort",
+   "title": "İlgisini tutmak: ilgi alanı ve takılma",
+   "front": "Social Butterfly’ın ilgisi nasıl korunur?",
+   "back": "Dikkatini çekmek kolay, tutmak zordur. İlgi alanlarını bul ama mülakat gibi soru sorma: hayatını üstünde taşır; giydiği, söylediği ya da yaptığı bir şey ilgisini gösterir; ona yorum yap ve bağ kur. Hemen takıl: Playette’ten bile güçlü tepki verir; ama verdiğini kaldırabil, karşılıklı atışmayı sever; tuhaflıklarını ve küçük hatalarını hafifçe göster ve her zaman sıcaklıkla destekle, yoksa kaba ve sosyal açıdan beceriksiz görünürsün. Başkalarıyla konuşmaya uçup gidebilir: doğası budur, reddedilme sayma; seni hatırlar; tekrar karşılaşınca soru sormak yerine rastgele, hafif, eğlenceli bir şey yap (çak bir beşlik, “Yine mi sen?” gülümsemesi).",
+   "context": "",
+   "hook": "Uçup giderse ret değil; tekrar karşılaşınca beşlik çak.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c12-06",
+   "topic": "flort",
+   "title": "Bir derin konu: sıradan erkeklerden ayrışmak",
+   "front": "Social Butterfly ile bağ nasıl kurulur?",
+   "back": "Genel kural konuşmayı hafif, olumlu ve ritmik tutmak (garip sessizlik yok); istisna: bir derin konuyu bulup keşfetmek çok etkili olabilir. Test edenlerin çoğu zaman kendine sakladığı bir-iki tutkusu vardır; onu ortaya çıkarabilirsen diğer erkeklerden ayrışırsın: kovalanan sen ol. Yatırım yapanla tersi: çok çeşitli konular konuşmak “her şeyi konuşabilecek kadar bağlıyız” mesajı verdiği için etkilidir. Kovalamanın gerçek hâli: normalde açmadığı şeyleri sana anlatması ve senin karşılığında daha çok ilgi ve zaman vermen. Yazara göre fırsat varken cesur ol, sonrasında sarılıp uzun vadeli planlar kurma, “yeni sevgilisi” olmaya çalışma: rahat kal.",
+   "context": "",
+   "hook": "Kendine sakladığı tutkuyu bul.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c12-07",
+   "topic": "flort",
+   "title": "Hareketli, oyuncu beden dili",
+   "front": "Social Butterfly ile beden dili nasıl olmalı?",
+   "back": "Test edenler hemen duygusal dokunuşu, yoğun göz temasını ve yakınlığı sevmez; bir dış amaç varsa (dart, vitrin gezmek) sorun olmaz. Gülümsemeyi sever: neşeli ve oyuncu enerji eğlenceli tutar; ciddi ve entelektüel olma; anda kal, çevrendeki komik ya da beklenmedik şeylere yorum yap. Bir nedenle yaklaşırsan ve flörtöz biçimde gözlerine kilitlenmeye çalışmazsan rahatsız olmaz; o başlatır, başlattığında kaçma. Saçına, boynuna, yüzüne dokunarak baştan çıkarmaya çalışma; el tutmak başta fazla romantiktir; büyük, eğlenceli hareketler (dansta yönlendirmek, döndürmek) ilgisini çeker; iyi dans eden büyük puan alır.",
+   "context": "Kitap onu “omzuna atmak” gibi atak hareketler önerir; bu tür dokunuşlar ancak karşılıklı rahatlık ve açık izinle olur.",
+   "hook": "Dans et; göz kilidini o başlatsın.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Fiziksellik"
+  },
+  {
+   "id": "pb-c12-08",
+   "topic": "flort",
+   "title": "Yakınlık ve sınırlar",
+   "front": "Kitabın Social Butterfly’ın cinselliğine ayrılan kısmı hakkında ne bilmelisin?",
+   "back": "Yazara göre deneyimlidir, yenilikten heyecan duyar ve “fethedilen biri” olmak istemez; ilgisini canlı tutmak için yenilik, olumlu enerji ve meydan okuma önerir. Kitabın ayrıntılı cinsel tavsiyeleri bu uygulamaya alınmamıştır.",
+   "context": "Uygulamaya alınmadı: kitabın bu tipe ait cinsellik bölümü açık cinsel tavsiyeler ve boğaz sıkma gibi ciddi yaralanma ve ölüm riski taşıyan uygulamalar içerir. Yakınlıkta tek kural açık, sürekli rıza ve karşındakinin güvenliğidir.",
+   "hook": "Yenilik ve saygı; tehlikeli uygulama yok.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Fiziksellik"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c12-q01",
+   "topic": "flort",
+   "q": "Social Butterfly’ın üç harfi nedir?",
+   "opts": [
+    "TDI",
+    "TJI",
+    "NJI",
+    "TJR"
+   ],
+   "a": 1,
+   "why": "Test eden, gerekçelendiren, idealist.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Profil"
+  },
+  {
+   "id": "pb-c12-q02",
+   "topic": "flort",
+   "q": "Yazara göre Social Butterfly’a en çekici gelen nedir?",
+   "opts": [
+    "Onu kovalayan",
+    "Elde edemediği",
+    "Zengin olan",
+    "Sessiz olan"
+   ],
+   "a": 1,
+   "why": "Ulaşılmazın peşindedir.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Arzuları"
+  },
+  {
+   "id": "pb-c12-q03",
+   "topic": "flort",
+   "q": "Social Butterfly başkalarıyla konuşmaya uçup giderse ne yapmalısın?",
+   "opts": [
+    "Reddedildin say",
+    "Tekrar karşılaşınca hafif ve eğlenceli devam et",
+    "Peşinden git",
+    "Ona kız"
+   ],
+   "a": 1,
+   "why": "Doğası böyledir; seni hatırlar.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c12-q04",
+   "topic": "flort",
+   "q": "Test edenle bağ kurmada istisnai olarak etkili olan nedir?",
+   "opts": [
+    "Çok konu konuşmak",
+    "Kendine sakladığı bir-iki tutkuyu bulup derinleşmek",
+    "Sessiz kalmak",
+    "Kariyer konuşmak"
+   ],
+   "a": 1,
+   "why": "Yatırım yapanda tersi geçerlidir.",
+   "src": "DiCarlo, Bölüm 12 — Social Butterfly (TJI: test eden, gerekçelendiren, idealist) / Konuşma"
+  }
+ ],
+ "scenarios": []
+}

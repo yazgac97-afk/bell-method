@@ -1,0 +1,549 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl05-01",
+   "topic": "yalan",
+   "title": "Yüz aynı anda iki mesaj verir",
+   "front": "Yüz neden yalan yakalayıcı için değerli ama zor bir kaynaktır?",
+   "back": "Yüz hem yalan hem doğru söyleyebilir, çoğu zaman ikisini aynı anda: yalancının göstermek istediği ve gizlemek istediği. Bazı ifadeler yalana hizmet eder; bazıları sahte göründükleri için ele verir; duygular gizleme çabasına rağmen sızar. İnandırıcı sahte bir ifade bir an, gizlenen ifadenin sızıntısı bir sonraki an olabilir; hissedilen ve sahte olan tek bir karışım ifadede yüzün farklı bölgelerinde görülebilir. Ekman’a göre çoğu insan yüzden yalan yakalayamaz çünkü hissedileni sahteden ayırmayı bilmez.",
+   "context": "",
+   "hook": "Yüzde gösterilen ve gizlenen yan yana.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Yüzün çift sistemi"
+  },
+  {
+   "id": "ek-tl05-02",
+   "topic": "yalan",
+   "title": "İstemli ve istemsiz ifade: beyin hasarı",
+   "front": "Beyin hasarı çalışmaları yüzün çift sistemi hakkında ne gösterir?",
+   "back": "Gerçek ifadeler istemsiz, sahteleri istemli denetimle oluşur; arada bir zamanlar öğrenilmiş ama artık seçimsiz ve çoğu zaman farkındalık olmadan işleyen alışkanlıklar vardır (yüz tikleri, otorite figürlerine öfke gösterememek gibi). Piramidal sinir sistemi hasarı olan hastalar istendiğinde gülümseyemez ama fıkra duyunca gülümser; piramidal olmayan sistem hasarında tersine istemli gülümseyebilir ama keyif alırken yüzleri boş kalır. Birinciler yüzle yalan söyleyemez (gizleyemez, sahteleyemez); ikinciler çok iyi yüz yalancısı olmalı: bastırmaları gereken gerçek ifade yoktur.",
+   "context": "",
+   "hook": "İstemli ve istemsiz gülümseme beynin farklı yollarından gelir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Yüzün çift sistemi"
+  },
+  {
+   "id": "ek-tl05-03",
+   "topic": "yalan",
+   "title": "Yüz neyi gösterir ve gösterim kuralları",
+   "front": "Yüz duygular hakkında neler söyleyebilir ve gösterim kuralları nedir?",
+   "back": "İstemsiz ifadeler evrimin ürünüdür; mutluluk, korku, öfke, iğrenme, üzüntü ve sıkıntı (belki başkaları da) evrenseldir. Yüz hangi duygunun hissedildiğini (öfke, korku, üzüntü, iğrenme, sıkıntı, mutluluk, hoşnutluk, heyecan, şaşkınlık, aşağılama), iki duygunun karıştığını ve duygunun gücünü (rahatsızlıktan hiddete, tedirginlikten dehşete) gösterebilir. Çocuklar ilk yıllarda ifadeleri denetlemeyi öğrenir (“Bana öyle öfkeli bakma”, “Teyzen hediye verince mutlu görün”); gösterim kuralları zamanla seçimsiz ve farkındalıksız işleyen derin alışkanlıklara dönüşür; Ekman’a göre bunlar kırılması en zor alışkanlıklar olabilir. Japonlar yalnızken Amerikalılarla aynı ifadeleri gösterdi; yanlarında otorite biri varken olumsuz duyguları kibar bir gülümsemeyle daha çok maskelediler: gezginin “ifadeler evrensel değil” izlenimi bundandır.",
+   "context": "",
+   "hook": "Yalnızken aynı yüz; otorite varken kibar gülümseme.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Yüzün çift sistemi"
+  },
+  {
+   "id": "ek-tl05-04",
+   "topic": "yalan",
+   "title": "İnsanlar sahte ifadeye kanar",
+   "front": "Hemşire videolarında yalnız yüzü görenler neden şanstan kötü yaptı?",
+   "back": "Sahte ifadelere kandılar ve gerçek duyguyu sızdıranları görmezden geldiler: yalan söylerken en belirgin, kolay görülen ve en çok dikkat çeken ifadeler çoğu zaman sahte olanlardır; hissedilmediklerine dair ince işaretler ve gizlenen duyguların anlık izleri kaçırılır. Çoğu insan sahte ifadeleri yakalayabileceğine inanır; araştırma çoğunun yapamadığını gösterir. Yalanda gülümseme sıklığını ölçen araştırmacılar fark bulmadı çünkü gülümseme türünü ayırmadılar; Ekman’ın yöntemi elliden fazla gülümsemeyi ayırabilir ve hemşireler yalan söylerken farklı gülümsedi. Ekman yüzü kesin ölçmek için yaklaşık on yıl yöntem geliştirdi.",
+   "context": "",
+   "hook": "En göze batan ifade çoğu zaman sahte olandır.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Yüzün çift sistemi"
+  },
+  {
+   "id": "ek-tl05-05",
+   "topic": "yalan",
+   "title": "Binlerce ifade, duygu aileleri",
+   "front": "Yüzde duyguyla ilgili olmayan hangi ifadeler vardır ve bir duygunun kaç ifadesi olur?",
+   "back": "Konuşma sinyalleri (açıklayıcılar gibi vurgu ya da yüzsel soru, ünlem işareti), yüz amblemleri (göz kırpma; kaş kaldırma-üst kapak düşürme-at nalı ağız ile omuz silkme; tek kaş kaldırarak kuşku), yüz manipülatörleri (dudak ısırma, emme, silme, yanak şişirme) ve duygu ifadeleri (gerçek ve sahte). Her duygunun tek değil onlarca, bazılarının yüzlerce ifadesi vardır: duygu aileleri. Öfke yoğunluk (rahatsızlıktan hiddete), denetim (patlayıcıdan için için), başlama hızı (fitili kısadan için için yanana), bitiş hızı, sıcaklık (sıcak-soğuk) ve sahicilikte (gerçekten yaramaz çocuğa gösterilen sahte öfkeye) değişir; karışımlarla (keyifli, suçlu, haklılık duyan, aşağılayıcı öfke) daha da çoğalır. Yüz dilin tek kelimeyle karşılamadığı nüansları gösterir.",
+   "context": "",
+   "hook": "Öfkenin tek değil, bir aile yüzü var.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Yüzün çift sistemi"
+  },
+  {
+   "id": "ek-tl05-06",
+   "topic": "yuz",
+   "title": "Mikro ifade",
+   "front": "Mikro ifade nedir ve Mary’de nasıl görüldü?",
+   "back": "Gizlenen duygunun tam resmini veren ama saniyenin dörtte birinden kısa süren, zaman içinde sıkıştırılmış tam yüz ifadesi; genelde fark edilmez. Mary’nin görüşmesinde kısmi omuz silkmeler (amblem sürçmeleri) ve açıklayıcı azalması yanında, ağır çekim tekrarlarla bir anlık tam bir üzüntü ifadesi ve hemen ardından gülümseyen bir görünüm görüldü. Başka araştırmacılar mikroları bastırmanın, bilinç dışı duyguların ürünü saydı; Mary için duygular bilinçdışı değildi: mikrolarında görünen üzüntünün acıyla farkındaydı. Eğitimsiz izleyiciler gerçek hızda onu iyi hissediyor sandı, ancak ağır çekimde üzüntüyü gördü; deneyimli klinisyenler gerçek hızda gördü.",
+   "context": "",
+   "hook": "Saniyenin dörtte birinde tam bir üzüntü, sonra gülümseme.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Mikro ve bastırılmış ifadeler"
+  },
+  {
+   "id": "ek-tl05-07",
+   "topic": "yuz",
+   "title": "Mikro ifadeyi görmeyi öğrenmek",
+   "front": "Mikro ifadeleri görmek öğrenilebilir mi?",
+   "back": "Evet; yaklaşık bir saatlik pratikle çoğu kişi öğrenir. Projektör merceğine konan bir perdeyle slayt saniyenin ellide biri gösterildiğinde insanlar önce göremeyeceklerini iddia eder ama çabucak öğrenir; o kadar kolaylaşır ki perdenin yavaşlatıldığını sanırlar; birkaç yüz yüzden sonra herkes duyguyu tanıyabilmiştir. Cihazsız: bir yüz fotoğrafını gözünün önünde olabildiğince hızlı geçir, duyguyu tahmin et, sonra fotoğrafa dikkatle bakıp doğrula; en az birkaç yüz fotoğrafla sürdür.",
+   "context": "Gym’deki “Göz kırpma testi” bu alıştırmanın videolu hâlidir.",
+   "hook": "Birkaç yüz flaşla mikro ifade görülür olur.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Mikro ve bastırılmış ifadeler"
+  },
+  {
+   "id": "ek-tl05-08",
+   "topic": "yuz",
+   "title": "Bastırılmış ifade",
+   "front": "Bastırılmış (squelched) ifade mikrodan nasıl ayrılır?",
+   "back": "Mikrolar az görülür; hemşire deneyinde de azdı; çok daha yaygın olan bastırılmış ifadelerdi: ifade belirmeye başlarken kişi ne gösterdiğinin farkına varıp onu keser, bazen başka bir ifadeyle (en sık gülümsemeyle) örter. Bazen kesme o kadar hızlıdır ki mesaj okunamaz; ama kesmenin kendisi duyguların gizlendiğine dair fark edilebilir bir ipucudur. Mikro zamanda sıkıştırılmış ama tam ifadedir; bastırılmış ifade kesintiye uğrar, her zaman tam gösterime ulaşmaz ama mikrodan uzun sürer ve kesinti fark edilebilir.",
+   "context": "",
+   "hook": "Beliren ifade yarıda kesilip gülümsemeyle örtülür.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Mikro ve bastırılmış ifadeler"
+  },
+  {
+   "id": "ek-tl05-09",
+   "topic": "yalan",
+   "title": "Mikro ve bastırılmış ifadede iki tuzak",
+   "front": "Mikro ya da bastırılmış ifade görmek neden yalan kanıtı değildir?",
+   "back": "Brokaw tehlikesi: duygu gizleyen herkes mikro ya da bastırılmış ifade göstermez; ifadeyi denetleme yeteneği kişiden kişiye değişir; doğal yalancılar kusursuz yapar; yokluğu doğruluk kanıtı değildir. Othello hatası: şüphelenilen dürüst biri de duygulanabilir ve bunu gizlemek isteyebilir: inanılmama korkusu, başka bir şeye suçluluk, haksız suçlamaya öfke ya da iğrenme, suçlayanı yanıltmanın keyfi, suçlamaya şaşkınlık. Bu duyguları gizlemeye çalışan masumda da mikro ya da bastırılmış ifade çıkabilir.",
+   "context": "",
+   "hook": "Mikro “bir duygu var” der, “yalan var” demez.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Mikro ve bastırılmış ifadeler"
+  },
+  {
+   "id": "ek-tl05-10",
+   "topic": "yuz",
+   "title": "Güvenilir yüz kasları",
+   "front": "Neden bazı kaslar “güvenilir”dir?",
+   "back": "İnsanlardan her kası istemli hareket ettirmeleri ve duygu pozu vermeleri istendi: bazı hareketleri çok az kişi isteyerek yapabiliyor; örneğin yalnızca yaklaşık %10’u çene kasını oynatmadan dudak köşelerini aşağı çekebiliyor; ama aynı kişiler üzüntü, keder ya da yasta bu hareketi gösterir. Bu kasları istemli hareket ettirmeyi öğretmek genellikle yüzlerce saat sürer. Mantık (henüz test edilmemiş, sinirbilimcilerin makul bulduğu bir hipotez): kasa sahte ifade için mesaj gönderemeyen, duygu onu çalıştırdığında “dur” mesajı da gönderemez. Diğer gizleme yolları: maskelemek (genelde gülümsemeyle; alın ve üst kapaktaki işaretleri örtmez) ya da karşıt kasları germek (keyif gülümsemesini dudak bastırıp çene kasını yukarı iterek azaltmak); ama karşıt kaslar yüzü doğal olmayan, katı, denetimli gösterebilir: bu da ipucudur.",
+   "context": "",
+   "hook": "Yapamadığın kası durduramazsın da.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-11",
+   "topic": "yuz",
+   "title": "Üzüntü kaşı",
+   "front": "Üzüntünün güvenilir alın işareti nedir?",
+   "back": "Kaşların iç uçları yukarı çekilir; genelde üst göz kapağı üçgenleşir ve alnın ortasında kırışıklık oluşur. Üzüntü, keder, sıkıntı ve muhtemelen suçlulukta görülür. Test edilenlerin %15’inden azı bunu isteyerek yapabildi: sahte gösterimde olmamalı, gizleme çabasına rağmen gerçek üzüntüde görülmeli. Duygu zayıfsa görünüm aynı ama daha küçüktür; örüntü bilinirse hafif hâlleri de, gerçek hayatta hareket görüldüğü için, fark edilebilir.",
+   "context": "",
+   "hook": "İç kaş uçları yukarı: üzüntü, taklidi zor.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-12",
+   "topic": "yuz",
+   "title": "Korku kaşı",
+   "front": "Korkunun güvenilir alın işareti nedir?",
+   "back": "Kaşlar hem kalkar hem birbirine çekilir: korku, endişe, tedirginlik ya da dehşette. Bu birleşimi isteyerek yapmak son derece zordur: test edilenlerin %10’undan azı yapabildi. Korkuyu genelde işaretleyen kalkık üst kapak ve gergin alt kapak denetlemesi kolay olduğu için korku gizlenirken kaybolabilir; kaş pozisyonu kalma olasılığı daha yüksektir.",
+   "context": "",
+   "hook": "Kalkık ve çatık kaş: korkunun kalan izi.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-13",
+   "topic": "yuz",
+   "title": "Öfke ve şaşkınlık kaşları güvenilir değildir",
+   "front": "Kaş indirme ve kaş kaldırma neden güvenilir ipucu değildir?",
+   "back": "Herkes yapabilir: sahte ifadelerde görülür ve kolayca gizlenir. En sık görülen yüz ifadeleridir: konuşmada vurgu, ünlem ya da soru işareti, inanmama ve kuşku amblemi olarak kullanılır. Darwin kaşları indirip birbirine çeken kasa “zorluk kası” dedi: ağır bir şey kaldırmaktan karmaşık bir hesap çözmeye her türlü zorlukta, şaşkınlık ve yoğunlaşmada görülür. Öfke ve şaşkınlığın dışındaki duyguların ayırt edici kaş-kapak hareketi yoktur.",
+   "context": "",
+   "hook": "Çatık kaş öfke de olabilir, zor bir hesap da.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-14",
+   "topic": "yuz",
+   "title": "İncelen dudaklar",
+   "front": "Ağız bölgesindeki güvenilir öfke işareti nedir?",
+   "back": "Dudakların incelmesi: kırmızı kısım daha az görünür ama dudaklar içe çekilmez ve illa bastırılmaz. Çoğu kişi bunu isteyerek yapamaz; Ekman bunun çoğu zaman kişi öfkelendiğinin farkına varmadan bile ortaya çıktığını gözlemledi. İnce bir harekettir ve gülümsemeyle kolayca örtülür.",
+   "context": "",
+   "hook": "Kişi fark etmeden dudakları incelir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-15",
+   "topic": "yalan",
+   "title": "Güvenilir kaslarda Othello ve Brokaw",
+   "front": "Güvenilir kaslar hangi durumlarda yanıltabilir?",
+   "back": "Othello: haksız suçlanmaktan korkan masum, korkulu görünürse yalancı sanılacağını düşünüp korkusunu gizlemeye çalışır ve korku yalnızca bastırması zor kaşlarda kalır; yakalanmaktan korkan yalancı da aynısını gösterir. Brokaw: psikopatlar ve doğal yalancılar güvenilir kasları bile olağanüstü bastırabilir; birçok karizmatik lider böyle usta oyunculardır. Safire’ye göre Papa II. Jean Paul 1983 Polonya ziyaretinde General Jaruzelski ile gülümsemeler ve el sıkışmalar sergiledi ve ifadelerini ayarladı: kilise ile devlet gizli bir anlaşmaya varmıştı. Enver Sadat ise gençken Mussolini’nin güç ifadelerini aynada taklit etmeye çalıştı ama yüz kasları yalnızca yoruldu ve ağrıdı; yine de 1973’te Suriye-Mısır sürpriz saldırısını gizlice kurdu: aldatma yüz becerisi gerektirmez, yalnızca yüz yüze aldatmada gerekir; Weizman’a göre Sadat duygularını saklamazdı.",
+   "context": "Ekman “yalancı” kelimesini aşağılayıcı anlamda kullanmaz; bazı yalanları ahlaken savunulabilir bulur.",
+   "hook": "Usta oyuncunun güvenilir kası bile güvenilmez.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-16",
+   "topic": "yuz",
+   "title": "Woody Allen ve Stanislavski sorunu",
+   "front": "Güvenilir kasların yorumunu bozan diğer iki durum nedir?",
+   "back": "Konuşma vurgusu: çoğu kişi kelimeleri kaş kaldırarak ya da indirerek vurgular; çok azı üzüntü ya da korku kaşını kullanır. Woody Allen kelimeleri vurgularken genelde kaşlarının iç uçlarını kaldırır: hüzünlü, empatik görünümünün bir parçası. Bunu yapanlar bu kaslara isteyerek erişebilir; sahte ifadede kullanabilir ve gizleyebilir; şüpheli bu hareketleri sık vurgu olarak kullanıyorsa bu kaslara güvenilemez. Stanislavski tekniği: duyguyu hatırlayıp yeniden yaşamak; ifadeler istemli değil, yeniden yaşanan duygunun ürünüdür; isteyerek yapamayanlar bu teknikle üzüntü ya da korku kaşlarını gösterebilir. Bunu kullanan yalancının performansı bir anlamda sahte değildir. Daha kötüsü kendi yalanına inanan yalancıdır: yakalanamaz; yalnızca yalan söylediğini bilen yalancı yakalanabilir.",
+   "context": "",
+   "hook": "Vurgu için iç kaşı kaldıran kişide üzüntü kaşı güvenilmez.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-17",
+   "topic": "yuz",
+   "title": "Gözler: beş bilgi kaynağı",
+   "front": "Gözler “ruhun aynası” mıdır?",
+   "back": "Mead’in aktardığı Sovyet profesöre göre gözler yalan söyleyebilir: hissetmediğin bağlılığı, dinginliği ya da şaşkınlığı gözlerinle gösterebilirsin. Beş kaynak var, üçü ipucu verir. 1) Göz çevresi kasları (kapak şekli, görünen beyaz ve iris): isteyerek hareket ettirmek ve bastırmak kolaydır; mikro ya da bastırılmış ifade dışında pek sızmaz. 2) Bakış yönü: üzüntüde aşağı, utanç ya da suçlulukta aşağı veya yana, iğrenmede yana; ama herkes yalancının gözünü kaçırdığını bildiği için suçlu yalancı bile pek kaçırmaz; denetlemek kolaydır. 100 kadınla evlenmiş olabilecek Giovanni Vigliotto’nun bir kurbanı onu çeken şeyin doğrudan gözlerine bakan “dürüst özelliği” olduğunu söyledi.",
+   "context": "",
+   "hook": "Göz kaçırmamak dürüstlük değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gözler ve otonom işaretler"
+  },
+  {
+   "id": "ek-tl05-18",
+   "topic": "yuz",
+   "title": "Göz kırpma, göz bebeği ve gözyaşı",
+   "front": "Gözlerdeki hangi işaretler daha umut vericidir?",
+   "back": "3) Göz kırpma: istemli de yapılabilir ama duygusal uyarılmada istemsizce artar. 4) Göz bebeği büyümesi: otonom sinir sistemiyle olur, istemli yolu yoktur. Bu ikisi kişinin uyarıldığını gösterir ama hangi duygu olduğunu göstermez (heyecan, öfke ya da korku); yalnızca herhangi bir duygunun kanıtı yalanı ele verecekse ve masumun yanlış yargılanma korkusu elenebiliyorsa değerlidir. 5) Gözyaşı: yalnızca bazı duygularda (sıkıntı, üzüntü, rahatlama, bazı keyif biçimleri, kontrolsüz kahkaha); diğer işaretler gizlense de sıkıntı ya da üzüntüyü sızdırabilir (Ekman kaşların da göstereceğini ve gözyaşı başlarsa kişinin gizlenen duyguyu çabucak kabul edeceğini bekler); kahkaha bastırıldıysa keyif gözyaşı sızmaz.",
+   "context": "",
+   "hook": "Kırpma ve göz bebeği: bir duygu var; hangisi, bilinmez.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gözler ve otonom işaretler"
+  },
+  {
+   "id": "ek-tl05-19",
+   "topic": "yuz",
+   "title": "Kızarma, solma, terleme",
+   "front": "Yüzdeki otonom değişimler neyi gösterebilir?",
+   "back": "Gizlemesi zordur. Terlemenin her duyguda mı yoksa yalnızca bir-iki duyguda mı olduğu bilinmiyor. Kızarmanın mahcubiyet, utanç ve belki suçluluk işareti olduğu varsayılır (kadınlarda daha yaygın olduğu söylenir, nedeni bilinmiyor): yalancının gizlediği şeyden utandığını sızdırabilir ya da gizlenen şey utancın kendisi olabilir. Yüz öfkede de kızarır; utanç kızarmasından nasıl ayrıldığı bilinmiyor (miktar, bölge ya da süre farklı olabilir); Ekman yüzün yalnızca öfke denetlenmezken ya da patlamak üzereyken kızardığını, o zaman başka öfke işaretleri de olacağını tahmin eder. Daha denetimli öfkede ve korkuda yüz beyazlayabilir (solma) ve ifadeler gizlense bile sızabilir. Gözyaşı, kızarma ve solma şaşırtıcı derecede az araştırılmıştır.",
+   "context": "",
+   "hook": "Solma ifadesi gizlenmiş öfke ya da korkuyu sızdırabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gözler ve otonom işaretler"
+  },
+  {
+   "id": "ek-tl05-20",
+   "topic": "yuz",
+   "title": "Asimetri: sahteliğin işareti",
+   "front": "Asimetrik ifade nedir ve neden sahteliği gösterir?",
+   "back": "Asimetrik ifadede aynı hareketler iki tarafta da vardır ama bir tarafta daha güçlüdür; yalnız bir tarafta olan (tek taraflı) ifadeyle karıştırılmamalı: tek taraflı hareketler aşağılama dışında (bir tarafta kalkan üst dudak ya da gerilen köşe) duygu değil amblemdir (göz kırpma, kuşkuyla tek kaş). Sackeim ve arkadaşları Ekman’ın fotoğraflarını ikiye bölüp çift-sol ve çift-sağ yüzler yaptı ve duygunun sol tarafta daha güçlü olduğunu ileri sürdü; ama mutlu fotoğraflarda fark yoktu. Fotoğrafçı olarak Ekman yalnızca mutlu fotoğrafların gerçek (modelleri keyif alırken yakalamıştı), diğerlerinin istemli kas hareketleri olduğunu biliyordu. Beyin yarıküreleri istemli hareketi yönetir, istemsiz ifadeler daha ilkel bölgelerden gelir: asimetri istemli, poz verilmiş ifadede çıkar. Çoğu araştırmacı artık hissedilmeyen gülümsemede ana gülümseme kasının bir tarafta daha güçlü çalıştığında hemfikir (sağ ellilerde genelde sol taraf).",
+   "context": "",
+   "hook": "Çarpık gülümseme genellikle hissedilmeyen gülümsemedir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-21",
+   "topic": "yuz",
+   "title": "Olumsuz ifadelerde asimetri",
+   "front": "Asimetri olumsuz duygularda nasıl görünür ve insanlar fark edebilir mi?",
+   "back": "İstemli yapıldığında: öfkedeki kaş indirme genelde solda, iğrenmedeki burun kırıştırma ve korkudaki dudak germe genelde sağda daha güçlü; kendiliğinden gösterimde değil. Ekman asimetrinin kesin ölçüm olmadan görülemeyeceğini düşünüyordu; yanıldı: insanlardan ifadelerin simetrik olup olmadığını yargılamaları istenince ağır çekim ve tekrar olmadan bile şanstan çok daha iyi yaptılar (başka bir şey yapmak zorunda olmadan; konuşmanın dikkat dağıtıcıları altında ne olacağı bilinmiyor). Kesin kanıt değildir: bazı gerçek ifadeler asimetriktir, bazı sahteler simetrik. Yalan yakalayıcı tek bir ipucuna güvenmemeli: yüz ipuçları ses, söz ya da bedenle doğrulanmalı; yüzde de tekrarlanmalı ve başka bir yüz ipucuyla teyit edilmeli.",
+   "context": "",
+   "hook": "Tek ipucuyla karar verme.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-22",
+   "topic": "yuz",
+   "title": "Zamanlama: çok uzun ifade",
+   "front": "İfadenin süresi neden sahteliği gösterebilir?",
+   "back": "Zamanlama toplam süre, başlama (onset) ve bitiş (offset) süresidir. Uzun süren ifadeler (kesin olarak 10 saniye ya da daha fazla, genelde 5 saniye) muhtemelen sahtedir: zirve deneyimler (en yüksek coşku, kükreyen hiddet, depresyonun dibi) dışında gerçek ifadeler birkaç saniyeden uzun kalmaz; o uç hâllerde bile genelde birçok kısa ifade görülür. Uzun ifadeler genellikle amblem ya da alaycı (mock) ifadelerdir.",
+   "context": "",
+   "hook": "Beş saniyeyi geçen ifade muhtemelen oyundur.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-23",
+   "topic": "yuz",
+   "title": "Gerçek şaşkınlık bir saniyeden kısadır",
+   "front": "Şaşkınlığın zamanlaması neden kesin bir kuraldır?",
+   "back": "Başlama, bitiş ve süre gerçek şaşkınlıkta bir saniyeden kısadır; daha uzunsa alaycı şaşkınlık (şaşkınmış gibi oynamak), şaşkınlık amblemi (şaşkınlığa gönderme) ya da sahte şaşkınlıktır. Şaşkınlık her zaman çok kısadır: kişi beklenmedik olayı anlayana kadar sürer. Çoğu kişi şaşkınlığı taklit edebilir ama doğalın hızlı başlama ve bitişiyle çok azı. Haber: silahlı soygundan yanlışlıkla mahkûm edilen Wayne Milton, savcı jüri suçlu dediğinde yüzünün düştüğünü görüp yeni kanıt aradıktan sonra serbest bırakıldı.",
+   "context": "",
+   "hook": "Uzayan şaşkınlık sahtedir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-24",
+   "topic": "yuz",
+   "title": "Bağlama göre başlama ve bitiş",
+   "front": "Diğer duygularda zamanlama nasıl ipucu verir?",
+   "back": "Diğer ifadeler bir saniyede yanıp sönebilir ya da birkaç saniye sürebilir; başlama ve bitiş ani ya da yavaş olabilir: bağlama bağlıdır. Mizah anlayışı olmayan, hafızası kötü patronun dördüncü kez anlattığı sıkıcı fıkraya keyif taklit eden ast: gülümsemenin ne kadar hızlı belirmesi gerektiği esprinin yavaş mı ani mi kurulduğuna, ne kadar sürede sönmesi gerektiği fıkranın türüne bağlıdır. Herkes bir tür gülümseme yapabilir ama yalancı başlama ve bitişi bağlamın gerektirdiğine doğru ayarlayamayabilir.",
+   "context": "",
+   "hook": "Fıkraya göre gülümseme: ne zaman başlar, ne zaman söner?",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-25",
+   "topic": "yuz",
+   "title": "Konuşma akışında yer",
+   "front": "İfadenin söze ve harekete göre yeri neyi gösterir?",
+   "back": "Öfke taklit eden biri “Davranışından bıktım” diyorsa öfke ifadesi sözlerden sonra gelirse, başta ya da hemen önce gelmesinden daha muhtemel sahtedir. Beden hareketine göre konumda daha az esneklik vardır: “bıktım” derken masaya yumruk vuran kişide öfke ifadesi yumruktan sonra gelirse muhtemelen sahtedir. Beden hareketiyle eşzamanlı olmayan ifadeler aldatma ipucudur.",
+   "context": "",
+   "hook": "Yumruktan sonra gelen öfke yüzü: sahte.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-26",
+   "topic": "yuz",
+   "title": "Gülümseme küçümsenen ifadedir",
+   "front": "Gülümseme neden diğer ifadelerden farklıdır?",
+   "back": "Keyfi göstermek tek kas ister; diğer duyguların çoğu üç-beş kas gerektirir. En kolay tanınan ifadedir: diğerlerinden daha uzaktan (yaklaşık 90 metre) ve daha kısa sürede görülür. Karşılık vermemek zordur (fotoğraftaki gülümsemeye bile); reklamcılar insanların gülümsemeye bakmayı sevdiğini bilir. Onlarca gülümseme vardır, görünümleri ve mesajları farklıdır. İnsanlar hemşirelerin gülümsemelerinden gerçeği (güzel film) sahteden (kanlı filmi gizlerken) ayıramadı: şans düzeyi; Ekman bunu gülümseme ailesinin ne kadar geniş olduğunu bilmemeye bağlar.",
+   "context": "",
+   "hook": "Onlarca gülümseme var; sahteyi ayırmak için hepsini bil.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-27",
+   "topic": "yuz",
+   "title": "Hissedilen gülümseme",
+   "front": "Gerçek (hissedilen) gülümseme nasıl oluşur?",
+   "back": "Ortak öğe zigomatik majör kasıdır: elmacık kemiğinden dudak köşelerine uzanır, köşeleri açılı olarak yukarı çeker; güçlü çalışınca dudakları gerer, yanakları kaldırır, göz altını torbalar ve göz köşelerinin ötesinde kaz ayakları oluşturur (bazılarında burun ucunu hafifçe indirir, bazılarında kulak yanındaki deriyi çeker). Hissedilen gülümsemede alt yüzde başka kas yoktur; üst yüzde yalnızca gözü çevreleyen kas gerilebilir. Duygu ne kadar güçlüyse gülümseme o kadar uzun ve yoğundur. Ekman’a göre tüm olumlu duygular (birinden keyif almak, rahatlamanın mutluluğu, dokunsal, işitsel ya da görsel haz, eğlenme, hoşnutluk) hissedilen gülümsemeyle gösterilir; yalnızca zamanlama ve yoğunlukta ayrışır.",
+   "context": "",
+   "hook": "Tek kas + gözü saran kas = hissedilen gülümseme.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-28",
+   "topic": "yuz",
+   "title": "Korku ve aşağılama “gülümsemeleri”",
+   "front": "Korku gülümsemesi ve aşağılama gülümsemesi neden yanlış adlandırmadır?",
+   "back": "Korku gülümsemesi: risorius kası dudak köşelerini yatay olarak kulaklara doğru çekip dudakları dikdörtgen yapar; adı Latince gülmekten gelir ama esas olarak korkuda görülür; köşeler bazen yukarı eğildiği için çok gerilmiş bir gülümsemeye benzer; korkuda bu ağza kalkık ve çatık kaşlar ile kalkık üst kapak eşlik eder. Aşağılama gülümsemesi: dudak köşelerindeki kasın gerilmesi, köşede kas şişkinliği, çoğu zaman gamze ve köşelerin hafifçe yukarı eğilmesi; olumlu duyguyla pek ilgisi yoktur; fark: gerilmiş köşeler aşağılamada vardır, hissedilen gülümsemede yoktur. Aşağılama tek taraflı da olabilir: bir köşe gerilip hafifçe kalkar.",
+   "context": "",
+   "hook": "Dikdörtgen ağız korkudur; gerilmiş köşe aşağılamadır.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-29",
+   "topic": "yuz",
+   "title": "Bastırılmış (sönümlü) ve sefil gülümseme",
+   "front": "Sönümlü gülümseme ile sefil gülümseme nasıl ayrılır?",
+   "back": "Sönümlü gülümseme: kişi gerçekten olumlu duygu hisseder ama daha az yoğun görünmek ister: dudak bastırma, köşeleri germe, alt dudağı yukarı itme, köşeleri aşağı çekme (biri ya da birkaçı) gülümsemeye karışır. Sefil gülümseme olumsuz duyguyu kabul eder, gizlemeye çalışmaz: sefil olmaya yüzsel bir yorumdur; kişi şimdilik itiraz etmeyecek, katlanacaktır. Ekman bunu laboratuvarda gizli kameranın farkında olmadan kanlı filmi izleyenlerde (filmin ne kadar korkunç olduğunu ilk fark ettiklerinde) ve depresyondaki hastalarda gördü. Sıklıkla asimetriktir; olumsuz bir ifadenin üstüne eklenir ya da hemen ardından gelir. Korku, öfke ya da sıkıntıyı denetleme çabasını kabul ediyorsa sönümlüye benzer (dudak bastırma, çene kasıyla itilen alt dudak); temel fark: sefil gülümsemede göz çevresi kası hiç yoktur (keyif yok); kaşlar ve alın kabul edilen olumsuz duyguyu da gösterebilir.",
+   "context": "",
+   "hook": "Sönümlüde göz kası var, sefilde yok.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-30",
+   "topic": "yuz",
+   "title": "Keyif karışımları",
+   "front": "Olumlu duygular diğer duygularla nasıl karışır?",
+   "back": "Keyifli öfke (zalim, sadist gülümseme): dudaklar incelir, bazen üst dudak kalkar, öfke kaşları ve kapakları. Keyifli aşağılama: köşe gerilmesi. Keyifli üzüntü (gözyaşı filmleri): köşeler hem aşağı hem yukarı çekilir ya da gülümseme üzüntü alnıyla birleşir. Keyifli korku (korku filmleri): korku alnı + yatay gerilmiş dudaklarla gülümseme. Keyifli heyecan: üst kapak kalkar (Harpo Marx’ın neşeli gülümsemesi; muziplik yaparken keyifli öfke gülümsemesi). Keyifli şaşkınlık: kaş kalkar, çene düşer, üst kapak kalkar ve gülümseme.",
+   "context": "",
+   "hook": "Gülümseyen ama incelen dudak: zalim gülümseme.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-31",
+   "topic": "yuz",
+   "title": "Flört ve mahcubiyet gülümsemesi",
+   "front": "Bakışla birleşen iki gülümseme nedir?",
+   "back": "Flört gülümsemesi: hissedilen gülümseme; ilgilenilen kişiden yüzünü ve bakışını çevirmiş hâlde bir an ona göz atmak, bakış tekrar kayarken fark edilecek kadar uzun. Mona Lisa’yı olağandışı kılan, Leonardo’nun onu böyle bir anın ortasında, bir yöne dönük ama ilgisinin nesnesine yan bakarken resmetmesidir; gerçekte bakış kayması bir an sürer. Mahcubiyet gülümsemesi: bakış aşağı ya da yana, karşıdakinin gözüyle karşılaşmadan; bazen gülümseme sırasında çene ucunun bir anlık yukarı kalkması; başka bir biçimi sönümlü gülümseme + aşağı ya da yana bakış.",
+   "context": "",
+   "hook": "Bakışı kaçırıp bir an çalan gülümseme: flört.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-32",
+   "topic": "yuz",
+   "title": "Chaplin gülümsemesi",
+   "front": "Chaplin gülümsemesi nedir?",
+   "back": "Çoğu kişinin isteyerek hareket ettiremediği bir kasla yapılır; dudaklar hissedilen gülümsemeden çok daha dik açıyla yukarı kalkar. Charlie Chaplin bunu yapabiliyordu; alametifarikasıydı. Gülümsemeye gülümseyen, kendini beğenmiş bir gülümsemedir.",
+   "context": "",
+   "hook": "Gülümsemeye gülümseyen dik açılı gülüş.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-33",
+   "topic": "yuz",
+   "title": "Yumuşatıcı ve boyun eğme gülümsemesi",
+   "front": "Yumuşatıcı (qualifier) ve boyun eğme (compliance) gülümsemesi ne işe yarar?",
+   "back": "İstemli yapılan dört gülümsemeden ikisi (genelde biraz asimetrik). Yumuşatıcı: nahoş ya da eleştirel bir mesajın sert kenarını alır; eleştirilen kişiyi çoğu zaman karşılık gülümsemeye hapseder; hızlı, ani başlar; köşeler gerilebilir, alt dudak bir an hafifçe itilebilir; çoğu zaman baş sallama ve başın hafifçe aşağı ve yana eğilmesiyle eleştirilene biraz yukarıdan bakılır. Boyun eğme: acı bir hapın itirazsız yutulacağını kabul eder; kimse mutlu sanmaz; istenmeyen bir kaderi kabul ettiğini gösterir; yumuşatıcıya benzer ama o baş pozisyonu yoktur; kaşlar bir an kalkabilir, iç çekiş duyulabilir ya da omuz silkilir.",
+   "context": "",
+   "hook": "Eleştiriyi yumuşatan gülüş; kaderi kabul eden gülüş.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-34",
+   "topic": "yuz",
+   "title": "Eşgüdüm ve dinleyici gülümsemesi",
+   "front": "Eşgüdüm ve dinleyici gülümsemesi nedir?",
+   "back": "Eşgüdüm gülümsemesi iki ya da daha fazla kişi arasındaki alışverişi düzenler: kibar, işbirlikçi; uzlaşma, anlama, bir şeyi yapma niyeti ya da karşıdakinin doğru davranışını kabul etmeyi pürüzsüz gösterir; hafif, genelde asimetrik, göz çevresi kası olmadan. Dinleyici gülümsemesi özel bir eşgüdüm gülümsemesidir: konuşana her şeyin anlaşıldığını, tekrar gerekmediğini bildirir; “hı hı”, “güzel” ve baş sallamanın eşdeğeri; konuşan dinleyiciyi mutlu sanmaz, devam etme cesareti alır. Dört istemli gülümseme bazen gerçek gülümsemeyle yer değiştirebilir: yumuşatıcı mesaj vermekten, boyun eğmekten, dinlemekten ya da eşgüdümden keyif alan kişi gerçek gülümseme gösterebilir.",
+   "context": "",
+   "hook": "Dinleyici gülümsemesi = yüzle “hı hı”.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-35",
+   "topic": "yuz",
+   "title": "Sahte gülümseme: tek yalan söyleyen",
+   "front": "Sahte gülümsemeyi gerçeğinden ne ayırır?",
+   "back": "Karşıdakini hissedilmeyen olumlu duygu olduğuna ikna etmeye çalışır; hiçbir şey hissedilmiyor olabilir ya da olumsuz duygular maskeleniyordur. Sefil gülümseme keyif olmadığını kabul eder; sahte gülümseme yanıltır: yalan söyleyen tek gülümsemedir. İşaretleri: daha asimetriktir; göz çevresi kası yoktur: hafif-orta sahte gülümsemede kalkık yanak, göz altı torbası, kaz ayağı ve kaşın hafif inmesi görülmez; geniş sahte gülümsemede zigomatik kas yanağı kaldırır, göz altını toplar, kaz ayağı yapar ama kaşı indirmez (aynada yavaş yavaş büyüyen bir gülümseme yapıp dene); bitişi uygunsuzdur: çok ani düşer ya da basamaklı söner (azalır, tutulur, sonra kaybolur ya da bir basamak daha iner). Maske olarak yalnızca alt yüzü ve alt kapağı örter: alındaki güvenilir korku ya da sıkıntı kasları kalabilir; alt yüzde de gizlenen duygunun izleri karışım gibi kalabilir.",
+   "context": "",
+   "hook": "Kaş inmiyor, basamaklı sönüyor, alın başka şey söylüyor.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-36",
+   "topic": "yuz",
+   "title": "Hemşirelerin gülümsemeleri",
+   "front": "Hemşire deneyinde gülümsemeler ölçülünce ne bulundu?",
+   "back": "Yalnızca iki işaret ölçüldü: göz çevresi kasının yokluğu ve iğrenme (burun kırıştırma) ya da aşağılama (köşe gerilmesi) izleri. Sonuç güçlü ve tahmin edildiği gibiydi: dürüst görüşmede hissedilen gülümsemeler sahtelerden fazlaydı ve iğrenme ya da aşağılama sızdıran gülümseme yoktu; aldatıcı görüşmede sızıntı gülümsemeleri çıktı ve sahte gülümsemeler hissedilenlerden fazlaydı. Aynı videoları izleyen insanlar şanstan iyi yapamadı: ya ölçülen şey görülemeyecek kadar ince ya da insanlar neye bakacağını bilmiyor; sonraki çalışma göz kasını ve sızıntı gülümsemelerini tanımayı öğretip test edecekti.",
+   "context": "",
+   "hook": "Yalanda gülümseme sayısı değil, türü değişir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-37",
+   "topic": "yalan",
+   "title": "Yüzdeki ipuçlarının özeti",
+   "front": "Yüzdeki aldatma ipuçları nelerdir ve ne kadar kesin bilgi verirler?",
+   "back": "Mikro ifadeler, bastırılmış ifadeler, güvenilir kaslardaki sızıntı, göz kırpma, göz bebeği büyümesi, gözyaşı, kızarma ve solma, asimetri, zamanlama hataları, konum hataları ve sahte gülümsemeler. Bazıları sızıntıdır (gizlenen bilgiyi ele verir), bazıları aldatma ipucu (bir şey gizlendiğini ama ne olduğunu değil), bazıları ifadenin sahte olduğunu işaretler. Kesinlikleri farklıdır: bazıları tam olarak hangi duygunun hissedildiğini, bazıları yalnızca olumlu mu olumsuz mu olduğunu, bazıları yalnızca bir duygu olduğunu gösterir. Kişinin başka türlü hiç duygu hissetmeyeceği bir durumda bu bile yeterli olabilir; bazen hangi duygu olduğu gerekir: yalana, şüphelinin hikâyesine, duruma ve duygunun gizlenmesi için yalan dışındaki açıklamalara bağlıdır.",
+   "context": "Kitabın ekindeki tablolar ipuçlarını davranışa ve verdiği bilgiye göre özetler.",
+   "hook": "Her ipucu aynı şeyi söylemez: hangi duygu, hangi yön, ya da yalnız “bir şey var”.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Özet"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl05-q01",
+   "topic": "yalan",
+   "q": "Piramidal sistem hasarı olan hasta ne yapamaz?",
+   "opts": [
+    "Kendiliğinden gülümseyemez",
+    "İstendiğinde gülümseyemez",
+    "Hiç gülümseyemez",
+    "Konuşamaz"
+   ],
+   "a": 1,
+   "why": "Fıkra duyunca gülümser; yüzle yalan söyleyemez.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Yüzün çift sistemi"
+  },
+  {
+   "id": "ek-tl05-q02",
+   "topic": "yalan",
+   "q": "Mikro ifade bastırılmış ifadeden nasıl ayrılır?",
+   "opts": [
+    "Mikro daha uzundur",
+    "Mikro tam ama çok kısadır; bastırılmış ifade yarıda kesilir, daha uzun sürer",
+    "Aynı şeydir",
+    "Mikro yalnız ağızda olur"
+   ],
+   "a": 1,
+   "why": "Bastırılmış ifadede kesinti fark edilebilir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Mikro ve bastırılmış ifadeler"
+  },
+  {
+   "id": "ek-tl05-q03",
+   "topic": "yalan",
+   "q": "Hangisi güvenilir (taklidi zor) bir kas hareketidir?",
+   "opts": [
+    "Kaşları indirmek",
+    "Kaşları kaldırmak",
+    "Kaşların iç uçlarını kaldırmak",
+    "Göz kırpmak"
+   ],
+   "a": 2,
+   "why": "%15’ten azı isteyerek yapabildi.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-q04",
+   "topic": "yalan",
+   "q": "Korkunun güvenilir alın işareti hangisidir?",
+   "opts": [
+    "Kalkık ve birbirine çekilmiş kaşlar",
+    "İnik kaşlar",
+    "Tek kaş",
+    "Kalkık üst kapak"
+   ],
+   "a": 0,
+   "why": "%10’dan azı isteyerek yapabildi; kapaklar kolay denetlenir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Güvenilir kaslar"
+  },
+  {
+   "id": "ek-tl05-q05",
+   "topic": "yalan",
+   "q": "Göz kırpma ve göz bebeği büyümesi neyi gösterir?",
+   "opts": [
+    "Hangi duygunun hissedildiğini",
+    "Yalnızca bir duygusal uyarılma olduğunu",
+    "Yalan olduğunu",
+    "Mutluluğu"
+   ],
+   "a": 1,
+   "why": "Heyecan, öfke ya da korku olabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gözler ve otonom işaretler"
+  },
+  {
+   "id": "ek-tl05-q06",
+   "topic": "yalan",
+   "q": "Gerçek şaşkınlık ne kadar sürer?",
+   "opts": [
+    "Bir saniyeden kısa",
+    "3–5 saniye",
+    "10 saniye",
+    "Değişir"
+   ],
+   "a": 0,
+   "why": "Uzarsa alaycı, amblem ya da sahte şaşkınlıktır.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-q07",
+   "topic": "yalan",
+   "q": "Masaya yumruk vurduktan sonra beliren öfke ifadesi neyi düşündürür?",
+   "opts": [
+    "Gerçek öfke",
+    "Sahte öfke",
+    "Korku",
+    "Hiçbir şey"
+   ],
+   "a": 1,
+   "why": "Bedenle eşzamanlı olmayan ifade ipucudur.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-q08",
+   "topic": "yalan",
+   "q": "Geniş bir gülümsemede gerçeği sahteden ayıran nedir?",
+   "opts": [
+    "Kaz ayakları",
+    "Kalkık yanak",
+    "Kaşın hafifçe inmesi",
+    "Gözlerin kısılması"
+   ],
+   "a": 2,
+   "why": "Diğerlerini yalnız zigomatik kas da yapar.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-q09",
+   "topic": "yalan",
+   "q": "Sefil gülümsemeyi sönümlü gülümsemeden ne ayırır?",
+   "opts": [
+    "Dudak bastırma",
+    "Göz çevresi kasının yokluğu",
+    "Asimetri",
+    "Süre"
+   ],
+   "a": 1,
+   "why": "Sönümlüde keyif vardır, sefilde yoktur.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  },
+  {
+   "id": "ek-tl05-q10",
+   "topic": "yalan",
+   "q": "Yalan söyleyen tek gülümseme hangisidir?",
+   "opts": [
+    "Sefil",
+    "Dinleyici",
+    "Sahte",
+    "Yumuşatıcı"
+   ],
+   "a": 2,
+   "why": "Hissedilmeyen olumlu duyguyu iddia eder.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Gülümseme ailesi"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl05-s01",
+   "topic": "yalan",
+   "scene": "Bir satış toplantısında müşteri teklifini duyunca kocaman gülümsüyor; yanakları kalkık, kaz ayakları var ama kaşları hiç inmiyor; alnının ortasında hafif bir kalkık-çatık kaş da beliriyor ve gülümseme basamak basamak sönüyor.",
+   "q": "Ekman’a göre ne düşünmelisin?",
+   "opts": [
+    "Çok memnun",
+    "Muhtemelen sahte gülümseme ve maskenin örtemediği endişe/korku kaşı: başka ipuçlarıyla doğrula",
+    "Kesin yalan söylüyor",
+    "Yorgun"
+   ],
+   "a": 1,
+   "why": "Kaş inmemesi, basamaklı bitiş ve alındaki güvenilir korku işareti birlikte; yine de Othello hatasına dikkat.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  },
+  {
+   "id": "ek-tl05-s02",
+   "topic": "yalan",
+   "scene": "Biri haberi duyunca dört-beş saniye boyunca kaşları kalkık, ağzı açık bir şaşkınlık ifadesinde kalıyor.",
+   "q": "Bu ne olabilir?",
+   "opts": [
+    "Gerçek şaşkınlık",
+    "Alaycı ya da sahte şaşkınlık: gerçeği bir saniyeden kısadır",
+    "Korku",
+    "Mikro ifade"
+   ],
+   "a": 1,
+   "why": "Şaşkınlık en kısa duygudur.",
+   "src": "Ekman · Telling Lies, Bölüm 5 — Yüzdeki yalan ipuçları / Sahte ifadenin işaretleri"
+  }
+ ]
+}

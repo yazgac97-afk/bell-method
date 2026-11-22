@@ -1,0 +1,357 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf06-01",
+   "topic": "duygu",
+   "title": "İğrenme: tiksinip uzaklaşma",
+   "front": "İğrenme nedir ve hangi duyularla tetiklenir?",
+   "back": "Bir tiksinme hissidir. Tükürmek istediğin bir tat, hatta tatsız bir şeyi yemeyi düşünmek; burnundan uzaklaştırmak ya da uzaklaşmak istediğin bir koku ya da nasıl kokacağını düşünmek; tadı ya da kokusu itici olabilecek bir şeyin görüntüsü; iğrenç bir olayla ilişkili sesler; kaygan, yapışkan bir şeye dokunmak.",
+   "context": "",
+   "hook": "Tükür, uzaklaştır, kaç: iğrenmenin üç refleksi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-02",
+   "topic": "duygu",
+   "title": "İğrenme kültüre göre değişir",
+   "front": "İğrendiğimiz şeyler evrensel midir?",
+   "back": "Hayır. Bir kültürde itici olan başka kültürde çekici olabilir: köpek eti, boğa testisi, çiğ balık, dana beyni herkes için iştah açıcı değildir. Aynı toplumda biri çiğ istiridyeye bayılırken diğeri yenmesini görmeye bile dayanamaz; aynı ailede çocuklar sonradan seveceği yiyeceklerden iğrenebilir.",
+   "context": "",
+   "hook": "İstiridye: birine ziyafet, birine kâbus.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-03",
+   "topic": "duygu",
+   "title": "Kurtulma ve uzaklaşma",
+   "front": "İğrenmenin tipik tepkisi nedir? En uç biçimi nedir?",
+   "back": "Nesneden kurtulmak ya da kendini nesneden uzaklaştırmak. En uç, kontrolsüz, ilkel biçiminde bulantı ve kusma olur; bu yalnızca tadından değil görüntüsünden ya da kokusundan da gelebilir. Elbette bulantı iğrenme olmadan, iğrenme de bulantı olmadan olabilir.",
+   "context": "",
+   "hook": "Uçta mide ağza gelir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-04",
+   "topic": "duygu",
+   "title": "İnsanlardan ve fikirlerden iğrenmek",
+   "front": "Tat ve koku dışında neler iğrenme uyandırabilir?",
+   "back": "İnsanların görünüşü ve davranışları, hatta fikirler. Bazıları sakat, şekli bozuk ya da çirkin birini, açık yarası olan yaralıyı, kanı ya da ameliyatı görünce iğrenir. Bir kediye ya da köpeğe kötü davranan ya da işkence eden kişi; başkalarının cinsel sapkınlık saydığı şeyler; aşağılayıcı sayılan bir yaşam felsefesi ya da insanlara davranış biçimi iğrendirebilir.",
+   "context": "",
+   "hook": "Hayvana eziyet eden adam: midene dokunan insan.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-05",
+   "topic": "duygu",
+   "title": "Hafif iğrenme",
+   "front": "İğrenmenin hafif ucu nasıldır? Örnekler?",
+   "back": "Hafif bir hoşlanmama, yüz çevirme; uzaklaşma ve kurtulma dürtüleri bastırılabilir ama hoşlanmama sürer. Ev sahibinin yeni yemeğinin kokusuna hafif iğrenme duyup yine de tadabilirsin; ağır ter kokulu biriyle temastan hoşlanmazsın ama idare edersin; arkadaşının çocuğunu cezalandırma biçimini onaylamaz, hafif iğrenirsin ama dostluk sürebilir.",
+   "context": "",
+   "hook": "Burnunu kırıştırıp yine de bir lokma almak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-06",
+   "topic": "duygu",
+   "title": "Aşağılama (contempt)",
+   "front": "Aşağılama iğrenmeden nasıl ayrılır?",
+   "back": "Aşağılama yalnızca insanlara ya da onların davranışlarına karşı duyulur; tatlara, kokulara, dokunuşlara karşı duyulmaz. Köpek pisliğine basmak iğrenme uyandırır, asla aşağılama değil; dana beyni yeme fikri iğrendirebilir ama aşağılama uyandırmaz; o tür şeyleri yiyenleri ise aşağılayabilirsin. Aşağılamada yukarıdan bakma vardır: kişiyi ya da davranışını küçümser, kendini (çoğu zaman ahlaken) üstün hissedersin. İğrenmedeki gibi ondan uzaklaşmak gerekmez.",
+   "context": "Emotions Revealed’da Ekman aşağılamayı ayrı evrensel duygu olarak ele alır.",
+   "hook": "Pisliğe iğrenirsin, pislik yiyeni aşağılarsın.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-07",
+   "topic": "duygu",
+   "title": "Alay (scorn)",
+   "front": "Alay (scorn) nedir?",
+   "back": "Aşağılamanın bir çeşidi: aşağılanan kişinin kusurlarıyla alay edilir, çoğu zaman alay edeni eğlendiren ve hedefi inciten bir mizah öğesiyle.",
+   "context": "",
+   "hook": "Kusurla dalga geçen aşağılama.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-08",
+   "topic": "duygu",
+   "title": "İğrenme ve öfke",
+   "front": "İğrenme öfkeyle nasıl birlikte görülür? Neden bazen iğrenme öfkeyi maskeler?",
+   "back": "Biri iğrenç davrandığı için ona öfkelenebilirsin: partide fazla içip dağılan kocaya karısı hem iğrenir hem öfkelenir; çocuk tacizcisi hem cinsel eylemi için iğrenme hem ahlaki suçu için öfke uyandırır. Bir davranış öfke yerine iğrenme uyandırıyorsa çoğu zaman tehdit oluşturmadığı içindir: tepki savunma ya da saldırı değil, uzaklaşmaktır. Toplumun bazı kesimlerinde öfke göstermek tabu olduğu için iğrenme öfkeyi maskelemek için kullanılır. İnsanlar çoğu zaman iğrenmenin değil öfkenin hedefi olmayı tercih eder; çünkü iğrençsen itici bulunursun. Tercih yoğunluğa ve tepkinin davranışa mı kişiye mi yöneldiğine bağlıdır.",
+   "context": "",
+   "hook": "Sarhoş koca: hem “iğrençsin” hem “sana kızgınım”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-09",
+   "topic": "duygu",
+   "title": "İğrenmeden ve aşağılamadan keyif almak",
+   "front": "İğrenmeden ve aşağılamadan keyif alınabilir mi?",
+   "back": "İğrenmeden keyif almak nadirdir; bazıları kötü koku ya da tadı arar, iğrenmeyle flört eder. Birçok kültürde çocuklar iğrenç şeylere merak duymaktan caydırılır, iğrenmekten zevk almaktan utanmayı öğrenir; bundan zevk alan yetişkin bunu saklayabilir, suçluluk duyabilir ya da farkında olmayabilir. Aşağılamadan keyif almak çok daha yaygın ve toplumca kabul görür: herkesi küçümseyen biri, küçümsemesindeki güç ve ilke nedeniyle saygı ve hayranlık bile görebilir; kibirli, kendini beğenmiş, üstten bakan bir stil. Bazıları ise aşağılamayı kabul etmeyi tehlikeli bulur; bazıları iğrenmeye hiç dayanamaz, en ufak kokuda midesi bulanır.",
+   "context": "",
+   "hook": "Kibirli bakış: aşağılamadan beslenen statü.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-10",
+   "topic": "yuz",
+   "title": "İğrenmenin ana ipuçları",
+   "front": "İğrenme yüzde en çok nerede görünür?",
+   "back": "En önemli ipuçları ağız ve burunda, daha az ölçüde alt göz kapaklarında ve kaşta: üst dudak kalkar, alt dudak kalkar ya da düşer, burun kırışır, alt göz kapakları yukarı itilir, kaş iner.",
+   "context": "",
+   "hook": "Merkez: burun ve üst dudak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-11",
+   "topic": "yuz",
+   "title": "İğrenmede alt yüz",
+   "front": "İğrenmede alt yüz ayrıntıları nelerdir?",
+   "back": "Üst dudak kalkar ve burnun ucunun görünüşü değişir. Buna burnun yanlarında ve sırtında kırışıklık eşlik edebilir; iğrenme yoğunlaştıkça burun kırışması daha olasıdır. Alt dudak kalkıp hafifçe öne çıkabilir ya da düşüp hafifçe öne çıkabilir. Yanaklar kalkar; bu alt göz kapağının görünüşünü değiştirir, göz açıklığını daraltır ve gözün altında çok sayıda çizgi ve kıvrım oluşturur.",
+   "context": "",
+   "hook": "Üst dudak yukarı, burun buruşuk, yanaklar gözü sıkıştırır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-12",
+   "topic": "yuz",
+   "title": "İğrenmede kaş önemsizdir",
+   "front": "İğrenmede kaşın rolü nedir?",
+   "back": "Kaş genellikle iner ama oldukça önemsiz bir öğedir: kaş ve üst kapak nötr olsa bile yüz iğrenmiş görünür. Kaşın inmesi ifadeyi biraz daha tam ve yoğun gösterir, fark büyük değildir.",
+   "context": "",
+   "hook": "İğrenmeyi alt yüz taşır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-13",
+   "topic": "yuz",
+   "title": "İğrenme amblemi",
+   "front": "İğrenmeyi bir amblem olarak (şu an hissetmeden) kullanmak yüzde nasıl görünür? Örnek nedir?",
+   "back": "“Geçen hafta bu lokantada hamamböceği gördüm” derken yüzü, şu an iğrenmediği belli olacak şekilde kullanmak: burnu hızla kırıştırıp yanakları ve üst dudağı hafifçe kaldırmak ya da burnu kırıştırmadan yalnızca üst dudağı kaldırmak. İki ipucu: yüzün yalnızca bir kısmı katılır (ikisi birden değil) ve ifade birkaç saniye sürmek yerine hızla yanıp söner.",
+   "context": "",
+   "hook": "Hamamböceği hikâyesi: kısa burun kırışığı = “iğrençti”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-14",
+   "topic": "yuz",
+   "title": "Oyun iğrenme",
+   "front": "Oyun (mock) iğrenme ifadesi nasıl ayırt edilir?",
+   "back": "Tam iğrenme ifadesini kullanabilir ama yüzde gereğinden uzun tutulur: iğrenmeyi oynamak.",
+   "context": "",
+   "hook": "Uzun tutulan tam ifade = oyun.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-15",
+   "topic": "yuz",
+   "title": "Yüz noktalama işaretleri ve kişilik",
+   "front": "Hangi yüz hareketleri konuşmada noktalama işareti olarak kullanılır? Bunun anlamı biliniyor mu?",
+   "back": "Hızla kaldırılan şaşkınlık kaşı ya da açılan göz kapakları; seyrek de olsa burun kırıştırma ya da hafif kalkan üst dudak; inip birbirine çekilen öfke kaşı; birbirine çekilip kalkan üzüntü kaşı. Hepsi el hareketi gibi bir kelimeyi italik yapar. Neden bazılarının elle değil yüzle vurguladığı, hangi noktalama işaretini seçtiğinin psikolojik bir anlamı olup olmadığı pek bilinmez: kişilik, çocuklukta konuşmayı öğrenirken bir ebeveyni farkında olmadan taklit ya da nöroanatomi olabilir.",
+   "context": "",
+   "hook": "Herkesin yüzde bir “italik” stili var: kaş, burun ya da üzgün kaş.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-16",
+   "topic": "yuz",
+   "title": "İğrenmenin yoğunluğu",
+   "front": "İğrenmenin yoğunluğu yüzde nasıl değişir?",
+   "back": "Hafif iğrenmede burun daha az kırışır, üst dudak daha az kalkar. Aşırı iğrenmede ikisi de artar; burun deliklerinden ağız köşelerinin dışına uzanan nazolabial kıvrım belirginleşip derinleşir; dil öne gelip ağızda görünebilir ya da dışarı çıkabilir.",
+   "context": "",
+   "hook": "Uç iğrenme: dil dışarı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-17",
+   "topic": "yuz",
+   "title": "Aşağılama ifadesi: tek taraflı",
+   "front": "Aşağılama yüzde nasıl görünür?",
+   "back": "Kapalı dudaklı iğrenme ağzının bir çeşidi: dudaklar hafifçe bastırılır ve bir taraftaki ağız köşesi kalkar (tek taraflı). Bir taraftaki üst dudak kalkıp dişler görünürse alaycı, küçümseyen bir dudak bükme eklenir. Daha hafif biçimi bir taraftaki üst dudağın zar zor kalkmasıdır.",
+   "context": "",
+   "hook": "Tek köşe yukarı = “Hıh.”",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-18",
+   "topic": "yuz",
+   "title": "Aşağılama-iğrenme karışımı",
+   "front": "Aşağılama ile iğrenme karışımı yüzde nasıl görünür?",
+   "back": "Aşağılama: dudaklar birbirine bastırılmış, ağız köşeleri sıkı ve hafifçe yukarıda, bu sefer iki tarafta (çift taraflı). İğrenme izi: alt dudağın hafifçe öne ve yukarı itilmesi ve hafifçe kırışmış burun.",
+   "context": "",
+   "hook": "İki köşe sıkı + alt dudak öne + burun hafif buruşuk.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-19",
+   "topic": "yuz",
+   "title": "İğrenme-şaşkınlık karışımı",
+   "front": "İğrenme ile şaşkınlık karışımı nasıl görünür ve çoğu zaman ne anlama gelir?",
+   "back": "Alt yüz ve alt göz kapağında iğrenme; alın ve üst kapakta şaşkınlık. Beklenmedik bir şeyden iğrenilmiş ve şaşkınlık henüz geçmemiş olabilir. Daha sık olarak gerçek bir karışım değildir: şaşkınlık kaşı iğrenmeyi vurgulamak için amblem olarak eklenir. Düz iğrenmede “ııyy” sesi, karışımda “Aman Tanrım, ne iğrenç!” denebilir.",
+   "context": "",
+   "hook": "Kaşlar yukarı + burun buruşuk = “Aman Tanrım, iğrenç!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-20",
+   "topic": "yuz",
+   "title": "İnanmama ifadesi",
+   "front": "Şaşkınlık kaşı ile iğrenme alt yüzü birleşince hangi yeni mesaj ortaya çıkar?",
+   "back": "İnanmama, kuşkuculuk: “İnanmıyorum.” Yalnızca şaşkınlık kaşı (yüz nötr) soru anlamına gelirken iğrenme ağzı eklenince mesaj inanmamaya döner. Patricia’nın ifadesinde üst göz kapağı da düşer ve ağız aşağılama-iğrenme karışımıdır; John’da üst dudak ve yanaklar kalkar, burun hafif kırışır, alt dudak kalkıp hafifçe öne çıkar, kaş inmez. Çoğu zaman başın iki yana hareketiyle birlikte görülür.",
+   "context": "",
+   "hook": "Kaş yukarı + dudak bükük + baş sallama = “Yok artık!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-21",
+   "topic": "yuz",
+   "title": "İğrenme-korku karışımı",
+   "front": "İğrenme ile korku karışımı ne anlama gelir?",
+   "back": "Alt yüz ve alt göz kapağında iğrenme; alın ve üst kapakta korku. Anlamı: iğrenç bir şeyden korkmak, ondan çekinmek. İğrenme en sık öfkeyle karışır (sonraki bölüm).",
+   "context": "",
+   "hook": "Korkan alın + buruşuk burun = “O iğrenç şey bana dokunmasın.”",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-22",
+   "topic": "yuz",
+   "title": "Tam iğrenme özeti",
+   "front": "Tam iğrenme ifadesinin ipuçlarını say.",
+   "back": "Esas olarak alt yüzde ve alt göz kapağında: üst dudak kalkık; alt dudak da kalkıp üst dudağa itilmiş ya da düşmüş ve hafifçe öne çıkmış; burun kırışık; yanaklar kalkık; alt kapağın altında çizgiler, kapak yukarı itilmiş ama gergin değil; kaş inik ve üst kapağı aşağı çekiyor.",
+   "context": "Korkuda alt kapak gergindir; iğrenmede kapak yanaklar tarafından yukarı itilir ama gergin değildir.",
+   "hook": "Buruşuk burun, kalkık dudak, sıkışmış ama gevşek alt kapak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf06-q01",
+   "topic": "duygu",
+   "q": "Hangisi aşağılama değil iğrenme uyandırır?",
+   "opts": [
+    "Bir insanın kibirli davranışı",
+    "Köpek pisliğine basmak",
+    "Birinin kopya çekmesi",
+    "Rakibin yalanı"
+   ],
+   "a": 1,
+   "why": "Aşağılama yalnızca insanlara ve davranışlarına karşı duyulur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-q02",
+   "topic": "duygu",
+   "q": "Aşağılamayı iğrenmeden ayıran öğe nedir?",
+   "opts": [
+    "Bulantı",
+    "Kendini (çoğu zaman ahlaken) üstün hissetmek",
+    "Kaçma",
+    "Kokuya tepki"
+   ],
+   "a": 1,
+   "why": "Aşağılamada küçümseme ve üstünlük vardır; uzaklaşmak gerekmez.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-q03",
+   "topic": "duygu",
+   "q": "Bir davranış öfke yerine iğrenme uyandırıyorsa bu genellikle neyi gösterir?",
+   "opts": [
+    "Tehdit büyük",
+    "Tehdit oluşturmuyor; tepki uzaklaşmak",
+    "Kişi yalan söylüyor",
+    "Kişi korkuyor"
+   ],
+   "a": 1,
+   "why": "İğrenmede savunma ya da saldırı değil uzaklaşma vardır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin deneyimi"
+  },
+  {
+   "id": "ek-uf06-q04",
+   "topic": "duygu",
+   "q": "İğrenmede en önemsiz öğe hangisidir?",
+   "opts": [
+    "Üst dudak",
+    "Burun kırışması",
+    "Kaşın inmesi",
+    "Yanakların kalkması"
+   ],
+   "a": 2,
+   "why": "Kaş nötr olsa da yüz iğrenmiş görünür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-q05",
+   "topic": "duygu",
+   "q": "İğrenmeyi şu an hissetmeden anlatan amblemin iki ipucu nedir?",
+   "opts": [
+    "Uzun sürer ve tüm yüzü kaplar",
+    "Yüzün yalnız bir kısmı katılır ve hızla yanıp söner",
+    "Kaş iner ve göz kapanır",
+    "Dil dışarı çıkar"
+   ],
+   "a": 1,
+   "why": "Kısmi ve kısa olması şu an hissedilmediğini gösterir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-q06",
+   "topic": "duygu",
+   "q": "Tek taraflı kalkık ağız köşesi ve hafif bastırılmış dudaklar hangi duygudur?",
+   "opts": [
+    "İğrenme",
+    "Aşağılama",
+    "Mutluluk",
+    "Korku"
+   ],
+   "a": 1,
+   "why": "Tek taraflı ağız köşesi aşağılamanın işaretidir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-q07",
+   "topic": "duygu",
+   "q": "Şaşkınlık kaşı + iğrenme ağzı + başın iki yana hareketi ne mesajı verir?",
+   "opts": [
+    "Soru",
+    "İnanmama/kuşkuculuk",
+    "Korku",
+    "Selam"
+   ],
+   "a": 1,
+   "why": "Yalnız şaşkınlık kaşı soru, iğrenme ağzıyla birlikte inanmama demektir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf06-s01",
+   "topic": "duygu",
+   "scene": "Bir meslektaşın başkasının sunumunu dinlerken ağzının bir köşesini hafifçe yukarı çekiyor, dudakları hafif bastırılmış.",
+   "q": "Kitaba göre bu ne gösterir?",
+   "opts": [
+    "Gizli mutluluk",
+    "Aşağılama (küçümseme)",
+    "Korku",
+    "Şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Tek taraflı kalkık ağız köşesi ve bastırılmış dudaklar aşağılama ifadesidir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  },
+  {
+   "id": "ek-uf06-s02",
+   "topic": "duygu",
+   "scene": "Biri “dün yediğim yemekte saç çıktı” derken burnunu bir an kırıştırıp hemen gülümsemeye dönüyor.",
+   "q": "Bu nedir?",
+   "opts": [
+    "Şu an yaşanan yoğun iğrenme",
+    "İğrenme amblemi: anlattığı şeyden söz ediyor",
+    "Aşağılama",
+    "Öfke"
+   ],
+   "a": 1,
+   "why": "Kısmi ve kısa iğrenme hareketi amblemdir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 6 — İğrenme / İğrenmenin görünüşü"
+  }
+ ]
+}

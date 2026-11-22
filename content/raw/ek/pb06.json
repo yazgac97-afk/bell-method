@@ -1,0 +1,146 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c06-01",
+   "topic": "flort",
+   "title": "Test eden: aynı anda birkaç erkek",
+   "front": "Test eden (Tester) ile yatırım yapan (Investor) arasındaki temel fark nedir?",
+   "back": "Test eden aynı anda birkaç erkekle görüşmeyi tercih eder; yatırım yapan bundan çok rahatsız olur ve tüm çabasını tek erkeğe verir. Test eden aynı anda birkaç erkeğe ilgi duyabilir, yatırım yapan duymaz. Üç boyut içinde en akışkanı ve en kolay değişeni budur: yaşla ve deneyimle değişebilir; çok görüşen biri gerçekten sevdiği birini bulunca yatırım yapana dönüşebilir; bir “oyuncuya” bütün kalbiyle yatırım yapıp kırılan biri ise test edene dönüşebilir. Test edenler çoğu zaman yatırım yapan gibi görünür; ipuçlarını iyi okumak gerekir.",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "En akışkan boyut: zamanla değişir.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  },
+  {
+   "id": "pb-c06-02",
+   "topic": "flort",
+   "title": "Bilmemenin bedeli",
+   "front": "Test eden birini yatırım yapan sanmak neye yol açar?",
+   "back": "Sadece seninle görüştüğünü düşünürken dört başka erkek daha ilgisi için yarışıyor olabilir; tuhaf davranışlarını ilgisizliğe yorumlarsın. Yazar test edenin tanınıp diğer erkekleri bırakıp sana odaklanmasının, hatta çok erkek denedikten sonra seni bulduğunu hissettiği için daha da sadık olabileceğini iddia eder. Doğru tipi bilmek oyun planını belirler: aynı anda çok kişiyle görüşen kadının zihni, tek kişiye odaklanandan bambaşkadır.",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "Sadece seninle mi görüşüyor? Varsayma.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  },
+  {
+   "id": "pb-c06-03",
+   "topic": "flort",
+   "title": "Duygusal çeşitlendirme",
+   "front": "Test eden neden birkaç erkekle görüşür?",
+   "back": "Yazara göre amaç “tek mükemmel erkeği bulmak” değildir: bütün yumurtalarını aynı sepete koymak istemez (çoğu zaman geçmişte romantik olarak incinmiştir, aldatıldığını ya da ihanete uğradığını hissetmiştir); farklı erkeklerden farklı türde değer ve duygular alarak “tam paketi” birleşimden elde eder; gençse birkaç yıl eğlenip sonra yerleşmeyi düşünür; o yıllarda mükemmel olanı bulsa bile başkalarıyla görüşmeye devam edebilir. En önemli güdü: arzu edilen, çekici bir kadın olarak onaylanmak, önemli hissetmek. Yazarın örneği: tam zamanlı flört etmek için okula bir yıl ara veren ve aynı anda ortalama sekiz erkekle görüşen bir kadın; erkeklerin her biri tek olduğunu sanıyordu; bu, onunla yatmakla aynı şey değildi (yalnızca birkaçıyla).",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "Tek mükemmel değil, birleşik paket.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  },
+  {
+   "id": "pb-c06-04",
+   "topic": "flort",
+   "title": "Yörüngedekiler (orbiter)",
+   "front": "Test edenler erkekleri “yörüngede” tutmak için hangi taktikleri kullanır?",
+   "back": "Görüşmek her zaman birlikte olmak demek değildir; çoğu zaman yalnızca biriyle yatar, diğerleri yörüngededir. Yazarın saydığı taktikler: seks hakkında konuşarak bir vaat ima etmek; buluşma önerip son dakikada ekmek ya da yarım taahhüt vermek; çaresiz görünmek (koruma isteğini tetikler; kırılganlık erkekler için büyük çekicidir); seksi geciktirmek için güvenmiyormuş gibi yapmak ya da erkeği “çapkın” olmakla suçlamak; ilişkide hep üstün konumu korumak (telefonlara uzun süre dönmemek; yedekleri olduğu için bunu göze alabilir). Öneri: test eden olduğunu bil, buna göre davran: ciddiye alma ya da onu dönüştürmek için ileri stratejileri kullan.",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "Ekme, yarım söz, çaresizlik, “sen çapkınsın”, geç dönüş.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  },
+  {
+   "id": "pb-c06-05",
+   "topic": "flort",
+   "title": "Test eden özeti",
+   "front": "Test edenle ilgili beş ana nokta nedir?",
+   "back": "Tek mükemmel erkeği önemsemez, ihtiyacını birkaç erkeğin birleşiminden alır; önemli, onaylanmış ve istenmiş hissetmek için birden fazla erkekle görüşür; hepsiyle yatmaz; erkekleri yörüngede tutmak için gelişmiş taktikleri vardır; doğru becerilerle yatırım yapana dönüşebilir.",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "Onay ister, yörünge kurar, dönüşebilir.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  },
+  {
+   "id": "pb-c06-06",
+   "topic": "flort",
+   "title": "Yatırım yapan: potansiyel ve “düzeltme”",
+   "front": "Yatırım yapan bir erkekte ne arar?",
+   "back": "Mükemmel erkeği aklının bir köşesinde tutar; ama mükemmeli bulup onunla kalmaz: potansiyeli olanı bulup onu “düzeltmeye” çalışır; onu bağlı tutan bu potansiyeldir. Genelde değiştirmeye çalıştığı tek bir şey vardır; işin ilginç yanı, onu değiştirmeyi başarınca ilgisi çoğu zaman düşer: çünkü üzerinde çalışacak bir şeyin olması onu ilgili ve çekici hisseden tutar. Yazara göre yatırım yapanlar harika sevgili olur; test edenler eğlenceli olabilir, onları dönüştürmek ise ayrı strateji ister.",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "Düzelttiği gün sıkılabilir.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Yatırım yapan"
+  },
+  {
+   "id": "pb-c06-07",
+   "topic": "flort",
+   "title": "İkna olana kadar kalır",
+   "front": "Yatırım yapan bir ilişkiden ne zaman ayrılır?",
+   "back": "Erkeğin “o kişi” olmadığına tüm şüpheleri aşacak şekilde ikna olana kadar kalır; ikna olunca, bazen arada kısa bir test etme dönemiyle, bir sonrakine geçer. O da romantik bir kayıp yaşamıştır ama aldatılmış ya da ihanete uğramış hissetmez: sevdiği birinden uzağa taşınmak zorunda kalmış ya da başka bir yolla kaybetmiştir ya da (önemli olan) kaybı kendine yüklemiştir. Şimdi yatırım yaparak, bir erkeğin kendisine doğal olmayan bir role girmesine yardım edip mükemmel ilişkiyi kurabileceğini kendine kanıtlar; onu destekleyici, anaç, besleyici, önemli ve gerekli hissetmek yönlendirir.",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "Kaybı kendine yükleyen, şimdi ilişkiyi “kurtarmak” ister.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Yatırım yapan"
+  },
+  {
+   "id": "pb-c06-08",
+   "topic": "flort",
+   "title": "Yatırım yapan özeti",
+   "front": "Yatırım yapanla ilgili beş ana nokta nedir?",
+   "back": "Mükemmel erkeği ister ama aslında potansiyel arar; genelde aynı anda tek erkekle görüşür ve zamanını, enerjisini ona yatırır; az ama uzun ilişkileri tercih eder; çoğu zaman seni “düzeltmeyi” başarırsa ilgisini kaybeder (eğlence biter); “o kişi” olmadığına ikna olmadıkça kalır, ikna olunca gider.",
+   "context": "Yazarın genellemeleri kendi gözlemleridir; tek bir davranıştan tip çıkarma.",
+   "hook": "Az ama uzun; düzeltirse sıkılır.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Yatırım yapan"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c06-q01",
+   "topic": "flort",
+   "q": "Hangi boyut en akışkandır, en kolay değişir?",
+   "opts": [
+    "D/J",
+    "R/I",
+    "T/N",
+    "Hepsi eşit"
+   ],
+   "a": 2,
+   "why": "Yaşla ve deneyimle değişebilir.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  },
+  {
+   "id": "pb-c06-q02",
+   "topic": "flort",
+   "q": "Yazara göre test eden birkaç erkekle neden görüşür?",
+   "opts": [
+    "Tek mükemmeli bulmak için",
+    "Birleşik değer almak ve arzu edilir hissetmek için",
+    "Para için",
+    "Sıkıldığı için"
+   ],
+   "a": 1,
+   "why": "Onaylanmak ve önemli hissetmek önemlidir.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  },
+  {
+   "id": "pb-c06-q03",
+   "topic": "flort",
+   "q": "Yatırım yapan erkeği “düzeltmeyi” başarınca ne olabilir?",
+   "opts": [
+    "Evlenir",
+    "İlgisi azalır",
+    "Test edene döner",
+    "Hiçbir şey"
+   ],
+   "a": 1,
+   "why": "Üzerinde çalışacak bir şey kalmaz.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Yatırım yapan"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c06-s01",
+   "topic": "flort",
+   "scene": "Görüştüğün kişi buluşmaları sık sık son dakika iptal ediyor, mesajlarına bir gün sonra dönüyor ama seksten sık bahsediyor ve seni “çapkın” olmakla takılıyor.",
+   "q": "Modele göre bu neyi düşündürebilir?",
+   "opts": [
+    "Yatırım yapan",
+    "Yörüngede tutma taktikleri: test eden olabilir",
+    "Gerçekçi",
+    "Hiçbir şey"
+   ],
+   "a": 1,
+   "why": "Kitaptaki taktik listesine uyuyor; yine de doğrudan konuşmak en sağlıklı yoldur.",
+   "src": "DiCarlo, Bölüm 6 — Zaman çizgisi: test etmek mi yatırım yapmak mı / Test eden"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er05-01",
+   "topic": "duygu",
+   "title": "Çocuğun ölümü: en derin keder",
+   "front": "Ekman bölümü hangi örnekle açar ve ne gösterir?",
+   "back": "Bettye Shirley’nin oğlunun bir seri cinayet şebekesinin kurbanı olduğunu öğrenmesi ve yüzündeki derin keder. Ekman’a göre çocuğun ölümü üzüntü ve ıstırabın evrensel nedenidir (çocuk tedavisi olmayan bir hastalıktan acı çekiyorsa ya da bazı toplumlarda ailenin bakamayacağı çok küçük bir bebekse istisna olabilir); bundan daha yoğun, tekrarlayan ve kalıcı mutsuzluk yaratan bir olay olmayabilir. Yeni Gine’de Fore halkına çocuğunun öldüğünü öğrense yüzünün nasıl olacağı sorulduğunda aynı ifadeyi (daha zayıf, çünkü hayal ediyorlardı) yaptılar. Duygu düzenlenmeye çalışılmadığında yüz ve ses aynı mesajı tekrarlar.",
+   "context": "",
+   "hook": "Çocuğunu kaybeden ebeveynin yüzü: evrensel keder.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-02",
+   "topic": "duygu",
+   "title": "Kayıp türleri",
+   "front": "Üzüntüyü hangi kayıplar tetikler?",
+   "back": "Bir arkadaşın ya da sevgilinin reddi; işte hedefe ulaşamamaktan özsaygı kaybı; bir üstün hayranlığının ya da övgüsünün kaybı; sağlığın kaybı; kaza ya da hastalıkla bir beden parçasının ya da işlevinin kaybı; bazıları için çok değer verilen bir eşyanın kaybı. Perişan, hayal kırıklığına uğramış, yılgın, hüzünlü, çökkün, cesareti kırılmış, umutsuz, yaslı, çaresiz, bedbaht, kederli gibi birçok kelime vardır.",
+   "context": "",
+   "hook": "Kişi, onur, övgü, sağlık, beden, eşya: hepsi kayıp.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-03",
+   "topic": "duygu",
+   "title": "Üzüntü ve ıstırap: iki yüz",
+   "front": "Ekman ve Friesen bu duygunun hangi iki yönünü ayırır?",
+   "back": "Üzüntü (sadness) ve ıstırap (agony). Istırapta itiraz vardır, kaybın kaynağıyla etkin biçimde uğraşma çabası; üzüntüde teslimiyet, umutsuzluk ve edilgenlik. Kaybedilen geri getirilemiyorsa ıstırap amaçsız görünebilir. Tek bir fotoğraftan hangisi olduğu anlaşılmaz; birkaç saniyelik ifade, söylenenler ve beden hareketleri gerekir. Istırabın çığlıklarını duymak acı vericidir: yüzden bakışımızı çevirebiliriz ama bir duygunun sesinden kaçamayız; çocuklarımıza bu sesleri bastırmayı öğretiriz.",
+   "context": "",
+   "hook": "Istırap itiraz eder, üzüntü teslim olur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-04",
+   "topic": "duygu",
+   "title": "Dalgalar hâlinde",
+   "front": "Üzüntü ve ıstırap zaman içinde nasıl seyreder?",
+   "back": "Üzüntü en uzun süren duygulardan biridir. Itiraz eden ıstıraptan sonra çaresiz, teslim olmuş bir üzüntü dönemi gelir, sonra kaybı geri almak için ıstırap yeniden döner; bu tekrar tekrar sürer. Hafif ya da orta duygular birkaç saniye ya da dakika sürebilir. Yoğun kayıpta duygu sürekli aynı şiddette değil dalgalar hâlinde gelir; yas süreci bitene kadar arka planda hüzünlü bir ruh hâli kalabilir.",
+   "context": "",
+   "hook": "Dalga dalga gelen keder.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-05",
+   "topic": "duygu",
+   "title": "Yasın içindeki diğer duygular",
+   "front": "Yoğun yasta hangi başka duygular yaşanabilir?",
+   "back": "Hayata, Tanrı’ya, kaybın sorumlusuna, hatta (özellikle kendini riske attıysa) öldüğü için ölene öfke. Bir şey yapmadığı, önemli bir duyguyu söylemediği ya da ölümü önlemediği için kendine öfke ve suçluluk, mantıken yapılacak bir şey olmasa bile. Kaybın sorumlusuna öfke, kaybın kendisine üzüntü ve ıstırap hissederiz; kayıp ölüm değil retse yalnızca öfke hissedilebilir. Ölen olmadan nasıl yaşanacağı ve hiç iyileşememekten korku; kayıp henüz olmadıysa baskın duygu korku olabilir. Ortak bir komik anıyı hatırlayınca eğlence, hatta anma töreninde kahkaha; teselliye gelen bir akrabayı karşılarken bir anlık hoşnutluk.",
+   "context": "",
+   "hook": "Yasta öfke, suçluluk, korku ve bir anlık gülüş de var.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-06",
+   "topic": "duygu",
+   "title": "Yeni Gineli anne: keder paylaşılınca gelir",
+   "front": "Ekman’ın Okapa’daki hastanede gördüğü kadın ne öğretir?",
+   "back": "Bebeği hastanede ölen kadın Land Rover’da uzun yol boyunca bebeğini kucağında sessiz ve ifadesiz tuttu; köyüne varıp akrabalarını görünce yoğun bir ıstırapla ağladı. Avustralyalı doktor bunu köylülerine gösteriş sandı. Ekman’a göre doktor, kaybı paylaşan başkalarının yanında olmadan ıstırabı gerçekten yaşamayabileceğimizi göremedi: anlamı başkalarına anlatınca ve tepkilerini görünce derinleşir. Ayrıca kadın için anlamsız bir Batı hastanesi ortamı (Mars’tan dönmek gibi), iki yabancı erkeğin yanında kederini tutması ya da şok da etkili olabilir. Nico Frijda da benzer şekilde kederin ölüm haberi alındığında değil boş eve dönünce vurduğunu söyler.",
+   "context": "",
+   "hook": "Keder haberde değil, boş evde ve dostların yüzünde gelir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-07",
+   "topic": "duygu",
+   "title": "Yas göstermemek her zaman inkâr değil",
+   "front": "Yoğun keder göstermeyen yaslılar ileride sorun yaşar mı?",
+   "back": "Bir dönem ruh sağlığı uzmanları bunun inkâr olduğunu ve ileride ciddi psikiyatrik sorunlara yol açacağını düşünüyordu. Yeni araştırmalar her zaman öyle olmadığını gösteriyor: ölüm yavaş bir düşüşten sonra geldiyse ve hazırlanmak için zaman olduysa ıstırap az, üzüntü ara sıra olabilir. İlişki fırtınalı ya da doyumsuzsa ölüm umutsuzluk yerine rahatlama getirebilir. Ani ya da beklenmedik ölümlerde yaslılar çoğu zaman ölenin hâlâ yaşadığına inanır; Dr. Ted Rynearson birçoğunun ölenle konuştuğunu buldu; kaza, cinayet ya da intiharda bu konuşmaların bitmesi yıllar sürebilir.",
+   "context": "",
+   "hook": "Yavaş vedada az ıstırap; ani kayıpta süren konuşmalar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-08",
+   "topic": "duygu",
+   "title": "İyi haberde patlayan keder",
+   "front": "Kötü bir haber beklenirken iyi haber gelince neden yoğun keder ifadesi görülebilir?",
+   "back": "Yıkıcı bir kaybı bekleyen kişi sevdiğinin iyi olduğunu öğrenince, ilk rahatlama anında tutulan bütün ıstırap patlar: hem keder hem rahatlama hissedilir. Ertelenmiş, bastırılmış duygular artık yersiz olsa da güvenli olduğunda ortaya çıkar. Araştırılmamış başka bir olasılık: en yoğun sevinç duygu sistemini taşırır; her türden olağanüstü güçlü duygu ıstırap anları yaratabilir.",
+   "context": "",
+   "hook": "Kurtuldu haberi gelince boşalan gözyaşı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-09",
+   "topic": "duygu",
+   "title": "Öfke ıstıraba karşı kalkan",
+   "front": "Öfke ile ıstırap arasındaki ilişki nedir?",
+   "back": "Öfke ıstıraba karşı bir savunma, bir ikame, bazen tedavi olabilir: terk edilen sevgili öfkelenebildiğinde umutsuzluk azalır; yoğun yalnızlık anında üzüntü döner, yine öfkeyle kovulabilir. Bazıları en ufak kayıp işaretinde ıstırabı yaşamamak için öfkeyi hazırda tutar. Bazı terapistler uzun süren üzüntünün içe dönmüş öfke olduğunu, öfke dışa yönelince “iyileşeceğini” savunur; Ekman bunun olabileceğini ama olağan tepki olmadığından şüphe ettiğini söyler.",
+   "context": "",
+   "hook": "Öfke, kederin kapısındaki bekçi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-10",
+   "topic": "duygu",
+   "title": "Normal yasta ilaç tartışması",
+   "front": "Ekman normal yası ilaçla hafifletmek hakkında ne düşünür?",
+   "back": "Klinik depresyonda ilaç kullanımına çekincesi yoktur. Ama depresyonu olmayan birinin hayatın olağan kayıplarında üzüntü ve ıstırap hissetmemesinin yararlı olduğundan emin değildir: üzüntü ve ıstırap kaybı iyileştirmeye yardım edebilir; ifadeleri başkalarının yardımını çağırır (bu ifadeler kasıtlı değil istemsizdir ama evrimsel işlevlerinden biri başkalarında ilgi ve teselli isteği uyandırmaktır); kaybın anlamını tam hissettirir; üzüntü kaynakları yeniden toplamak ve enerjiyi korumak için zaman verir (ıstırapla dönüşümlüyken değil). İlaç alan kişi acı çekmiyor görünür ve iyileştirici sosyal desteği daha az alabilir. Ekman bu konuda sağlam kanıt olmadığını ve öneri veremeyeceğini vurgular.",
+   "context": "",
+   "hook": "Ağlayan yüz yardım çağırır; uyuşturulmuş yüz çağırmaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-11",
+   "topic": "duygu",
+   "title": "Tuzla ve yardım dürtüsü",
+   "front": "Tuzla’daki çocuğun ıstıraplı yüzü hangi işlevi gösterir?",
+   "back": "1995’te Srebrenica düştükten sonra Tuzla’daki Bosnalı Müslümanlar hayatta kalanların listesini okuyup babalarının, kardeşlerinin, kocalarının çoğunun öldüğünü öğrendi. Böyle ıstırap gösteren bir çocuğu teselli etmemek zordur. Bu ifadenin bir işlevi yardım çağırmak, acıyı başkalarına geçirip onları harekete geçirmektir; başkasının acısını görmek bizi de acıtır, özellikle çaresiz bir çocuğunkini; teselli etmek de teselli edene iyi gelir. Sosyolog Erving Goffman tanımadığımız çocuklara dokunmanın önünde az engel olduğunu gözlemledi; yabancı bir yetişkini teselli etmekte daha çekingeniz.",
+   "context": "",
+   "hook": "Ağlayan çocuk yüzü topluluğu harekete geçirir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-12",
+   "topic": "duygu",
+   "title": "Ekman’ın aşırı duyarlılığı",
+   "front": "Ekman başkalarının acısına neden aşırı duyarlı olduğunu söyler?",
+   "back": "Otuz yıl önce bel ameliyatından sonra tıbbi bir hata yüzünden beş gün ağrı kesici verilmedi ve dayanılmaz, kesintisiz bir acı yaşadı. Bu travmatik acının üzüntü/acı sistemini “raydan çıkardığına” inanır: bomba şoku yaşamış bir askerin silah sesine benzeyen en ufak sese aşırı tepki vermesi gibi; televizyondaki bir acı haberi, hatta kayıp gösteren bir reklam bile gözlerini yaşartır. Çok yoğun ve sık (dense) duygusal deneyimler herhangi bir duygunun eşiğini yeniden ayarlayabilir.",
+   "context": "",
+   "hook": "Bir travma eşiği kalıcı olarak düşürebilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-13",
+   "topic": "duygu",
+   "title": "Yardım istemeyenler",
+   "front": "Herkes üzgünken yardım ister mi?",
+   "back": "Hayır. Bazıları çekilmek, yalnız kalmak, o hâlde görülmemek ister: zayıf ve çaresiz olmaktan ya da birine bu kadar bağlanmış olmaktan utanabilirler. Bazıları hiç nahoş duygu göstermemekle gurur duyar (“dudağını sıkmak”); bu Batı’da daha çok erkeklerde görülür ama kadınlarda da olur, kültür, yetiştirilme ve belki mizaç rol oynar. Ama göstermek istememek tamamen başarmak ya da hissetmemek demek değildir: ifadeler istemsizdir, bastırılabilir ama her zaman tamamen değil. Tamamen silinebilseydi ifadeler de sözler kadar güvenilmez olurdu.",
+   "context": "",
+   "hook": "Göstermemek hissetmemek değildir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-14",
+   "topic": "duygu",
+   "title": "“Acı çekiyorum, teselli et” mesajı",
+   "front": "Üzüntü ve ıstırap ifadelerinin mesajı nedir ve herkes aynı karşılık verir mi?",
+   "back": "Mesaj: “Acı çekiyorum; beni teselli et, bana yardım et.” Duyguya duyguyla karşılık vermek üzere yapılmışızdır; ama her zaman aynı duyguyu hissetmeyiz. Bazıları başkasının acısına öfkelenir, haksız bir yardım talebi görür (“Neden kendi başının çaresine bakamıyor, neden bu kadar sulugöz?”). Tomkins insanlar arasındaki temel farklardan birinin başkasının acısına nasıl tepki verdiğimiz olduğuna inanıyordu: acıyı hissedip yardım mı etmek istiyoruz, yoksa acı çekeni bu duruma düştüğü ve bizden bir şey istediği için suçlu mu buluyoruz? Bazı gruplar (Bosnalı Müslümanlar, Yahudiler, Amerikan yerlileri, Afrikalı köleler, Romanlar) insan değilmiş gibi görülüp “hayvan” denerek acıları önemsizleştirilmiştir; bazıları başkalarının acısından zevk alır (6. bölüm).",
+   "context": "",
+   "hook": "Ağlayan yüze iki tepki: kucak ya da “sulugöz”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-15",
+   "topic": "duygu",
+   "title": "Gözyaşı",
+   "front": "Gözyaşları hakkında Ekman ne söyler?",
+   "back": "Batı’da çocuklarda ve yetişkin kadınlarda kabul görür; yakın zamana kadar yetişkin erkeklerde zayıflık sayılırdı: Edmund Muskie’nin 1972’de karısına yapılan gazete saldırısını anlatırken ağlamasının ön seçimleri kaybettirdiği söylendi; 1996’da Bob Dole ve Bill Clinton ağladı ve eleştirilmedi. Gözyaşı üzüntüye özgü değildir: yoğun sevinçte ve kahkaha krizlerinde de olur; ama yetişkinlerde en çok çaresiz hissedildiğinde görülür. İnsanlar ağladıktan sonra daha iyi hissettiklerini söyler; ağlama evrensel bir ifade gibi görünür; diğer primatlarda da ıstıraplı durumlarda ağlamaya dair dağınık raporlar vardır.",
+   "context": "",
+   "hook": "Gözyaşı: çaresizliğin en sık dili.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-16",
+   "topic": "duygu",
+   "title": "Duygu, ruh hâli, kişilik, bozukluk",
+   "front": "Duygu, ruh hâli, kişilik özelliği ve duygusal bozukluk nasıl ayrılır?",
+   "back": "En kolay ayrım süreyle: duygu saniyelerden dakikalara, ruh hâli saatlerden bir iki güne, kişilik özelliği hayatın büyük bir bölümüne (ergenlik, gençlik, bazen bütün hayat). Bozukluk ise süresiyle değil hayatı nasıl bozduğuyla ayrılır: duygular kontrolden çıkar; başkalarıyla yaşamaya, çalışmaya, yemeye, uyumaya engel olur. Hüzünlü ruh hâlinde saatlerce üzgün hissederiz; melankolik kişilik üzüntüye eğilimlidir; depresyon üzüntü ve ıstırabın merkezde olduğu ruhsal bozukluktur.",
+   "context": "",
+   "hook": "Saniye: duygu; gün: ruh hâli; yıllar: kişilik; işlevi bozan: bozukluk.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Depresyon"
+  },
+  {
+   "id": "ek-er05-17",
+   "topic": "duygu",
+   "title": "Depresyonun işaretleri",
+   "front": "Klinik depresyonu olağan üzüntüden ne ayırır?",
+   "back": "Sınavdan düşük not için “depresyondayım” demek çabuk geçer; gerçek depresyon günler, aylar, bazen yıllar sürer. Belirli duygular hayatı tekeline alır, başka duygular pek hissedilemez; çok yoğun ve tekrar tekrar yaşanır; kişi onları düzenleyemez ya da kaçamaz; yeme, uyuma, birlikte yaşama ve çalışmayı bozar: duygular metaforik olarak “taşmıştır”. Üzüntü baskınsa durgun (retarde) depresyon, ıstırap baskınsa ajite depresyon. Kişi hayatını değiştirmekte çaresiz ve umutsuz hisseder; değersiz olduğuna inandığı için suçluluk ve utanç güçlüdür. Bir olaya aşırı tepki olabilir ya da görünür neden olmadan başlayabilir; içe ya da dışa öfke ve korku da sık görülür. Depresyonla aşırı coşku ve heyecan arasında gidip gelme bipolar depresyondur (eski adıyla manik depresyon). Önemli bir genetik yatkınlık vardır; ilaçlar çoğu durumda yardımcı olur; psikoterapi de yardımcı olabilir.",
+   "context": "Bu kart bilgi içindir; tanı ve tedavi için uzmana başvurulmalı.",
+   "hook": "Süre, tekel, kontrol kaybı, işlev kaybı, umutsuzluk.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Depresyon"
+  },
+  {
+   "id": "ek-er05-18",
+   "topic": "yuz",
+   "title": "Depresyonun yüzü",
+   "front": "Depresyondaki insanların yüz ifadeleri farklı mıdır?",
+   "back": "Ekman’ın çalışmasında depresyona özgü bir ifade bulunmadı; otuz saniyelik gözlem yalnızca kişinin mutsuz olduğunu gösterir. Bir saat boyunca tekrar tekrar görülen duyguların sıklığı ve gücü depresyonu belli eder. Üzüntü miktarı tanıyla ilişkiliydi: hafif depresyonda daha az, majör depresyonda daha çok. Manik hastalar çok daha fazla gülümsedi ama keyif gülümsemesi değil. Hastaneye yatışta gösterilen duygu türleri üç ay sonraki iyileşmeyi öngördü.",
+   "context": "Unmasking the Face’teki “taşkın duygu” stiliyle bağlantılı.",
+   "hook": "Farklı yüz değil, durmayan aynı yüz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Depresyon"
+  },
+  {
+   "id": "ek-er05-19",
+   "topic": "duygu",
+   "title": "Üzüntüyü uyandırma alıştırması",
+   "front": "Ekman kendinde üzüntüyü tanımak için hangi adımları önerir?",
+   "back": "Bettye Shirley’nin ya da Tuzla’daki çocuğun fotoğrafına bak; bir his başlarsa büyümesine izin ver. Olmazsa çok bağlı olduğun birinin öldüğü bir anı canlandır. Olmazsa yüzle dene: ağzını aç; dudak köşelerini aşağı çek; köşeleri aşağıda tutarken gözlerini kısar gibi yanaklarını kaldır (köşelere karşı çeker); bu gerilimi koru; gözlerin aşağı baksın, üst kapakların düşsün. Hâlâ yoksa daha zor hareket olan kaşları dene: yalnızca kaşların iç uçlarını ortadan yukarı çek (bütün kaşı değil), istersen kaşları birbirine de çek; aşağı bak, kapaklar düşsün. Araştırma bu hareketlerin bedende ve beyinde fizyolojiyi değiştirdiğini gösterir. His geldiğinde başında, boynunda, yüzünde, boğazında, sırtında, omuzlarında, kollarında, midende ve bacaklarında ne olduğuna dikkat et.",
+   "context": "",
+   "hook": "Ağız aç, köşeleri indir, yanakları kaldır, aşağı bak; sonra iç kaşları kaldır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü kendinde tanımak"
+  },
+  {
+   "id": "ek-er05-20",
+   "topic": "duygu",
+   "title": "Üzüntünün beden duyumları",
+   "front": "Üzüntüde bedende neler hissedilir?",
+   "back": "Çok nahoş, güçlü ve uzunsa acıya yaklaşan hisler: göz kapakları ağırlaşır, yanaklar kalkmaya başlar, boğazın arkası acır, gözler yaşarmaya başlar. Bunlar üzüntüde de, yoğun üzgün birinin yüzüne bakarken de normaldir: empatik tepkiler yabancılarla bile bağ kurmamızı sağlar ve onların acısını umursayıp yardım etmek istememizi sağlar. Çok güçlenir ya da uzun tutulursa üzüntü ıstıraba dönebilir. Bu hisleri tanımak, bir kaybı yaşamaya başladığını erken fark etmeni sağlar.",
+   "context": "",
+   "hook": "Ağır kapaklar, acıyan boğaz, nemli gözler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü kendinde tanımak"
+  },
+  {
+   "id": "ek-er05-21",
+   "topic": "duygu",
+   "title": "Herkes üzüntüyü farklı yaşar",
+   "front": "Üzüntü deneyiminde insanlar nasıl farklılaşır ve neden önemlidir?",
+   "back": "Herkes kendi gibi hissettiğini ya da kendi yolunun tek doğru yol olduğunu sanar. Oysa üzüntünün ne kadar kolay geldiği, ıstıraba ne kadar hızlı dönüp geri geldiği ve ne kadar sürdüğü kişiden kişiye değişir; bunu bilmek sevdiklerinle yanlış anlaşmaları anlamana yardım eder. Bazıları hüzünden keyif alır (ağlatan romanlar, filmler); bazıları üzüntüden o kadar kaçar ki kayıp ve üzüntüye açık bırakacağı için bağlanmaktan ve bağlılıktan kaçınır. Önemli bir üzüntü hikâyesi tam bitmemiş olanlar onu yeniden yaşamaya hazırdır; bir çocuğun ölümü gibi yıkımlarda üzüntü hiç tam sönmeyebilir ve kişi en ufak acı izine ağlayabilir.",
+   "context": "",
+   "hook": "Senin hüznün eşininkine benzemeyebilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü kendinde tanımak"
+  },
+  {
+   "id": "ek-er05-22",
+   "topic": "yuz",
+   "title": "Eğik kaş: güvenilir işaret",
+   "front": "Üzüntünün en güvenilir yüz işareti nedir ve neden?",
+   "back": "Kaşların iç uçlarının yukarı eğilmesi. Güvenilirdir çünkü çok az kişi bu hareketi isteyerek yapabilir; kasten taklit edilmesi nadirdir ve duygu gizlenmeye çalışılırken bile bu eğik kaşlar üzüntüyü sızdırır. Kaşlar yukarı ve birbirine çekilince çoğu kişide kaşlar arasında dikey bir kırışıklık belirir (kalıcıysa derinleşir). Elinle yüzün kaşların altını kapatınca yalnız kaşlarla bile ıstıraplı görünür. Kaş hareketi üst kapağı üçgenleştirir; bazen tek işaret budur.",
+   "context": "",
+   "hook": "Eğik kaşlar yalan söylemez.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-23",
+   "topic": "yuz",
+   "title": "Yoğun kederde alt yüz",
+   "front": "Bettye Shirley’nin yüzünde ıstırap alt yüzde nasıl görünür?",
+   "back": "Dudaklar yatay gerilmiş, alt dudak yukarı itilmiş (muhtemelen titriyordu); geniş açık ağız yoğunluğu artırır. Yanaklar kalkmıştır: tam ıstırabın önemli bir parçası. Dudak köşeleri muhtemelen aşağı çekiliyordur ama dudaklar bu kadar gerilip yanaklar bu kadar kalkınca görünmez. Çene ile alt dudak arasındaki deri (anatomistlerin “çene tümseği” dediği bölge) çene kasıyla kırışıp yukarı itilmiştir; bu kas tek başına çalışınca surat asma (pout) yapar. Arkadaki genç kadında tek bir kaşın iç ucu yukarı-ortaya çekilmiş, yanak kalkmış; dudaklar belki yüksek sesle ağlamamak için hafifçe bastırılmış.",
+   "context": "",
+   "hook": "Gerilmiş dudak, kalkık yanak, kırışık çene.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-24",
+   "topic": "yuz",
+   "title": "Ağlarken gülümseme benzeri",
+   "front": "Tuzla’daki çocuğun yüzünde neden gülümsemeye benzeyen bir şey vardır?",
+   "back": "Ağlama krizinin zirvesinde kaşlar bazen yukarı değil aşağı ve birbirine çekilir. Yanakların güçlü kalkması dudak köşelerini hafifçe yukarı çekebilir, sırıtma gibi görünür. Yüzün üstünü kapatıp yalnız alt göz kapağından aşağısına bakınca bunun keyif gülümsemesi olmadığı, alt yüzün üzüntü gösterdiği açıktır. Bazı bilim insanları bundan gülümsemenin keyifle ilgisi olmadığı sonucunu çıkarmıştır; anahtar, köşeleri gülümseme kasının değil güçlü yanak kasının çektiğini görmektir. Uzak bir olasılık: çocuk başa çıkabildiğini göstermek için ıstırabını gülümsemeyle maskelemeye çalışıyor olabilir.",
+   "context": "",
+   "hook": "Ağlayan çocukta “gülümseme” yanak kasının eseri.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-25",
+   "topic": "yuz",
+   "title": "At nalı: keder kası",
+   "front": "Yeni Gineli çocuğun alnındaki desen nedir?",
+   "back": "Bazı kişilerde kaşların iç uçlarını kaldıran kas kaşları oynatmaz, alnın ortasında karakteristik bir kırışıklık deseni oluşturur (muhtemelen anatomik bir özellik). Darwin bu kasa kısaca “keder kası” denebileceğini ve alında at nalına benzetilen bir iz bıraktığını yazdı. Kaşlar birbirine çekik olduğu için şaşkınlık ya da kafa karışıklığı sanılabilir; ama at nalı deseni üzüntü olmadan oluşmaz (arkadaki adamın yalnızca birbirine çekik kaşları kafa karışıklığı ya da yoğunlaşmadır). Ağızda ve yanakta hiç üzüntü yoktur: kısmi ifade; ya duyguyu kontrol etmeye çalışıyordur (kaşı yönetmek alt yüzden zordur) ya da his henüz tüm yüze yayılacak kadar güçlü değildir.",
+   "context": "Unmasking the Face’teki “omega” deseninin aynısı.",
+   "hook": "Alında at nalı = keder kası.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-26",
+   "topic": "yuz",
+   "title": "Eve’in fotoğrafları: kapak ve kaş",
+   "front": "Düşen üst kapak ile hafif kalkan iç kaş ayrı ayrı ne söyler?",
+   "back": "Ekman kızı Eve’e poz verdirmeden, yapmasını istediği kas hareketini kendi yüzünde göstererek binlerce fotoğraf çekti; tek model dikkat dağıtmasın diye. Yalnızca düşen üst kapak belirsizdir: hafif ya da kontrol edilen üzüntü olabilir ama uykululuk ya da sıkılma da olabilir. İç kaşların çok hafif kalkması ise kesin bir üzüntü işaretidir: hafif, kontrol edilen ya da sönmekte olan üzüntü; pratik yapmadan, özellikle kısaysa herkes tanıyamaz. İkisi birleşince (düşen kapak + kalkan iç kaş) üzüntü çok açıktır, çok kısa sürmedikçe kaçırılmaz. Kompozit fotoğraflar yine tek bir ince değişikliğin bütün yüzü etkilediğini gösterir.",
+   "context": "",
+   "hook": "Düşen kapak: belki uyku. Kalkan iç kaş: kesin hüzün.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-27",
+   "topic": "yuz",
+   "title": "Aşağı bakış ve göz çeşitleri",
+   "front": "Üzüntüde göz bölgesinde hangi çeşitlemeler görülür?",
+   "back": "Kaşlar güçlü ama bakış düz, kapak düşmemiş; kaşlar güçlü, üst kapak hafif düşük ve alt kapak hafif gergin; ve tipik özellik olan aşağı bakış. Okurken ya da yorgunken de aşağı bakarız, ama üzgün kaşlara eklenince mesaj kesindir.",
+   "context": "",
+   "hook": "Üzgün kaş + aşağı bakış = şüphe yok.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-28",
+   "topic": "yuz",
+   "title": "Woody Allen ve Jim Carrey istisnası",
+   "front": "Üzüntü kaşının güvenilirliğinin istisnası nedir?",
+   "back": "Çoğu insan konuşmayı kaşlarını kaldırıp indirerek vurgular; Woody Allen ve Jim Carrey ise bir kelimeyi vurgulamak için sık sık üzgün kaşı kullanır. Bu onları empatik, sıcak ve iyi kalpli gösterir ama gerçekten ne hissettiklerini yansıtabilir de yansıtmayabilir de. Bu kişilerde hareketin anlamı azdır; neredeyse herkes için ise önemli bir üzüntü sinyalidir.",
+   "context": "Unmasking the Face 11. bölüm: hareketi noktalama işareti olarak kullananlar onunla daha iyi yalan söyleyebilir.",
+   "hook": "Üzgün kaşla vurgu yapanlara dikkat: alışkanlık olabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-29",
+   "topic": "yuz",
+   "title": "Dudak köşeleri ve surat asma",
+   "front": "Ağızdaki üzüntü işaretleri ne zaman başka anlamlar taşır?",
+   "back": "Dudak köşelerinin çok hafif aşağı çekilmesi çok hafif üzüntünün ya da üzüntüyü sınırlamaya çalışmanın işaretidir; çok güçlüyse ve kaş, kapak ya da bakış üzgün değilse muhtemelen üzüntü değil, bazı kişilerin inanmama ya da reddetme simgesi olarak yaptığı bir harekettir. Yalnız alt dudağın yukarı itilmesi (pout) üzülmeye başlarken ağlamanın habercisi olabilir ya da küskünlükte görülür; çok güçlüyse ve başka üzüntü işareti yoksa omuz silkme gibi bir belirsizlik simgesidir. Alt dudağı yukarı itmek + dudak bastırmak genelde kararlılık ya da yoğunlaşma işaretidir ve bazılarında (Başkan Clinton gibi) sık görülen bir alışkanlıktır; biraz gülümseme eklenince “dişini sıkıp katlanma” simgesi olur.",
+   "context": "",
+   "hook": "Güçlü aşağı köşe tek başına: “yok canım”. Güçlü pout tek başına: “bilmem”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-30",
+   "topic": "yuz",
+   "title": "Üzüntü karışımları ve nazolabial çizgi",
+   "front": "Eve’in fotoğraflarındaki üzüntü karışımları nelerdir?",
+   "back": "Üzgün kaş + oldukça tam bir gülümseme: ağzı kapatınca üzgün, gözleri kapatınca mutlu; acı-tatlı anılarda (geçmişte kalmış mutlu bir an) ya da gülümseme üzüntüyü maskelemeye çalışırken. Üzgün kaş + kocaman açık korku gözleri: korku-üzüntü karışımı. Aralık dudaklar ve açık gözler (korkudan az): üzüntü-şaşkınlık olabilir. Tüm üzüntü işaretleri + yanakların kalkmasıyla burun deliklerinden dudak köşelerinin dışına inen nazolabial çizgi ve gözleri daraltan göz altı derisi: tam üzüntü.",
+   "context": "",
+   "hook": "Hüzünlü kaş + gülen ağız = acı-tatlı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-31",
+   "topic": "duygu",
+   "title": "Belirgin üzüntüye karşılık",
+   "front": "Biri açıkça, yoğun biçimde üzgünse ne yapmalı?",
+   "back": "Kişi saklamaya çalışmıyordur, yüzündekini hisseder ve başkalarının gördüğünü bilir. İfade teselli ihtiyacını bildirir: omzuna konan bir kol ya da sözle teselli. Böyle tam ifadelerde yanıt verme yükümlülüğün vardır.",
+   "context": "",
+   "hook": "Açık keder: kol omza.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er05-32",
+   "topic": "duygu",
+   "title": "İnce üzüntüyü görünce",
+   "front": "İnce bir üzüntü işareti gördüğünde ne yapmalısın?",
+   "back": "İfadeler kaynağını söylemez; nedenini bildiğini varsayma. Kişinin duygusunu bilmeni isteyip istemediği belirsizdir; fark ettiğini söyleme yükümlülüğün yoktur. Önce şunu düşün: başlayan, hafif, beklenen bir hayal kırıklığı mı, yoksa güçlü bir üzüntünün kontrolü mü? Konuşmanın hemen başında görülürse muhtemelen başlangıç değil, bir anıdan ya da önceki olaydan taşınan, beklenen üzüntüdür; konuşma sırasında çıkarsa başlangıç ya da kontrol edilen daha yoğun üzüntü olabilir, konuya bağlı.",
+   "context": "",
+   "hook": "Gördüğünü bilmek, söylemek zorunda olmak değildir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er05-33",
+   "topic": "duygu",
+   "title": "Terfi haberi: yönetici ve çalışan",
+   "front": "Terfi alamadığını bildirdiğin çalışanda ince üzüntü görürsen ne yapabilirsin? Tersi olursa?",
+   "back": "Bekleyiş üzüntüsü, hafif üzüntü ya da (haber çok kötüyse) kontrol edilen daha ağır üzüntü olabilir. Kabul edip etmemek ilişkiye bağlıdır: bazılarına “seni hayal kırıklığına uğrattığım için üzgünüm” demek iyi gelir, bazılarını aşağılar ya da öfkelendirir (seçeneğin olduğunu ya da haksızlık ettiğini düşünüyorsa samimiyetsiz görünür). Yeni bir şans varsa bir sonraki tura hazırlanmasına yardım teklifiyle birlikte kabul etmek ilişkiyi güçlendirebilir. Haber gerçekten felaketse ince işaret çok daha yoğun duyguyu azaltma çabası olabilir; fark ettiğini söylemek daha yoğun bir dökülmeye yol açabilir; bunu istiyor musun? Tersi: haberi veren yöneticinin yüzünde hafif üzüntü görürsen muhtemelen sana sempati duyuyor; haberi yumuşatıyor, karara tam katılmıyor ya da senin yüzündeki üzüntüye empatiyle tepki veriyor olabilir; sahte olabilir ama üzüntü kasları istemle kolay hareket etmez.",
+   "context": "",
+   "hook": "Söylemek yardım mı, aşağılama mı? Kişiye ve ilişkiye bağlı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er05-34",
+   "topic": "duygu",
+   "title": "Arkadaş, ergen çocuk, vedalaşma",
+   "front": "Arkadaşında, 12 yaşındaki kızında ya da vedalaşırken ince üzüntü görürsen ne yapabilirsin?",
+   "back": "Arkadaş: endişeni dile getirip anlatma fırsatı verebilirsin; ama daha yoğun üzüntüyü saklıyor olabilir: mahremiyetine girme hakkın var mı, ilişkiniz paylaşmaya dayalı mı? Belki tarafsız bir “Her şey yolunda mı?” ile kararı ona bırak. 12 yaşındaki kız: ebeveynin dikkat etme hakkı, hatta yükümlülüğü vardır; ama ergenlik yaklaştıkça mahremiyet ister; şimdi bir gözyaşı seli gelirse zamanın var mı? Ekman sormayı, fark ettiğini göstermeyi tercih eder (“bu benim tarzım, seninki olmayabilir”); müdahaleci olmakla ilgisizlik arasında ince bir çizgi vardır; “Her şey yolunda mı?”, “Bir şeye yardım lazım mı?” gibi sorular kontrolü ona bırakır. Vedalaşmada ayrılık üzüntüsünü kabul etmek çoğu ilişkide uygundur; ama bazıları üzüntünün açıkça dile getirilmesine dayanamaz ya da kontrolünü tamamen kaybedebilir.",
+   "context": "",
+   "hook": "“Her şey yolunda mı?”: kapıyı aç, zorlama.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er05-35",
+   "topic": "duygu",
+   "title": "Üzüntü bilgisi ne söyler, ne söylemez",
+   "front": "İnce üzüntüyü fark etmek sana ne söyler?",
+   "back": "Önemli bir şeyin olduğunu ya da olduğunu, bir kayıp içerdiğini ve kişinin teselliye ihtiyacı olduğunu. Teselliyi verecek doğru kişinin sen olup olmadığını ya da şimdinin doğru zaman olup olmadığını söylemez; ne yapacağın kişiye, ilişkiye, o anki koşullara ve senin rahat ettiğin şeye bağlıdır.",
+   "context": "",
+   "hook": "Kayıp var, teselli lazım; kim ve ne zaman: senin kararın.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Bilgiyi kullanmak"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er05-q01",
+   "topic": "duygu",
+   "q": "Istırabı (agony) üzüntüden ayıran nedir?",
+   "opts": [
+    "Istırap sessizdir",
+    "Istırapta itiraz ve kaybın kaynağıyla etkin uğraşma vardır",
+    "Istırap daha kısadır",
+    "Istırapta gülümseme vardır"
+   ],
+   "a": 1,
+   "why": "Üzüntü teslimiyet, ıstırap itirazdır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-q02",
+   "topic": "duygu",
+   "q": "Okapa’daki anne köyüne varınca neden ağlamaya başladı (Ekman’ın yorumu)?",
+   "opts": [
+    "Gösteriş için",
+    "Kayıp, paylaşan insanların yanında anlam kazandığı için (ayrıca şok ya da yabancıların yanında tutma olasılığı)",
+    "Hastaneden korktuğu için",
+    "Doktor istediği için"
+   ],
+   "a": 1,
+   "why": "Keder başkalarına anlatınca ve tepkilerini görünce derinleşir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Kayıp, üzüntü ve ıstırap"
+  },
+  {
+   "id": "ek-er05-q03",
+   "topic": "duygu",
+   "q": "Depresyonu olağan üzüntüden en çok ne ayırır?",
+   "opts": [
+    "Özel bir yüz ifadesi",
+    "Süre, duyguların hayatı tekeline alması, kontrol ve işlev kaybı",
+    "Gözyaşı",
+    "Öfke"
+   ],
+   "a": 1,
+   "why": "Depresyona özgü yüz yoktur; tekrar ve yoğunluk belli eder.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Depresyon"
+  },
+  {
+   "id": "ek-er05-q04",
+   "topic": "duygu",
+   "q": "Üzüntünün en güvenilir yüz işareti hangisidir?",
+   "opts": [
+    "Aşağı dudak köşeleri",
+    "Kaşların iç uçlarının yukarı eğilmesi",
+    "Düşen üst kapak",
+    "Pout"
+   ],
+   "a": 1,
+   "why": "Çok az kişi bu hareketi isteyerek yapabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-q05",
+   "topic": "duygu",
+   "q": "Yalnızca üst kapağın düşmesi neden belirsizdir?",
+   "opts": [
+    "Hiç görülmez",
+    "Uykululuk ya da sıkılma da olabilir",
+    "Hep korkudur",
+    "Hep öfkedir"
+   ],
+   "a": 1,
+   "why": "İç kaşlar kalkarsa mesaj kesinleşir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-q06",
+   "topic": "duygu",
+   "q": "Çok güçlü pout, başka üzüntü işareti olmadan ne anlama gelir?",
+   "opts": [
+    "Derin üzüntü",
+    "Omuz silkme gibi belirsizlik simgesi",
+    "Öfke",
+    "Korku"
+   ],
+   "a": 1,
+   "why": "Kaş, kapak ya da bakışta üzüntü yoksa simgesel bir harekettir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-q07",
+   "topic": "duygu",
+   "q": "Ağlayan çocuğun yüzündeki “gülümseme benzeri” nedir?",
+   "opts": [
+    "Gerçek keyif",
+    "Güçlü yanak kasının köşeleri yukarı çekmesi",
+    "Aşağılama",
+    "Şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Gülümseme kası değil yanak kası çeker.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  },
+  {
+   "id": "ek-er05-q08",
+   "topic": "duygu",
+   "q": "İnce bir üzüntü işareti konuşmanın en başında görülürse muhtemelen nedir?",
+   "opts": [
+    "Yeni başlayan üzüntü",
+    "Bir anıdan ya da önceki olaydan taşınan, beklenen üzüntü",
+    "Öfke",
+    "Sahte üzüntü"
+   ],
+   "a": 1,
+   "why": "Konuşma sırasında çıkarsa başlangıç ya da kontrol edilen üzüntü olabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Bilgiyi kullanmak"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er05-s01",
+   "topic": "duygu",
+   "scene": "Bir çalışanına terfi alamadığını söylüyorsun; kaşlarının iç uçları bir an hafifçe kalkıp iniyor, ağzı nötr.",
+   "q": "Ekman’ın önerilerine göre en uygun yaklaşım hangisidir?",
+   "opts": [
+    "Hemen “çok üzüldün galiba” demek",
+    "İlişkiye ve durumun ağırlığına göre karar vermek: yeni bir şans varsa bir sonraki tura yardım teklifiyle hayal kırıklığını kabul etmek; aşağılayıcı olabilecekse söylememek",
+    "Görmezden gelip konuyu kapatmak her zaman en iyisi",
+    "Neden üzüldüğünü sormak"
+   ],
+   "a": 1,
+   "why": "Bilgi ne yapacağını söylemez; ilişki, koşul ve kişinin beklentisi belirler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er05-s02",
+   "topic": "duygu",
+   "scene": "Bir arkadaşın kötü bir haberi anlatırken dudak köşelerini güçlüce aşağı çekiyor ama kaşları, gözleri ve bakışı nötr.",
+   "q": "Bu en olası olarak nedir?",
+   "opts": [
+    "Derin üzüntü",
+    "İnanmama ya da reddetme simgesi",
+    "Korku",
+    "Mutluluk"
+   ],
+   "a": 1,
+   "why": "Çok güçlü aşağı köşe tek başınaysa simgesel bir hareket olması daha olasıdır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 5 — Üzüntü ve ıstırap / Üzüntüyü başkasında tanımak"
+  }
+ ]
+}

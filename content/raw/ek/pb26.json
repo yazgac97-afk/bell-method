@@ -1,0 +1,130 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c26-01",
+   "topic": "flort",
+   "title": "“VIP”, “yatırım”, “potansiyel”: neden manipülasyon",
+   "front": "Yazarın “toplam bağlılık” çerçevesi nedir ve neden sorunludur?",
+   "back": "Yazar üç ilke koyar. VIP: ilişkide en önemli kişi her zaman sensin; onun seni düşündüğünden fazla onu düşünme; aile kurana kadar (ve sonra bile) ilgini “kazanmalı.” Yatırım: masaj, hediye, arkadaşlarıyla tanıştırma, en büyük korkularını anlatması, yemek yapması: ne kadar yatırırsa o kadar bağlanır, ne kadar bağlanırsa o kadar yapar; meşgul oldukça başka erkeklere vakti kalmaz. Potansiyel: asla tamamen “ikna olma”; tek eşliliğe karar verdikten sonra bile her an başkasıyla tanışabileceğin olasılığını hem senin hem onun aklında tut.",
+   "context": "SORUNLU: bu üçü birlikte kontrolcü ilişkinin ders kitabı tarifidir: tek taraflı önem, sürekli “hak et” baskısı, batık maliyeti büyütmek, partnerin zamanını başka ilişkilerden uzak tutacak şekilde doldurmak ve terk edilme tehdidini canlı tutmak. Bunları bir uyarı listesi olarak öğren: bir ilişkide (kendinde ya da başkasında) görürsen bu bir kırmızı bayraktır. Sağlıklı karşılığı: karşılıklı önem, karşılıklı emek, güven.",
+   "hook": "VIP + yatırım + potansiyel = kırmızı bayrak listesi.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Çerçeve (eleştirel)"
+  },
+  {
+   "id": "pb-c26-02",
+   "topic": "flort",
+   "title": "Vizyon: sağlam kısım",
+   "front": "Yazarın “vizyon” ilkesinin sağlam kısmı nedir?",
+   "back": "Hedeflerin, hobilerin, değerlerin ve yaşadığın kuralların olsun; kim olduğunu net bil. Her tip vizyonun farklı bir yanına tepki verir ama kendini değiştirme: kendi yönünü belirleyen biri olduğunda kişiliğinin hangi yanlarını öne çıkaracağına dikkat etmen yeter: bu temelde konu seçimidir; ikinizin de paylaştığı değerler üzerinden bağ kur.",
+   "context": "Yazar bunu “liderlik/baskınlık” olarak çerçeveler; bizim okumamızla vizyon bir hiyerarşi değil, kendini bilmektir: iki vizyonlu insan eşit olarak yan yana durabilir.",
+   "hook": "Hedef, değer, kural: kendini bil.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Çerçeve (eleştirel)"
+  },
+  {
+   "id": "pb-c26-03",
+   "topic": "flort",
+   "title": "İdealistler: Playette, Social Butterfly, Hopeful Romantic, Cinderella",
+   "front": "Yazara göre idealist tipler vizyonun hangi yanına tepki verir?",
+   "back": "Playette: yaratıcı, derinliği olan ama bunu ortaya dökmeyen erkeklerden etkilenir: ilgi alanlarını ve bilgini azar azar, tutkuyla anlat; en kişisel projeni (ör. çizdiğin bir çizgi roman) belki ancak sorduğunda göster. Social Butterfly: sosyallik onun için çok değerlidir: sosyal yetkin ol ama tanıdıklarıyla yarışma ya da etkilenmiş görünme; onun zayıf noktası olan gerçek ve yakın ilişkilerinden (arkadaşlıklarından) bahset. Hopeful Romantic: para ya da maddi başarıyı değil etik ve yaratıcılığı önemser: hedeflerinin ahlaki yanını ve özgünlüğünü vurgula (ör. kârını bir iyilik işine ayıracağın bir iş). Cinderella: hedeflerini öne koyan bir erkek arar: hedeflerini anlat; yazar onu geleceğe dahil etmeden kendi kendine yer bulmasına bırakmayı önerir.",
+   "context": "Yazar Cinderella için “kendine yalan söyler, bunu kullan” der ve diğer bölümlerde “incindim, ciddi değilim” rolüyle Playette’i “kurtarıcı” konumuna sokmayı önerir: ikisi de bilerek yanıltmaktır, alınmadı.",
+   "hook": "Derinlik, gerçek dostluk, etik, kendi yolu.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Tiplere göre vizyon"
+  },
+  {
+   "id": "pb-c26-04",
+   "topic": "flort",
+   "title": "Gerçekçiler: Private Dancer, Seductress, Connoisseur, Modern Woman",
+   "front": "Yazara göre gerçekçi tipler vizyonun hangi yanına tepki verir?",
+   "back": "Private Dancer: hayatını ciddiye alan biri ister: hedeflerini ve atacağın somut adımları pratik bir dille anlat, attığın adımlardan haber ver. Seductress: hedeflerinden çok tutkunun kendisiyle ilgilenir; genelde kendisi başarılıdır; temel bir vizyon yine de saygı için şarttır. Yazar artık “çekicilik” değil “saygı” üzerine düşündüğünü, birinin ondan hoşlanmamasının çoğu zaman elinde olmayan nedenlerle olduğunu söyler. Connoisseur: sürüden farklı, özgün bir hedef seti; standartları yüksektir: özgün bir yön, seni geçmişteki erkeklerle kıyaslamasını zorlaştırır. Modern Woman: hırslı ve net bir değer haritası olan erkekten etkilenir; maddi başarıdan çok kendine saygına bakar: değerlerini, hedeflerini, hikâyelerindeki karar verme ahlakını ve dünyaya nasıl katkı yapmak istediğini anlat.",
+   "context": "“Saygı > çekicilik” tespiti sağlıklıdır: herkes senden hoşlanmak zorunda değil, ama kendine saygı duyman herkesin görebileceği bir şeydir.",
+   "hook": "Somut adım, tutku, özgünlük, değerler.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Tiplere göre vizyon"
+  },
+  {
+   "id": "pb-c26-05",
+   "topic": "flort",
+   "title": "Yazarın son sözü",
+   "front": "Kitap hangi sözlerle kapanır?",
+   "back": "Yazar rehberin bir başlangıç haritası olduğunu söyler: süreç odaklı ol; her kadını fethetmeye çalışmak yerine onu keşfet ve takdir et; her birini tek tek tanıma sürecinden keyif al. Gerçek hedef keşiftir çünkü anlayışa götürür; anladıkça daha çok seversin; ne kadar sevgi dolu olursan karşındaki zamanına ve ilgine o kadar değer verir; seninle geçirdiği anlarda sevildiğini hissettiğinde sadakat gelir.",
+   "context": "Kitabın en tutarlı mesajı bu son söz: tekniklerin çoğu bununla çelişir. Bu modülde ölçü olarak bu son sözü al: fetih değil keşif, manipülasyon değil anlayış.",
+   "hook": "Fethetme; keşfet, anla, sev.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Son söz"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c26-q01",
+   "topic": "flort",
+   "q": "Aşağıdakilerden hangisi kontrolcü bir ilişkinin işaretidir?",
+   "opts": [
+    "Karşılıklı takdir",
+    "Partnerin sürekli ilgini “hak etmesi” gerektiğini hissettirmek",
+    "Ortak hedefler",
+    "Açık iletişim"
+   ],
+   "a": 1,
+   "why": "Yazarın “VIP” ilkesi bir kırmızı bayraktır.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Çerçeve (eleştirel)"
+  },
+  {
+   "id": "pb-c26-q02",
+   "topic": "flort",
+   "q": "Yazara göre Hopeful Romantic vizyonun hangi yanına tepki verir?",
+   "opts": [
+    "Para",
+    "Etik ve yaratıcılık",
+    "Statü",
+    "Sosyal çevre"
+   ],
+   "a": 1,
+   "why": "Hedeflerin ahlaki yanını ve özgünlüğünü vurgula.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Tiplere göre vizyon"
+  },
+  {
+   "id": "pb-c26-q03",
+   "topic": "flort",
+   "q": "Private Dancer’a vizyonunu nasıl anlatmalısın?",
+   "opts": [
+    "Hayali ve gösterişli",
+    "Somut adımlarla ve pratik bir dille, ilerlemeden haber vererek",
+    "Hiç anlatmadan",
+    "Sadece para üzerinden"
+   ],
+   "a": 1,
+   "why": "Gerçekçi: “şu an gerçekten yapıyor musun?”",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Tiplere göre vizyon"
+  },
+  {
+   "id": "pb-c26-q04",
+   "topic": "flort",
+   "q": "Kitabın son sözündeki ana mesaj nedir?",
+   "opts": [
+    "Fethet",
+    "Keşfet, anla, sev",
+    "Kontrol et",
+    "Asla bağlanma"
+   ],
+   "a": 1,
+   "why": "Fetih değil keşif.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Son söz"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c26-s01",
+   "topic": "flort",
+   "scene": "Üç aydır görüştüğün biri sana “sen hep işinle meşgulsün, ben hep seni bekliyorum, sanki her gün kendimi kanıtlamam gerekiyor” diyor.",
+   "q": "Kitabın bu bölümünün eleştirel okumasına göre en iyi tepki hangisi?",
+   "opts": [
+    "“Bu benim tarzım” deyip geçmek",
+    "Dinlemek, karşılıklılığı konuşmak ve somut olarak ona zaman ve ilgi ayırmak",
+    "Daha az aramak",
+    "Başkalarından bahsedip kıskandırmak"
+   ],
+   "a": 1,
+   "why": "Tek taraflı önem ve “kanıtla” hissi ilişkiyi yıpratır.",
+   "src": "DiCarlo, Bölüm 26 — Toplam bağlılık — eleştirel okuma ve son söz / Çerçeve (eleştirel)"
+  }
+ ]
+}

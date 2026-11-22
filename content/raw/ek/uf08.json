@@ -1,0 +1,323 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf08-01",
+   "topic": "duygu",
+   "title": "Olumlu tek duygu",
+   "front": "Mutluluk diğer duygulardan nasıl ayrılır?",
+   "back": "İnsanların çoğunun yaşamak istediği duygudur; iyi hissettirir, mümkünse onu yaşatacak durumları seçer, hatta hayatımızı ona göre düzenleriz. Olumlu bir duygudur; korku, öfke, iğrenme ve üzüntü olumsuzdur, şaşkınlık ne olumlu ne olumsuzdur.",
+   "context": "",
+   "hook": "Altı duygudan tek “iyi” olan.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-02",
+   "topic": "duygu",
+   "title": "Haz (pleasure) ile mutluluk",
+   "front": "Ekman “haz” kelimesini neye ayırır ve hazla mutluluk ilişkisi nedir?",
+   "back": "Haz yalnızca olumlu bedensel duyumlar içindir: acının karşıtı. Dokunma ve tat, bazı sesler ve görüntüler haz verebilir. Haz duyumları yaşarken genelde mutlu olursun; meğer ki bu duyumlar için cezalandırılmış ve suçluluk duyuyor olasın. Hazzı önceden beklerken de, sonrasında hoşnut bir şekilde de mutlu olabilirsin. Ama mutlu olmak için haz gerekmez.",
+   "context": "",
+   "hook": "Haz bedende, mutluluk duyguda.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-03",
+   "topic": "duygu",
+   "title": "Heyecan (excitement)",
+   "front": "Heyecan nedir ve mutluluktan nasıl ayrılır?",
+   "back": "Tomkins’e göre ayrı bir birincil duygudur; Ekman da katılır ama evrenselliğinin henüz yeterince kanıtlanmadığı ve fotoğrafta gösterilmesi zor olduğu için ayrıntıya girmez. Heyecan sıkıntının karşıtıdır: bir şey ilgini uyandırdığında, çoğu zaman yeni olduğunda dikkatli, katılımcı ve uyarılmış hâle gelirsin. Heyecan beklentisiyle ya da ardından mutlu olabilirsin; ama heyecansız mutluluk da, mutsuz heyecan da vardır: korkuyla (dehşet) ya da öfkeyle (hiddet) karışabilir.",
+   "context": "",
+   "hook": "Sıkıntının karşıtı heyecan; mutluluğun yol arkadaşı ama ikizi değil.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-04",
+   "topic": "duygu",
+   "title": "Haz, heyecan ve mutluluk birlikte",
+   "front": "Haz, heyecan ve mutluluk aynı deneyimde nasıl birlikte bulunabilir?",
+   "back": "Cinsel deneyimde genelde üçü de yaşanır: erotik duyumlardan haz, doruktan önce heyecan, karşılaşmayı beklerken mutluluk ve sonrasında hoşnut mutluluk. Bu birliktelik zorunlu değildir: sonrasında iğrenme ya da üzüntü gelebilir; heyecan-haz aşamasında korku ya da iğrenme deneyimi bitirebilir; öfke de uyarılmaya eşlik edebilir. Birçok kişi mutluluğu haz ya da heyecanla karıştırır; oysa bunlar mutluluğa giden iki ayrı yoldur (haz-mutluluğu, heyecan-mutluluğu).",
+   "context": "",
+   "hook": "Üç ayrı renk: haz, heyecan, mutluluk.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-05",
+   "topic": "duygu",
+   "title": "Rahatlama mutluluğu",
+   "front": "Mutluluğa giden üçüncü yol nedir?",
+   "back": "Rahatlama: acı durduğunda, açlık ya da susuzluk giderildiğinde, korku, öfke, iğrenme ya da üzüntü sona erdiğinde genelde mutlu olursun. Olumsuz deneyimi kendi çabanla bitirdiysen başarı mutluluğu da eklenir. Bazıları rahatlamayı mutluluktan ayırmaz; bazıları için sık yaşadıkları tek mutluluk budur, hayatlarını haz ya da heyecan değil rahatlama elde etmek için kurarlar.",
+   "context": "",
+   "hook": "Acı bitince gelen “oh be”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-06",
+   "topic": "duygu",
+   "title": "Benlik kavramı mutluluğu",
+   "front": "Mutluluğa giden dördüncü yol nedir?",
+   "back": "Benlik kavramını güçlendiren ya da olumlu benlik görüşünü doğrulayan bir şey: birinin seni sevdiğini öğrenmek, iyi iş çıkardığının söylenmesi, övgü, dostluk, başkalarının saygısı. Genelde kahkahaya patlatan değil daha hoşnut, gülümseyen bir mutluluktur. Kökeni, onay verenlerin (anne-baba) aynı zamanda okşayıp beslediği ve acıyı dindirdiği deneyimlerdir; çocuk büyüdükçe sosyal onay kendi başına ödül olur. Böyle bir güçlenmeyi beklemek ya da hatırlamak da mutlu eder.",
+   "context": "",
+   "hook": "“Aferin” dendiğinde yüzde beliren sessiz gülümseme.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-07",
+   "topic": "duygu",
+   "title": "Dört yol bir arada",
+   "front": "Dört mutluluk yolu tek bir etkinlikte nasıl birleşebilir?",
+   "back": "Spor yaparken: yarışmadan heyecan-mutluluğu, hareket ve efordan haz-mutluluğu, iyi oynadığın için benlik kavramı mutluluğu, takımı yarı yolda bırakmadığın, şutu kaçırmadığın ya da boynunu kırmadığın için rahatlama mutluluğu. Ekman bunların tek yollar olduğunu iddia etmez; ortak ve önemli olduklarını söyler.",
+   "context": "",
+   "hook": "Maç: heyecan + haz + övgü + rahatlama.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-08",
+   "topic": "duygu",
+   "title": "Mutluluğun yoğunluğu",
+   "front": "Mutluluğun yoğunluğu nasıl değişir? Gülmek yoğunluğu gösterir mi?",
+   "back": "Hafif mutluluktan coşkuya ya da sevince uzanır; sessiz ya da sesli olabilir: gülümsemeden geniş sırıtmaya, bir noktada kıkırdama, kahkaha ve en uçta gözyaşlı kahkaha. Gülmek yoğunluğu göstermez: çok mutlu olup gülmeyebilirsin; gülme ve kıkırdama belirli mutluluk türlerinde görülür: yeterince heyecanlı oyun ve bazı fıkralar.",
+   "context": "",
+   "hook": "Kahkaha ≠ en büyük mutluluk.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-09",
+   "topic": "dudak",
+   "title": "Mutsuz gülümsemeler",
+   "front": "Gülümseme hangi durumlarda mutluluk olmadan görülür?",
+   "back": "Başka duyguları maskelemek ya da nitelemek için; başka bir duyguya yorum olarak: korku ifadesinden sonra hemşireye kaçmayacağını, kolundan kan almasına izin vereceğini bildiren gülümseme; acı verilmesi dahil herhangi bir nahoş şeye boyun eğme; başkasının saldırısını önlemek ya da durdurmak için boyun eğici gülümseme; gergin bir durumu yumuşatmak için, çünkü gülümsemeye karşılık vermemek zordur. Bunlar 11. bölümde (Yüzde Aldatma) ele alınır.",
+   "context": "",
+   "hook": "Kan alınırken gülümseyen hasta: “korkuyorum ama kaçmayacağım”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-10",
+   "topic": "duygu",
+   "title": "Mutluluk yolları kapanabilir",
+   "front": "Çocukluk deneyimleri mutluluk yollarını nasıl etkileyebilir?",
+   "back": "Herkes dört yolu da kullanamaz. Çok eleştirilen ya da değer görmeyen çocuk, yetişkinken övgüye, onaya ve dostluğa açlık duyabilir; benlik kavramı yolu en çok kullanılan yol olur ama mutluluk kısa sürer, övgü asla yetmez ya da içten bulunmaz. Benzer çocukluktan tersi de çıkabilir: bu yolu hiç kullanmayan, insanlardan uzak, dostluktan keyif almayan, övgü aramayan biri. “Beden zevkleri”ne güvenmemesi ya da onları hor görmesi öğretilen biri cinselliği hazla değil kaygı ya da suçlulukla yaşayabilir. Heyecanın tehlikeli olduğunu öğrenen biri daha sessiz bir mutluluk yaşar; ya da heyecan bağımlısı olup hep daha büyük meydan okumalar arar.",
+   "context": "",
+   "hook": "Övgüye doymayan ya da övgüden kaçan yetişkin: aynı çocukluk, iki sonuç.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-11",
+   "topic": "dudak",
+   "title": "Mutluluk ağzı",
+   "front": "Mutlulukta ağız nasıl görünür? Gülümseme türleri nelerdir?",
+   "back": "Dudak köşeleri geriye ve hafifçe yukarı çekilir. Dudaklar kapalı kalabilir (gülümseme), dudaklar aralanıp dişler kapalı kalabilir (sırıtma) ya da ağız açılıp dişler aralanabilir (geniş sırıtma). Geniş sırıtmada yalnız üst dişler, iki sıra diş ya da diş etleri görünebilir. Şempanzelerde farklı sırıtmaların farklı anlamları vardır; insanlarda ortak bir anlam farkı olduğuna dair henüz kanıt yoktur.",
+   "context": "",
+   "hook": "Köşeler geri ve yukarı: kapalı, aralık ya da açık.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-12",
+   "topic": "yuz",
+   "title": "Nazolabial kıvrım, yanak ve kaz ayağı",
+   "front": "Mutlulukta ağız dışında yüzde neler değişir?",
+   "back": "Burundan ağız köşelerinin dışına inen nazolabial kıvrımlar oluşur (köşelerin geri ve yukarı çekilmesiyle). Belirgin gülümsemede yanak kalkar, kıvrımlar derinleşir; alt kapağın altındaki deri yukarı itilir, gözün altında çizgiler oluşur; gözün dış köşesinde kaz ayağı kırışıkları belirir (herkeste yoktur, yaşla belirginleşir). Gülümseme büyüdükçe bunların hepsi artar; geniş sırıtmada yanak gözü daraltacak kadar kalkabilir. Gözlerde bir parıltı da olabilir.",
+   "context": "Hughes ve Pease kartlarındaki “gerçek gülümsemede gözler de katılır” ilkesiyle birlikte düşün.",
+   "hook": "Yanak yukarı, gözaltı çizgisi, kaz ayağı: gülen göz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-13",
+   "topic": "yuz",
+   "title": "Mutluluğun yoğunluğu: dudak köşeleri",
+   "front": "Mutluluk ifadesinin yoğunluğunu ne belirler? Ağzın açık olması yoğunluğu artırır mı?",
+   "back": "Esas olarak dudakların konumu: köşelerin ne kadar geriye yayıldığı; buna nazolabial kıvrımın derinleşmesi ve gözaltı çizgilerinin belirginleşmesi eşlik eder. Ağzın açık ya da kapalı olması belirleyici değildir: köşelerin geri çekilmesi ve kıvrımlar aynıysa kapalı gülümseme ile açık sırıtma aşağı yukarı aynı yoğunluktadır.",
+   "context": "",
+   "hook": "Yoğunluk = köşelerin genişliği, ağzın açıklığı değil.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-14",
+   "topic": "dudak",
+   "title": "Çok hafif gülümseme",
+   "front": "Çok hafif bir mutluluk gülümsemesi nasıl görünür?",
+   "back": "Dudak köşelerinin hafifçe gerilip hafifçe geriye çekilmesinden oluşur. Nazolabial kıvrımın ilk izi görünür; yanaklar hafifçe kalkar, yüz biraz daha dolgun görünür. Bu kadar hafif gülümsemede alt kapakta belirgin değişim olmaz; gözler daha mutlu görünse de bu yalnızca alt yüzün yansımasıdır (kompozit fotoğrafta göz ve alın nötr yüzle aynıdır).",
+   "context": "",
+   "hook": "Köşelerde zar zor bir gerilme ve kıvrımın ilk gölgesi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-15",
+   "topic": "yuz",
+   "title": "Mutluluk-şaşkınlık karışımı",
+   "front": "Mutluluk-şaşkınlık karışımı nasıl görünür ve ne kadar sürer?",
+   "back": "Beklenmedik bir şey olur ve olumlu değerlendirilir: yıllardır görmediğin bir arkadaşın habersizce öğle yemeği yediğin lokantaya girer. Alt yüzde iki duygu karışır: ağız şaşkınlıktaki gibi düşmüş ama köşeler gülümsemedeki gibi geriye çekilmeye başlamış. Şaşkınlık kısa sürdüğü için bu ifade de bir an sürer.",
+   "context": "",
+   "hook": "Düşen çene + geri çekilen köşeler: “Sen burada mısın!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-16",
+   "topic": "yuz",
+   "title": "Ünlemli mutluluk (karışım değil)",
+   "front": "Şaşkınlık kaşı ve gözü ile geniş sırıtma birlikte birkaç saniye görülürse bu nedir?",
+   "back": "Gerçek karışım değildir: mutluluk o kadar ilerlemiştir ki şaşkınlık geçmiş olmalıdır. Mutlu ifadeye ünlem eklemek, coşku ya da vurgu göstermek, ya da selamlaşmada karşıya “beklenmedik bir mutluluk” olduğunu belli etmek için kaş kalkık ve gözler açık tutulur.",
+   "context": "",
+   "hook": "Kaş yukarı + kocaman sırıtış = “Ne güzel sürpriz!” gösterisi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-17",
+   "topic": "dudak",
+   "title": "Mutluluk-aşağılama: kendini beğenmiş ifade",
+   "front": "Mutluluk ile aşağılama karışımı nasıl görünür?",
+   "back": "Kendini beğenmiş, alaycı ya da üstünlük taslayan bir ifade: ağız aşağılama konumunda kalırken yanaklar kalkar ve alt kapak mutluluktaki gibi kırışır. Ya da tek taraflı kalkık aşağılama dudağı gülümseyen dudakla birleşir.",
+   "context": "",
+   "hook": "Kalkık yanak + tek köşe = kendini beğenmiş sırıtış.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-18",
+   "topic": "dudak",
+   "title": "Öfkeyi gülümsemeyle örtmek",
+   "front": "Mutluluk ve öfke birlikte hangi biçimlerde görülür?",
+   "back": "En sık gülümseme ya da hafif sırıtma öfkeyi maskelemek için kullanılır: kişi mutlu görünür. Bazen öfkeli ifadeden sonra yorum olarak gelir: “çok ciddi değil”, “bir şey yapmayacağım”, “affedildin”; bu gülümseme pek içten görünmez ve öfkeyle karışmamıştır, sonradan eklenmiştir. Kişi aynı anda hem öfkeli hem mutlu da olabilir: öfkesinden, birine karşı zaferinden zevk alır. Bu durumda alt yüzde mutluluk, alın ve göz kapaklarında öfke görülür: “Yakaladım seni!” ifadesi.",
+   "context": "",
+   "hook": "Çatık kaş + sırıtma = “Yakaladım seni!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-19",
+   "topic": "dudak",
+   "title": "Korku ile gülümseme",
+   "front": "Korku ile mutluluk birlikte nasıl görünür?",
+   "back": "Çoğunlukla karışım değil yorum ya da maskedir: kaş ve gözde korku, ağızda gülümseme. Dişçinin matkabından korkan kişi koltuğa otururken “dişimi sıkıp katlanacağım” demek için bir an gülümseyebilir; korkuyu maskelemeye yönelik başarısız bir girişim de bu ifadeyi verir. Hız trenindeki gibi hem korku hem mutluluk hissediliyorsa gerçek karışım olabilir.",
+   "context": "",
+   "hook": "Dişçi koltuğunda korkan göz, gülen ağız.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-20",
+   "topic": "yuz",
+   "title": "Mutluluk özeti",
+   "front": "Mutluluk ifadesinin ipuçlarını say.",
+   "back": "Mutluluk alt yüzde ve alt göz kapaklarında görünür: dudak köşeleri geriye ve yukarı çekik; ağız aralık olabilir ya da olmayabilir, dişler görünebilir; burundan dudak köşelerinin dışına inen nazolabial kıvrım; yanaklar kalkık; alt kapağın altında kırışıklıklar, kapak kalkık olabilir ama gergin değil; gözün dış köşesinden dışa doğru kaz ayağı kırışıklıkları. Alın genelde katılmaz.",
+   "context": "Korku ve öfkede alt kapak gergindir; mutlulukta yanaklar tarafından itilir ama gergin değildir.",
+   "hook": "Köşeler yukarı, kıvrım derin, yanak dolgun, göz kenarı kırışık.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf08-q01",
+   "topic": "duygu",
+   "q": "Ekman’ın mutluluğa giden dört yolu hangileridir?",
+   "opts": [
+    "Para, aşk, sağlık, başarı",
+    "Haz, heyecan, rahatlama, benlik kavramının güçlenmesi",
+    "Gülme, oyun, yemek, uyku",
+    "Dostluk, aile, iş, hobi"
+   ],
+   "a": 1,
+   "why": "Dört yol: haz, heyecan, rahatlama ve benlik kavramı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-q02",
+   "topic": "duygu",
+   "q": "Övgü ve dostluktan gelen mutluluk genelde nasıl görünür?",
+   "opts": [
+    "Kahkaha",
+    "Hoşnut, gülümseyen mutluluk",
+    "Gözyaşlı gülme",
+    "Heyecanlı bağırma"
+   ],
+   "a": 1,
+   "why": "Benlik kavramı mutluluğu genelde kahkaha değil gülümsemedir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-q03",
+   "topic": "duygu",
+   "q": "Kahkaha mutluluğun yoğunluğunu gösterir mi?",
+   "opts": [
+    "Evet, hep",
+    "Hayır; çok mutlu olup gülmeyebilirsin, gülme belirli mutluluk türlerinde görülür",
+    "Yalnız çocuklarda",
+    "Yalnız sahte mutlulukta"
+   ],
+   "a": 1,
+   "why": "Gülme oyun ya da fıkra gibi belirli mutluluk türlerine bağlıdır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-q04",
+   "topic": "duygu",
+   "q": "Mutluluk ifadesinin yoğunluğunu esas olarak ne belirler?",
+   "opts": [
+    "Ağzın ne kadar açık olduğu",
+    "Dudak köşelerinin ne kadar geriye yayıldığı (ve kıvrımlar)",
+    "Kaşların kalkması",
+    "Göz kırpma"
+   ],
+   "a": 1,
+   "why": "Köşeler ve kıvrımlar aynıysa kapalı gülümseme ile açık sırıtma eşdeğerdir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-q05",
+   "topic": "duygu",
+   "q": "Mutlulukta alt göz kapağı nasıldır?",
+   "opts": [
+    "Gergin ve kalkık",
+    "Altında kırışıklıklar var, kalkık olabilir ama gergin değil",
+    "Düşük",
+    "Hiç değişmez"
+   ],
+   "a": 1,
+   "why": "Yanaklar kapağı iter; korku ve öfkedeki gerginlik yoktur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  },
+  {
+   "id": "ek-uf08-q06",
+   "topic": "duygu",
+   "q": "Alt yüz gülüyor, kaş ve göz kapakları öfkeli. Mesaj?",
+   "opts": [
+    "Gizli korku",
+    "“Yakaladım seni!”: öfkesinden zevk almak",
+    "Utanç",
+    "Şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Kitap bunu öfke-mutluluk karışımı olarak verir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf08-s01",
+   "topic": "duygu",
+   "scene": "Hemşire kan alacakken hasta önce korkulu bir yüz yapıyor, sonra hemşireye bakıp kısa bir gülümseme veriyor.",
+   "q": "Bu gülümsemenin anlamı nedir?",
+   "opts": [
+    "Gerçek mutluluk",
+    "Korkuya yorum: “korkuyorum ama kaçmayacağım”",
+    "Aşağılama",
+    "Utanç"
+   ],
+   "a": 1,
+   "why": "Kitap bu örneği gülümsemenin başka bir duyguya yorum olarak kullanılması diye verir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun deneyimi"
+  },
+  {
+   "id": "ek-uf08-s02",
+   "topic": "duygu",
+   "scene": "Bir arkadaşın seni havaalanında karşılarken kaşlarını kaldırıp gözlerini açıyor ve kocaman sırıtıyor; ifade birkaç saniye sürüyor.",
+   "q": "Bu nedir?",
+   "opts": [
+    "Şaşkınlık-mutluluk karışımı",
+    "Selamlaşmada “beklenmedik mutluluk” vurgusu: ünlemli mutluluk",
+    "Korku",
+    "Aşağılama"
+   ],
+   "a": 1,
+   "why": "Sırıtma bu kadar ilerlemişken şaşkınlık geçmiş olmalı; kalkık kaş ünlem ya da selam vurgusudur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 8 — Mutluluk / Mutluluğun görünüşü"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl09-01",
+   "topic": "yalan",
+   "title": "Chamberlain’in yerine Churchill olsaydı",
+   "front": "Ekman 1985’ten yedi yıl sonra Hitler–Chamberlain dersini nasıl düzeltti?",
+   "back": "İstekli kurban dersi geçerlidir: bazı kurbanlar farkında olmadan yanıltılmaya katılır; kısa vadede gerçeği bilmek yalana inanmaktan daha acı verdiği için eleştirel yargı askıya alınır, çelişkili bilgi görmezden gelinir. Ama iki yanlış ders çıkabilir: Chamberlain kandırılmak istemeseydi yalanın başarısız olacağı (yeni araştırmaya göre Hitler’e karşı uyaran Churchill de, Scotland Yard ya da İngiliz istihbaratından uzmanlar da muhtemelen pek iyisini yapamazdı) ve bir liderin yalan söylemesinin her zaman yanlış olduğu (sonraki bölümün konusu).",
+   "context": "",
+   "hook": "Kandırılmak istemeyen de çoğu zaman kandırılır.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-02",
+   "topic": "yalan",
+   "title": "Profesyonellerle atölyeler",
+   "front": "Ekman profesyonel yalan yakalayıcılarla çalışırken ne öğrendi?",
+   "back": "Kitaptan sonra federal, eyalet ve şehir yargıçları, dava avukatları, polis ve FBI, CIA, NSA, DEA, Gizli Servis ve silahlı kuvvetlerin poligrafçılarına atölyeler verdi. Akademisyenlerden daha esnek ve cesurdular: bir yargıç tanığın ensesini değil yüzünü görmek için mahkeme salonunu yeniden düzenlemesi gerekip gerekmediğini sordu; Ekman bunu sonra tüm yargıçlara önerdi, birçoğu düzenledi. Bir Gizli Servis ajanı tehdit eden birinin “arkadaşı etkilemek için söyledim” dediğinde yalanı anlamanın zorluğunu anlattı: Sarah Jane Moore’u “kaçık” sayıp bırakmalarından birkaç saat sonra Başkan Ford’a ateş etmişti; Ekman atölyenin doğruluğa belki yüzde bir ekleyeceğini söyleyince “Harika, yapalım” dedi. Atölyelerde önce yalan yakalama testi (beş doğru, beş yalan söyleyen hemşire), sonra stereotipleri bırakma (kıpırdanan ya da başka yere bakan her zaman yalancı değildir), yalan denetimi, saniyenin yüzde birinde gösterilen yüzlerle mikro ifade eğitimi ve video alıştırmaları.",
+   "context": "",
+   "hook": "Tanığın yüzünü görmek için salonu çevir.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-03",
+   "topic": "yalan",
+   "title": "Yalnızca Gizli Servis şanstan iyiydi",
+   "front": "1991’de yayımlanan profesyonel test sonuçları neydi?",
+   "back": "Yalnızca bir meslek grubu şanstan iyi yaptı: ABD Gizli Servisi; yarısından biraz fazlası %70 ya da üstü, yaklaşık üçte biri %80 ya da üstü. Ekman bunu koruma görevine bağlar: korunan kişiyi tehdit edebilecek herhangi bir işaret için kalabalığı izlemek ince davranış ipuçlarını görmeye iyi bir hazırlıktır. Diğer gruplar (yargıçlar, dava avukatları, polis, CIA-FBI-NSA poligrafçıları, askerî personel, adli psikiyatristler) şanstan iyi yapamadı; ve çoğu bunu bilmiyordu: testten önce ve hemen sonra ne kadar iyi yapacaklarını düşündükleri, gerçek performanslarıyla ilişkisizdi. Her grupta yine de birkaç kişi yüksek puan aldı. Ekman’ın 11 yaşındaki kızı Gizli Servis’in en iyileri kadar iyi yaptı; belki çocuklar yetişkinlerden iyidir (araştırılacaktı).",
+   "context": "Belki kendi alanlarına özgü yalanlarla daha iyi yaparlardı; Ekman bunu sanmaz ama araştırma gerektiğini belirtir.",
+   "hook": "Profesyoneller şans düzeyinde ve bunun farkında değil.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-04",
+   "topic": "yalan",
+   "title": "Güçlü duygu varsa bilgi az gerekir",
+   "front": "Gizli Servis’in başarısı yalan yakalama hakkında hangi yeni fikri doğurdu?",
+   "back": "Güçlü duygular uyanmışsa yalan yakalayıcının şüpheli ya da durum hakkında çok bilgi sahibi olması gerekmez: biri korkmuş, suçlu ya da heyecanlı görünüp duyuluyorsa ve bu sözlerine uymuyorsa muhtemelen yalan söylüyordur; ne diyeceğini bilmemesi için neden yokken ve normalde öyle konuşmazken çok konuşma kesintisi (duraklar, “ıı”) varsa muhtemelen yalan söylüyordur. Duygu uyanmamışsa ipuçları seyrekleşir; durum ve yalancının özellikleri hakkında daha çok bilgi gerekir. Risk yüksekse yakalanma korkusu ya da kandırma keyfi bilgiye fazla ihtiyaç duymadan yakalamayı mümkün kılabilir; ama yüksek risk her yalancıyı korkutmaz (deneyimli suçlu, defalarca gizlemeyi başarmış çapkın, pratikli müzakereci) ve inanılmamaktan korkan bazı masumları yalancı gibi gösterir.",
+   "context": "",
+   "hook": "Duygu varsa okunur; duygu yoksa bağlam gerekir.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-05",
+   "topic": "yalan",
+   "title": "Suçluluğa güvenmek ve kendini bilmek",
+   "front": "Yalancının suçluluk duyacağını varsaymak neden tehlikeli olabilir?",
+   "back": "Yalancı hedefle değer paylaşıyor ve ona saygı duyuyorsa suçluluk duyabilir ve bunun işaretleri yalanı ele verebilir ya da itirafa itebilir. Ama yalan yakalayıcı kendini fazla iyi görüp hak etmediği saygıyı varsaymamalı: güvensiz ya da aşırı eleştirel bir anne bu özelliklerini bilmeli ve kızının ona yalan söylerken suçluluk duyacağını varsaymamalı; haksız bir işveren çalışanlarının gözünde haksız göründüğünü bilmeli ve suçluluk işaretlerine güvenmemeli. Hiçbir bilgi olmadan yargılamak hiçbir zaman akıllıca değildir: tek görüşte çok az kişi doğru yaptı; aynı kişinin iki durumu gösterildiğinde karşılaştırma doğruluğu artırdı ama çoğu yine şanstan biraz iyiydi. Belirsizliği kendi yeteneğini abartarak çözme cazibesine direnmek gerekir.",
+   "context": "",
+   "hook": "Sana saygı duymayan yalancı suçluluk duymaz.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-06",
+   "topic": "yalan",
+   "title": "İyi yakalayıcılar neye bakıyordu",
+   "front": "Doğru yargılayanlar diğerlerinden neyle ayrıldı?",
+   "back": "Testten sonra hangi ipuçlarını kullandıkları soruldu: tüm meslek gruplarında doğru yapanlar yüz, ses ve bedenden bilgi kullandığını söyledi; yanlış yapanlar yalnızca söylenen sözleri. Hiçbiri kitabı okumamıştı. Doğru yapanlar sözlerin ifade, ses ya da beden hareketinden çok daha kolay gizlendiğini biliyordu. Sözler önemsiz değildir (çelişkiler çok şey söyleyebilir; gelişmiş konuşma analizleri yalanı ortaya çıkarabilir) ama tek odak olmamalıdır; herkesin sözleri yüz ve sesle neden karşılaştırmadığı henüz bilinmiyordu.",
+   "context": "",
+   "hook": "İyi yakalayıcı sözü yüz ve sesle karşılaştırır.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-07",
+   "topic": "yuz",
+   "title": "Maske gülümsemesi ve gülümseme farkı",
+   "front": "Yeni ölçümler gülümseme ve ses hakkında ne doğruladı?",
+   "back": "Hemşireler gerçekten keyif alırken çok daha fazla hissedilen gülümseme, yalan söylerken maske gülümsemesi gösterdi: gülümseyen dudaklara ek olarak üzüntü, korku, öfke ya da iğrenme işaretleri. Gülümseme türleri arasındaki fark çocuklarda ve yetişkinlerde, yurt içinde ve dışında, yalan dışındaki birçok durumda da doğrulandı; hissedilen gülümsemede beyin etkinliği ve bildirilen duygu da farklıdır. En iyi ipucu yalnız dudak değil, gözü çevreleyen kasın katılımıdır; kaz ayakları yalnızca hafif gülümsemede işe yarar; çok geniş gülümsemede dudaklar kaz ayağını kendisi oluşturur, kaşa bakmak gerekir: gerçek keyifte kaş çok hafif iner; insanlar bunu özel eğitim olmadan fark edebilir. Ses perdesi yalan sırasında yükseldi (uyarılma işareti, yalanın kendisi değil). Yüz ve ses birlikte kullanılınca %86 isabet; %14 hata: Ekman’a göre herkes için işleyen bir ölçüm seti hiç olmayacak: bazıları doğal oyuncudur, bazıları çok kendine özgüdür.",
+   "context": "",
+   "hook": "Yüz + ses: %86; asla %100 değil.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Yeni bulgular"
+  },
+  {
+   "id": "ek-tl09-08",
+   "topic": "yalan",
+   "title": "İyi ve kötü yalancılar tutarlıdır",
+   "front": "Mark Frank ile yapılan çalışma ne buldu?",
+   "back": "İki senaryo: çantadan 50 dolar alıp almama (sorgucuyu almadığına ikna ederse parayı tutar) ve kürtaj ya da idam gibi sıcak bir konudaki görüşü hakkında yalan ya da doğru. Bir senaryoda başarılı yalancılar diğerinde de başarılıydı; görüşleri hakkında yalan söylerken kolay yakalananlar suç hakkında yalan söylerken de kolay yakalandı. Önceki bölümler yalanın başarısını yalanın ayrıntılarına bağlıyor gibiydi; muhtemelen ikisi de önemlidir: bazıları o kadar iyi ya da kötü yalancıdır ki durum pek fark etmez; çoğu insan uçta değildir ve kime, ne hakkında, hangi riskle yalan söyledikleri belirleyicidir.",
+   "context": "",
+   "hook": "Bazı insanlar her senaryoda iyi yalancı.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Yeni bulgular"
+  },
+  {
+   "id": "ek-tl09-09",
+   "topic": "yalan",
+   "title": "Mahkeme salonu yalan yakalamaya karşı",
+   "front": "Ekman neden ceza adalet sisteminin davranıştan yalan yakalamayı imkânsız kılmak için tasarlanmış gibi olduğunu söyler?",
+   "back": "1) Suçlu sanık cevaplarını hazırlamak ve prova etmek için birçok fırsat bulur: özgüveni artar, yakalanma korkusu azalır. 2) Sorgu ve çapraz sorgu olaydan aylar, yıllar sonra yapılır: olayla ilgili duygular körelir. 3) Sanık yanlış hikâyesini o kadar çok tekrarlar ki inanmaya başlayabilir; o zaman bir anlamda yalan söylemiyordur. 4) Çapraz sorguya kendi avukatınca hazırlanmıştır, sorular genelde evet-hayır ile cevaplanabilir. 5) Masum sanık inanılmamaktan dehşet içinde gelir: polis, savcı ve yargıç inanmadıysa jüri neden inansın? Bu korku suçlunun yakalanma korkusu sanılabilir. Ama ilk görüşmeyi ya da sorguyu yapan (polis, çocuk istismarında sosyal hizmet uzmanı) en iyi şansa sahiptir: yalancı prova edememiştir, korku ya da suçluluk tazedir. Ancak çoğu yönlendirmeyen sorular sormak ve ipuçlarını değerlendirmek için eğitilmemiştir ve önyargılıdır: neredeyse herkesi suçlu sanarlar; Ekman’ın testinde birçok polis videodaki herkesi yalancı saydı (“kimse doğruyu söylemez”). Jüriler sürekli şüpheliyle karşılaşmadığı için bu önyargıya daha az açıktır.",
+   "context": "",
+   "hook": "İlk görüşme altın; duruşmada iş işten geçmiştir.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Mahkemede şanslar"
+  },
+  {
+   "id": "ek-tl09-10",
+   "topic": "yalan",
+   "title": "Poindexter’in öğle yemeği",
+   "front": "Poindexter’in tanıklığındaki an neyi gösterir?",
+   "back": "İran-Kontra skandalında Amiral Poindexter, Kongre’ye silah satış kârlarının Kontralara aktarılmasına başkana söylemeden kendisinin onay verdiğini sakin bir tonla söyledi. Ölen CIA direktörü Casey ile bir öğle yemeği sorulunca ne konuşulduğunu hatırlamadığını, yalnızca sandviç yediklerini söyledi; Senatör Nunn hafızası üzerine sertçe gidince iki dakika içinde iki çok hızlı öfke mikro ifadesi, yükselen ses perdesi, dört yutkunma ve çok sayıda durak ve tekrar görüldü. Davranış ipuçları yalanın kendisi değil, söylenene uymayan duyguların ya da söylemeden önce düşünmenin işaretleridir: soru sorarak, başka bilgilerle kontrol ederek keşfedilmesi gereken alanları gösteren bayraklardır.",
+   "context": "",
+   "hook": "İpucu karar değil, “burayı kaz” bayrağıdır.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Keşif bayrakları"
+  },
+  {
+   "id": "ek-tl09-11",
+   "topic": "yalan",
+   "title": "Dört kural",
+   "front": "Poindexter anından çıkan dört ders nedir?",
+   "back": "1) Değişimler tek bir kanalla (yüz, ses ya da yutkunma gibi otonom işaret) sınırlı değilse önemli bir şey oluyordur; tek kanaldaki işaretler de göz ardı edilmemeli ama kanallar arası olanlar daha güvenilir ve duygu daha güçlüdür. 2) Tekrar tekrar gösterilen bir özellikten çok bir değişimi yorumlamak daha az risklidir: Poindexter genelde duraksamaz, yutkunmazdı (Brokaw tehlikesi). 3) Değişim belirli bir konu ya da soruyla ilişkiliyse sıcak bir alandır: başka konularda sıkıştırıldığında görülmedi, Nunn konuyu değiştirince kayboldu; doğrulamak için konuyu bırak, başka şeye geç, sonra beklenmedik anda geri dön ve örüntünün yeniden çıkıp çıkmadığına bak. 4) Yalan dışındaki açıklamaları düşün: dindar biri olarak yalandan çatışma ve yakalanma korkusu duyabilirdi; ama belki o sabah eşi “her gün sandviç hazırlayamam” deyip öfkelenmişti ve nadiren öfke ifade edilen bir evlilikte bu onu üzmüştü; sandviçi anınca o duygular geri geldi. Ekman bunun doğru olup olmadığını bilemez: mesele budur; Casey yemeğiyle ilgili bir şey sıcak ama ne olduğunu bilmiyoruz.",
+   "context": "",
+   "hook": "Konuyu bırak, sonra geri dön: bayrak yine kalkıyor mu?",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Keşif bayrakları"
+  },
+  {
+   "id": "ek-tl09-12",
+   "topic": "yalan",
+   "title": "Oliver North: doğal oyuncu",
+   "front": "North’un tanıklığı neyi örnekler?",
+   "back": "Ekman North’un yalan söylediğini iddia etmez (daha önceki Kongre ifadesinde yalan söylemekten mahkûm edilmişti), ama doğal bir oyuncu örneğidir: yalan söylese yüzünden anlaşılmazdı, çok inandırıcı olurdu; performans olarak izlemesi güzeldi. Kamuoyu ona hayrandı: güçlü hükümete karşı Davut, üniforması, başkan ya da CIA direktörü için suçu üstlenen “günah keçisi” görüntüsü ve tarzının kendisi. Doğal oyuncuların alametlerinden biri izlemesi keyifli, sevimli olmalarıdır; diğerlerinden daha çok yalan söylediklerini düşünmek için neden yok (kurtulabileceklerini bildikleri için daha çok cazip gelebilir), ama yalan söylediklerinde yalanları dikişsizdir.",
+   "context": "",
+   "hook": "Sevimli oyuncunun yalanı dikişsizdir.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Keşif bayrakları"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl09-q01",
+   "topic": "yalan",
+   "q": "1991 çalışmasında hangi meslek grubu şanstan iyi yaptı?",
+   "opts": [
+    "Yargıçlar",
+    "Polis",
+    "ABD Gizli Servisi",
+    "Adli psikiyatristler"
+   ],
+   "a": 2,
+   "why": "Koruma görevindeki kalabalık izleme deneyimi olabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-q02",
+   "topic": "yalan",
+   "q": "Doğru yargılayanlar hangi bilgiyi kullandıklarını söyledi?",
+   "opts": [
+    "Yalnız sözleri",
+    "Yüz, ses ve bedeni",
+    "Yalnız gözleri",
+    "Poligrafı"
+   ],
+   "a": 1,
+   "why": "Yanlış yapanlar yalnız sözlere bakmıştı.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Kim yalan yakalayabilir"
+  },
+  {
+   "id": "ek-tl09-q03",
+   "topic": "yalan",
+   "q": "Çok geniş bir gülümsemede gerçek keyfin ipucu nedir?",
+   "opts": [
+    "Kaz ayakları",
+    "Kaşın çok hafif inmesi",
+    "Dişlerin görünmesi",
+    "Süre"
+   ],
+   "a": 1,
+   "why": "Geniş gülümsemede kaz ayağını dudaklar da oluşturur.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Yeni bulgular"
+  },
+  {
+   "id": "ek-tl09-q04",
+   "topic": "yalan",
+   "q": "Ekman’a göre davranıştan yalan yakalamada en iyi şansa kim sahiptir?",
+   "opts": [
+    "Jüri",
+    "Yargıç",
+    "İlk görüşmeyi yapan polis ya da sosyal hizmet uzmanı",
+    "Savunma avukatı"
+   ],
+   "a": 2,
+   "why": "Yalancı henüz prova etmemiştir.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Mahkemede şanslar"
+  },
+  {
+   "id": "ek-tl09-q05",
+   "topic": "yalan",
+   "q": "Bir davranış değişiminin konuya bağlı olup olmadığı nasıl test edilir?",
+   "opts": [
+    "Daha sert sorarak",
+    "Konuyu bırakıp sonra beklenmedik anda geri dönerek",
+    "Poligrafla",
+    "Sessiz kalarak"
+   ],
+   "a": 1,
+   "why": "Örüntü yeniden çıkıyor mu?",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Keşif bayrakları"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl09-s01",
+   "topic": "yalan",
+   "scene": "Bir iş görüşmesinde aday, önceki şirketindeki belirli bir proje sorulduğunda yutkunuyor, sesi tizleşiyor ve bir an öfke ifadesi beliriyor; başka konularda tamamen rahat.",
+   "q": "Ekman’a göre ne yapmalısın?",
+   "opts": [
+    "Yalan söylediğine karar ver",
+    "Bu bir keşif bayrağıdır: konuyu bırak, sonra geri dön, yalan dışı açıklamaları (kötü bir deneyim, kırgınlık) düşün ve bilgiyle doğrula",
+    "Görmezden gel",
+    "Görüşmeyi bitir"
+   ],
+   "a": 1,
+   "why": "Çok kanallı, konuya bağlı değişim: sıcak alan ama nedeni bilinmiyor.",
+   "src": "Ekman · Telling Lies, Bölüm 9 — 1990’larda yalan yakalamak / Keşif bayrakları"
+  }
+ ]
+}

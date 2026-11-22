@@ -1,0 +1,164 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl11-01",
+   "topic": "yalan",
+   "title": "Sır, gizleme ve yalan",
+   "front": "Ekman sırrı gizleme yalanından nasıl ayırır?",
+   "back": "Bok kasıtlı gizlemeyi sır olarak tanımlar; Ekman’a göre bu kafa karıştırır: ayrım bildirimdir. Sır, bilgiyi açıklamama niyetinin bildirildiği durumdur: “bu bir sır” demek mahremiyet hakkını ilan eder. Ekman kızına erkek arkadaşı olup olmadığını sorarsa kızı “sır” diyebilir: erkek arkadaşı varsa gizlemiştir ama kabul edildiği için sırdır. Ekman sormamış ama kızı onun ilgisini biliyorsa ve söylemiyorsa gizleme vardır ama sır değildir; yalan da değildir, çünkü kızı romantik ilişkilerini bildirme yükümlülüğünü hiç kabul etmemiştir.",
+   "context": "",
+   "hook": "“Sır” demek dürüst bir gizlemedir.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yeni ayrımlar"
+  },
+  {
+   "id": "ek-tl11-02",
+   "topic": "yalan",
+   "title": "Tutulmayan söz ve unutma yalan değildir",
+   "front": "Bozulan söz ve unutma neden yalan sayılmaz?",
+   "back": "Bozulan söz yalan değildir: Clinton göreve başlamadan önce Haiti göçü konusunda eleştirdiği Bush politikasını benimseyince söz bozmakla suçlandı; koşullar değişince politika değiştirmenin akıllıca olduğunu söyledi. Ekman’ın çerçevesinde ancak eleştirirken aynı politikayı izleyeceğini biliyorsa yalan söylemiştir; vergi artırmayacağına söz verip sonra artıran Bush için de aynısı: söz verirken bozacağını biliyor olması kanıtlanmalı. Gerçekten olan unutma da yalan değildir: seçim yoktur (pişman olunan eylemleri unutmak yaygındır); ama yalancılar yakalanınca sık sık unutmayı bahane eder ve çoğu zaman hangisi olduğunu belirlemek mümkün olmaz.",
+   "context": "",
+   "hook": "Söz verirken bozmayı biliyor muydu? Asıl soru bu.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yeni ayrımlar"
+  },
+  {
+   "id": "ek-tl11-03",
+   "topic": "yalan",
+   "title": "İnandığı yanlış: davranış dürüst görünür",
+   "front": "Yanlış bir anlatı neden her zaman yalan değildir ve bu neden önemlidir?",
+   "back": "Yanıltma kastı yoksa yanlış ifade yalan değildir. Bu yalnız tanım meselesi değil: kişi o an aldattığına inanmıyorsa davranışı dürüst birininki gibi olacak, hiçbir ipucu olmayacaktır (Ekman’ın kuramıyla tutarlı bir tahmin). İnsanlar olayları ve başkalarının güdülerini yanlış yorumlar; kendini iyi gösteren ya da istediği şeyi yapmasına izin veren bir yorum illa yalan ya da kendini aldatma değildir. Doğal oyuncular da oynadıkları rolün içine girip söylediklerine bir süreliğine anında inanabilir: davranışları tamamen inandırıcıdır. Kişi başta yalan söylediğini bilip tekrarlarla zamanla kendi yalanına inanabilir; o noktadan sonra dürüst görünür; gerçek anı ile kurulmuş inanç yan yana kalabilir ya da gerçek anıya erişim zayıflayabilir. Bunların ne sıklıkta olduğu, çocukların daha mı yatkın olduğu ve bir anının doğru, kısmen ya da tamamen kurgu olup olmadığını belirlemenin kesin yolu bilinmiyor; davranış yalnızca kişi yanlış anlattığını bildiğinde ipucu verir.",
+   "context": "Ekman bu noktayı cinsel saldırı ve istismar iddialarıyla ilgili örneklerle tartışır; bunlar anı ve inanç kuramını açıklamak içindir, herhangi bir eylemi hafifletmez: Ekman tecavüz örneğinde failin öyle düşünmese de tecavüzün gerçekleştiğini açıkça belirtir.",
+   "hook": "Yanlışa inanan yalancı gibi görünmez.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yeni ayrımlar"
+  },
+  {
+   "id": "ek-tl11-04",
+   "topic": "yalan",
+   "title": "Dokuz yalan güdüsü",
+   "front": "Ekman’ın çocuk görüşmeleri ve yetişkin anketlerinden çıkan dokuz güdü nedir?",
+   "back": "1) Cezadan kaçmak (en sık; bir kabahat ya da kaza için). 2) Başka türlü kolay elde edilemeyecek bir ödül almak (ikinci en sık). 3) Başkasını cezadan korumak. 4) Fiziksel zarar tehdidinden korunmak (cezadan farklı: kapıdaki yabancıya “babam uyuyor” diyen evde yalnız çocuk). 5) Başkalarının hayranlığını kazanmak. 6) Garip bir sosyal durumdan kurtulmak (sıkıcı partiden bakıcı bahanesiyle çıkmak, telefonu “kapı çalıyor” diye kapatmak). 7) Utançtan kaçınmak (ceza korkusu yoksa, ıslak sandalyenin su döküldüğü için olduğunu söyleyen çocuk). 8) Bildirmeden mahremiyeti korumak. 9) Hedefin bilgisini kontrol ederek başkaları üzerinde güç kullanmak. Kibarlık ve incelik yalanları bildirim içerdiği için tanıma uymaz; sürpriz doğum günü yalanı belki mahremiyet güdüsüne girer.",
+   "context": "",
+   "hook": "Ceza, ödül, koruma, güvenlik, hayranlık, kaçış, utanç, mahremiyet, güç.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yalan güdüleri"
+  },
+  {
+   "id": "ek-tl11-05",
+   "topic": "yuz",
+   "title": "Yüz ölçümüyle %80",
+   "front": "Ekman’ın para ve görüş yalanlarındaki yeni bulguları nelerdir?",
+   "back": "Para alma ve görüş yalanlarında yalnızca yüz ölçümüyle yalancılar dürüstlerden %80’in üzerinde ayrıldı; beden, ses ve konuşma eklenince %90’ın üzerine çıkacağı beklenir; ama bu ölçümler saatler sürer; videoyu bir kez izleyenlerin çoğu yine şanstan pek iyi yapamaz. Genel bir yalan yakalama yeteneği var: para yalanını yakalama doğruluğu görüş yalanını yakalamayla ilişkiliydi (yüksek riskte ipuçları benzer; görüş yalanında konuşma içeriğinde daha çok ipucu olsa da). İki yalanda da kişi ne kadar çok konuştuysa o kadar doğru yargılandı: iyi görüşmeci karşısındakinin konuşmasını sağlar; konuşurken yalnız sözlerde değil yüz, beden ve seste de daha çok ipucu çıkar. Yalan söyleme becerisi de yalan türünden bağımsızdı.",
+   "context": "",
+   "hook": "Ne kadar çok konuşturursan o kadar iyi okursun.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yeni sonuçlar"
+  },
+  {
+   "id": "ek-tl11-06",
+   "topic": "yalan",
+   "title": "Başarılı yakalayıcı gruplar",
+   "front": "Gizli Servis’ten başka hangi gruplar şanstan iyi yaptı ve doğrulukla ne ilişkiliydi?",
+   "back": "Ekman’ın gönüllü bir günlük atölyesine katılan federal görevliler (atölyeden önce test edildi; emniyet gruplarından ve federal yargıçlardan çok daha iyi); diğer polislere görüşme öğretmek için iki haftalık kursa gönüllü katılan, çoğu iyi görüşmeci ünlü polisler (LA şerifleri); kursa katılmak için iki günlük kazançtan vazgeçen muayenehane klinik psikologları (katılmayan klinikçilerden ve akademik psikologlardan çok daha iyi). Bu dört grupta neredeyse kimse şans düzeyinde ya da altında değildi ve üçte birden fazlası %80 ya da üstündeydi; diğer gruplarda %10’dan azı. Yaş, cinsiyet ve iş deneyimi doğrulukla ilişkili değildi; en doğrular daha özgüvenliydi ama genel özgüven-doğruluk ilişkisi zayıftı; mikro ifadeleri görme becerisi üç senaryoda da doğrulukla ilişkiliydi. Başarılı gruplar yalanları yakalamada çok daha iyiydi ama doğruyu tanımada pek farklı değildi: şüphe altındaki dürüst kişiyi tanımayı öğretmek gerekir.",
+   "context": "",
+   "hook": "İyi yakalayıcılar yalanı bulur ama dürüstü tanımada sıradandır.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yeni sonuçlar"
+  },
+  {
+   "id": "ek-tl11-07",
+   "topic": "yalan",
+   "title": "Araştırmanın sınırları",
+   "front": "Ekman’ın deneylerinin yalan yakalama yeteneğini küçümsemiş olabileceği yönler nelerdir?",
+   "back": "Ekman yalanları denekler için anlamlı ve riskleri yüksek yapmaya çalıştı (yalnız yüksek riskte korku, suçluluk, heyecan uyanır; bu duygular düşünmeyi de bozar; toplumun en çok önemsediği yalanlar da bunlardır); deneklere yalan söyleyip söylememe seçimi verdi (hep yakalanan kötü yalancılar normalde yalan söylemez; zorlanırlarsa tespit oranı şişer); yalancı sayılan herkese (dürüst de olsa) ciddi bir ceza söyledi: dürüst de inanılmamaktan korkabiliyordu. Yine de çoğu izleyici şans düzeyindeydi. Olası sınırlar: izleyicilerin doğrulukta çıkarı yoktu (ama profesyoneller de iyi yapmadı); soruyu kendileri sormadılar (Ekman bunun pek yardım edeceğini sanmaz: soru kurmak bilgiyi işlemeyi azaltabilir; sorgularda biri sorar biri izler); kişileri tanımıyorlardı (tanımak kişisel tuhaflıkları elemeye yarar ama ilişkiye yatırım körlük, güven ve aşırı özgüven getirir; yalnızca güvenmemek için nedeni olduğun ve nasıl ihanet ettiğini bildiğin biri için tam avantajdır); kısa örnekler (iki kat uzunluk doğruluğu artırmadı; yine de bir-iki saat denenmedi). İzleyicilere %40–60’ın yalan söylediği söylendi: gerçek hayatta bilinmeyen bir avantaj.",
+   "context": "",
+   "hook": "Tanıdığın insanın yalanını görmemeyi seçersin.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Neden yakalayamıyoruz"
+  },
+  {
+   "id": "ek-tl11-08",
+   "topic": "yalan",
+   "title": "Evrim bizi yalan yakalamaya hazırlamadı",
+   "front": "Ekman’ın yalan yakalayamamamızın ilk açıklaması nedir?",
+   "back": "Atalarımızın ortamında yalan söyleyip kurtulma fırsatı azdı ve yakalanmanın bedeli ağırdı; bu yüzden yalan yakalamada ya da söylemede usta olanlar seçilmedi. Ekman’ın 30 yıl önce Papua Yeni Gine’de taş devri bir kültürde gözlemi: kapılı oda yok, mahremiyet az, herkes herkesi her gün görüyor; yalanlar çoğunlukla davranışla değil, eylemi görerek ya da fiziksel kanıtla ortaya çıkıyordu: zina sadakat yemini sırasındaki ifadeden değil, çalılıkta yakalanarak anlaşılıyordu. Hayatta kalmanın işbirliğine bağlı olduğu küçük bir toplulukta ciddi bir yalanla yakalanmanın itibar bedeli ölümcül olabilirdi; eş, iş ya da köy değiştirmek kolay değildi. Cheney ve Seyfarth hayvanlarda da istikrarlı sosyal gruplarda aldatıcı sinyallerin ince ve seyrek olması gerektiğini; Grafen hilenin sinyalin anlamına bir “vergi” olduğunu ve sistemin ancak hile çoğu zaman karşılık vermezse istikrarlı kalacağını yazar. Modern toplumda tersi: mahremiyet kolay, fırsat bol, yakalanınca iş, eş, şehir değiştirilebilir; davranışa dayanmak zorunluluğu artarken evrim bizi buna hazırlamadı.",
+   "context": "",
+   "hook": "Köyde yalan çalılıkta yakalanır; şehirde yüzde okunmalı.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Neden yakalayamıyoruz"
+  },
+  {
+   "id": "ek-tl11-09",
+   "topic": "yalan",
+   "title": "Ebeveynler, güven ve istekli olmak",
+   "front": "Ekman’ın diğer açıklamaları nelerdir?",
+   "back": "2) Ebeveynler çocuklarına kendi yalanlarını görmemeyi öğretir: mahremiyetleri (cinsellik başta) çocukları yanıltmayı gerektirir. 3) Güvenmeyi tercih ederiz: sürekli şüphelenmek ve haksız suçlamak yakınlığı (eş, dostluk, iş) imkânsız kılar; dostumuza, çocuğumuza ya da eşimize doğruyu söylerken inanmamayı göze alamayız, yalancıya inanmaya doğru hata yaparız; yalnızca paranoyaklar ve hayatı ihanete karşı uyanıklığa bağlı olanlar bu huzurdan vazgeçer; ön bulgulara göre kurumda yaşayan istismar edilmiş çocuklar diğer çocuklardan daha doğru yalan yakaladı. 4) Çoğu zaman yanıltılmak isteriz: küçük çocukları olan bir anne, kaynakları başka yere aktarmayan bir maceradaki eşinin yalanını yakalamak istemeyebilir; “partide benden güzel biri var mıydı?” sorusuna kocanın yalanına karısı da inanmak isteyebilir; Chamberlain; zimmetçiyi işe alan ve kendi hatasıyla yüzleşmek istemeyen işadamı; uyuşturucu kullanan çocuğun anne babası. CIA’da dokuz yıl KGB’ye ajanların adlarını veren (bazıları idam edildi) ve maaşının çok üstünde ev ve araba alan Aldrich Ames: onu yakalayan karşı istihbaratçı Sandy Grimes en büyük zaferlerin en kötü yenilgiler olduğunu, bir casusu yakalamanın neden daha önce yakalanmadığı sorusunu getirdiğini söyledi. 5) Goffman: kibar olmamız, verilmeyen bilgiyi “çalmamamız” öğretilir (kulak temizleyene bakmayız); bazen yanlış mesaj sosyal olarak daha önemlidir: kocasıyla kavga etmiş sekreterin patronuna “iyiyim” demesi işini yapacağını bildirir.",
+   "context": "",
+   "hook": "Çoğu zaman gerçeği bilmek istemeyiz.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Neden yakalayamıyoruz"
+  },
+  {
+   "id": "ek-tl11-10",
+   "topic": "yalan",
+   "title": "Polis neden yakalayamaz",
+   "front": "Güvenmeyen, işbirliği yapmayan polis ve istihbaratçılar neden yine başarısızdır?",
+   "back": "Yukarıdaki açıklamalar onlara uymaz. Ekman’a göre yüksek taban oranı ve yetersiz geri bildirim: karşılaştıkları insanların çoğu (konuştuklarının tahminine göre dörtte üçten fazlası) yalan söyler; bu ince ipuçlarını öğrenmek için uygun değildir; yönelimleri yalancıyı fark etmek değil, onu çivilemek için kanıt bulmaktır; hata yapıp birinin haksız cezalandırıldığını öğrendiklerinde geri bildirim düzeltici olamayacak kadar geç ve uzaktır. Öneri: insanları yaklaşık %50 taban oranına maruz bırakıp her yargıdan sonra düzeltici geri bildirim vermek (planlanan deney). Doğruluk %100 olmayacağı için Ekman kimin yalan söylediğine dair yargıların mahkemede delil olmasına karşıdır; ama kimi daha çok araştıracağına ve davranıştaki olağandışılığı netleştirmek için ne zaman daha çok soru soracağına karar vermek için daha sağlam bir temel olabilir.",
+   "context": "",
+   "hook": "Herkes yalan söylüyorsa yalanı ayırt etmeyi öğrenemezsin.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Neden yakalayamıyoruz"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl11-q01",
+   "topic": "yalan",
+   "q": "Ekman’a göre sırrı gizleme yalanından ayıran nedir?",
+   "opts": [
+    "Bilginin önemi",
+    "Açıklamama niyetinin bildirilmesi",
+    "Kişinin yaşı",
+    "Süre"
+   ],
+   "a": 1,
+   "why": "“Bu bir sır” demek mahremiyet hakkını ilan eder.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yeni ayrımlar"
+  },
+  {
+   "id": "ek-tl11-q02",
+   "topic": "yalan",
+   "q": "En sık bildirilen yalan güdüsü hangisidir?",
+   "opts": [
+    "Hayranlık kazanmak",
+    "Cezadan kaçmak",
+    "Güç",
+    "Mahremiyet"
+   ],
+   "a": 1,
+   "why": "İkincisi ödül almaktır.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yalan güdüleri"
+  },
+  {
+   "id": "ek-tl11-q03",
+   "topic": "yalan",
+   "q": "Ekman’ın çalışmasında yalan yakalama doğruluğuyla ilişkili tek test hangisiydi?",
+   "opts": [
+    "Kişilik testleri",
+    "Mikro ifade tanıma",
+    "Zekâ",
+    "Yaş"
+   ],
+   "a": 1,
+   "why": "Üç senaryoda da.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Yeni sonuçlar"
+  },
+  {
+   "id": "ek-tl11-q04",
+   "topic": "yalan",
+   "q": "Polislerin yalan yakalamada başarısızlığının nedeni olarak Ekman neyi gösterir?",
+   "opts": [
+    "Eğitimsizlik",
+    "Yüksek taban oranı ve geç, yetersiz geri bildirim",
+    "Güven",
+    "Yorgunluk"
+   ],
+   "a": 1,
+   "why": "Herkes yalancıysa ayırt etmek öğrenilmez.",
+   "src": "Ekman · Telling Lies, Bölüm 11 — Yalan ve yalan yakalama hakkında yeni bulgular / Neden yakalayamıyoruz"
+  }
+ ],
+ "scenarios": []
+}

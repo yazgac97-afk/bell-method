@@ -1,0 +1,355 @@
+K|{n}×{n} in {n} s with {n} wrong tap.|{n}×{n}, {n} sn'de, {n} yanlış dokunuşla.
+K|{n}×{n} in {n} s with {n} wrong taps.|{n}×{n}, {n} sn'de, {n} yanlış dokunuşla.
+943|Bul
+K|Find {n}|{n}'i bul
+946|{n}/{n} hedefte · ortalama sapma {n} nokta.
+947|Tur
+948|Kaç tane?
+949|İzle…
+950|Tamam
+K|{n}/{n} recalled · {n} false pick. Missed: {s}|{n}/{n} hatırlandı · {n} yanlış seçim. Kaçırılan: {s}
+K|{n}/{n} recalled · {n} false picks. Missed: {s}|{n}/{n} hatırlandı · {n} yanlış seçim. Kaçırılan: {s}
+K|{n}/{n} recalled · {n} false pick. Missed: |{n}/{n} hatırlandı · {n} yanlış seçim. Kaçırılan:
+K|{n}/{n} recalled · {n} false picks. Missed: |{n}/{n} hatırlandı · {n} yanlış seçim. Kaçırılan:
+952|Tepsiyi incele
+953|İncelemeyi bitirdim
+954|Tepsi örtülü…
+955|Tepside olanları seç
+957|Kontrol et
+K|Found in {n} s — it was the {s}.|{n} sn'de bulundu — {s} idi.
+K|Missed — it was the {s}. (+{n} s)|Kaçırıldı — {s} idi. (+{n} sn)
+961|Değişiklik başına ortalama {n} sn, {n} turda.
+962|Bu turdan vazgeç
+963|Bir alt ve bir üst sayı gir
+964|Aralıkların fazla dar — aşırı özgüvenlisin. Genişlet.
+965|Aralıkların çok güvenli — daraltmayı göze alabilirsin.
+966|İyi kalibre — %{n} hedefine yakın.
+K|{n}/{n} ranges contained the truth (target {n}). Average range width {n}% of the count. {s}|{n}/{n} aralık gerçeği içerdi (hedef {n}). Ortalama aralık genişliği sayının %{n}'i. {s}
+968|Doğru.
+K|It was {s}.|{s} idi.
+970|{n}/{n} eksik nesne bulundu.
+971|{n} sn · ezberle
+972|Bir nesne kayboldu
+973|Hazır
+974|Hangisi eksik?
+975|Hatırlanan en uzun dizi: {n} kare.
+976|{n} karelik dizi bu sefer akılda kalmadı — karelere değil sıraya bak.
+977|Yanlış — aynı uzunluk tekrar
+978|Uzunluk
+979|· en iyi
+K|Span {n} · best {n}|Uzunluk {n} · en iyi {n}
+980|Sırayı izle…
+981|Sırayla dokun
+983|Evet
+K|It was {s}|{s} idi
+985|{n}/{n} göz ucunda yakalandı ({n} ms flaşlar).
+986|Gözünü + işaretinde tut
+987|Farklı olanı bulmak için ortalama {n} sn ({n}×{n} ızgara; yanlış dokunuş +{n} sn).
+988|Hedeflerin ortalama %{n}'i bulundu, alan başına {n} sn.
+989|Alan
+990|Her T'ye dokun (her yönde) · {n} bulundu · {n} ✕
+991|Hepsini buldum
+992|KIRMIZI
+993|MAVİ
+995|YEŞİL
+997|SARI
+998|{n} doğru, {n} yanlış, {n} sn'de (puan = doğru − yanlış).
+K|Tap the ink colour, not the word|Kelimeye değil, mürekkep rengine dokun
+999|Dokun:
+1000|mürekkep rengine
+1001|, kelimeye değil
+1003|Kusursuz
+K|Was {s}|{s} idi
+1005|{n}/{n} plaka tam doğru · karakterlerin %{n}'i doğru.
+1006|Plaka
+1007|Plakayı yaz
+1008|{3} öğeli {2} dizide konumların %{1}'i doğru.
+1009|Dizi
+1010|Sırayı hatırla
+1011|Sırayla dokun · {n}/{n}
+K|Colour of the {s}?|{s} rengi?
+K|hat|şapka
+K|coat|mont
+K|trousers|pantolon
+K|shoes|ayakkabı
+K|scarf|atkı
+K|tie|kravat
+1014|omuz çantası
+1015|kahve bardağı
+1017|Gözlük takıyor muydu?
+1018|Sakal?
+1019|Ne tür bir şapka?
+1020|Ne taşıyordu (çanta)?
+1021|Saat hangi bilekte (karşıdan bakınca onun tarafı)?
+1022|senin sağ tarafın
+1023|senin sol tarafın
+1024|saat yok
+1025|Elinde ne vardı?
+1026|Rozet numarası?
+1027|rozet yok
+1028|{n} tanıkta {n}/{n} ayrıntı doğru.
+1029|{n} sn · incele
+1030|Soru {n}/{n}
+1031|Şu ana kadar puan:
+1032|{n}/{n} vaka çözüldü. En iyi cevap ipuçlarının desteklediğidir — en dramatik olan değil.
+1033|Bu seviyede henüz vaka yok.
+1034|Vaka
+K|{s} · solved {n}|{s} · çözülen {n}
+1036|Vaka dosyası ·
+K|Case file · {s}|Vaka dosyası · {s}
+1038|İyi akıl yürüttün.
+1039|Tam değil.
+1040|Dosyaları kapat
+1041|Sonraki vaka →
+1067|{n}/{n} isim yüzlerle eşleşti.
+1068|Grup
+1069|{n} sn · isimleri öğren
+1070|Yüz {n}/{n}
+1072|Mutlu
+1073|Üzgün
+1074|Kızgın
+1075|Şaşırmış
+1076|Korkmuş
+1077|İğrenmiş
+1078|{n}/{n} ifade doğru okundu ({n} ms flaşlar).
+1079|Yüz ne gösterdi?
+1080|✗ aynaydı
+1081|✗ aynıydı
+1082|{n}/{n} doğru · şekil başına {n} sn.
+1083|Şekil
+1084|Aynı şekil döndürülmüş mü — yoksa ayna görüntüsü mü?
+1085|Aynı (döndürülmüş)
+1086|Ayna görüntüsü
+1087|{n}/{n} gölge eşleşti.
+1088|Gölge
+1089|Gölgeye bir göz at…
+1090|Bu gölgeyi hangi nesne yapıyor?
+K|✗ it was {s}|✗ {s} idi
+1093|{n}/{n} saat {n} ms'de okundu.
+1094|Saat
+1095|Saat kaçtı?
+1096|{n}/{n} eşleşme yakalandı · {n} yanlış alarm · kararların %{n}'i doğru ({n}-back).
+1097|Adım
+K|Same place as {n} step ago? Tap Match|{n} adım önceki ile aynı yer mi? Eşleşme'ye dokun
+K|Same place as {n} steps ago? Tap Match|{n} adım önceki ile aynı yer mi? Eşleşme'ye dokun
+1101|Eşleşme
+K|Match M|Eşleşme M
+1102|%{n} doğru · DUR'a {n} dokunuş · {n} kaçırılan · ortalama tepki {n} ms.
+1103|Sinyal
+K|Tap on ● — never on ■|● için dokun — ■ için asla
+1106|✓ tam
+1107|✗ {n} taneydi
+1108|{n}/{n} tam sayım (her bir fazla/eksik %{n} kaybettirir).
+1109|Sahne
+K|Count every|Her birini say:
+1110|Her birini say:
+1111|Bak…
+K|How many?|Kaç tane?
+K|Week {n} · {s}|Hafta {n} · {s}
+1113|Bell Metodu
+1114|Programın başlıyor:
+1115|. Gün {n}'e şimdi göz atabilirsin.
+1116|Yüklü her modülü bitirdin. Gelecek haftanın modülü bir sonraki güncellemeyle gelir.
+1117|Gün
+K|Day {n} · {s}|Gün {n} · {s}
+1118|Bugünü aç
+1119|Sıradaki
+1121|Brier
+1122|Seri
+1123|açık okuma
+1124|Cevapları öğrendikçe bunları sonuçlandır.
+K|{n} open reads|{n} açık okuma
+K|{n} open read|{n} açık okuma
+K|Gym · today's workout {n}/{n}|Salon · bugünün antrenmanı {n}/{n}
+1125|Salon · bugünün antrenmanı
+1127|Antrenman bitti ✓ — salonda {n} oyun
+1128|“Küçük ayrımların muazzam önemi, önemsiz ayrıntıların sonsuz anlamı.”
+1129|— Dr Joseph Bell, {n} röportajı
+1130|Rehber
+1131|⌨ Kısayollar
+1132|Açık
+1133|Tablolar
+1134|Değerlendirmeler
+1135|Testler ve diğerleri
+1136|Silindi
+1137|Geri al
+1138|CSV kopyalandı
+1139|Kopyalanamadı
+1141|{n}.csv kaydedildi
+1142|Kayıtlarında ara…
+1143|CSV dışa aktar
+1144|Açık okuma yok. Güzel.
+1145|Hipotezler ve çıkarımlar
+1146|Henüz tahmin yok.
+1147|Henüz kimse kaydedilmedi.
+1148|· {n}/{n} müze ayrıntısı yakalandı
+1149|Başlıksız
+1150|Kaçırılan:
+1151|Henüz tablo yok.
+1152|Henüz değerlendirme yok.
+1153|Baz çizgisi ·
+1154|Mekân ·
+1155|Linda Hall Library — Joseph Bell
+1156|Yale Medicine — Tablolara bakmak nasıl zorunlu bir ders oldu
+1157|Yale / EurekAlert — Sanat eserleri tıbbi teşhis becerilerini keskinleştirebilir
+1158|Chang, Chen, Mellers & Tetlock ({n}) — eğitim ve tahmin isabeti
+1159|Kahneman & Klein ({n}) — Sezgisel uzmanlığın koşulları
+1160|Bond & DePaulo ({n}) — Aldatma yargılarının doğruluğu
+1161|Tablo görselleri — Wikimedia Commons (kamu malı eserler)
+1162|Model gerçek
+1163|Holmes, bir yabancıyı seçip mesleğini ve son yaptıklarını çıkaran Edinburghlu cerrah Joseph Bell'den esinlenildi. Conan Doyle ona şöyle yazdı: "Sherlock Holmes'u kesinlikle size borçluyum."
+1164|Görmek çalışılabilir
+1165|Yale'in gözlem atölyesi her öğrenciye bir tabloyla baş başa {n} dakika verir. Eğitim alan birinci sınıf tıp öğrencilerinin gözlem becerileri %{n} gelişti.
+1166|Çıkarım yapmak çalışılabilir
+1167|Bir saatten kısa bir olasılık eğitimi tahmin isabetini (Brier skorları) %{n} ila %{n} artırdı. Sicilini takip etmek bunu daha da artırır.
+1168|Motor geri bildirimdir
+1169|Gerçek sezgi, öngörülebilir bir ortam ve onu geri bildirimli pratikle öğrenme fırsatı gerektirir. Bu yüzden her okuma bir olasılık ve bir kontrol alır.
+1170|Tavanı bil
+1171|{1} çalışmanın genelinde insanlar yalanları %{3} şansa karşı %{2} oranında yakalıyor. Bu program zihin okumayı değil, doğrulayabileceğin okumaları çalıştırır.
+1172|Temel kurallar
+1173|Önce gerçekler, sonra hikâyeler.
+1174|{n} gerçeğin olmadan hipotez yok. Uygulama bunu zorunlu kılar.
+1175|Gözlemle, kurcalama.
+1176|Okumaları sadece normal sohbet içinde kontrol et. Takip yok, yabancıların fotoğrafını çekmek yok, insanları araştırmak yok.
+1177|Tek ipucu hiçbir şey kanıtlamaz.
+1178|İlgi ya da dürüstlükle ilgili okumaları hüküm olarak değil, her zaman olasılık olarak kaydet.
+1179|Çıkarımlarını kendine sakla.
+1180|Bir okumayı yüksek sesle söylemek insanları temkinli yapar ve geri bildirimini bozar.
+1181|Kaynaklar
+1182|Görünüm
+1183|Koyu
+1184|Açık
+1185|Sistem
+1186|Oyun sesleri
+1187|Açık
+1188|Kapalı
+1189|Kupalar
+1190|Program başlangıç tarihi (Hafta {n}, Gün {n})
+1191|Gün numaraları bu tarihi izler. Değiştirirsen kayıtların korunur.
+1192|Yedek
+1193|Her şey bu telefonda duruyor. Yeniden yüklemeden önce bir yedek kopyala ve Notlar'a ya da kendine WhatsApp'tan yapıştır.
+1194|Her şey bu bilgisayarda duruyor. Büyük değişikliklerden önce bir yedek dosyası kaydet; güncellemeler kayıtlarını her durumda korur.
+1196|Yedek dosyası İndirilenler'e kaydedildi
+1197|Yedek dosyası kaydet
+1198|Yedek dosyası yükle
+1199|Yedek geri yüklendi
+1200|Bu bir Bell Method yedeğine benzemiyor
+1201|Yedek kopyalandı
+1202|Aşağıdaki metni seç ve kopyala
+1203|Yedeği kopyala
+1204|Yedeği metin olarak kopyala
+1205|Yedekten geri yükle
+1206|Bir yedeği buraya yapıştır
+1207|Geri yükle
+1208|Tablolar ilk açtığında iner ve önbellekte kalır. Wi-Fi'dayken tüm haftayı şimdi indir ki tatbikatlar çevrimdışı çalışsın.
+1209|{n} tablonun hepsi kaydedildi
+1210|{n} / {n} kaydedildi — daha iyi bir bağlantıda tekrar dene
+1211|İndiriliyor… {n}
+1212|Tüm tabloları indir
+1213|Yüklü modüller
+1214|Hafta
+K|Week {n} · {s} · {n} days|Hafta {n} · {s} · {n} gün
+1215|Uygulama sürümü {n} · yeni haftalık modüller uygulama güncellemesi olarak gelir ve tüm kayıtlarını korur.
+1217|Tüm veriler silindi
+1218|Her şeyi silmek için tekrar dokun
+1219|Tüm verileri sil
+1220|Tablo tatbikatı kaydedildi
+1221|Gün {n} · {n} dk
+1222|Sanatçı — başlık
+1223|Yale koleksiyonu
+1224|Gerçekler
+1225|Hikâye
+1227|Faz {n} · sadece gerçekler · {n} dk
+1228|Her biri tek satır. "Sol eldiveni çıkmış" bir gerçektir; "gergin" değildir.
+1229|Gerçekler süresi
+1230|Süre doldu — hikâyeye geç
+1231|Sıradaki: hikâye
+1232|Faz {n} · hikâye · {n} dk
+1233|Ne oluyor? Her iddia numarasıyla en az iki gerçeğe dayanmalı, örn. "Ayrılıyor ({n}, {n})."
+1234|Hikâye süresi
+1235|Sahneyi senin okuman…
+1236|Senin
+1237|Sıradaki: kontrol
+1238|Faz {n} · kontrol
+1239|Müze notları. Gerçeklerinde ya da hikâyende zaten yakaladığın her ayrıntıyı işaretle.
+1241|müze ayrıntısı yakalandı
+K|{n}/{n} museum details caught|{n}/{n} müze ayrıntısı yakalandı
+1242|Notların derlendiği kaynaklar:
+1243|Neyi kaçırdın? (tek satır)
+1244|Başlığı ve müzenin notunu oku. Neyi kaçırdın?
+1245|Kaçırdığım bir şey…
+1246|gerçek listelendi
+K|{n} facts listed|{n} gerçek listelendi
+1247|Tatbikatı kaydet
+1248|Önce kısa bir tanım ekle
+1249|Bugünün insan kaydı tamam
+1250|Kaydedildi — bugün bir kişi daha
+1251|Gün {n} · kişi {n}
+1252|Tanım
+1253|örn. taksi şoförü, ~{n}
+1254|{n} sade gerçek
+1255|Olasılıklarıyla {n} hipotez
+K|Facts before stories: {n} more fact{s} to unlock hypotheses.|Önce gerçekler: hipotezleri açmak için {n} gerçek daha.
+K|Facts before stories: {n} more fact to unlock hypotheses.|Önce gerçekler: hipotezleri açmak için {n} gerçek daha.
+1257|İptal
+1258|Kişiyi kaydet
+1259|Gün {n} · {n} kişi · {n} dk
+1260|Cevapları normal sohbette ortaya çıkabilecek kişileri seç: bir taksi şoförü, bir garson, bir toplantıdaki yeni bir tanıdık.
+1261|gerçek ·
+K|{n} facts · {n} hypotheses|{n} gerçek · {n} hipotez
+1262|Bir kişi kaydet
+1263|· puan {n}
+1264|Oldu
+1265|Olmadı
+1266|Önce tahmini yaz
+1267|Üç tahmin — bugünlük tamam
+1268|{n}/{n} tahmin
+1269|Gün {n} · {n} tahmin · {n} dk
+1270|Haftandaki bir kişi hakkında tahmin
+1271|örn. Karşı taraf salıya kadar cevap verir
+1272|Ne kadar olası?
+1273|Sonuçlanma tarihi
+1274|Tahmin ekle (
+K|Add prediction ({n}/{n})|Tahmin ekle ({n}/{n})
+1275|Bugün yapılanlar
+1276|Sonuçlandırabildiklerini sonuçlandır
+1277|Sonuçlandırılacak bir şey yok.
+1278|Tek satır
+1279|Bugün neyi kaçırdım?
+1280|Yanından geçip gittiğim ayrıntı…
+1281|Değerlendirme kaydedildi
+1282|Günü kapat
+1283|İki ya da daha fazla tablo tatbikatı trend çizgini çizer.
+1284|Brier skoru · tüm sonuçlanan okumalar
+1285|{n} kusursuz
+1286|{n} yazı tura
+1287|sonuçlandı (
+1288|tahmin,
+1289|hipotez). {n}'in altı, okumalarının gerçek bilgi taşıdığı anlamına gelir.
+K|{n} resolved ({n} predictions, {n} hypotheses). Below {n} means your reads carry real information.|{n} sonuçlandı ({n} tahmin, {n} hipotez). {n}'in altı, okumalarının gerçek bilgi taşıdığı anlamına gelir.
+1290|{n} dakikalık test, ön → son
+1291|Salon · kişisel rekorlar · yapılan opsiyonel ekstralar:
+K|Gym · personal bests · optional extras done: {n}|Salon · kişisel rekorlar · yapılan opsiyonel ekstralar: {n}
+1292|Oyun
+1293|Son
+1294|Oynanan
+1295|Trend
+1296|Tablo tatbikatı · listelenen gerçekler
+1297|Yakalanan müze ayrıntıları:
+1298|Kalibrasyon · söylediğin ve olan
+1299|Kalibrasyonu görmek için {n} ya da daha fazla okuma sonuçlandır.
+1300|Kesikli çizgi = kusursuz kalibrasyon. Üstündeki daireler: fazla temkinliydin; altındakiler: aşırı özgüvenli.
+1301|Söylediğin
+1302|Okumalar
+K|Daily quests · {n}/{n}|Günlük görevler · {n}/{n}
+1303|Günlük görevler ·
+1305|{n}'ü de = +{n} XP
+1307|Her gün yeni görevler. Sandığı açmak için üçünü de bitir.
+K|Badges · {n}/{n} · +{n} XP each|Rozetler · {n}/{n} · her biri +{n} XP
+1308|Rozetler ·
+K|Stars · {n}/{n}|Yıldızlar · {n}/{n}
+1310|Yıldızlar ·
+1312|Haftalar ve günler
+1315|· bugün
+1316|Her hafta yeni modüller eklenir. Her güncelleme tüm kayıtlarını korur.
+K|Language: English / Türkçe|Dil: English / Türkçe

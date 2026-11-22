@@ -1,0 +1,401 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er07-01",
+   "topic": "duygu",
+   "title": "En kısa duygu: sabit süre",
+   "front": "Şaşkınlığın diğer duygulardan özel farkı nedir?",
+   "back": "En kısa duygudur, en fazla birkaç saniye sürer; ne olduğunu çözünce korkuya, eğlenceye, rahatlamaya, öfkeye, iğrenmeye ya da hiçbir duyguya dönüşür. Yalnızca ani ve beklenmedik bir olay tetikler; yavaş gelişen beklenmedik olay şaşırtmaz. Fotoğrafı nadirdir (basın fotoğrafları genelde canlandırılmıştır); bir fotoğrafçı düşen bir gösteri kadınını tesadüfen çekip izleyen iki adamın şaşkınlığını yakalamıştır. Ekman bir derste tıp öğrencilerini şaşırtmak için perdenin arkasından ayaklarını yere vurup zil çalan bir dansözü çıkardı: gece kulübünde şaşırtıcı olmazdı, tıp fakültesinde bağlam dışıydı. Ekman’ın şaşkınlığın duygu olduğundan kuşkusu süresinin sabit olmasındandır; diğer duygular çok kısa da çok uzun da sürebilir.",
+   "context": "",
+   "hook": "Şaşkınlık sabit süreli tek duygu.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Şaşkınlık"
+  },
+  {
+   "id": "ek-er07-02",
+   "topic": "yalan",
+   "title": "Şaşkınlık yalanı ele verebilir",
+   "front": "Şaşkınlık hangi durumda kişiyi ele verir?",
+   "back": "Bildiğini iddia ettiği bir şeyin beklenmedik bir yönü ortaya çıkınca şaşırırsa: seçmeli okumaları okuduğunu iddia eden öğrenci, öğretmen o okumalardaki beklenmedik bir şeyi açıklayınca şaşkınlık gösterirse yalanı ortaya çıkabilir. Şaşkınlıkta davranışı bilinçli yönetmek için pek zaman yoktur.",
+   "context": "Telling Lies’ta “bilmemesi gereken bilgiyi bilmek” ya da “bilmesi gerekeni bilmemek” ipuçlarına bağlanır.",
+   "hook": "“Okudum” diyen şaşırırsa okumamıştır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Şaşkınlık"
+  },
+  {
+   "id": "ek-er07-03",
+   "topic": "duygu",
+   "title": "Şaşkınlık duygu mu",
+   "front": "Bazı akademisyenler neden şaşkınlığı duygu saymaz ve Ekman ne der?",
+   "back": "Ne hoş ne nahoş olduğunu ve her duygunun birinden biri olması gerektiğini söylerler. Ekman katılmaz: çoğu insana duygu gibi gelir; ne olduğunu çözmeden önceki bir iki anda şaşkınlık iyi ya da kötü hissettirebilir; bazıları hiç şaşırtılmak istemez, bazıları beklenmediği yaşamak için pek çok şeyi bilerek plansız bırakır. Yeni Gine’de korku ile şaşkınlığın ayırt edilememesi (Heider’in çalışmasında da benzer sorun) şaşkınlığın korkudan ne kadar iyi ayrıldığına dair kuşku doğurur. Her duygunun kendi hikâyesi vardır: üzüntü-ıstırabın iki yüzü ve uzunluğu, öfkenin şiddet potansiyeli, şaşkınlığın sabit kısa süresi.",
+   "context": "",
+   "hook": "Her duygunun kendine özgü bir hikâyesi var.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Şaşkınlık"
+  },
+  {
+   "id": "ek-er07-04",
+   "topic": "yuz",
+   "title": "İrkilme duygu değil reflekstir",
+   "front": "İrkilme (startle) şaşkınlıktan nasıl ayrılır?",
+   "back": "Ekman habersiz denekleri kurusıkı tabancayla irkiltti. Yüz şaşkınlığın tam tersidir: gözler sıkıca kapanır (şaşkınlıkta kocaman açılır), kaşlar iner (kalkar), dudaklar gergin biçimde gerilir (çene düşer). Diğer duygularda en uç ifade orta ifadenin daha güçlüsüdür (hiddet öfkenin, dehşet korkunun); irkilme şaşkınlığın aşırısı değildir. Ayrıca: zamanlaması daha da sabittir (çeyrek saniyede belirir, yarım saniyede biter; göz kırparsan kaçırırsın); çok yüksek bir ses olacağı söylenince azalır ama yok olmaz (şaşkınlık bilinirse olmaz); kimse ne zaman olacağını bilse bile bastıramaz. İrkilme duygu değil fiziksel bir reflekstir.",
+   "context": "Unmasking the Face’teki irkilme kartını tamamlar ve düzeltir.",
+   "hook": "İrkilmede göz kapanır, kaş iner: şaşkınlığın tersi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Şaşkınlık"
+  },
+  {
+   "id": "ek-er07-05",
+   "topic": "duygu",
+   "title": "Korkunun teması ve öğrenilmemiş tetikleyiciler",
+   "front": "Korkunun teması ve doğuştan tetikleyicileri nelerdir?",
+   "back": "Hayvanlarda (laboratuvar faresi dahil) korku uyandırmak kolay olduğu için en çok araştırılan duygudur. Tüm korku tetikleyicilerinde fiziksel ya da psikolojik zarar tehdidi vardır: tema fiziksel zarar tehlikesidir, varyasyonlar bize zarar vereceğini öğrendiğimiz her şeydir. Öğrenilmemiş tetikleyiciler: eğilmezsek bize çarpacak hızla gelen bir şey; desteğin aniden kaybolup düşmek; fiziksel acı tehdidi (acı anında korku olmayabilir); muhtemelen yılan görüntüsü (Öhman), ama bazıları zehirli yılanlara bile dokunmaktan hoşlanır. Ekman yükseklikten hep dehşete kapılmıştır ama birçok kişi kapılmaz: belki herkeste var olan doğuştan bir korku uyaranı yoktur; neredeyse her davranışta bireyler farklıdır.",
+   "context": "",
+   "hook": "Hızla gelen nesne, düşmek, acı tehdidi: doğuştan korkular.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-06",
+   "topic": "duygu",
+   "title": "Temelsiz korkulara şefkat",
+   "front": "Başkasının temelsiz korkusuna nasıl yaklaşmalı?",
+   "back": "Çocuğun karanlıktan korkusu ya da kalp ölçümü için göğse elektrot takılınca elektrik verileceğini sanan yetişkinin korkusu gerçek ama temelsizdir. Bizim korkmadığımız bir şeyden korkan birine saygı duymak, sempati göstermek ve sabırla güven vermek gelişmiş bir şefkat ister; çoğumuz bu korkuları önemsemeyiz. Kabul edip yardım etmek için o korkuyu hissetmemiz gerekmez; iyi hemşireler hastanın bakış açısından bakıp güven verir.",
+   "context": "",
+   "hook": "Korkusunu hissetmen gerekmez; ciddiye alman yeter.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-07",
+   "topic": "duygu",
+   "title": "Don, kaç ya da öfkelen",
+   "front": "Korkuda evrim bizi hangi eylemlere hazırlar?",
+   "back": "Saklanmak ve kaçmak: korkuda kan bacakların büyük kaslarına gider (kaçacağımız anlamına gelmez, en uyumlu olana hazırlanırız). Birçok hayvan önce donar, fark edilmemek için: Ekman büyük bir kafesteki maymunlara yaklaşınca çoğu dondu; bakışının hangisine yöneldiği belli olacak kadar yaklaşınca o maymun kaçtı. Donmaz ya da kaçmazsak sonraki olası tepki tehdit edene öfkedir; korku ve öfke hızla ardışık yaşanır, iki duygunun aynı anda yaşanıp yaşanmadığı kesin değildir ama hızla gidip gelmeleri birleşmiş gibi hissettirir. Tehdit eden daha güçlüyse korku baskındır; sonra ona ya da korktuğumuz için kendimize öfke ya da iğrenme duyabiliriz.",
+   "context": "",
+   "hook": "Önce don, sonra kaç, olmazsa öfkelen.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-08",
+   "topic": "duygu",
+   "title": "Başa çıkabiliyorsan korku hissedilmeyebilir",
+   "front": "Ekman’ın tekerleksiz uçakla zorunlu inişi korku hakkında ne öğretir?",
+   "back": "1967’de Yeni Gine’de tek motorlu bir uçakta 18 yaşındaki pilot tekerleklerin kalkışta düştüğünü, piste yandan sürtünerek ineceklerini, yangın çıkabileceği için atlamaya hazır olmasını, kapıyı sıkışmasın diye biraz aralık ama savrulmasın diye tam açmadan tutmasını söyledi. Ekman iniş boyunca nahoş bir his ya da korkulu düşünce yaşamadı; iki günlük yolculuktan sonra bir saat kala varamamanın saçmalığını düşündü; kapıyı aralık tuttu. On beş dakika sonra başka bir uçakla kalkarken birden aynı sahnenin tekrarlanacağından endişelendi. Sonra konuştuğu insanlarda da ayırıcı olan, tehlikeyle başa çıkmak için yapılacak bir şey olup olmadığıydı: varsa korku hissedilmeyebilir; hayatta kalıp kalmayacağını beklemekten başka yapacak bir şey yoksa dehşet gelir.",
+   "context": "",
+   "hook": "Elinde yapacak iş varsa korku sessizleşir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-09",
+   "topic": "duygu",
+   "title": "Anlık ve yaklaşan tehdit",
+   "front": "Anlık tehdit ile yaklaşan tehdit korkusu nasıl farklılaşır?",
+   "back": "Araştırmalara göre üç fark: anlık tehdit tehditle başa çıkan eylem (donma ya da kaçma), yaklaşan tehdit endişesi artmış tetikte olma ve kas gerginliği doğurur; anlık tehditte tepki çoğu zaman ağrı kesicidir (acı duyumunu azaltır), yaklaşan tehdit endişesi acıyı büyütür; ve iki durumda farklı beyin bölgelerinin etkin olduğuna dair bazı kanıtlar vardır. Bazı araştırmacılar yaklaşan tehdide tepkiye “kaygı” der; Ekman kaygıyı bir ruh hâli için kullanır.",
+   "context": "",
+   "hook": "Anlık tehdit eylem ve uyuşma; yaklaşan tehdit gerginlik ve büyüyen acı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-10",
+   "topic": "duygu",
+   "title": "Ekman’ın panik atakları",
+   "front": "Ekman’ın ameliyat öncesi yaşadığı panik ne gösterir?",
+   "back": "Bölümü yazarken kolonunun bir kısmının alınması gerekti. Tarih belirlenene kadar korkmadı; sonraki beş günde aşırı korku, nefes darlığı, üşüme ve korkulan olaya tam saplanma içeren, on dakikadan birkaç saate süren panik atakları yaşadı (otuz yıl önceki tıbbi hata nedeniyle ağrı kesicisiz geçen ameliyatın etkisiyle korkmak için nedeni vardı). Hastaneye yattığı gün hiç panik ya da korku hissetmedi, çünkü artık bir şey yapıyordu. Panik atakları hep ataklar hâlindedir; günlerce kesintisiz sürse insan bitkinlikten ölebilir.",
+   "context": "",
+   "hook": "Beklerken panik; harekete geçince sükûnet.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-11",
+   "topic": "duygu",
+   "title": "Korku ailesinin üç boyutu",
+   "front": "Korku ailesindeki deneyimler hangi üç etkenle ayırt edilir?",
+   "back": "Yoğunluk (tehdit edilen zarar ne kadar ağır?), zamanlama (zarar anlık mı yaklaşan mı?) ve başa çıkma (tehdidi azaltacak ya da ortadan kaldıracak bir şey yapılabilir mi?). Hiçbir araştırma üçünü birlikte ele almamıştır. Devrilen kamyon fotoğrafında başa çıkamayan, sıkışmış şoför dehşet ifadesi gösterir; atlamaya hazırlanan ya da atlayan yolcular daha çok dikkatli, odaklanmış bir bakış gösterir (Ekman’a göre anlık tehditle başa çıkmanın yüzü). Tehdidi bekleyenler şoförünkine benzer ama daha zayıf bir ifade gösterir.",
+   "context": "",
+   "hook": "Ne kadar kötü, ne kadar yakın, ne yapabilirim?",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-12",
+   "topic": "duygu",
+   "title": "Korkunun işlevleri",
+   "front": "Korku ve korku ifadesi ne işe yarar?",
+   "back": "Korkunun bilincine varınca bir süre başka şey hissetmek ya da düşünmek zordur: dikkat tehdide odaklanır. Anlık tehdit dikkatimizi toplayıp başa çıkmaya seferber eder; yaklaşan tehditte endişe bizi uyarır, daha tetikte yapar. Endişe ya da dehşet yüzü başkalarına bir tehdit olduğunu bildirir, onları zarardan kaçınmaya ya da yardıma çağırır. Saldıran birinin karşısında korkmuş görünmek onu geri çekebilir (ama kolay av arayan bir saldırgan bunu karşılık vermeyeceğimizin işareti sayabilir). Panik belirtileri başkalarını yardım etmeye ya da güven vermeye yöneltmelidir.",
+   "context": "",
+   "hook": "Korkan yüz: “tehlike var” ve bazen “vurma, pes ediyorum”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-13",
+   "topic": "duygu",
+   "title": "Acı neden duygu değil",
+   "front": "Acı neden bir duygu sayılmaz?",
+   "back": "Tomkins’in kırk yıl önceki cevabı hâlâ geçerli: acı duygu olmak için fazla belirgindir; çoğu acıda tam olarak nerenin acıdığını biliriz (yansıyan acı hariç). Öfke, korku, endişe, dehşet ya da üzüntünün bedende yeri neresidir? Erotik hisler gibi acıda da nerede hissettiğimizi şaşırmayız: parmağımızı keserken dirseğimizi ovmayız. Acı ve cinsellik son derece önemlidir ve onlar hakkında birçok duygu hissederiz ama kendileri duygu değildir.",
+   "context": "",
+   "hook": "Acının adresi var; duygunun yok.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-14",
+   "topic": "duygu",
+   "title": "Korkudan keyif almak",
+   "front": "Korkudan gerçekten keyif alınır mı?",
+   "back": "Korku romanları ve filmleri çok popülerdir; Ekman sinemada sırtını perdeye dönüp seyircilerin yüzünde endişe, hatta dehşetle birlikte keyif gördü. Gizli kamerayla korkutucu sahneler izletilen ve korku yüzü gösteren kişilerde korkunun fizyolojisi de (kalp hızı artışı, bacaklara kan) vardı. Gerçek tehlikede olmadıklarını bilseler de. Ölüm riskine giren sporları arayanlar da vardır; korkudan mı, eşlik eden heyecandan mı, sonraki rahatlama ve başarı gururundan mı keyif aldıkları bilinmez. Tersine, korkuyu o kadar zehirli bulanlar vardır ki ondan kaçmak için olağanüstü çaba gösterirler.",
+   "context": "",
+   "hook": "Korku filminde seyirci yüzü: dehşet + keyif.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-15",
+   "topic": "duygu",
+   "title": "Kaygı, utangaçlık ve korku bozuklukları",
+   "front": "Korkuyla ilişkili ruh hâli, kişilik ve bozukluklar nelerdir?",
+   "back": "Ruh hâli: kaygı; endişelidir ama tetikleyiciyi gösteremez; tehlikedeymiş gibi hisseder ama ne yapacağını bilmez. Kişilik: utangaç ya da çekingen; aşırı utangaçlık nüfusun yaklaşık %15’inde; sosyal durumlarda başarısız olacakları kaygısıyla meşguller, sosyal temastan kaçınırlar, özsaygıları düşük, stres hormonları ve kalp hızları yüksektir, kalp hastalığı riskleri artmıştır. Jerome Kagan’a göre ebeveynler üç tür ayırır: insanlardan kaçan çocuk utangaç, yeni durumlardan kaçan çekingen, yeni yiyeceklerden kaçan seçici. Birçok araştırmacı iki tür utangaçlık ayırır: yabancılara yaklaşmak ile kaçınmak arasında çatışan öz-bilinçli utangaç ve kaçınan korkulu utangaç. Bozukluklar: fobiler (kişilerarası durumlar, ölüm, yaralanma, hastalık, kan, hayvanlar, kalabalık, kapalı yerler); travma sonrası stres bozukluğu (aşırı tehlike sonrası olayı sürekli yeniden yaşama ve ilişkili şeylerden kaçınma; uyku ve konsantrasyon güçlüğü, öfke patlamaları); tekrarlayan panik atakları; olağan kaygılı ruh hâlinden daha sık, kalıcı ve yoğun, iş ve uyku gibi temel görevleri bozan patolojik kaygı.",
+   "context": "Bilgi içindir; tanı için uzmana başvurulmalı.",
+   "hook": "Kaygı ruh hâli, utangaçlık kişilik, fobi ve panik bozukluk.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-16",
+   "topic": "duygu",
+   "title": "Korkuyu uyandırma alıştırması",
+   "front": "Ekman kendinde korkuyu tanımak için hangi adımları önerir?",
+   "back": "Kamyon şoförünün yüzüne bak, kendini onun yerine koy. Olmazsa yapacak hiçbir şeyin olmadığı yoğun ve anlık bir tehlikeyi hatırla (uçağın hava boşluğuna düşmesi). Olmazsa yüzle: üst kapakları olabildiğince kaldır, yapabiliyorsan alt kapakları hafifçe ger (kaldırmayı engelliyorsa yalnız kaldırmaya odaklan); çeneyi düşür ve dudakları yatay olarak kulaklara doğru ger (birkaç denemede olmazsa yalnızca çeneyi sarkıt); üst kapaklar yukarıda düz bakarken kaşları olabildiğince kaldır ve mümkünse aynı anda birbirine çek (olmazsa yalnız kaldır). Yüzündeki, midendeki, ellerindeki ve bacaklarındaki hislere, nefesine, yüzünün ve ellerinin sıcaklığına dikkat et.",
+   "context": "",
+   "hook": "Üst kapak yukarı, dudak kulaklara, kaş yukarı ve içe.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korkuyu kendinde tanımak"
+  },
+  {
+   "id": "ek-er07-17",
+   "topic": "duygu",
+   "title": "Dehşet ve endişenin duyumları",
+   "front": "Korkuda bedende neler hissedilir ve endişe nasıl uyandırılır?",
+   "back": "Eller soğuyabilir, nefes derinleşip hızlanabilir, terleme başlayabilir, kol ve bacaklarda titreme ya da kasılma, yüzün ya da bedenin sandalyede geriye kayması. Dehşeti genelde tanırız ama tehdidin gelecekte ve ağır olmadığı hafif endişenin duyumlarını o kadar bilmeyiz (Ekman dehşetin çok daha zayıf hâli olduğuna inanır; araştırılmamıştır). Endişeyi uyandırmak için felaket olmayan ama kaçınmak isteyeceğin, önceden engelleyemediğin gelecekteki bir şeyi düşün: yirmilik diş çekimi, kolonoskopi, raporunun nasıl değerlendirileceği, matematik finalinin nasıl geçtiği.",
+   "context": "",
+   "hook": "Soğuk eller, hızlı nefes, geriye kayan beden.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korkuyu kendinde tanımak"
+  },
+  {
+   "id": "ek-er07-18",
+   "topic": "yuz",
+   "title": "Dehşet yüzü",
+   "front": "Dehşet yüzde nasıl görünür?",
+   "back": "Devrilen kamyonun şoförü ve 1973’te itilip düşen bir patenli yarışçı aynı dehşet ifadesini gösterir: üst kapaklar olabildiğince kalkık, kaşlar kalkık ve birbirine çekik, dudaklar yatay olarak kulaklara doğru gerilmiş, çene geriye çekilmiş.",
+   "context": "",
+   "hook": "Kocaman göz, sıkışık kalkık kaş, kulaklara gerilmiş dudak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  },
+  {
+   "id": "ek-er07-19",
+   "topic": "yuz",
+   "title": "Korku-öfke karışımı: Leavelle",
+   "front": "Ünlü bir suikast fotoğrafındaki dedektifin yüzü neyi gösterir?",
+   "back": "Silah sesini yeni duymuş dedektif J. R. Leavelle’in yüzünde hem korku hem öfke vardır: kaşlar aşağı ve birbirine çekik, kalkık üst kapaklara bastırıyor (öfkeli bakış); yüzün alt yarısı ve başın konumu korku gösterir: dudaklar yatay gerilmiş, çene geriye çekilmiş, baş silah sesinden uzağa eğilmiş. Elle alt yüzü kapatınca yalnız öfke, üst yüzü kapatınca yalnız korku görülür. Silahın ona dönüp dönmeyeceğini bilmediği için anlık korku, saldırıyı önlemek görevi olduğu için öfke mantıklıdır; irkilmesi zaten olmuştur.",
+   "context": "",
+   "hook": "Üstte öfke, altta korku: tehdit anında karışık yüz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  },
+  {
+   "id": "ek-er07-20",
+   "topic": "yuz",
+   "title": "Gözler: ilgi, şaşkınlık, korku",
+   "front": "Eve’in fotoğraflarına göre göz kapakları korku ve şaşkınlığı nasıl ayırır?",
+   "back": "Üst kapakların çok hafif kalkması şaşkınlık olabilir ama daha çok dikkat ya da ilgi işaretidir. Daha fazla kalkarsa büyük olasılıkla şaşkınlık, endişe ya da korkudur; yalnız gözdeyse süreye bakılır: bir iki saniye sürerse şaşkınlık olasılığı daha yüksek. Kalkık üst kapakla birlikte gergin alt kapak ve yüzün geri kalanı boşsa neredeyse her zaman korkudur; “gözlerdeki ifade” göz küresi değil kapakların değişimidir. Üst kapak kalktıkça korku yoğunlaşır; Eve’in istemli yapabildiği en uç kaldırma dehşet olabilir ama çok kontrol edilen dehşet.",
+   "context": "",
+   "hook": "Gergin alt kapak + kalkık üst kapak = korku.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  },
+  {
+   "id": "ek-er07-21",
+   "topic": "yuz",
+   "title": "Kaşlar: vurgu, soru ve güvenilir korku kaşı",
+   "front": "Yalnızca kalkan kaşlar ve kalkıp birbirine çekilen kaşlar ne anlama gelir?",
+   "back": "Yalnız kalkan kaşlar (kapaklar kalkmadan) belirsizdir: çoğunlukla konuşurken vurgu işaretidir (vurgulanan kelimenin sesi de yükselir); bir soru cümlesinin sonuna konan soru işareti olabilir (Ekman’ın araştırmasına göre soran cevabı biliyorsa kalkık kaş, bilmiyorsa inip çekilen kaş daha olası); dinleyende ünlem ya da inanmama. Nadiren şaşkınlıktır. Kalkık ve birbirine çekik kaş ise endişe ya da korkunun çok güvenilir işaretidir: göründüğünde korku hissedildiğinden pek şüphe yoktur. Ama hiçbir ifade her duygu yaşandığında mutlaka görülmez: bastırılabilir ya da bazı kişiler kontrol etmeden de göstermez (nedeni bilinmiyor; Ekman araştırıyor). Kaş hafif kalkık, kapaklar kalkık ama alt kapak gergin değil ve kaşlar çekilmemişse şaşkınlıktır; ikisi de varsa korkudur.",
+   "context": "",
+   "hook": "Kalkık kaş: vurgu ya da soru. Kalkık ve çekik kaş: korku.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  },
+  {
+   "id": "ek-er07-22",
+   "topic": "yuz",
+   "title": "Alt yüz: düşen çene ve gerilen dudak",
+   "front": "Alt yüzde şaşkınlık ve korku nasıl ayrılır?",
+   "back": "Şaşkınlıkta çene düşer; korkuda dudaklar gözlere doğru geriye gerilir (Eve bu dudak hareketini alt kapakları germeden yapmakta zorlandığı için kompozit fotoğraf kullanıldı). Kaş katılmadan göz kapakları + ağız da şaşkınlığı ya da endişe/korkuyu gösterebilir. Çok güçlü üst kapak kaldırma, alt kapak gergin değilse ve kaş ve ağız şaşkınlıktakiyse bile korku izlenimi verir: kalkık üst kapağın korkudaki önemini gösterir.",
+   "context": "",
+   "hook": "Çene düşüyorsa şaşkınlık; dudak geriliyorsa korku.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  },
+  {
+   "id": "ek-er07-23",
+   "topic": "duygu",
+   "title": "Endişe ifadesi neyi söylemez",
+   "front": "İnce bir endişe ya da korku ifadesi neyi söylemez?",
+   "back": "Tehdidin anlık mı yaklaşan mı olduğunu ya da korkunun ne kadar yoğun olduğunu (hafif-orta duygu da olabilir, kontrol edilen yoğun duygu da). Nedenini de söylemez: Othello hatası; Othello kıskançlığı yüzünden inanılmama korkusunun zina yüzünden yakalanma korkusuna benzediğini anlamadı. Duygu durumumuz, tutumlarımız, beklentilerimiz, inanmak istediğimiz ya da istemediğimiz şeyler yorumu çarpıtabilir; bağlam olasılıkları azaltır ama kesinleştirmeyebilir.",
+   "context": "",
+   "hook": "Korkuyu görürsün; tehdidi ve nedenini tahmin edersin.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er07-24",
+   "topic": "duygu",
+   "title": "Terfi haberinde korku",
+   "front": "Terfi alamadığını söylediğin çalışanda endişe görürsen ne yapabilirsin? Tersi?",
+   "back": "Haberden önce gösterirse başarısızlığı bekliyordur; sırasında ya da sonrasında gösterirse geleceğinin nasıl etkileneceğinden kaygılanıyordur. Korkusunu dile getirme ama geleceği tehlikede değilse güvence ver ya da gelecek planlarını konuşmayı aç. Korku terfiyle ilgisiz de olabilir: başka bir şeyin (tatilde hastalık izni almak, zimmet) ortaya çıkacağını bekliyordur ya da aklı bir an doktor randevusuna kaymıştır. En temkinli cevap: “Durumla ilgili konuşmak istediğin başka bir şey var mı?” ya da “Konuşmamız gereken başka bir şey olabileceğini seziyorum.” Tersi: haberi vermeden önce yöneticinde bir an endişe görürsen tepkinden mi endişeleniyor, senin kaygına empati mi gösteriyor, yoksa aklına başka bir şey mi geldi? Bilemezsin, ama en azından seni küçümsemiyor (aşağılama) ya da sana öfkeli değil.",
+   "context": "",
+   "hook": "Korku gördün: güvence ver ya da kapıyı arala.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er07-25",
+   "topic": "duygu",
+   "title": "Çocukta, arkadaşta ve eşte korku",
+   "front": "Kızında, arkadaşında ya da eşinde endişe görürsen ne yapabilirsin?",
+   "back": "Kız ve arkadaş: ilişkin daha doğrudan olmana izin verir: “Seni bir şeyin endişelendirdiğini seziyorum; yardım edebilir miyim?” Eş: ulaşamadığın öğleden sonra nerede olduğunu sorduğunda endişeli görünürse hemen bir yaramazlık yaptığı sonucuna atlama; bu düşünce aklına geldiyse belki aşırı kuşkucusun (bir sadakatsizlik örüntüsü yoksa) ve korkusu senin nedensiz yere kıskançlık yapacağın ya da suçlayacağın içindir; ya da bir sağlık kontrolüne gitmiş, sonucu bilmiyor ve kaygılanmak için nedeni vardır. İfade duruma ya da sözlere uymuyorsa ne olduğunu merak etmek makuldür; en iyisi çocuğuna sorduğun gibi sormak: “Seni bir şey mi endişelendiriyor?”",
+   "context": "",
+   "hook": "“Bir şey mi seni endişelendiriyor?” Suçlama değil, soru.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Bilgiyi kullanmak"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er07-q01",
+   "topic": "duygu",
+   "q": "İrkilmede yüz nasıldır?",
+   "opts": [
+    "Gözler kocaman açılır, kaşlar kalkar",
+    "Gözler sıkıca kapanır, kaşlar iner, dudaklar gerilir",
+    "Çene düşer",
+    "Gülümser"
+   ],
+   "a": 1,
+   "why": "İrkilme yüzü şaşkınlığın tam tersidir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Şaşkınlık"
+  },
+  {
+   "id": "ek-er07-q02",
+   "topic": "duygu",
+   "q": "İrkilme hangi özelliğiyle duygu değil reflekstir?",
+   "opts": [
+    "Uzun sürer",
+    "Önceden bilinse de kimse bastıramaz; çeyrek saniyede başlar yarım saniyede biter",
+    "Hoştur",
+    "Yalnızca çocuklarda olur"
+   ],
+   "a": 1,
+   "why": "Duygular bastırılabilir; irkilme bastırılamaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Şaşkınlık"
+  },
+  {
+   "id": "ek-er07-q03",
+   "topic": "duygu",
+   "q": "Ekman zorunlu inişte neden korku hissetmedi?",
+   "opts": [
+    "Cesur olduğu için",
+    "Tehlikeyle başa çıkmak için yapacak bir işi (kapıyı aralık tutmak) olduğu için",
+    "Pilota güvendiği için",
+    "Uyuduğu için"
+   ],
+   "a": 1,
+   "why": "Yapacak bir şey yoksa dehşet gelir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-q04",
+   "topic": "duygu",
+   "q": "Yaklaşan tehdit korkusu acıyı nasıl etkiler?",
+   "opts": [
+    "Azaltır",
+    "Büyütür",
+    "Etkilemez",
+    "Yok eder"
+   ],
+   "a": 1,
+   "why": "Anlık tehdit ağrı kesici etki yapabilir; yaklaşan tehdit endişesi acıyı büyütür.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-q05",
+   "topic": "duygu",
+   "q": "Tomkins’e göre acı neden duygu değildir?",
+   "opts": [
+    "Çok kısa olduğu için",
+    "Fazla belirgin olduğu için: nerenin acıdığını biliriz",
+    "Hoş olduğu için",
+    "Yüzde görünmediği için"
+   ],
+   "a": 1,
+   "why": "Duyguların bedende belirli bir adresi yoktur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku"
+  },
+  {
+   "id": "ek-er07-q06",
+   "topic": "duygu",
+   "q": "Kalkık üst kapakla birlikte gergin alt kapak (yüzün geri kalanı boş) neyi gösterir?",
+   "opts": [
+    "İlgi",
+    "Neredeyse her zaman korku",
+    "Şaşkınlık",
+    "Öfke"
+   ],
+   "a": 1,
+   "why": "Alt kapak gerginliği korkuyu şaşkınlıktan ayırır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  },
+  {
+   "id": "ek-er07-q07",
+   "topic": "duygu",
+   "q": "Ekman’ın araştırmasına göre soru soran kişi cevabı biliyorsa hangi kaş hareketini kullanma olasılığı yüksektir?",
+   "opts": [
+    "İnik ve çekik kaş",
+    "Kalkık kaş",
+    "Üzüntü kaşı",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "why": "Cevabı bilmiyorsa inip çekilen kaş daha olası.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  },
+  {
+   "id": "ek-er07-q08",
+   "topic": "duygu",
+   "q": "Şaşkınlık ve korkuyu alt yüzde ne ayırır?",
+   "opts": [
+    "Dudakların rengi",
+    "Şaşkınlıkta çene düşer, korkuda dudaklar geriye gerilir",
+    "Burun kırışması",
+    "Göz kırpma"
+   ],
+   "a": 1,
+   "why": "Korkunun ağzı gerilir, şaşkınlığınki düşer.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er07-s01",
+   "topic": "duygu",
+   "scene": "Eşine öğleden sonra nerede olduğunu soruyorsun; bir an endişeli bir ifade geçiyor yüzünden.",
+   "q": "Ekman’ın önerisine göre ne yapmalısın?",
+   "opts": [
+    "Yalan söylediğini düşünmek",
+    "Othello hatasına düşmeden “Seni bir şey mi endişelendiriyor?” diye sormak",
+    "Telefonunu kontrol etmek",
+    "Hiç konuşmamak"
+   ],
+   "a": 1,
+   "why": "Korku kaynağını söylemez: sağlık kontrolü ya da senin tepkinden korkmak da olabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Bilgiyi kullanmak"
+  },
+  {
+   "id": "ek-er07-s02",
+   "topic": "duygu",
+   "scene": "Bir toplantıda konuşan kişi bir cümlenin sonunda kaşlarını kaldırıyor, gözleri ve ağzı değişmiyor; o kelimede sesi de yükseliyor.",
+   "q": "Bu en olası olarak nedir?",
+   "opts": [
+    "Şaşkınlık",
+    "Vurgu işareti",
+    "Korku",
+    "İnanmama"
+   ],
+   "a": 1,
+   "why": "Kapaklar kalkmadan yalnız kalkan kaşlar çoğunlukla konuşmada vurgudur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 7 — Şaşkınlık ve korku / Korku ve şaşkınlığı başkasında tanımak"
+  }
+ ]
+}

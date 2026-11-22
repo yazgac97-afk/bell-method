@@ -1,0 +1,401 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf04-01",
+   "topic": "duygu",
+   "title": "En kısa duygu",
+   "front": "Şaşkınlığın zaman özellikleri nelerdir?",
+   "back": "En kısa duygudur; aniden başlar. Olayı düşünüp şaşırıp şaşırmadığını tartacak zamanın varsa şaşırmamışsındır. Olay yeni şaşırtıcı öğeler açmadıkça uzun süre şaşkın kalınmaz; şaşkınlık bitişi de başlangıcı kadar ani olabilir.",
+   "context": "",
+   "hook": "Şaşkınlık bir flaş: ani gelir, ani gider.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-02",
+   "topic": "duygu",
+   "title": "Beklenmedik ve “yanlış beklenen”",
+   "front": "Beklenmedik (unexpected) şaşkınlık ile yanlış beklenen (misexpected) şaşkınlık arasındaki fark nedir? Ofis örneği nedir?",
+   "back": "Eşi her gün o saatte öğle yemeği getiriyorsa şaşırmaz. Sekreter “eşiniz geliyor” derse yine şaşırmaz, çünkü düşünecek zamanı olmuştur. Eşi nadiren gelir ve habersiz girerse: beklenmedik şaşkınlık, o anda belirli bir şey beklenmiyordu. Her gün o saatte kahveci kendine özgü vuruşuyla kapıyı çalarken içeri eşi girerse: yanlış beklenen şaşkınlık, belirli bir beklenti boşa çıkmıştır. Yanlış beklenende olayın olağandışı olması gerekmez (kahveci yerine sekreter de hafif şaşırtır); hem beklentiye aykırı hem olağandışıysa (eş) şaşkınlık daha büyüktür.",
+   "context": "",
+   "hook": "Kahveciyi beklerken içeri eşin girmesi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-03",
+   "topic": "duygu",
+   "title": "Neler şaşırtabilir",
+   "front": "Hangi şeyler şaşkınlığı tetikleyebilir?",
+   "back": "Beklenmedik ya da yanlış beklenen olduğu sürece neredeyse her şey: görüntü, ses, koku, tat ya da dokunuş (çikolatalı sanılan hamur işinden domuz eti ve mantar tadı çıkması). Bir başkasının beklenmedik fikri, yorumu ya da önerisi; kişinin kendi yeni düşüncesi ya da hissi. Polisiye hikâyeler katili açıklayarak şaşırtır; birçok fıkra da hikâyeye kaptırıp beklenmedik sonla güldürür.",
+   "context": "",
+   "hook": "Çikolatalı sandığın poğaçadan mantar çıkması.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-04",
+   "topic": "duygu",
+   "title": "Doğru tahmin şaşkınlığı önler",
+   "front": "Bir olayı önceden doğru tahmin edersen ne olur?",
+   "back": "Şaşıramazsın. Adam eşini ofise yürürken görebilseydi onu ilk gördüğü anda şaşırabilirdi ama kapıyı çaldığında artık şaşırmazdı; eşinin o sabah yakında alışveriş yapacağını bilseydi hiç şaşırmazdı.",
+   "context": "",
+   "hook": "Gelişini gördüğün sürpriz, sürpriz değildir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-05",
+   "topic": "duygu",
+   "title": "Şaşkınlık değerlendirmeyle biter",
+   "front": "Şaşkınlık ne zaman sona erer? Olay açıklanamazsa ne olur?",
+   "back": "Ne olduğunu değerlendirene kadar sürer; çoğu zaman hazır bir açıklama vardır (“çek bitti, almaya geldim, koridorda kahveciye rastlayıp kahveni de aldım”). Olay yoruma direnirse şaşkınlık sürer; kişi şaşkına dönebilir, korkabilir ya da kafası karışabilir. Savaşta öldü sanılan kocanın kapıda belirmesi: “ben ikiz kardeşiyim” ya da “kayıptım, hafızamı kaybetmiştim” açıklamasıyla biter; açıklama olaydan da olasılıksızsa (“kocanın ruhuyum”) yeniden şaşkınlık, korku ya da gizem.",
+   "context": "",
+   "hook": "Açıklama gelince şaşkınlık söner; gelmezse korkuya döner.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-06",
+   "topic": "duygu",
+   "title": "Şaşkınlık nötrdür",
+   "front": "“Ne güzel sürpriz” deriz; ama şaşkınlığın kendisi hoş mudur?",
+   "back": "Hayır, şaşkınlık hoşluk-nahoşluk bakımından nötrdür. Deneyime olumlu ya da olumsuz tonu ardından gelen duygu verir: sevilen bir şeyse mutluluk, iğrenç ya da tatsızsa iğrenme, saldırganlığa kışkırtıyorsa öfke, kolayca savuşturulamayan bir tehditse korku. Korku en sık ardılıdır; çünkü beklenmedik olaylar çoğu zaman tehlikelidir ve birçok kişi beklenmedik olanı tehlikeyle ilişkilendirir.",
+   "context": "",
+   "hook": "Şaşkınlık kapıdır; içerideki oda başka bir duygu.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-07",
+   "topic": "yuz",
+   "title": "Şaşkınlık genelde karışık görünür",
+   "front": "Şaşkınlık yüzde neden çoğu zaman saf hâlde değil, karışık görülür?",
+   "back": "Çok kısa olduğu ve hemen başka bir duygu izlediği için; ya da kişi zaten bir duygu yaşarken şaşırdığı için. Dikkatli gözlemci saf şaşkınlığı yakalayabilir; çoğumuz şaşkınlığı ikinci bir duygunun öğeleriyle görürüz: şaşkınlığın kocaman açılmış gözleri bir an sürerken alt yüze sırıtma yayılır ya da şaşkınlık kaşı korkunun gerilmiş ağzıyla birlikte görünür.",
+   "context": "",
+   "hook": "Açık gözler kalır, ağız çoktan gülmeye başlamıştır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-08",
+   "topic": "duygu",
+   "title": "Şaşkınlığın yoğunluğu",
+   "front": "Şaşkınlığın yoğunluğu neye bağlıdır?",
+   "back": "Olayın kendisine: eşin ofise beklenmedik gelişi, yıllardır görülmeyen bir çocukluk arkadaşının beklenmedik gelişinden daha az şaşırtır. Hafiften aşırıya değişir.",
+   "context": "",
+   "hook": "Eş < çocukluk arkadaşı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-09",
+   "topic": "yuz",
+   "title": "İrkilme (startle) şaşkınlıktan farklıdır",
+   "front": "İrkilme tepkisi şaşkınlıktan nasıl ayrılır?",
+   "back": "Görünüş: gözler kırpılır, baş geri gider, dudaklar geri çekilir, sıçrama hareketi olur. Tetik: silah sesi ya da patlayan egzoz gibi ani ve aşırı uyarım. Önceden bilsen de irkilirsin; art arda silah seslerinde his ve görünüş azalsa da tepki sürer. Şaşkınlık nötrken irkilme genelde nahoştur. “Ürkütücü bir fikir” bir mecaz olabilir; insanın ani ses, görüntü ya da dokunuş dışında bir şeyle gerçekten irkilip irkilmediği belli değildir. İrkilme korkuyla da yakından ilişkilidir.",
+   "context": "",
+   "hook": "Patlama sesi: göz kırp, baş geri, dudak geri, sıçra; bilsen bile.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-10",
+   "topic": "duygu",
+   "title": "Duygulardan keyif almak",
+   "front": "Ekman’a göre hangi duygulardan keyif alınabilir?",
+   "back": "Hepsinden: mutluluk açıkça, ama şaşkınlık, korku, öfke, iğrenme ve hatta üzüntü de (genelde alınmasa da) keyif verebilir. Bazı insanlar mutlu olmaktan bile keyif almaz, suçluluk ya da utanç duyar. Duygulardan keyif alıp alamamak muhtemelen çocuklukta öğrenilir; nasıl olduğu pek bilinmez.",
+   "context": "",
+   "hook": "Her duygunun keyif alınan bir versiyonu var: korku filmi gibi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-11",
+   "topic": "duygu",
+   "title": "Sürpriz bağımlısı ve sürpriz düşmanı",
+   "front": "Sürprizi seven ve sürprize dayanamayan insanlar hayatlarını nasıl düzenler?",
+   "back": "Sevenler sürpriz parti, hediye, ziyaretten zevk alır, yeniliği arar; uçta “sürpriz bağımlısı” planlamayı feda eder, hayatı dağınıklaşır. Dayanamayanlar “lütfen beni asla şaşırtma” der, hoş sürprizi bile istemez; yeniliği azaltır, uçta her olasılığı hesaplayan, beklenmediği bile öngörülebilir sayan biri olur. Sürprizden korkan bir bilim insanı yalnızca hipotezini kanıtlar ya da çürütür, beklemediği bir şeyi asla keşfedemez.",
+   "context": "",
+   "hook": "Plansız sürpriz avcısı ve her şeyi planlayan bilim insanı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-12",
+   "topic": "yuz",
+   "title": "Şaşkınlığın üç bölgesi",
+   "front": "Şaşkınlık yüzün üç bölgesinde nasıl görünür?",
+   "back": "Kaşlar kalkar, gözler kocaman açılır, çene düşüp dudakları aralar.",
+   "context": "",
+   "hook": "Kaş yukarı, göz açık, çene aşağı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-13",
+   "topic": "yuz",
+   "title": "Şaşkınlık kaşı",
+   "front": "Şaşkınlık kaşının ayrıntıları nelerdir?",
+   "back": "Kaşlar kavisli ve yüksektir. Kaşın altındaki deri gerilir ve normalden daha çok görünür. Alında uzun yatay kırışıklıklar oluşur; ama küçük çocukların çoğunda ve bazı yetişkinlerde bu kırışıklıklar görülmez. Orta yaştan önce nadir olsa da bazı kişilerde nötr yüzde kalıcı yatay çizgiler vardır; kaş kalkınca bunlar derinleşir.",
+   "context": "",
+   "hook": "Kavis + gerilen göz kapağı derisi + alında yatay çizgiler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-14",
+   "topic": "yuz",
+   "title": "Yalnız şaşkınlık kaşı: şüphe/soru",
+   "front": "Şaşkınlık kaşı yüzün geri kalanı nötrken birkaç saniye tutulursa ne anlama gelir?",
+   "back": "Duygu değil, şüphe ya da soru amblemidir; çoğunlukla dinleyen kişi söylenene sözsüz bir soru ya da kuşku iletir. Ciddi olabilir ya da sahte şüphe: duyduğuna inanamama, hayret. Baş yana ya da geriye hareket ederse ünlemdir. İğrenme ağzıyla birleşirse kuşkucu inanmama; baş bir yana bir yana dönerse inanamayan ünlem olur.",
+   "context": "",
+   "hook": "Kaş yukarıda, yüz sakin = “Sahi mi?”",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-15",
+   "topic": "yuz",
+   "title": "Tek bölge bütün yüzü değiştirir",
+   "front": "Ekman’ın birleştirilmiş (kompozit) fotoğrafları önemli hangi gözlemi gösterir?",
+   "back": "Yalnızca kaş değiştirildiği hâlde bütün yüz soru soruyor gibi görünür; yalnızca ağız değiştirildiğinde gözler de daha şaşkın görünür. Elle o bölgeyi kapatınca diğer bölgelerin nötr yüzle aynı olduğu görülür. Birçok ifadede tek bir bölgedeki değişim, diğer özelliklerin de değiştiği izlenimini verir.",
+   "context": "Çalışırken kendin de dene: bölgeleri elinle kapatıp her bölgeyi ayrı oku.",
+   "hook": "Kaşı kapat: göz aslında nötr.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-16",
+   "topic": "yuz",
+   "title": "Kaş flaşı (selamlaşma)",
+   "front": "Şaşkınlık kaşı çok kısa kaldırılırsa hangi anlamlar taşır?",
+   "back": "Başı eğerek ya da hafifçe aşağı yukarı hareket ettirerek yapılırsa selamlaşma amblemidir: Melanezya’da görülen ve bir araştırmacıya göre evrensel olan “kaş flaşı”. Konuşurken kısa kaş kaldırıp indirmek de bir kelimeyi vurgulayan noktalama işareti olabilir, yazıdaki italik gibi.",
+   "context": "",
+   "hook": "Selam için kaş flaşı; vurgu için kaş italiği.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-17",
+   "topic": "yuz",
+   "title": "Şaşkınlık gözü",
+   "front": "Şaşkınlık gözleri nasıl görünür?",
+   "back": "Gözler kocaman açılır: alt göz kapakları gevşek, üst göz kapakları kalkık. Gözün beyazı (sklera) irisin üstünde görünür. İrisin altında da görünebilir ama bu gözlerin ne kadar derinde olduğuna ve çenenin göz altı derisini gerecek kadar düşüp düşmediğine bağlıdır; bu yüzden irisin üstündeki beyaz daha güvenilir bir ipucudur.",
+   "context": "",
+   "hook": "Beyaz şerit irisin üstünde = şaşkınlık gözü.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-18",
+   "topic": "yuz",
+   "title": "Yalnız açılan göz",
+   "front": "Kaş ya da ağız katılmadan üst göz kapağı kalkıp beyaz görünürse bu ne anlama gelir?",
+   "back": "Neredeyse her zaman saniyenin kesri süren çok kısa bir hareket: anlık bir ilgi gösterisi ya da “vay” kelimesinin yerine geçen ya da ona eşlik eden bir tepki. Konuşmada bir kelimeyi vurgulayan noktalama işareti olarak da kullanılabilir.",
+   "context": "",
+   "hook": "Bir an açılan göz = sözsüz “vay!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-19",
+   "topic": "yuz",
+   "title": "Şaşkınlık ağzı",
+   "front": "Şaşkınlıkta alt yüz nasıl görünür?",
+   "back": "Çene düşer, dudaklar ve dişler aralanır. Açık ağız gevşektir, gergin değildir: dudaklar sıkılmaz ya da geriye gerilmez; ağız sanki kendiliğinden düşüp açılmış gibidir. Açıklık hafif, orta ya da geniş olabilir ve şaşkınlığın yoğunluğuna göre değişir.",
+   "context": "Korku ağzıyla en önemli fark: korkuda dudaklar gerilir ve geriye çekilir (5. bölüm).",
+   "hook": "Ağız “düşer”, gerilmez.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-20",
+   "topic": "yuz",
+   "title": "Yalnız düşen çene: apışmışlık",
+   "front": "Yalnızca çene düşer, yüzün geri kalanı nötr kalırsa ne anlama gelir?",
+   "back": "Apışıp kalmak (dumbfounded). Gerçekten apışmışken, başka bir zaman apıştığını anlatmak için amblem olarak ya da apışmışlık oynamak için oyun ifadesi olarak görülebilir.",
+   "context": "",
+   "hook": "Çene yere düştü, kaşlar yerinde = “Ağzım açık kaldı.”",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-21",
+   "topic": "yuz",
+   "title": "Hafiften aşırıya şaşkınlık",
+   "front": "Şaşkınlığın yoğunluğu yüzde en çok nerede görülür?",
+   "back": "Kaşlar biraz daha yükselir, gözler biraz daha açılır, ama asıl ipucu alt yüzdedir: çenenin ne kadar düştüğü. Hafif ve orta şaşkınlık fotoğraflarında kaş ve göz aynıdır, yalnızca çene düşüşü farklıdır. Aşırı şaşkınlıkta ağız daha da açılır ve çoğu zaman “oh” ya da “vay” gibi bir ünlem eşlik eder.",
+   "context": "",
+   "hook": "Şaşkınlık ölçeği = çene düşüş miktarı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-22",
+   "topic": "yuz",
+   "title": "Soran şaşkınlık",
+   "front": "Yalnızca kaş ve gözlerde şaşkınlık varsa (ağız nötr) ne mesaj verir?",
+   "back": "Soran, biraz belirsiz şaşkınlık: “Öyle mi?”, “Sahi mi?”",
+   "context": "",
+   "hook": "Kaş + göz, ağız kapalı = “Öyle mi?”",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-23",
+   "topic": "yuz",
+   "title": "Hayret eden şaşkınlık",
+   "front": "Yalnızca göz ve ağızda şaşkınlık varsa (kaş nötr) ne mesaj verir?",
+   "back": "Hayret ya da büyük şaşkınlık: “Ne?!” ya da ani nefes alışla “Aaah”.",
+   "context": "",
+   "hook": "Göz + ağız, kaş yerinde = “Ne?!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-24",
+   "topic": "yuz",
+   "title": "Sersem şaşkınlık",
+   "front": "Yalnızca kaş ve ağızda şaşkınlık varsa (gözler nötr) ne mesaj verir?",
+   "back": "Sersemlemiş, daha az ilgili şaşkınlık; ya da bitkin veya ilaç etkisindeki birinin şaşkınlığı.",
+   "context": "",
+   "hook": "Kaş + ağız, göz kapakları ağır = sersem.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-25",
+   "topic": "yuz",
+   "title": "Tam şaşkınlık özeti",
+   "front": "Tam şaşkınlık ifadesinin ayırt edici ipuçlarını say.",
+   "back": "Kaşlar kalkık, kavisli ve yüksek; kaş altındaki deri gerili; alında yatay kırışıklıklar; göz kapakları açık: üst kapak kalkık, alt kapak aşağı çekik; irisin üstünde, çoğu zaman altında da beyaz görünür; çene düşmüş, dudaklar ve dişler aralık, ama ağızda gerilme ya da germe yok.",
+   "context": "",
+   "hook": "Üç kat: kavisli kaş, beyaz şerit, düşmüş çene.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf04-q01",
+   "topic": "duygu",
+   "q": "Kahveciyi beklerken içeri eşinin girmesi hangi tür şaşkınlıktır?",
+   "opts": [
+    "Beklenmedik",
+    "Yanlış beklenen (misexpected)",
+    "İrkilme",
+    "Oyun şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Belirli bir beklenti vardı ve başka biri geldi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-q02",
+   "topic": "duygu",
+   "q": "Şaşkınlığa en sık hangi duygu eşlik eder ya da onu izler?",
+   "opts": [
+    "Mutluluk",
+    "Korku",
+    "İğrenme",
+    "Üzüntü"
+   ],
+   "a": 1,
+   "why": "Beklenmedik olaylar çoğu zaman tehlikeli olduğu için korku en sık ardıldır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-q03",
+   "topic": "duygu",
+   "q": "İrkilmeyi şaşkınlıktan ayıran özellik hangisidir?",
+   "opts": [
+    "Önceden bilinse de ortaya çıkabilir",
+    "Her zaman hoştur",
+    "Gözler kocaman açılır",
+    "En uzun duygudur"
+   ],
+   "a": 0,
+   "why": "Art arda silah seslerinde olduğu gibi beklenen uyarana da irkilinir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın deneyimi"
+  },
+  {
+   "id": "ek-uf04-q04",
+   "topic": "duygu",
+   "q": "Şaşkınlıkta en güvenilir göz ipucu hangisidir?",
+   "opts": [
+    "İrisin altında görünen beyaz",
+    "İrisin üstünde görünen beyaz",
+    "Kısılmış alt kapak",
+    "Göz kırpma"
+   ],
+   "a": 1,
+   "why": "Alttaki beyaz göz yapısına ve çene düşüşüne bağlı olduğu için daha az güvenilirdir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-q05",
+   "topic": "duygu",
+   "q": "Şaşkınlığın yoğunluğu en çok hangi bölgede okunur?",
+   "opts": [
+    "Alın",
+    "Göz kapakları",
+    "Alt yüz (çene düşüşü)",
+    "Burun"
+   ],
+   "a": 2,
+   "why": "Kaş ve göz neredeyse aynı kalır, çene düşüşü yoğunluğu gösterir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-q06",
+   "topic": "duygu",
+   "q": "Kaşlar ve gözler şaşkın, ağız nötr. Mesaj nedir?",
+   "opts": [
+    "Hayret",
+    "Soran şaşkınlık (“Öyle mi?”)",
+    "Sersemlik",
+    "İrkilme"
+   ],
+   "a": 1,
+   "why": "Ağız katılmayınca şaşkınlık soru sorar gibi görünür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-q07",
+   "topic": "duygu",
+   "q": "Göz ve ağız şaşkın, kaş nötr. Mesaj nedir?",
+   "opts": [
+    "Hayret (“Ne?!”)",
+    "Soru",
+    "Sersem",
+    "Selam"
+   ],
+   "a": 0,
+   "why": "Kaş katılmadan göz ve ağız hayret ifadesi verir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-q08",
+   "topic": "duygu",
+   "q": "Kaş ve ağız şaşkın, gözler nötr. Mesaj nedir?",
+   "opts": [
+    "Hayret",
+    "Soru",
+    "Sersem ya da bitkin şaşkınlık",
+    "Korku"
+   ],
+   "a": 2,
+   "why": "Gözler katılmayınca şaşkınlık sersem görünür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf04-s01",
+   "topic": "duygu",
+   "scene": "Toplantıda bir meslektaşın senin önerini dinlerken kaşlarını kaldırıp birkaç saniye tutuyor; gözleri ve ağzı tamamen sakin.",
+   "q": "Bu en olası olarak ne anlama gelir?",
+   "opts": [
+    "Gerçek şaşkınlık",
+    "Şüphe ya da soru amblemi",
+    "Korku",
+    "Selamlaşma"
+   ],
+   "a": 1,
+   "why": "Yüzün geri kalanı katılmadan tutulan şaşkınlık kaşı şüphe/soru amblemidir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  },
+  {
+   "id": "ek-uf04-s02",
+   "topic": "duygu",
+   "scene": "Sokakta karşılaştığın bir tanıdık seni görünce kaşlarını çok kısa kaldırıp başını hafifçe eğiyor.",
+   "q": "Bu hareket nedir?",
+   "opts": [
+    "Kaş flaşı: selamlaşma amblemi",
+    "Soran şaşkınlık",
+    "İrkilme",
+    "Korku"
+   ],
+   "a": 0,
+   "why": "Kısa kaş kaldırma + baş hareketi selamlaşma amblemidir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 4 — Şaşkınlık / Şaşkınlığın görünüşü"
+  }
+ ]
+}

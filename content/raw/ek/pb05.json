@@ -1,0 +1,190 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c05-01",
+   "topic": "temel",
+   "title": "Sistemin temeli: üç büyük çatışma",
+   "front": "Pandora’s Box sistemi neyin üzerine kurulur?",
+   "back": "Kadınların zihnindeki üç büyük duygusal ve sosyal çatışmanın üzerine. Yazar bunu erkeğin “ne kadar güzelse o kadar gerginim” çatışmasına benzetir; ama beynin farklı kablolanması yüzünden kadınlarda çok daha yoğun yaşandığını, kadınların bunlarla her gün uğraştığını ve erkeklerin de bildiğini sandığını söyler; cinsler arasındaki karışıklığın kaynağı budur. Yalnızca bunları bilmek bile erkeği diğer erkeklerin çoğunun önüne geçirir; yazar sistemi bu çatışmaları “kullanmak” için tasarladığını açıkça söyler ve vaadini: daha az gizem, daha güçlü konuşma, farklı tiplere karşı gerçek merak.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "Üç çatışma: zaman, seks, ilişki.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Üç çatışma"
+  },
+  {
+   "id": "pb-c05-02",
+   "topic": "temel",
+   "title": "Kadın şifresi çatışmalardan doğar",
+   "front": "Yazara göre kadınların “çözülmesi zor dili” nereden gelir?",
+   "back": "İlgilendiğinin işaretleri, flört mü ciddi mi olduğu, bazı erkekleri neden “sadece arkadaş” gördüğü, öpülmeye ya da daha fazlasına ne zaman hazır olduğu, ilişki isteyip istemediği, bir dakika sıcak bir dakika buz gibi olması: hepsi doğrudan bu üç çatışmadan gelir. Bölümün üç hedefi: biyolojik dürtü ile toplumsal baskı arasındaki üç çatışmayı tanımak; kadının onlarla başa çıkmak için kullandığı zihinsel stratejileri öğrenmek; bu stratejilere görünmez biçimde uyum sağlamak.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "“Sıcak-soğuk” davranışın kökü bir çatışmadır.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Üç çatışma"
+  },
+  {
+   "id": "pb-c05-03",
+   "topic": "temel",
+   "title": "Zaman çatışması",
+   "front": "Zaman çatışması nedir?",
+   "back": "Yazara göre kadın biyolojik olarak en baskın, en yüksek statülü eşi bulmaya programlıdır; bu yüzden adayları uzun süre elemek ister; ama toplum uzun süre bekâr kalmayı hoş karşılamaz ve “saat işler”. Yazar bunu yaşı ilerleyen kadınların daha atak davranmasıyla açıklar (genç kadınlar daha çok yaklaşılmayı beklerken). Erkekler ise yaşla “daha iyi” olur: daha başarılı, daha çok gezmiş, daha deneyimli ve çok ileri yaşta baba olabilir.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "En iyisini seçmek ister, ama saat işliyor.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Üç çatışma"
+  },
+  {
+   "id": "pb-c05-04",
+   "topic": "temel",
+   "title": "Seks çatışması",
+   "front": "Seks çatışması nedir?",
+   "back": "Kadın sevişmenin fiziksel hazzını ve duygusal yakınlığını yaşamak ister; ama geçmişte seks duygusal yara ve çevresinin sert yargısıyla sonuçlanmıştır. Yazar, çok ilgili görünen, öpüşen, dokunulmasına izin veren bir kadında son adımdan hemen önce ek bir direnç görülmesini bu iç çatışmaya bağlar. Erkeklerin ise yargılanma korkusuyla vazgeçmediğini, aksine çevrelerinde daha “havalı” sayıldığını söyler.",
+   "context": "Direnç bir çatışma işaretidir; hayır her zaman hayırdır. Rıza açık ve sürekli olmalı.",
+   "hook": "Haz ister, bedel korkusu frenler.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Üç çatışma"
+  },
+  {
+   "id": "pb-c05-05",
+   "topic": "temel",
+   "title": "İlişki çatışması",
+   "front": "İlişki çatışması nedir?",
+   "back": "Biyolojisi onu aile kurmaya, beslemeye ve kadınsı yanını geliştirmeye iter; erkek egemen toplum ise kendisine bakacak bir erkek bulamama ihtimaline karşı başarıyı, statüyü ve kariyeri teşvik eder. Yazar başarılı kadınların çocuk sahibi olunca işlerini bırakmasını (Nicole Kidman örneği) buna bağlar; erkeklerin ise aile büyüdükçe daha çok çalıştığını söyler.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "Aile mi kariyer mi: uzun vadeli bir seçim.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Üç çatışma"
+  },
+  {
+   "id": "pb-c05-06",
+   "topic": "temel",
+   "title": "İki zıt strateji, sekiz karakter",
+   "front": "Çatışmalar kadınları nasıl farklılaştırır?",
+   "back": "Bütün kadınlar aynı üç çatışmayı yaşar; fark onlarla nasıl başa çıktığıdır. Her çatışma için birbirinin tam zıttı iki strateji vardır (ülkeler arası çatışmada barış ya da savaş gibi); seçilen strateji alışkanlığa dönüşür ve davranışta büyük farklar yaratır; karakter tipini tanımlayan budur. Yanlış stratejiyi kullanan istediğinin tersini alır: birinde en iyi işe yarayan, diğerinde tamamen ters çalışabilir.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "Aynı çatışma, iki zıt çözüm.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Altı harf"
+  },
+  {
+   "id": "pb-c05-07",
+   "topic": "temel",
+   "title": "Test eden mi yatırım yapan mı (T/N)",
+   "front": "Zaman çatışmasıyla başa çıkmanın iki yolu nedir?",
+   "back": "Kaç erkekle aynı anda görüştüğüyle ilgilidir. Benzetme: üç ayda yeni bir CEO bulması gereken şirket ya birkaç adayı deneme süresinde çalıştırıp sonunda en iyisini seçer ya da yeterince potansiyeli olan ilk adayı alıp üç ayda iyi bir CEO’ya dönüştürür. Test eden (T, Tester) aynı anda birkaç erkekle görüşür, onları yarıştırır, her birinden parçalarla ideal erkeği kurar; çoğu zaman etrafı bir düzeyde görüştüğü erkeklerle doludur. Yatırım yapan (N, Investor) potansiyeli olan birini erken seçer, tüm zaman ve enerjisini onu “mükemmel sevgiliye” dönüştürmeye harcar; genelde “düzeltmeye” çalıştığı tek bir sevgilisi vardır.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "Birkaç adayı dene ya da birini yetiştir.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Altı harf"
+  },
+  {
+   "id": "pb-c05-08",
+   "topic": "temel",
+   "title": "İnkâr eden mi gerekçelendiren mi (D/J)",
+   "front": "Seks çatışmasıyla başa çıkmanın iki yolu nedir?",
+   "back": "Seksin zihninde ne kadar büyük bir mesele olduğuyla ilgilidir. Benzetme: buzdolabındaki son dilim pastayı yediniz ve ev arkadaşınız kızdı: ya inkâr edersiniz (“Bilmiyorum, ben değildim”) ya da gerekçelendirirsiniz (“Ne var bunda, alt tarafı bir dilim pasta”). Bir kadın arkadaşlarına “Daha bir şey olmadı, sadece görüşüyoruz” der (inkâr eden, D, Denier) ya da “Evet oldu ama içmiştim, hem seks o kadar büyük bir şey değil” der (gerekçelendiren, J, Justifier). Yazara göre inkâr edenler seksi bastırır ve zorlaştırır; gerekçelendirenler onu önemsiz görür ve daha kolay izin verir; bu da kadınların ilişki sayısındaki farkı açıklar.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "“Bir şey olmadı” ya da “ne var bunda?”",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Altı harf"
+  },
+  {
+   "id": "pb-c05-09",
+   "topic": "temel",
+   "title": "Gerçekçi mi idealist mi (R/I)",
+   "front": "İlişki çatışmasıyla başa çıkmanın iki yolu nedir?",
+   "back": "Ana hedeflerini nasıl önceliklendirdiğiyle ilgilidir. Benzetme: liseyi bitiren genç ya tanıdık, güvenli kasabasında kalır ya da kimseyi tanımadığı uzak ama iyi bir üniversiteye gider. Kadın için kariyer mi aile mi seçimi uzun vadelidir (avukat olmak 5–7 yıllık bir bağlılıktır ve çocuk sahibi olmayı zorlaştırır); bu yüzden kadınlar çoğu zaman bir randevu yerine okulu ya da işi seçmekte zorlanmaz. Gerçekçi (R, Realist) kendi ayakları üzerinde durma ihtiyacına odaklanır, neredeyse flörtü dışlayacak kadar kariyer odaklıdır; idealist (I, Idealist) beyaz çitli ev, iyi koca ve çocuklar imgesini korur, aile o kadar önceliklidir ki bazen iyi bir kariyer seçmeye kafa yormaz. Bu, hangi erkekleri çekici bulacağını ve senin onun ailesine mi kariyerine mi uyum sağlayacağını belirler.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "Kendi ayakları mı, beyaz çitli ev mi?",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Altı harf"
+  },
+  {
+   "id": "pb-c05-10",
+   "topic": "temel",
+   "title": "Üç harfli kod ve sekiz tip",
+   "front": "Sekiz karakter tipi nasıl oluşur?",
+   "back": "Her çatışmadan bir harf: T/N, D/J, R/I. Örneğin test eden-inkâr eden-gerçekçi TDR, test eden-inkâr eden-idealist TDI. 2 × 2 × 2 = 8 tip. Tip hayat boyunca değişebilir, bazı boyutlar diğerlerinden sık değişir; önemli olan şu anki tiptir. Yazar kısa bir konuşmadan, hatta yalnızca izleyerek üç harfi bulmayı vaat eder ve öneri verir: modeli bir arkadaşına anlat, tanıdığın kadınların tipini birlikte tahmin edin; uygulama modeli kafanda oturtur.",
+   "context": "Kitabın modeli DiCarlo ekibinin kendi görüşmelerine dayanır; bilimsel olarak doğrulanmış bir kişilik testi değildir. Kişiyi kutuya koymak yerine ipucu olarak kullan.",
+   "hook": "Üç harf, sekiz kapı.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Sekiz tip"
+  },
+  {
+   "id": "pb-c05-11",
+   "topic": "temel",
+   "title": "Tek beden herkese uymaz",
+   "front": "Yazar neden “herkese aynı yöntem”i reddeder?",
+   "back": "Kadınlar bir strateji seçip ona bağlı kaldığı için psikolojileri birbirinden çok farklıdır; davranış farkı o kadar radikaldir ki tek yöntem herkeste işlemez; böyle çalışan biri kör noktalar yaşar ve çoğu zaman en çok istediği kadınları kaçırır. Kişiyi birey olarak tanımak ve güdülerini bilmek tahmin yürütmeyi azaltır. Yazar sonunda bu anlayışın “romantik filmlerdeki gibi” sevgi ve anlayışa dayalı gerçek bir bağın anahtarı olduğunu da söyler; ama aynı bölümde kadının “sana bağımlı” olmasını hedef olarak koyar.",
+   "context": "Yazarın “tamamen öngörülebilir”, “bağımlı” gibi ifadeleri manipülatiftir; bu uygulamada model karşındakini anlamak ve saygıyla iletişim kurmak için kullanılır.",
+   "hook": "Her kadına aynı anahtar uymaz.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Sekiz tip"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c05-q01",
+   "topic": "temel",
+   "q": "Pandora’s Box sisteminin üç çatışması nedir?",
+   "opts": [
+    "Para, aile, iş",
+    "Zaman, seks, ilişki",
+    "Güven, kıskançlık, sadakat",
+    "Yaş, güzellik, statü"
+   ],
+   "a": 1,
+   "why": "Her biri için iki zıt strateji vardır.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Üç çatışma"
+  },
+  {
+   "id": "pb-c05-q02",
+   "topic": "temel",
+   "q": "CEO benzetmesi hangi boyutu anlatır?",
+   "opts": [
+    "D/J",
+    "R/I",
+    "T/N (test eden/yatırım yapan)",
+    "Hiçbiri"
+   ],
+   "a": 2,
+   "why": "Birkaç adayı dene ya da birini seç ve yetiştir.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Altı harf"
+  },
+  {
+   "id": "pb-c05-q03",
+   "topic": "temel",
+   "q": "Son dilim pasta benzetmesi hangi boyutu anlatır?",
+   "opts": [
+    "T/N",
+    "D/J (inkâr/gerekçelendirme)",
+    "R/I",
+    "Zaman"
+   ],
+   "a": 1,
+   "why": "“Ben değildim” ya da “ne var bunda?”",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Altı harf"
+  },
+  {
+   "id": "pb-c05-q04",
+   "topic": "temel",
+   "q": "Sistemde kaç karakter tipi vardır?",
+   "opts": [
+    "4",
+    "6",
+    "8",
+    "16"
+   ],
+   "a": 2,
+   "why": "2 × 2 × 2.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Sekiz tip"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c05-s01",
+   "topic": "temel",
+   "scene": "Yeni tanıştığın biri arkadaşlarına, birlikte bir gece geçirdiğiniz hâlde “daha hiçbir şey olmadı, sadece görüşüyoruz” diyor.",
+   "q": "Modele göre bu hangi stratejiye işaret eder?",
+   "opts": [
+    "Gerekçelendiren (J)",
+    "İnkâr eden (D)",
+    "Test eden (T)",
+    "Gerçekçi (R)"
+   ],
+   "a": 1,
+   "why": "İnkâr eden seksi yok sayar; tek bir davranıştan kesin tip çıkarma.",
+   "src": "DiCarlo, Bölüm 5 — Kadın zihninin üç büyük çatışması / Altı harf"
+  }
+ ]
+}

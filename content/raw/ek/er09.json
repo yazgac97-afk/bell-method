@@ -1,0 +1,436 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er09-01",
+   "topic": "duygu",
+   "title": "Stirm ailesinin kavuşması",
+   "front": "Pulitzer ödüllü Stirm fotoğrafı neden “neşe” kelimesinin yetersizliğini gösterir?",
+   "back": "Kuzey Vietnam’daki savaş esiri kampından dönen Yarbay Robert Stirm’e kollarını açarak koşan ailesi. “Neşe” keyiften daha yoğun bir şeyi anlatır ama hangi keyifli duyguların yaşandığını söylemez. Ekman’a göre her biri evrensel ve birbirinden üzüntü, öfke, korku, iğrenme ve aşağılama kadar farklı bir düzineden fazla keyifli duygu vardır; “mutluluk” ve “keyif” kelimeleri, “üzgün” ya da “olumsuz” kelimelerinin hangi duygu olduğunu söylememesi gibi, tek bir hâl ima eder. Duygu araştırmalarının neredeyse tamamı (Ekman’ınki de) rahatsız edici duygulara odaklandı; bu yüzden ruh sağlığından çok ruhsal bozukluğu biliyoruz; “olumlu duygular” üzerine yeni bir ilgi bunu değiştiriyor.",
+   "context": "",
+   "hook": "“Mutlu” bir kelime değil, bir aile.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-02",
+   "topic": "duygu",
+   "title": "Beş duyusal haz",
+   "front": "Duyusal hazlar neden ayrı duygular sayılabilir?",
+   "back": "Dokunma (özellikle değer verdiğimiz birinin şefkatli ya da duyusal dokunuşu), görme (gün batımı), işitme (dalga, dere, ağaçlarda rüzgâr, müzik), tat (tatlı çoğu kişiye iyi gelir; ekşi, acı, baharatlı tadın zevki zamanla edinilir) ve koku (çürüme çoğu kişiye kötü kokar ama bazı sevilen peynirler de öyledir). Evrensel temalar ve çok sayıda öğrenilmiş çeşitleme. Tek duygu mu beş duygu mu, araştırma (öznel duyum, sinyal, fizyoloji) belirleyecek; Ekman beş ayrı duygu sayar. Tomkins duyusal hazları duygu saymadı çünkü her biri tek bir duyu kaynağına bağlı; Ekman ikna olmaz: tek bir duyuda bile tetikleyiciler sayısızdır. Fredrickson ve Brannigan değerlendirme (appraisal) gerektirmedikleri için duygu olmadıklarını savunur; Ekman katılmaz: çöken sandalyede ya da üzerine gelen arabada otomatik korku da az değerlendirme içerir; Picasso’nun soyut tablosundan alınan haz da değerlendirmesiz değildir.",
+   "context": "",
+   "hook": "Gün batımı da çöken sandalye kadar otomatik.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-03",
+   "topic": "duygu",
+   "title": "Eğlenme, hoşnutluk, heyecan",
+   "front": "Eğlenme (amusement), hoşnutluk ve heyecan nasıl tanımlanır?",
+   "back": "Eğlenme: komik bir şeye tepki; en basit keyifli duygu; hafiften kahkahaya ve gözyaşına kadar; eğlence sektörünün büyük kısmı bunu üretmeye adanmış. Hoşnutluk: dünyada her şey yolunda göründüğünde ve yapmamız gereken bir şey olmadığında; yüzde belirgin işareti olmayabilir (belki kasların gevşemesi); daha çok seste duyulur. Heyecan: yenilik ya da meydan okumaya yanıt; Tomkins onu ilginin en yoğun biçimi saydı ama ilgi büyük ölçüde zihinsel bir düşünme hâlidir, duygu değil; ilginç olan hızlı, beklenmedik, yeni ya da zorlayıcı değişimlerle heyecan verici olabilir. Evrensel bir tetikleyici bulmak zordur: kayak ya da kayan yıldız bazıları için dehşet vericidir; heyecanla korku arasında sık yakın ilişki vardır. Heyecan diğer keyifli duygularla, öfkeyle (hiddet) ya da korkuyla (dehşet) birleşebilir.",
+   "context": "Hoşnutluk duygusu, saatlerce süren rahat ve sakin ruh hâlinden ayrıdır.",
+   "hook": "İlgi düşünce; heyecan duygu.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-04",
+   "topic": "duygu",
+   "title": "Rahatlama",
+   "front": "Rahatlamayı diğer duygulardan ayıran nedir?",
+   "back": "Çoğu zaman bir iç çekişle (derin nefes alıp verme) gelir; bizi güçlü biçimde duygulandıran bir şey yatıştığında hissedilir: kanser testinin negatif çıkması, alışveriş merkezinde birkaç dakika kaybolan çocuğu bulmak, kötü geçtiğini sandığın sınavı geçmek; olumlu deneyimlerden sonra da gelebilir (orgazmdan sonra gerginliğin çözülmesi). Korku sık bir öncüldür ama her zaman değil; ıstırap da yoğun haz da öncesinde olabilir. Kendi başına duramayan tek duygudur: her zaman hemen önce başka bir duygu gelmelidir.",
+   "context": "",
+   "hook": "Rahatlama tek başına gelmez; önce başka bir duygu olmalı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-05",
+   "topic": "duygu",
+   "title": "Hayret (wonder)",
+   "front": "Ekman hayreti nasıl tanımlar ve neden huşudan (awe) ayırır?",
+   "back": "Ekman bunu kendi deneyiminden önerdi: New York Üniversitesi’nden tiyatro profesörü Richard Schechner’le tanıştıktan beş dakika içinde ikisinin de Newark’ta büyüdüğünü, aynı ilkokula gittiğini, aynı banliyöde aynı sokak adresine taşındığını, Richard’ın ailesinin evi Ekman’ın babasından aldığını ve Richard’ın odasının Ekman’ın eski yatak odası olduğunu öğrendi. Tanımlayıcı özellikleri: nadir olması ve kavranamaz bir şey karşısında ezilmişlik hissi; yoğun, özünde keyifli bir hâl. Ekman onu korkudan ayırır; tehdit varsa korkuyla birleşir. Önceden “huşu” diyordu; yazar Claudia Sorsby’nin uyarısıyla (sözlüğe göre huşuda güçlü bir korku ve dehşet bileşeni vardır) “hayret”e geçti. Keltner ve Haidt’in huşu kuramı: zihnin kavramakta zorlandığı nesneler. Laboratuvarda üretmek zor olduğundan neredeyse hiç çalışılmamıştır.",
+   "context": "",
+   "hook": "Huşu = hayret + korku. Hayret korkusuz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-06",
+   "topic": "yuz",
+   "title": "Hayretin bedendeki işaretleri",
+   "front": "Hayretin fiziksel duyumları nelerdir?",
+   "back": "Darwin hayretteki tüylerin diken diken olmasını yazdı: en güçlü fiziksel duyumlardan biri. Ekman’ın kişisel deneyimine göre omuzlarda ve ensede karıncalanma; nefeste değişim (rahatlamanın iç çekişi değil, derin nefes alıp vermeler); inanamazlıkla başı iki yana sallamak. Yüzde, seste ya da beden hareketinde ayırt edici bir sinyal olup olmadığı henüz bilinmiyor.",
+   "context": "",
+   "hook": "Diken diken tüyler, karıncalanan ense, sallanan baş.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-07",
+   "topic": "duygu",
+   "title": "Hayranlık hayret değildir",
+   "front": "Birine hayran olmak ya da ondan ilham almak hayretten nasıl ayrılır?",
+   "back": "Hayranlık ve ilham hayretle ilişkilidir ama farklıdır: aynı iç duyumları (tüylerin diken diken olması, nefes değişimi, iç çekiş, baş sallama) yaratmaz. İlham veren insanları izlemek isteriz, onlara çekiliriz; hayrette ise donakalırız, eyleme itilmeyiz: “Üçüncü Türden Yakınlaşmalar” filminde uzay gemilerinin ışıklarını görenler gibi.",
+   "context": "",
+   "hook": "Hayranlık seni peşinden götürür; hayret yerine çiviler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-08",
+   "topic": "duygu",
+   "title": "Kendinden geçme (ekstaz)",
+   "front": "Ekstaz ya da mutluluk sarhoşluğu nasıl bir duygudur?",
+   "back": "Kendini aşan bir vecd hâli; bazıları meditasyonla, bazıları doğada, bazıları gerçekten sevilen biriyle cinsel deneyimde ulaşır. Heyecan ve hayret gibi yoğun bir deneyimdir; azıcık, hafifçe yaşanamaz.",
+   "context": "",
+   "hook": "Ekstaz azıcık yaşanmaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-09",
+   "topic": "duygu",
+   "title": "Fiero",
+   "front": "Fiero nedir ve neden gurur ya da zafer değildir?",
+   "back": "Jennifer Capriati Fransa Açık’ı kazandığı an (kişisel sorunlar yüzünden birkaç yıl tenisi bıraktıktan sonra). İnsan zor bir şeyi başarmak için kendini zorlamış ve başarmıştır; bu his çok keyifli ve kendine özgüdür; başkalarının bilmesi gerekmez, insan kendi kendine tadını çıkarır. İngilizcede adı yoktur; İtalyan psikolog Isabella Poggi buna fiero der. Kazanan sporcuların duruşu tipiktir ama tek bağlam spor değildir: Ekman zor bir entelektüel problemi çözünce fiero hisseder, alkış aramadan. Gerekenler: zor bir meydan okuma ve başarı anında kendin hakkında çok iyi bir his. “Zafer” bir yarışmayı kazanmayı ima eder; “gurur” fazla geniştir; tatmin hissinden fazlasıdır. Heyecan fieronun önünden gelebilir ama heyecan değildir. Gurur yedi ölümcül günahın ilki sayılsa da fiero arzusu insan tarihinde büyük çabaları ve başarıları güdülemiştir. Michael Lewis buna gurur demeyi sürdürür ve kibirden (hubris) ayırır.",
+   "context": "",
+   "hook": "Fiero: zor olanı başardığında kendi kendine yaşadığın parıltı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-10",
+   "topic": "duygu",
+   "title": "Naches ve kvell",
+   "front": "Naches nedir ve kvell ondan nasıl ayrılır?",
+   "back": "Çocuğun önemli bir başarısında (iyi bir üniversiteye kabul, güzel bir resital, izci ödülü) ebeveynin hissettiği, belki ebeveyni bile aşan başarıda; “gurur” yeterince özgül değildir. Yidiş: Leo Rosten’e göre naches yalnızca bir çocuğun ebeveynine verebileceği haz-artı-gurur parıltısıdır; kvell ise bunun ifadesidir: büyük gurur ve hazla ışıldamak, düğmelerin patlayacak kadar. Ekman’ın kızı çocukların da ebeveynlerinin başarısına naches hissedebileceğini söyledi: bu Ekman’a naches verdi ve “kvell ediyor”. Naches ebeveynin çocuğun gelişimine yatırımını güvenceye alır. Bazı ebeveynler çocukları kendilerini aşınca naches hissetmez; kıskanç ebeveynler çocuklarıyla rekabet eder ve bu ikisine de çok yıkıcıdır; aynı rekabet akademide hoca ile öğrenci arasında da olur (“Onu neden konferansa çağırdılar? Uzman benim, o benim öğrencimdi”). Öğrencinin fiero hissetmeyi öğrenmesi ve daha yükseğe güdülenmesi için öğretmenin de ebeveyn gibi naches hissetmesi gerekir. Belki bazı insanlar bazı keyifli duyguları hiç yaşayamaz.",
+   "context": "",
+   "hook": "Naches duygu, kvell ifadesi: çocuğunla ışıldamak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-11",
+   "topic": "duygu",
+   "title": "Yücelme, minnettarlık, schadenfreude",
+   "front": "Haidt’in yücelmesi, minnettarlık ve schadenfreude keyifli duygu sayılır mı?",
+   "back": "Yücelme (Haidt): beklenmedik iyilik, şefkat ve insan iyiliği görünce hissedilen sıcak, yükseltici his; daha iyi biri olmaya, özgecil davranmaya güdüler. Ekman var olduğundan şüphe etmez ama duygu kriterlerinin hepsini karşılayıp karşılamadığından emin değildir; her yaşadığımız duygu değildir (düşünceler, tutumlar, değerler de var). Minnettarlık (Lazarus’lar): fayda sağlayan özgecil bir armağana duyulan takdir; ama aynı iyilik utanma, borçlu hissetmekten içerleme, hatta “muhtaç sandı” diye öfke de doğurabilir; ne zaman ortaya çıkacağı zordur, büyük kültürel farklar beklenir (bahşiş ABD ve Japonya’da çok farklı). ABD’de işini yapanlar teşekkür beklemediklerini söyler ama Ekman’ın deneyimi tersidir: teşekkür takdir edilir. Evrensel bir minnettarlık sinyali yoktur (başın hafif eğilmesi başka şeyler de demek); özgün fizyolojik örüntüsünden de şüphe eder. Schadenfreude (Almanca): en büyük düşmanının acı çektiğini öğrenmenin keyfi; Batı’da onaylanmaz. Böbürlenme ayrı bir duygu değildir; başkalarının önünde sergilenen fieroya fazla benzer.",
+   "context": "",
+   "hook": "Düşmanının düşüşüne sevinmek: schadenfreude. Böbürlenmek: herkesin önünde fiero.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-12",
+   "topic": "duygu",
+   "title": "On altı keyifli duygu ve kelimeler",
+   "front": "Ekman’ın aday listesi nedir ve duygunun bir kelimesi olması gerekir mi?",
+   "back": "Beş duyusal haz, eğlenme, hoşnutluk, heyecan, rahatlama, hayret, ekstaz, fiero, naches, yücelme, minnettarlık ve schadenfreude: on altı aday; ne zaman ortaya çıktıklarını, nasıl sinyal verdiklerini ve içte ne olduğunu inceleyen araştırma yanıtlayacak. Duygunun bir İngilizce kelimesi olması şart değildir; herhangi bir dilde kelimesi olması bile şart değildir (ama bir dilde adı olmasını bekler). Kelimeler duygu değildir, temsilleridir; yanıltabilirler: lunaparkta (amusement park) şaka azdır; trenler ve korku tünelleri heyecan, korku ve rahatlama; şişeleri devirince fiero, çocuk kazanınca naches üretir: “keyif parkı” demek daha doğru olurdu.",
+   "context": "",
+   "hook": "Lunapark “eğlence” değil, keyif parkı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-13",
+   "topic": "duygu",
+   "title": "Keyif hedonizm değildir",
+   "front": "Keyifli duygular neden yaşamımızı güdüler ve neden bencil değildir?",
+   "back": "Genelde bizim için iyi olan şeyleri yaptırır; türün sürmesi için gerekli etkinlikleri (cinsellik, çocukların gelişimi) teşvik eder. Özgecil davranmak, iyilik yapmak ve harika şeyler yaratmak fieronun, heyecanın, eğlenmenin, duyusal hazların öğrenilmiş kaynakları olabilir. Ekman, Tomkins gibi, keyif arayışını yaşamın birincil güdüsü sayar; dostluk, başarılar ve duyusal haz veren temas olmadan hayat oldukça kurak olurdu.",
+   "context": "",
+   "hook": "Keyif arayışı yalnız ya da bencil olmak zorunda değil.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-14",
+   "topic": "duygu",
+   "title": "Keyif uzmanlıkları",
+   "front": "Herkes aynı keyifli duyguları mı kovalar?",
+   "back": "Hepimiz hepsini yaşayabiliriz ama çoğumuz uzmanız: bazılarını daha çok arzular, hayatımızı onları en çoğa çıkaracak şekilde düzenleriz. Ekman fiero, naches ve bazı duyusal hazlara yoğunlaşır; gençken daha çok heyecana. Ömür boyunca odağın birkaç kez değiştiğini tahmin eder (çalışılmamıştır). Bazıları sakinlik ve dinginlik anları için hoşnutluk peşindedir; bazıları heyecan, fiero ve rahatlama için bilerek tehlikeli durumlara girer; bazıları için eğlenmek ve eğlendirmek kişiliğin merkezidir; özgeciller (Habitat for Humanity, Barış Gönüllüleri) yücelme, minnettarlık ve belki fiero arıyor olabilir.",
+   "context": "",
+   "hook": "Hangi keyfin uzmanısın?",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-15",
+   "topic": "duygu",
+   "title": "Stirm fotoğrafını yeniden okumak",
+   "front": "Babasına koşan kızın yüzünde hangi keyifli duygular olabilir?",
+   "back": "Heyecan; ona sarılınca yaşayacağı tanıdık dokunuş ve kokunun duyusal hazlarının beklentisi; birkaç an önce babasının savaş yarası olmadan döndüğünü görünce rahatlama; beş yıllık yokluktan sonra dönüşünün kavranamazlığı karşısında belki bir an hayret.",
+   "context": "",
+   "hook": "Tek bir “neşe”de dört duygu.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-16",
+   "topic": "duygu",
+   "title": "Keyifli duyguların evrensel temaları",
+   "front": "Keyifli duyguları en güvenilir şekilde hangi temalar tetikler?",
+   "back": "Bağlı olduğun biriyle kavuşma: Yeni Gine’de dost köylerden komşuların buluşması kendiliğinden keyfi filme almak için en iyi durumdu (Ekman çalılara gizlenip yol kenarında beklerdi); kavuşmalar bağları güçlendirir. Cinsellik: duyusal hazlar, başta heyecan, doruktan sonra rahatlama; şehvet ve arzu erotik beklentiyle doludur. İstenen bir çocuğun doğumu: üniversite öğrencilerine dünyadaki en mutlu olay sorulduğunda beklenenden sık anıldı (heyecan, hayret, rahatlama, fiero, belki minnettarlık). Sevilen birinin yanında olmak. Temalar evrensel ama deneyimle işlenir; sayısız çeşitleme öğrenilir.",
+   "context": "",
+   "hook": "Kavuşma, cinsellik, doğum, sevilenin yanında olmak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-17",
+   "topic": "duygu",
+   "title": "Sevgi bir duygu değildir",
+   "front": "Ekman’a göre ebeveyn sevgisi ve romantik aşk neden duygu değildir?",
+   "back": "İkisi de belirli birine uzun vadeli bağlılıktır; duygular çok kısa olabilir ama sevgi sürer (romantik aşk çoğu zaman sürmez; ebeveyn sevgisi genelde ömür boyudur). Sevginin diğer anlamı, sevilenle kısa ve aşırı haz ve bağlılık dalgası, ekstazdır ve duygu sayılabilir. Sevgi dolu ilişkilerde keyifsiz duygular da yaşanır; ebeveynler çocukların güvenliği için hiç endişelenmeyi bırakmayabilir. Romantik aşkta iğrenme ve aşağılama nadirdir; ortaya çıkarlarsa ilişkinin başı derttedir. Çiftler en sık yaşadıkları keyifli duygularla ayrışır: bazıları birlikte çalışarak fieroyu, bazıları heyecanı, bazıları hoşnutluğu kovalar. Heyecan, hoşnutluk ve eğlenmeyle ilgili ruh hâlleri saatlerce sürebilir.",
+   "context": "",
+   "hook": "Sevgi sürer, duygu geçer.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-18",
+   "topic": "duygu",
+   "title": "Mutluluk iki anlam taşır",
+   "front": "Öznel iyi oluş nedir ve neyle ilişkilidir?",
+   "back": "“Mutluluk” hangi keyfin yaşandığını söylemediği gibi tamamen başka bir şeyi, kişinin genel öznel iyi oluşunu da anlatabilir. Ed Diener’e göre insanların yaşamlarını değerlendirmesidir (“Çoğu açıdan hayatım idealime yakın”). İş gibi alanlardaki tatmin ve keyifli duyguların keyifsizlere oranı etkiler. Dünyanın her yerinde anketlerle incelenmiştir: evrensel bulgu satın alma gücüyle pozitif ilişki; Batı kültürlerinde öz saygı iyi oluşla daha çok ilişkilidir; her yerde yakın bir ilişkiye sahip olmak iyi oluşla ilişkilidir.",
+   "context": "",
+   "hook": "Mutluluk = bir an mı, bir hayat değerlendirmesi mi?",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Mutluluk, iyi oluş ve kişilik"
+  },
+  {
+   "id": "ek-er09-19",
+   "topic": "duygu",
+   "title": "Kişilik ve iyimserlik",
+   "front": "Hangi kişilik özellikleri daha fazla mutlulukla ilişkilidir?",
+   "back": "Dışadönüklük ve duygusal denge puanı yüksek olanlar daha mutlu olduklarını bildirir; dışadönükler reddedilmeye ya da cezaya daha az duyarlı, kendilerini başkalarıyla daha olumlu karşılaştırmaya yatkın olabilir ya da Amerikan kültürüne daha iyi uyabilirler. İyimserlik ve neşelilik kalıcı bir özelliktir; Christopher Peterson iyimserliği keyifli duygular yaşama olasılığına dair bir tutum sayar; daha çok keyif, daha fazla sebat ve başarıyla ilişkilidir; birçok çalışma iyimserlerin daha sağlıklı olduğunu ve daha uzun yaşadığını gösterir. Peterson’a göre kültürün doldurduğu biyolojik bir eğilim olabilir.",
+   "context": "",
+   "hook": "İyimserlik: keyif yaşayacağına dair bir tutum.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Mutluluk, iyi oluş ve kişilik"
+  },
+  {
+   "id": "ek-er09-20",
+   "topic": "duygu",
+   "title": "Anhedoni ve mani",
+   "front": "Keyifli duygularla ilgili bozukluklar nelerdir?",
+   "back": "Bir keyifli duygunun (fiero, naches, duyusal hazlar vb.) tamamen yokluğu anhedoni adlı psikiyatrik bozukluktur. Aşırı, dinmeyen heyecan, bazen ekstaz ve fieroyla karışık, maninin bileşenleridir.",
+   "context": "Bilgi içindir; tanı için uzmana başvurulmalı.",
+   "hook": "Hiç keyif yok: anhedoni. Durmayan heyecan: mani.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Mutluluk, iyi oluş ve kişilik"
+  },
+  {
+   "id": "ek-er09-21",
+   "topic": "yuz",
+   "title": "Gülümseme hepsinin ortak sinyali",
+   "front": "Keyifli duygular yüzde nasıl ayrılır?",
+   "back": "Eğlenme, fiero, naches, hoşnutluk, heyecan, duyusal hazlar, rahatlama, hayret, schadenfreude, ekstaz ve belki yücelme ve minnettarlık hepsi gülümseme içerir; gülümsemeler yoğunluk, beliriş hızı, yüzde kalma ve sönme süresiyle farklılaşabilir. Ekman’ın sezgisini destekleyen yeni çalışmaya göre keyifli duyguları birbirinden ayıran yüz değil sestir: İngiliz psikologlar Sophie Scott ve Andrew Calder hoşnutluk, rahatlama, dokunsal haz ve fiero için farklı ses sinyalleri buldu; dinleyiciler bunları zorlanmadan ayırdı (sesin tam olarak neyi farklı olduğu henüz tarif edilmedi).",
+   "context": "",
+   "hook": "Yüz “keyifliyim” der; ses hangisi olduğunu söyler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-22",
+   "topic": "yuz",
+   "title": "Duchenne’in keşfi",
+   "front": "Duchenne gerçek gülümsemeyi sahtesinden nasıl ayırdı?",
+   "back": "Fransız nörolog Duchenne de Boulogne yüz kaslarını elektrikle uyarıp fotoğrafladı (yüzünde ağrı hissetmeyen bir adamla). Elmacık kemiğinden dudak köşesine çapraz inen zigomatik majör kasın oluşturduğu gülümsemede adam mutlu görünmüyordu; ona bir fıkra anlatıp fotoğrafladığında gerçek keyifte gözün etrafını çevreleyen kasın (orbicularis oculi) da çalıştığını gördü. Duchenne’e (1862) göre birinci kas iradeye uyar, ikincisi yalnızca ruhun tatlı duygularıyla devreye girer; gülümsemedeki hareketsizliği sahte dostu ele verir.",
+   "context": "",
+   "hook": "Göz kası iradeye uymaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-23",
+   "topic": "yuz",
+   "title": "Göz kasının iki parçası",
+   "front": "Duchenne’in iddiası Ekman’ın araştırmasında nasıl düzeltildi?",
+   "back": "Gözü çevreleyen kasın iki parçası var: iç kısım göz kapaklarını ve hemen altındaki deriyi gerer; herkes isteyerek yapabilir, bu yüzden yokluğu “sahte dostu” ele vermez. Dış kısım göz çukurunun etrafını sarar: kaşları ve kaş altındaki deriyi aşağı çeker, göz altındaki deriyi yukarı çeker, yanakları kaldırır; incelenenlerin yalnızca yaklaşık %10’u isteyerek kasabildi. Gerçekten keyif alıyor görünen oyuncular ya o küçük gruptandır ya da (daha olası) duyguyu üreten bir anıyı geri çağırıyordur. Darwin Duchenne’i alıntıladı ama sonraki yüz yıl bilim insanları bu keşfi görmezden geldi; Ekman ve meslektaşları yirmi yıl önce yeniden gündeme getirdi; Ekman onun onuruna gerçek keyif gülümsemesine Duchenne gülümsemesi dedi.",
+   "context": "",
+   "hook": "Kapak gerilmesi taklit edilir; kaşı indiren dış halka edilmez.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-24",
+   "topic": "duygu",
+   "title": "Duchenne gülümsemesinin bulguları",
+   "front": "Duchenne gülümsemesi hangi durumlarda ortaya çıkar ve neyi öngörür?",
+   "back": "On aylık bebek yabancı yaklaşınca göz kası olmadan, annesi yaklaşınca göz kasıyla gülümser (yabancıya sosyal gülümseme, yalan değil). Mutlu evli çiftler gün sonunda buluşunca Duchenne, mutsuzlar non-Duchenne gülümser. Eşinin yakın zamandaki ölümünü konuşurken Duchenne gülümsemesi gösterenlerin iki yıl sonra yası azalmıştır (ölüme sevindikleri için değil, keyifli anıları bir an yeniden yaşayabildikleri için). Üniversite yıllığı fotoğrafında Duchenne gülümseyen kadınlar otuz yıl sonra daha az sıkıntı ve daha iyi duygusal ve fiziksel iyi oluş bildirdi. Sık Duchenne gülümseyenler daha mutlu olduklarını bildirir, tansiyonları daha düşüktür, eşleri ve arkadaşları onları mutlu bulur. Ekman’ın araştırmasında göz kası ve dudaklarla gülümsemek kendiliğinden keyifte görülen beyin bölgelerini (sol temporal ve ön) etkinleştirdi; yalnız dudaklarla gülümsemek etkinleştirmedi.",
+   "context": "",
+   "hook": "Mutlu çiftler göz kasıyla karşılaşır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-25",
+   "topic": "yuz",
+   "title": "Duchenne gülümsemesini görmek",
+   "front": "Hafif ve çok geniş gülümsemede gerçek keyfi nasıl ayırırsın?",
+   "back": "Hafif-orta gülümsemede (A–B): gerçek keyifte gözler daha dar görünür ama asıl farklar yanakların daha yukarıda olması, yanak konturunun değişmesi ve kaşların hafifçe inmesidir: hepsi göz çevresi kasının dış kısmının işi. Çok geniş gülümsemede (C–D) tek ipucu kalır: geniş bir gülümseme göz kası olmadan da yanakları iter, göz altında deriyi toplar, göz aralığını daraltır, kaz ayakları bile oluşturur. Gerçek olanı ayıran şey kaşın ve göz kapağı kıvrımının (kaşla kapak arasındaki deri) aşağı çekilmesidir. Ekman’ın montajı (F): çok geniş gülen dudakları nötr yüze yapıştırmak insanın yapamayacağı garip bir yüz verir: geniş gülümseme yanakları ve göz altını da değiştirir.",
+   "context": "",
+   "hook": "Geniş gülüşte bak: kaş ve kapak kıvrımı indi mi?",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-26",
+   "topic": "yuz",
+   "title": "Kibar ve onaylayan gülümseme",
+   "front": "Hangi gülümsemeler yalnızca dudaklardan oluşur?",
+   "back": "Keyif içermeyen birçok gülümseme vardır. Kibar gülümseme yalnızca gülümseyen dudaklardır; konuşma sırasında dinleyicinin anladığını ya da katıldığını göstermek için yapılan gülümseme de öyledir. Bazı keyifsiz gülümsemeler gülümseyen dudaklara ek başka yüz hareketleri gerektirir.",
+   "context": "",
+   "hook": "Kibar gülümseme: yalnız dudak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-27",
+   "topic": "yuz",
+   "title": "Tereddütlü gülümseme",
+   "front": "Yeni Gineli köy büyüğünün gülümsemesi neyi anlatır?",
+   "back": "Saygın bir köy büyüğü; Ekman köylüler için tahmin edilemez biriydi (kibrit yakmak, el feneri, kutudan müzik); adam hayret, heyecan ve eğlence kaynağı olarak Ekman’a çekiliyordu ama ne zaman irkileceğini bilemiyordu. Tereddütlü ya da temkinli gülümseme zarar vermek istemediğini ama ne olacağından emin olmadığını bildirir; gülümseyen dudakların aralanması ve kavuşturulmuş kollar tereddüdü iletir.",
+   "context": "",
+   "hook": "Aralık gülüş + kavuşmuş kollar = “iyi niyetliyim ama emin değilim”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-28",
+   "topic": "yuz",
+   "title": "Sefil gülümseme (katlanma gülümsemesi)",
+   "front": "Sefil gülümseme ne gösterir ve yüzde nasıl görünür?",
+   "back": "Reagan’ın NAACP konuşmasından sonra kendisine laf sokan başkanı kucaklarken: keyifsiz duyguları kabul eden, iyi bir sporcu olduğunu, eleştiriyi kaldırıp yine gülümseyebildiğini gösteren gülümseme. Duyguyu gizleme girişimi değil, sefil olmaya görünür bir yorumdur: kişi şimdilik pek itiraz etmeyecektir. Geniş gülümsemeye ek olarak dudaklar birbirine bastırılmış; çenedeki kırışıklık alt dudağın yukarı itildiğini gösterir. Genelde keyif yokken çıkar ama keyif de olabilir (fotoğraftan göz kası anlaşılmaz). Nixon’ın istifa vedası: hafifçe aşağı dönük dudaklar (üzüntü), gülümseme izi (çökmüyor, pişmanlığını yönetecek), gözlerde keyif parıltısı yok, duygularını denetlemek için hafif dudak bastırma.",
+   "context": "",
+   "hook": "Laf yiyip gülümsemek: “sefilim ama kaldırırım”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-29",
+   "topic": "yuz",
+   "title": "Keyif karışımları",
+   "front": "Gülümseme diğer duygularla nasıl karışır?",
+   "back": "G: kaş indirme + gülümseme nadirdir; öfkeli gülümseme değildir çünkü dudaklar incelip gerilmemiş ve üst kapak kalkmamıştır; Ekman araştırmalarında görmediği için anlamından emin değildir. H: üst dudağın kalkması iğrenmeyi açıkça gösterir; gülümseme biraz tereddüt ekler; iğrenmesinden keyif aldığı anlamına gelmez. I: keyif + aşağılama: kendini beğenmiş ifade.",
+   "context": "",
+   "hook": "İğrenme + gülümseme = tereddüt, keyif değil.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-30",
+   "topic": "duygu",
+   "title": "Gerçek keyfe ne zaman bakmalı",
+   "front": "Ekman neden keyifli ifadeler için ayrıntılı kullanım önerileri vermez?",
+   "back": "Birinin bir tür keyif yaşadığını sezmek nadiren sorun yaratır; çoğu zaman Duchenne mi, kibar mı, sahte mi olduğu önemli bile değildir: patronun pek komik bulmadığın bir fıkra anlatırsa yine gülümsersin; o da muhtemelen ifadeni incelemez; önemli olan keyif almış gibi görünme çabasıdır. Ama karşındakinin gerçekten keyif alıp almadığını önemsediğin anlarda bakılacak yer kaşların hemen altındaki göz kapağı kıvrımıdır.",
+   "context": "",
+   "hook": "Gerçekten önemsiyorsan: kaşın altındaki kıvrıma bak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Bilgiyi kullanmak"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er09-q01",
+   "topic": "duygu",
+   "q": "Ekman’a göre hangi keyifli duygu başka bir duygu olmadan ortaya çıkamaz?",
+   "opts": [
+    "Fiero",
+    "Rahatlama",
+    "Hayret",
+    "Eğlenme"
+   ],
+   "a": 1,
+   "why": "Rahatlamadan önce hep başka bir duygu gelir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-q02",
+   "topic": "duygu",
+   "q": "Fiero nedir?",
+   "opts": [
+    "Başkasının başarısına sevinç",
+    "Zor bir meydan okumayı başarmanın kendine özgü keyfi",
+    "Düşmanın düşüşüne sevinmek",
+    "Huşu"
+   ],
+   "a": 1,
+   "why": "Poggi’nin adı; seyirci gerekmez.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-q03",
+   "topic": "duygu",
+   "q": "Ekman neden “huşu” yerine “hayret” kelimesine geçti?",
+   "opts": [
+    "Daha kısa olduğu için",
+    "Huşu güçlü bir korku ve dehşet bileşeni içerdiği için",
+    "Darwin öyle dediği için",
+    "Huşu evrensel olmadığı için"
+   ],
+   "a": 1,
+   "why": "Hayret korkusuz, keyifli bir hâldir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-q04",
+   "topic": "duygu",
+   "q": "Naches nedir?",
+   "opts": [
+    "Çocuğunun başarısında ebeveynin hissettiği haz-artı-gurur",
+    "Utanç",
+    "Rahatlama",
+    "Kıskançlık"
+   ],
+   "a": 0,
+   "why": "Kvell bunun ifadesidir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyifli duygular"
+  },
+  {
+   "id": "ek-er09-q05",
+   "topic": "duygu",
+   "q": "Keyifli duyguları birbirinden en iyi ne ayırır?",
+   "opts": [
+    "Yüz",
+    "Ses",
+    "Eller",
+    "Gözyaşı"
+   ],
+   "a": 1,
+   "why": "Scott ve Calder’ın çalışması.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-q06",
+   "topic": "duygu",
+   "q": "Göz çevresi kasının hangi kısmını insanların çoğu isteyerek kasamaz?",
+   "opts": [
+    "İç kısım (kapak gerici)",
+    "Dış kısım (kaşı ve kaş altını indiren, yanağı kaldıran)",
+    "İkisi de",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "why": "Yalnızca yaklaşık %10 yapabildi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-q07",
+   "topic": "duygu",
+   "q": "Çok geniş bir gülümsemede gerçek keyfin tek ipucu nedir?",
+   "opts": [
+    "Kaz ayakları",
+    "Yanakların kalkması",
+    "Kaşın ve göz kapağı kıvrımının aşağı inmesi",
+    "Gözlerin daralması"
+   ],
+   "a": 2,
+   "why": "Diğerlerini geniş bir sahte gülümseme de yapar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  },
+  {
+   "id": "ek-er09-q08",
+   "topic": "duygu",
+   "q": "Sefil (katlanma) gülümsemesine ne eşlik eder?",
+   "opts": [
+    "Kaşların kalkması",
+    "Dudak bastırma ve alt dudağın yukarı itilmesi",
+    "Burun kırışması",
+    "Göz kırpma"
+   ],
+   "a": 1,
+   "why": "Reagan örneği.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Keyfi başkasında tanımak"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er09-s01",
+   "topic": "duygu",
+   "scene": "Bir yatırım sunumunda karşı taraf her önerine geniş bir gülümsemeyle yanıt veriyor; yanakları kalkık, gözleri kısılmış, kaz ayakları var ama kaşları ve kaş altındaki deri hiç inmiyor.",
+   "q": "Ekman’a göre ne düşünmelisin?",
+   "opts": [
+    "Kesinlikle büyük keyif",
+    "Çok geniş ama muhtemelen keyifsiz (kibar ya da sosyal) bir gülümseme: kaş ve kapak kıvrımı inmemiş",
+    "Gizli öfke",
+    "Korku"
+   ],
+   "a": 1,
+   "why": "Geniş gülümsemede yanak ve kaz ayağı göz kası olmadan da oluşur; ayırt edici olan kaşın ve kapak kıvrımının inmesidir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 9 — Keyifli duygular / Bilgiyi kullanmak"
+  }
+ ]
+}

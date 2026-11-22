@@ -1,0 +1,377 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf05-01",
+   "topic": "duygu",
+   "title": "Korku zarardan korkmaktır",
+   "front": "İnsan neden korkar? Zarar türleri nelerdir?",
+   "back": "Zarardan. Zarar fiziksel (aşı iğnesinden hayati yaralanmaya) ya da psikolojik (küçük hakaret ve hayal kırıklığından sevginin reddine, değerine saldırıya kadar) ya da ikisi birden olabilir: kız arkadaşının gözü önünde rakibinden dayak yiyen genç hem bedenen hem ruhen yaralanır. Psikolojik zarar özsaygıya, güvene, güvenlik duygusuna hasar ya da sevgi, dostluk, eşya kaybı olabilir.",
+   "context": "",
+   "hook": "Korkunun özü: “canım yanacak” (beden ya da ruh).",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-02",
+   "topic": "duygu",
+   "title": "Önceden korkmak",
+   "front": "Korku çoğu zaman ne zaman hissedilir? Örnekler nelerdir?",
+   "back": "Zarardan önce. Tehlikeyi erkenden sezmeyi öğreniriz; gerçek ve hayali tehditlerden korkarız. Gelecek hafta çok acı veren kuduz iğneleri olacağını öğrenen kişi ilk iğneden çok önce korkar. Patronun öfkeyle içeri girdiğini görürsen dikkati sana dönmeden korkarsın. Tehlike korkusu, acının kendisinden daha kötü olabilir; ama çoğu zaman zararı önleme ya da azaltma çabasını da harekete geçirir.",
+   "context": "",
+   "hook": "İğneden önce gelen korku, iğneden kötü.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-03",
+   "topic": "duygu",
+   "title": "Zararla eşzamanlı korku",
+   "front": "Habersiz zarar gördüğümüzde korku nasıl yaşanır?",
+   "back": "Neredeyse zararla aynı anda, düşünmeden: ani keskin acı korku yaratır. Acı sürer ve düşünecek zaman olursa korku artabilir (“Kalp krizi mi geçiriyorum?”). Ocağın alevinde elini yakarsan düşünmeden geri çekilir ve korkarsın. Psikolojik örnek: masasında uyuklayan çalışana patron “Kovuldun, tembel!” diye bağırır: korku (belki irkilme de) hemen gelir; düşündükçe artabilir (“Kiramı ödeyemeyeceğim”) ya da yerini öfkeye bırakabilir (“Dün gece onun için sabahladım!”).",
+   "context": "",
+   "hook": "El ocağa değdi: önce korku, sonra düşünce.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-04",
+   "topic": "duygu",
+   "title": "Korku ile şaşkınlık farkı (1): korku kötüdür",
+   "front": "Korku şaşkınlıktan ilk olarak nasıl ayrılır? Yoğun korkunun bedendeki belirtileri nelerdir?",
+   "back": "Şaşkınlık nötrken hafif korku bile nahoştur; yoğun korku (dehşet) belki en travmatik, en zehirli duygudur. Belirtiler: deri solar, terleme, hızlı nefes, kalp çarpıntısı, nabız atışı, midede bulantı ya da kasılma, mesane ya da bağırsak boşalması, ellerde titreme; tehditten geriye kaçma isteği, donup kalsa bile geri çekilmiş bir duruş. Aşırı korku uzun sürdürülemez, tüketir.",
+   "context": "",
+   "hook": "Dehşetin bedeni: solgun, terli, çarpıntılı, titreyen, geri çekilen.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-05",
+   "topic": "duygu",
+   "title": "Korku ile şaşkınlık farkı (2): bilinen şeyden korkmak",
+   "front": "Korku şaşkınlıktan ikinci olarak nasıl ayrılır?",
+   "back": "Olacağını çok iyi bildiğin tanıdık bir şeyden de korkabilirsin: daha önce canını yakmış dişçinin seni çağırmasını beklerken sürpriz yoktur ama korku vardır. Deneyimli bir konuşmacı ya da oyuncu da kürsüye ya da sahneye çıkmayı beklerken sahne korkusu yaşayabilir; bazı insanlar aynı durumda ikinci, onuncu, yirminci kez de korkar. Korku zararla eşzamanlı ve habersiz geldiğinde şaşkınlık ya da irkilme ile karışır.",
+   "context": "",
+   "hook": "Dişçi kapısı: şaşkınlık sıfır, korku tam.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-06",
+   "topic": "duygu",
+   "title": "Korku ile şaşkınlık farkı (3): süre",
+   "front": "Korku şaşkınlıktan üçüncü olarak nasıl ayrılır?",
+   "back": "Süre. Şaşkınlık hep kısadır; korku kısa olabildiği gibi yavaş yavaş da büyüyebilir: gece evde yalnızken ilk küçük ses hafif tedirginlik başlatır; her gıcırtıyı büyüttükçe korkuya, hatta dehşete dönüşür. Korkutan şeyin ne olduğunu tam bilip yine de korkmaya devam edebilirsin: uçuş boyunca düşmeyi bekleyerek oturmak. Korku tehlike geçince de sürebilir; tehlike çok hızlı gelip geçerse (trafikte kıl payı kaza) korku yalnızca sonra hissedilir.",
+   "context": "",
+   "hook": "Gıcırdayan döşeme: tedirginlikten dehşete yavaş tırmanış.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-07",
+   "topic": "duygu",
+   "title": "Korkunun yoğunluğu",
+   "front": "Korkunun yoğunluğu neye bağlıdır?",
+   "back": "Tedirginlikten dehşete uzanır. Zararla eşzamanlı korkuda acının şiddetini yansıtır; acı sürer ve daha kötüsü beklenirse artar. Tehdit karşısındaki korkuda yoğunluk, beklenen zararın büyüklüğü ve onunla başa çıkma, kaçınma, azaltma, atlatma şansının değerlendirilmesine bağlıdır. Kaçabileceğini ya da zararın gerçekten tehlikeli olmadığını biliyorsan yalnızca tedirgin olursun; kaçış yoksa ve zarar büyükse tedirginlik dehşete, çaresiz donup kalmaya dönüşür.",
+   "context": "",
+   "hook": "Kaçış kapısı açıksa tedirginlik; kapalıysa dehşet ve donma.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-08",
+   "topic": "duygu",
+   "title": "Korkudan sonra gelen duygular",
+   "front": "Korkuyu hangi duygular izleyebilir?",
+   "back": "Herhangi biri ya da hiçbiri: tehlikeyi yaratana öfke ve saldırı; kendini tehlikeye attığın ya da korkuyla tepki verdiğin için kendine öfke ya da iğrenme; zarar kalıcıysa ya da tehlikenin üzücü sonucu olduysa üzüntü; korku, sonra öfke, sonra üzüntü gibi uzun diziler. Olay iki duyguyu birden doğurursa karışım: tehdit edildiğinde hem saldırıdan korkar hem kışkırtmaya öfkelenirsin. Tehdit savuşturulunca ya da zarar bitince mutluluk da gelebilir.",
+   "context": "",
+   "hook": "Korku → öfke → üzüntü zinciri.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-09",
+   "topic": "duygu",
+   "title": "Korkudan keyif almak",
+   "front": "Kimler korkudan keyif alır, kimler hiç tahammül edemez?",
+   "back": "Tehdidi heyecan verici ve anlamlı bir meydan okuma olarak görenler: cesur, gözü pek denen askerler, dağcılar, kumarbazlar, yarış pilotları. Çok daha fazla kişi lunapark treni gibi sahte korku deneyimlerinden hoşlanır: tehdit vardır ama gerçek olmadığı bilinir. Bazıları ise sahte korkuya bile dayanamaz; hayatlarını büyük temkinle, korunarak ve korkutacak şeylerden kaçınarak planlarlar; korkuyu atlatmaktan doyum almazlar.",
+   "context": "",
+   "hook": "Hız treni: güvenli dehşet.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-10",
+   "topic": "yuz",
+   "title": "Korkunun üç bölgesi",
+   "front": "Korku yüzün üç bölgesinde nasıl görünür?",
+   "back": "Kaşlar kalkar ve birbirine çekilir; gözler açılır ve alt göz kapağı gerilir; dudaklar geriye gerilir.",
+   "context": "",
+   "hook": "Kaş yukarı+içeri, alt kapak gergin, dudak geriye.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-11",
+   "topic": "yuz",
+   "title": "Korku kaşı",
+   "front": "Korku kaşı şaşkınlık kaşından nasıl ayrılır?",
+   "back": "İkisinde de kaşlar kalkar; ama korkuda ayrıca birbirine çekilir, iç uçlar şaşkınlıktakinden daha yakındır. Bu yüzden kaşların dış kısmı korkuda daha düz görünür (şaşkınlıkta kavisli). Korkuda alında genellikle yatay kırışıklıklar olur ama şaşkınlıktaki gibi tüm alın boyunca uzanmaz, ortada toplanır.",
+   "context": "",
+   "hook": "Şaşkınlık kaşı kemer, korku kaşı düz ve sıkışık; çizgiler ortada.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-12",
+   "topic": "yuz",
+   "title": "Yalnız korku kaşı: endişe",
+   "front": "Korku kaşı yüzün geri kalanı nötrken tutulursa ne anlama gelir?",
+   "back": "Endişe, hafif tedirginlik ya da kontrol edilen korku. Kompozit fotoğrafta endişe gözlerde ve ağızda da varmış gibi görünür; ama alın kapatılınca göz ve ağzın nötr olduğu anlaşılır.",
+   "context": "",
+   "hook": "Sadece alın endişeli = “içim içimi yiyor”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-13",
+   "topic": "yuz",
+   "title": "Korku gözü",
+   "front": "Korku gözü şaşkınlık gözünden nasıl ayrılır?",
+   "back": "İkisinde de üst kapak kalkar ve irisin üstünde beyaz görünür. Fark alt kapaktadır: korkuda gergin ve yukarı kalkık, şaşkınlıkta gevşek. Alt kapağın gerilip kalkması irisin bir kısmını örtecek kadar olabilir.",
+   "context": "",
+   "hook": "Alt kapak gerginse korku, gevşekse şaşkınlık.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-14",
+   "topic": "yuz",
+   "title": "Yalnız korku gözü",
+   "front": "Korku gözü yüzün geri kalanı katılmadan görülürse ne anlama gelir?",
+   "back": "Kısa bir ifadedir: gözler bir an korku görünümü alır. Genellikle gerçek bir korkudur ama korku ya hafiftir ya da kontrol edilmektedir.",
+   "context": "",
+   "hook": "Bir anlık gergin göz = bastırılan korku.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-15",
+   "topic": "yuz",
+   "title": "Korku ağzı (iki tür)",
+   "front": "Korku ağzının iki türü nedir ve şaşkınlık ağzından farkı nedir?",
+   "back": "Korkuda ağız açılır ama dudaklar gergindir ve geriye çekilebilir. Birinci tür şaşkınlık ağzına çok benzer, fark dudakların gevşek olmamasıdır: üst dudakta gerginlik ve köşelerin geriye çekilmeye başlaması. İkinci türde dudaklar gerilir, gergindir ve köşeler geriye çekilir.",
+   "context": "",
+   "hook": "Şaşkınlık ağzı düşer; korku ağzı gerilir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-16",
+   "topic": "yuz",
+   "title": "Yalnız açık korku ağzı",
+   "front": "Daha açık korku ağzı yüzün geri kalanı nötrken görülürse ne anlama gelir? Şaşkınlık ağzından farkı nedir?",
+   "back": "Endişe ya da tedirginlik; korku deneyiminin başındaki anlık bir his. Yalnız şaşkınlık ağzı ise apışmışlık (gerçek ya da oyun) anlamına gelir.",
+   "context": "",
+   "hook": "Gergin açık ağız = tedirgin başlangıç.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-17",
+   "topic": "yuz",
+   "title": "Yalnız gerilmiş korku ağzı",
+   "front": "Gerilmiş korku ağzı yüzün geri kalanı katılmadan, çabucak yanıp sönerse ne anlama gelebilir?",
+   "back": "Üç olasılık: kişi gerçekten korkuyor ama göstermemeye çalışıyor; korkulu ya da acı verecek bir deneyimi bekliyor; ya da korku hissetmiyor, yalnızca korkulu ya da acı veren bir olaydan söz ediyor (amblem). Örneğin yakın zamandaki trafik kazasını anlatırken o anki korkuyu ya da acıyı anarak dudakları bir an geriye germek.",
+   "context": "",
+   "hook": "Kazayı anlatırken dudakları bir an germek = “öyle korktum ki”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-18",
+   "topic": "yuz",
+   "title": "Hafiften aşırıya korku",
+   "front": "Korkunun yoğunluğu yüzde nerede görülür?",
+   "back": "Gözlerde: yoğunluk arttıkça üst kapak daha çok kalkar, alt kapak daha çok gerilir. Daha belirgin olarak ağızda: dudakların gerilmesi ve açılması arttıkça korku tedirginlikten dehşete yükselir. Kompozit fotoğraflarda göz ve alın aynıyken yalnızca ağız değişse de daha korkmuş görünür.",
+   "context": "",
+   "hook": "Korku termometresi: dudakların ne kadar gerildiği.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-19",
+   "topic": "yuz",
+   "title": "Tedirgin korku (kaş+göz)",
+   "front": "Korku yalnızca kaş ve gözlerde, ağız nötrse ne mesaj verir?",
+   "back": "Tedirgin korku: zarar verecek bir olayın yaklaştığını yeni fark ediyormuş gibi. Yalnız kaştaki korkudan (endişe) daha tedirgindir, çünkü gözler de katılmıştır.",
+   "context": "",
+   "hook": "Tehlike yaklaşıyor; ağız henüz bilmiyor.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-20",
+   "topic": "yuz",
+   "title": "Donmuş dehşet (göz+ağız)",
+   "front": "Korku yalnızca gözlerde ve ağızda, kaş nötrse ne mesaj verir?",
+   "back": "Donmuş, dehşete düşmüş korku. Kaşın katılmaması yoğunluğu azaltmaz; ifadeyi hareketsiz, donmuş gösterir. Daha az gerilmiş (şaşkınlığa benzer) korku ağzıyla aynı ifade dehşetten çok şok gibi görünür; şok öğesi gözlerin eklenmesinden gelir.",
+   "context": "",
+   "hook": "Kaş kıpırdamaz, göz ve ağız kilitli = dondu kaldı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-21",
+   "topic": "yuz",
+   "title": "Korku-şaşkınlık karışımları",
+   "front": "Korku hangi duygularla karışabilir ve en sık hangisiyle karışır?",
+   "back": "Üzüntü, öfke, iğrenme ile; ya da kısmen mutlu bir görünümle maskelenerek. En sık karışım şaşkınlıktır, çünkü korkutan olaylar çoğu zaman beklenmediktir. Karışımlarda baskın izlenim genellikle korkudur. Yüzün bir bölgesi şaşkınlık, kalanı korku gösterir: yalnız alın şaşkınlık (en ince fark); alın ve gözler şaşkınlık, yalnız ağız korku (gerilmiş korku ağzıyla daha korkulu, şaşkınlığa benzeyen korku ağzıyla daha az).",
+   "context": "Yan yana iki fotoğraf tek bölgede, uçtakiler iki bölgede farklıdır; bu yüzden uçlar arası fark daha belirgindir.",
+   "hook": "Korku + şaşkınlık: hangi bölge hangisini taşıyor?",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-22",
+   "topic": "yuz",
+   "title": "Şaşkınlık ağzıyla korku",
+   "front": "Kaş ve gözler korku, ağız şaşkınlık ise nasıl görünür?",
+   "back": "Korkmuş, ama düz korku ifadesi kadar değil; şaşkınlık ağzı yüzünden apışmışlık öğesi eklenir. Nötr ağızlı tedirgin korkuyla karşılaştırınca ağzın eklenmesi korkuyu artırır ama daha “inanamayan” bir korkuya dönüştürür.",
+   "context": "",
+   "hook": "Korkan göz + düşen çene = inanamayan korku.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-23",
+   "topic": "yuz",
+   "title": "Yalnız gözde korku",
+   "front": "Şaşkınlık yüzünde yalnızca alt göz kapağı gerilirse ne olur?",
+   "back": "İfade şaşkınlıktan korkulu şaşkınlığa döner. Alt kapağın gerilmesi tek başına bu farkı yaratır.",
+   "context": "",
+   "hook": "Alt kapak gerilir: sürpriz korkuya kayar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-24",
+   "topic": "yuz",
+   "title": "Tam korku özeti",
+   "front": "Tam korku ifadesinin ayırt edici ipuçlarını say.",
+   "back": "Kaşlar kalkık ve birbirine çekik; alın kırışıklıkları tüm alında değil ortada; üst kapak kalkık, beyaz görünür; alt kapak gergin ve yukarı çekik; ağız açık, dudaklar ya hafif gergin ve geriye çekik ya da gerilmiş ve geriye çekik.",
+   "context": "",
+   "hook": "Sıkışık kalkık kaş, gergin alt kapak, geriye gerilmiş dudak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf05-q01",
+   "topic": "duygu",
+   "q": "Korku şaşkınlıktan hangi üç yolla ayrılır?",
+   "opts": [
+    "Hep hoştur, kısadır, yalnız sürprizde olur",
+    "Nahoştur, bilinen şeyden de korkulur, uzun sürebilir",
+    "Kısa, nötr, ani",
+    "Yalnız bedende hissedilir"
+   ],
+   "a": 1,
+   "why": "Korku nahoştur, tanıdık bir şeyden de korkulabilir ve şaşkınlıktan uzun sürebilir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-q02",
+   "topic": "duygu",
+   "q": "Trafikte kıl payı kurtulduktan sonra korkuyu ancak sonradan hissetmek neyi gösterir?",
+   "opts": [
+    "Korkunun hiç olmadığını",
+    "Tehlike hızlı gelip geçince korkunun sonradan yaşanabileceğini",
+    "Şaşkınlığı",
+    "İrkilmeyi"
+   ],
+   "a": 1,
+   "why": "Kitap kıl payı kazayı bu duruma örnek verir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun deneyimi"
+  },
+  {
+   "id": "ek-uf05-q03",
+   "topic": "duygu",
+   "q": "Korku kaşını şaşkınlık kaşından ayıran özellik nedir?",
+   "opts": [
+    "Kaşlar iner",
+    "Kaşlar kalkar ve birbirine çekilir, alın çizgileri ortada toplanır",
+    "Kaşlar tek taraflı kalkar",
+    "Fark yoktur"
+   ],
+   "a": 1,
+   "why": "Korkuda kaşlar birbirine de çekilir; kırışıklıklar alın ortasındadır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-q04",
+   "topic": "duygu",
+   "q": "Göz ipucu: üst kapak kalkık, alt kapak gergin ve yukarıda. Bu hangisi?",
+   "opts": [
+    "Şaşkınlık",
+    "Korku",
+    "Mutluluk",
+    "Öfke"
+   ],
+   "a": 1,
+   "why": "Alt kapağın gerginliği korkuyu şaşkınlıktan ayırır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-q05",
+   "topic": "duygu",
+   "q": "Korkunun yoğunluğu en belirgin olarak nerede görülür?",
+   "opts": [
+    "Alında",
+    "Ağızda (dudakların gerilmesi ve açılması)",
+    "Burunda",
+    "Kulaklarda"
+   ],
+   "a": 1,
+   "why": "Gözler de değişir ama ağız en belirgin ipucudur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-q06",
+   "topic": "duygu",
+   "q": "Kaş nötr, göz ve ağız korku gösteriyor. Mesaj?",
+   "opts": [
+    "Endişe",
+    "Tedirgin korku",
+    "Donmuş dehşet",
+    "Şaşkınlık"
+   ],
+   "a": 2,
+   "why": "Kaşın katılmaması ifadeyi donmuş gösterir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-q07",
+   "topic": "duygu",
+   "q": "Kaş ve göz korku, ağız nötr. Mesaj?",
+   "opts": [
+    "Tedirgin korku: zarar yaklaşıyor",
+    "Dehşet",
+    "Apışmışlık",
+    "Öfke"
+   ],
+   "a": 0,
+   "why": "Alt yüz katılmayınca kişi zararın yaklaştığını yeni fark ediyor gibi görünür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf05-s01",
+   "topic": "duygu",
+   "scene": "Bir arkadaşın geçen haftaki kazayı anlatırken bir an dudaklarını yanlara doğru geriyor, sonra normal konuşmaya devam ediyor; kaşları ve gözleri sakin.",
+   "q": "Bu en olası olarak nedir?",
+   "opts": [
+    "Şu anda yaşanan dehşet",
+    "Korkudan söz eden amblem: o anki korkuyu anıyor",
+    "Öfke",
+    "Mutluluk"
+   ],
+   "a": 1,
+   "why": "Kitap, kazayı anlatırken gerilmiş korku ağzının hızla yanıp sönmesini amblemsel kullanım olarak örnekler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  },
+  {
+   "id": "ek-uf05-s02",
+   "topic": "duygu",
+   "scene": "Bir iş görüşmesinde aday gülümseyerek konuşuyor ama alt göz kapakları bir an geriliyor ve gözleri açılıyor; ifade hemen kayboluyor.",
+   "q": "Kitaba göre bu ne olabilir?",
+   "opts": [
+    "Şaşkınlık",
+    "Hafif ya da kontrol edilen gerçek korku",
+    "İğrenme",
+    "Amblem"
+   ],
+   "a": 1,
+   "why": "Yalnız gözde kısa korku görünümü genellikle gerçek ama hafif ya da kontrol edilen korkudur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 5 — Korku / Korkunun görünüşü"
+  }
+ ]
+}

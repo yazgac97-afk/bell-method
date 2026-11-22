@@ -1,0 +1,120 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c07-01",
+   "topic": "flort",
+   "title": "Yazarın “en önemli” boyutu",
+   "front": "Yazar inkâr/gerekçelendirme boyutuna neden en çok önem verir?",
+   "back": "Yazar kendi etkileşimlerinde stratejisini çoğu zaman yalnızca bu boyuta göre kurduğunu, bunu iyi okumanın diğer ikisinden daha belirleyici olduğunu söyler; gerekçesi, bir kadının hayatındaki en baskın rolün cinsel olduğu iddiasıdır (bu, yazarın tartışmalı bir genellemesidir).",
+   "context": "Bu bölüm cinsel travmayı “kullanılacak” bir şey gibi anlatır ve bazı yerlerde baskı tekniklerini över; uygulama bunları öğretmez. Rıza, saygı ve karşındakinin sınırları her şeyin önündedir.",
+   "hook": "Yazara göre belirleyici boyut.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / Çatışmanın kökü"
+  },
+  {
+   "id": "pb-c07-02",
+   "topic": "flort",
+   "title": "Çatışmanın kaynağı: güvensizlik ve travma",
+   "front": "Seks çatışmasının kökünde ne vardır?",
+   "back": "Yazara göre kadınların büyük çoğunluğu cinsellikle ilgili bir düzeyde olumsuz deneyim ya da travma ve seks üzerinde kontrol eksikliği yaşamıştır. Bunu erkeklerin anlaması zordur; yazar, kendinden çok daha iri ve saldırgan erkeklerle çevrili olmayı hayal etmeyi önerir ve kadınların bunu neredeyse her gün yaşadığını, korkutucu bakışlardan istenmeyen yaklaşımlara, taciz ve saldırıya kadar giden deneyimlerin yaygın olduğunu söyler. Öte yandan seks kadınlar için de hoştur ve isterler: bu güçlü bir çatışma yaratır ve kadın onu inkâr ederek ya da gerekçelendirerek yönetir.",
+   "context": "Bu gerçeklik bir “strateji malzemesi” değil, karşındakine güvenli ve saygılı davranmanın nedenidir.",
+   "hook": "Güvende hissetmek her şeyden önce gelir.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / Çatışmanın kökü"
+  },
+  {
+   "id": "pb-c07-03",
+   "topic": "flort",
+   "title": "İnkâr eden: kapatılan anılar",
+   "front": "İnkâr eden olumsuz deneyimleri nasıl yönetir?",
+   "back": "Yazara göre bu deneyimleri zihninden adeta siler, yaşanmamış gibi davranır (yazar taciz ve saldırıların çoğu zaman bildirilmemesini buna bağlar). Bu sayede seksi güçlü, olumlu ve keyifli bir şey olarak görmeye devam eder; yazar ve ekibine göre inkâr edenler sekse daha derin girer, partner sayıları daha azdır. Çoğu zaman dinî bir yetiştirilmeden gelir: hayatın alanlarını bölmeye ve güçlü zihinsel filtrelere yatkındır; bu da bazen çift hayatı etkili biçimde yaşayabilmelerini sağlar. Yazarın anekdotu: beş yıl birlikte olduğu bir sevgilisi geçmişteki bir saldırıyı ancak kendisi kadın zihnini daha iyi anlamaya başladıktan sonra, onun bunu sezmesiyle anlattı; yazara göre kadınlar “onlardan biri” olduğunu sezdikleri erkeğe başkalarına söylemediklerini açar.",
+   "context": "Biri böyle bir deneyim paylaşırsa yargılamadan dinlemek ve destek kaynaklarına yönlendirmek gerekir.",
+   "hook": "Anlattığı şeyi yargılamadan dinle.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / İnkâr eden"
+  },
+  {
+   "id": "pb-c07-04",
+   "topic": "flort",
+   "title": "İnkâr edenin özellikleri",
+   "front": "Yazara göre inkâr edenin başlıca özellikleri nelerdir?",
+   "back": "Gerekçelendirenden çok daha az partneri olur (sayı çoğu zaman yaşla birikir); gizli sırları vardır; aldatma olasılığı daha düşüktür ama aldatırsa söyleme olasılığı da düşüktür (genelde tek seferliktir ve anıyı bastırır); seks ve seks konuşması konusunda daha utangaçtır; aşırı uçta seksten “iğreniyormuş” gibi yapabilir ve çok partnerli kadınları sert yargılayabilir. Yazara göre tüm kadınlar, beğendikleri erkeğe imajlarını korumak için daha çok yalan söyleyebilir; inkâr edenler nasıl algılandıklarının hep farkındadır. Kadınlar yaşla gerekçelendirene doğru kayma eğilimindedir (“puma etkisi”). İnkâr etmek ilk adımlarda “henüz değil” deyip görüşmeye devam etmek biçiminde görülür; seksi bazen kayıp ya da acıyla ilişkilendirdiği için güç dengesini korumak üzere geri tutabilir.",
+   "context": "Bu bölüm cinsel travmayı “kullanılacak” bir şey gibi anlatır ve bazı yerlerde baskı tekniklerini över; uygulama bunları öğretmez. Rıza, saygı ve karşındakinin sınırları her şeyin önündedir.",
+   "hook": "“Henüz değil” ama gitmiyor.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / İnkâr eden"
+  },
+  {
+   "id": "pb-c07-05",
+   "topic": "flort",
+   "title": "Gerekçelendiren: önemini küçültmek",
+   "front": "Gerekçelendiren aynı olumsuz deneyimleri nasıl yönetir?",
+   "back": "Aynı tür deneyimleri yaşamıştır ama zihninde seksin önemini küçültür (“seks o kadar büyük bir şey değil”); böylece anı acısını kaybeder ve erişilebilir kalır, inançları da buna uyar. Sonuç olarak seks onun için daha az anlam taşır, daha açıktır ve yazara göre hayatı boyunca çok daha fazla partneri olabilir; yazar bunun genç yaşta da görüldüğünü söyler. Bu onun iyi bir sevgili olamayacağı anlamına gelmez: yazara göre “prensi” olabilirsen çok sadık olur; ama sekse fazla odaklanırsan bu olmaz.",
+   "context": "Bu bölüm cinsel travmayı “kullanılacak” bir şey gibi anlatır ve bazı yerlerde baskı tekniklerini över; uygulama bunları öğretmez. Rıza, saygı ve karşındakinin sınırları her şeyin önündedir.",
+   "hook": "Seks onun için büyük mesele değil; sen de büyütme.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / Gerekçelendiren"
+  },
+  {
+   "id": "pb-c07-06",
+   "topic": "flort",
+   "title": "Gerekçelendirenle hata",
+   "front": "Yazara göre gerekçelendirenle en büyük hata nedir?",
+   "back": "Seksi çok önemsiyormuş, çaresizce istiyormuş gibi görünmek, çok fazla girişimde bulunmak: zihninde seksin önemini küçülttüğü için böyle bir erkeğe saygısını hemen kaybeder ve bu neredeyse telafi edilemez. Yazar ayrıca gerekçelendirenlerin erkeğin sınırlarını tekrar tekrar sınadığını, bunu hemen “cezalandırmak” gerektiğini, yoksa arkadaş bölgesine düşüleceğini; isteksizlik gösterirse geri çekilip kayıtsız görünmeyi öğütler. Bölümde baskı ve yeniden çerçeveleme dil kalıplarını da över.",
+   "context": "Uygulamanın notu: “cezalandırma” ve ikna baskısı yerine net sınır koymak ve karşındakinin isteksizliğine tamamen saygı göstermek gerekir; hayır, ikna edilecek bir itiraz değildir.",
+   "hook": "Çaresizlik saygıyı öldürür; baskı ise güveni.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / Gerekçelendiren"
+  },
+  {
+   "id": "pb-c07-07",
+   "topic": "flort",
+   "title": "İyi kız/kötü kız değil",
+   "front": "Yazar inkâr eden ve gerekçelendiren hakkında hangi uyarıyı yapar?",
+   "back": "İnkâr edeni “iyi kız”, gerekçelendireni “kötü kız” sanmak hatadır: ahlakla ya da niyetin iyi veya kötü olmasıyla ilgisi yoktur; ikisi de çok gerçek ve güçlü bir duygusal çatışmayla baş etmenin bireysel savunma mekanizmasıdır. Yazar bunu yargılamamayı, anlamayı söyler (ve “lehine kullanmayı” ekler).",
+   "context": "Yargılamamak doğru ders; bunu karşındakini anlamak için kullan.",
+   "hook": "Savunma mekanizmasıdır, ahlak değil.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / Gerekçelendiren"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c07-q01",
+   "topic": "flort",
+   "q": "Yazara göre inkâr eden olumsuz cinsel deneyimleri nasıl yönetir?",
+   "opts": [
+    "Önemini küçültür",
+    "Zihninden adeta siler",
+    "Herkese anlatır",
+    "Yeniden yaşar"
+   ],
+   "a": 1,
+   "why": "Gerekçelendiren ise önemini küçültür.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / İnkâr eden"
+  },
+  {
+   "id": "pb-c07-q02",
+   "topic": "flort",
+   "q": "Yazara göre gerekçelendirenle en büyük hata nedir?",
+   "opts": [
+    "Fazla sakin olmak",
+    "Seksi çok önemsiyormuş, çaresizce istiyormuş gibi görünmek",
+    "Az konuşmak",
+    "Erken ayrılmak"
+   ],
+   "a": 1,
+   "why": "Saygısını kaybeder.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / Gerekçelendiren"
+  },
+  {
+   "id": "pb-c07-q03",
+   "topic": "flort",
+   "q": "Yazar inkâr eden/gerekçelendiren ayrımının ahlakla ilişkisi hakkında ne der?",
+   "opts": [
+    "İnkâr eden iyi kızdır",
+    "Gerekçelendiren kötü kızdır",
+    "Ahlakla ilgisi yoktur; ikisi de savunma mekanizmasıdır",
+    "Dine bağlıdır"
+   ],
+   "a": 2,
+   "why": "Yargılama, anla.",
+   "src": "DiCarlo, Bölüm 7 — Seks çizgisi: inkâr etmek mi gerekçelendirmek mi / Gerekçelendiren"
+  }
+ ],
+ "scenarios": []
+}

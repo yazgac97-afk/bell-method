@@ -1,0 +1,144 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c11-01",
+   "topic": "flort",
+   "title": "Playette (TDI): buzdağı",
+   "front": "Playette kimdir?",
+   "back": "Test eden + inkâr eden + idealist. Yazara göre buzdağı gibidir: yüzeyin altında çok şey vardır. Tanınması kolay değildir; duygularını belli etmez, özel hayatı konusunda ketumdur; genelde sade giyinir, etrafa çok bakar ama sessizdir; utangaç değil, Social Butterfly’dan (TJI) daha çok gözlemcidir. Kendini haklı nedenlerle korur; duvarları aşıldığında tatlı, yumuşak, heyecanlı biridir. Yazara göre 20’lerin başı-ortası yaş aralığında en sık ve en zor tiplerden biridir; zorluk, etrafındaki “seks olmayan bölge”deki çok sayıda erkek arkadaşından hızla ayrışmaktır (yazar “arkadaş bölgesi” demez; gerçek arkadaşlığı bir katalizör sayar).",
+   "context": "Kitaptaki tipler yazarın gözlemleridir; insanı etiketlemek yerine ipucu olarak kullan.",
+   "hook": "Sessiz gözlemci; duvarın arkası sıcak.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Profil"
+  },
+  {
+   "id": "pb-c11-02",
+   "topic": "flort",
+   "title": "Playette ne ister",
+   "front": "Playette’e yazara göre ne çekici gelir?",
+   "back": "Hayalindeki doğru erkek fantastiktir; bu yüzden birini seçmekte zorlanır; ama hayal ettiği ile gerçek hayatta tepki verdiği farklıdır. Ona ondan daha çok ihtiyaç duymayan bir erkeğe tepki verir: hayatındaki tüm erkekler onun peşindedir, onlar onun seçeneklerinden biridir; en güçlü konum onun da senin seçeneklerinden biri olduğunu hissetmesidir. İdeal ilişkisi “ayaklarını yerden kesen”, başarısız flört denemelerinden onu kurtaran baskın ve romantik erkek arketipidir; yazara göre erkeklerin en büyük hatası sabırsızlık ve kaygıdır.",
+   "context": "“Başka kadınlarla görüştüğünü hissettir” gibi tavsiyeler yerine bağımsız ve dolu bir hayat yaşamak aynı etkiyi dürüstçe verir.",
+   "hook": "Ona muhtaç olma; ayaklarını yerden kes.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Arzuları"
+  },
+  {
+   "id": "pb-c11-03",
+   "topic": "flort",
+   "title": "Playette’in dünyası: âşık ve sağlayıcı",
+   "front": "Playette ihtiyaçlarını nasıl karşılar?",
+   "back": "Erkek versiyonu “oyuncu” gibi çok erkeğe farklı roller verir; yazar bunları iki rolde toplar: âşık ve sağlayıcı. Yazarın evrimsel iddiası: kadınların iki eşleşme hedefi vardır: iyi genlere sahip erkek ve yüksek statülü, kaynaklara erişimi olan erkekle bağ kurmak; yatırım yapan bunları tek erkekte, test eden birkaç erkekte arar. İnkâr eden olduğu için seks onun için duygusal anlam taşır ve direnç gösterir; test eden olduğu için yakınlık kurmak zordur. İlişkiyi yavaşlatmak için yumuşak sınırlar ya da testler koyar (örneğin erkeği “çapkın” olmakla suçlamak); çoğu erkek savunmaya geçip uysallaşır. İdealist olarak bir gün “prensini” bulacağını düşünür; pasif kalıp erkeklerin liderlik etmesi için boşluk bırakır; ne yapacağını söylemez, nasıl bir erkek olduğunu izler.",
+   "context": "",
+   "hook": "Seni izliyor: nasıl bir erkeksin?",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Arzuları"
+  },
+  {
+   "id": "pb-c11-04",
+   "topic": "flort",
+   "title": "Playette ile konuşmaya başlamak",
+   "front": "Playette’e nasıl yaklaşılır?",
+   "back": "Yanlış yaklaşılırsa ya tamamen görmezden gelir ya da boş bir ifadeyle sen konuşacak bir şey bulamayana kadar dinler. Test eden olduğu için yoğun, doğrudan yaklaşımı sevmez: ortamla ya da yaptığı bir şeyle ilgili durumsal bir yorum, dostça, neredeyse arkadaşça bir enerjiyle. En etkili yol takılmaktır: hak etmedikçe iltifat etme, oyuncu ol, onu fazla ciddiye alma; kendini havalı göstermeye çalışırsa “tatlısın” de. Takılma formülü: yaptığı bir şeyle çok sıcak bir şekilde hafifçe dalga geçmek; çoğu erkek ya fazla sert olur ya da hiç takılmayıp sıkıcı “iyi çocuk” olur.",
+   "context": "",
+   "hook": "Durumsal giriş + sıcak takılma.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c11-05",
+   "topic": "flort",
+   "title": "Merak uyandırmak (intrigue)",
+   "front": "Playette’in ilgisini nasıl canlı tutarsın?",
+   "back": "Tatlı dilli erkeklerden bıkmıştır; cinsellik ve saldırganlık ona öngörülebilir ve sıkıcı gelir. Öngörülemez ve cinsel olarak ilgisiz görün. Yazara göre kadınlar süslenip biraz içip dans ortamına girince neredeyse hepsi bu tipe döner. Yöntem “merak”: onun hakkında duygusunu olumlu ya da olumsuz kıpırdatacak bir görüş ya da gözlem, ama hangisi olduğunu söylemeden (örneğin başka biriyle neredeyse aynı elbiseyi giydiğini fark edip “Söylersem kızarsın… ama merak etme, kazanan sensin” demek). Amaç: senin onunla ilgili konuşmana odaklanması ve iltifat mı eleştiri mi bilmemenin hafif heyecanı.",
+   "context": "Merak uyandırmak güzel; karşındakini küçümseyen “neg”lerden kaçın.",
+   "hook": "“Söylersem kızarsın… ama kazanan sensin.”",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c11-06",
+   "topic": "flort",
+   "title": "Bağ kurmak: soru sor, sus",
+   "front": "Playette ile bağ nasıl kurulur?",
+   "back": "Diğer erkekler bunda kötü olduğu için kolaydır: tatlı dil ya da cinsellik kullanma; kariyer ve hayat hedefleri konuşan sıkıcı adam da olma; hafif ve eğlenceli tut: müzik, hobiler, son maceraların. Daha iyisi onu konuşturmak: sessiz olandır ama rahatlayınca susmaz; idealist yanı devreye girer ve seninle ilgili hayalleri onu etkiler; sen ne kadar az konuşursan o kadar iyi görünürsün. İyi sorular: işinden bahsederse neden sevdiğini ya da ideal olarak ne yapmak istediğini sor; temel sorular “Neden öyle yaptın/düşündün/dedin?” ve “Bu senin için nasıldı?”.",
+   "context": "",
+   "hook": "“Neden?” ve “Nasıldı?”",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c11-07",
+   "topic": "flort",
+   "title": "Yan yana, baskısız",
+   "front": "Playette ile beden dili ve randevu nasıl olmalı?",
+   "back": "Test edenler erkeğin yüzlerine fazla yaklaşmasından hoşlanmaz: kalça kalçaya, yan yana dur; bilardo, yan yana yürüyüş, birlikte bir şeye bakmak, çok göz teması olmadan dans. Mum ışığında romantik akşam yemeği değil; spor barında bilardo ya da maç; daha iyisi onun ve senin arkadaşlarınla bir sosyal etkinlik. Dış uyaranları sever, romantik ilgiye toleransı düşüktür ve onu baskı olarak algılar; özgürlük ve eğlence onu heyecanlandırır; duygusal jestlerle etkilemeye çalışma, onu hayatına dahil et ve rahat tut.",
+   "context": "",
+   "hook": "Mum ışığı değil, bilardo.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Fiziksellik"
+  },
+  {
+   "id": "pb-c11-08",
+   "topic": "flort",
+   "title": "Dokunuş ve rıza",
+   "front": "Playette ile dokunuş konusunda yazar ne söyler ve uygulama neyi düzeltir?",
+   "back": "İnkâr eden olarak toplum içinde atak fiziksel yaklaşımlara iyi tepki vermez; tanıdıkça dokunuşu centilmen, eski usul ve ince tut: el tutmak, sırtının alt kısmından hafifçe yönlendirmek, kollarına ve sırtına hafifçe değmek. Fazla heyecanlanırsa inkâr duvarı yükselir. Yazar inkâr edenin ilk öpücükte başını hafifçe çevirdiğini, gerekçelendirenin ise istemezse gülüp itip geri çekildiğini anlatır ve inkâr edenin bu hareketini “ısrar et” diye yorumlar. Uygulama bu yorumu kabul etmez. İlk yakınlaşmalarda yazar da yavaş gitmeyi ve rahat olup olmadığını sormayı öğütler; bu kısım doğrudur.",
+   "context": "Rıza notu: Kitap, öpücükte başını çeviren bir kadının “tekrar dene” demek istediğini söyler. Bu yanlış ve tehlikelidir. Başını çevirmek, uzaklaşmak ya da “hayır” demek durma işaretidir; ancak açık ve istekli bir evet ilerlemeye izin verir.",
+   "hook": "Başını çevirdiyse dur; sor, dinle.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Fiziksellik"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c11-q01",
+   "topic": "flort",
+   "q": "Playette’in üç harfi nedir?",
+   "opts": [
+    "TJI",
+    "TDI",
+    "NDI",
+    "TDR"
+   ],
+   "a": 1,
+   "why": "Test eden, inkâr eden, idealist.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Profil"
+  },
+  {
+   "id": "pb-c11-q02",
+   "topic": "flort",
+   "q": "Yazara göre Playette ile konuşmaya en iyi nasıl başlanır?",
+   "opts": [
+    "Yoğun iltifat",
+    "Durumsal bir yorum ve sıcak takılma",
+    "Cinsel imalar",
+    "Kariyer konuşması"
+   ],
+   "a": 1,
+   "why": "Yoğun ve doğrudan yaklaşımı sevmez.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c11-q03",
+   "topic": "flort",
+   "q": "Playette ile randevu için hangisi önerilir?",
+   "opts": [
+    "Mum ışığında akşam yemeği",
+    "Bilardo ya da arkadaşlarla bir sosyal etkinlik",
+    "Yalnız bir tatil",
+    "Opera"
+   ],
+   "a": 1,
+   "why": "Romantik ilgiyi baskı olarak algılar.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Fiziksellik"
+  },
+  {
+   "id": "pb-c11-q04",
+   "topic": "flort",
+   "q": "Öpmeye çalıştığında karşındaki başını çevirirse ne yapmalısın?",
+   "opts": [
+    "Israr etmelisin",
+    "Durup alana saygı göstermelisin; istiyorsa kendisi gösterir ya da söyler",
+    "Gülüp tekrar denemelisin",
+    "Küsmelisin"
+   ],
+   "a": 1,
+   "why": "Rıza açık ve istekli olmalıdır.",
+   "src": "DiCarlo, Bölüm 11 — Playette (TDI: test eden, inkâr eden, idealist) / Fiziksellik"
+  }
+ ],
+ "scenarios": []
+}

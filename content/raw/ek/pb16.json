@@ -1,0 +1,170 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c16-01",
+   "topic": "flort",
+   "title": "Seductress (TJR): özgüvenli, bağımsız “diva”",
+   "front": "Seductress kimdir?",
+   "back": "Test eden + gerekçelendiren + gerçekçi. Yazara göre çok özgüvenli, cinselliğiyle barışık ve bağımsız bir kadındır; dramatik anlamda değil ama güçlü, çekici ve birçok erkeği ürküten bir varlığı olduğu için “diva”dır; ayakları yere basar. Kariyer odaklıdır, egoları pışpışlamaya vakti yoktur: tavrı zayıfları eler. Erkeklerin çoğunu zayıf ve güvensiz bulur; bu yüzden onu anlamak ve ona sakin kalabilmek başlı başına çekicidir.",
+   "context": "",
+   "hook": "Sakin kal; o zayıflığı eler.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c16-02",
+   "topic": "flort",
+   "title": "Güç = maçoluk değil, kusurla barışıklık",
+   "front": "Yazar Seductress için “güç”ü nasıl tanımlar?",
+   "back": "Güç maço davranmak ya da kusursuz rolü yapmak değildir: bu güvensizlikten gelir ve o bunu uzaktan sezer. Kusurlarını kabul edip onlarla rahat olmak daha fazla güç (aslında kendinden eminlik) gösterir. Sakin kal, duygusal olarak muhtaç olma. Çok meşgul olduğu için onu göremediğinde üzülürsen ya da konuşurken gergin görünürsen ilerler; yazara göre bir kez zayıflık görürse seni bir daha aynı gözle görmez. Bu soğuk kalpli olduğu anlamına gelmez; yalnızca sağlam bir erkek ister.",
+   "context": "Kitabın en sağlıklı tespitlerinden: özgüven = kusurunla rahat olmak.",
+   "hook": "Kusurunu söyle, rahat kal.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c16-03",
+   "topic": "flort",
+   "title": "Arkadaş, saygı, zamanına saygı",
+   "front": "Seductress ne ister?",
+   "back": "Muhtemelen ciddi bir şey aramaz, flört ritüellerini saçma bulur. Arkadaşı olan, zamanına saygı duyan, zekâsına ve yeteneğine hayran olan bir erkek ister. İronik olarak ciddi ilişkiye giden en iyi yol da budur: kendi yolu, kariyeri ve hedefleri olan bir erkekle koşullar en iyisidir; çok zaman talep etmez. Uzun vadeli ilişkinin temeli birbirinin hedeflerine karşılıklı saygıdır. Ona göre baştan çıkarma bir güç duygusudur: güzelliği, enerjisi ve becerisiyle bir erkeği etkilediğini hissetmek ister.",
+   "context": "",
+   "hook": "Hedeflerine saygı = temel.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c16-04",
+   "topic": "flort",
+   "title": "Kontrast: sıradan konuş, sakin kal",
+   "front": "Seductress’in dikkatini nasıl çekersin?",
+   "back": "Etrafı ona yaranmaya çalışan erkeklerle doludur; bu sıkıcıdır. İlgi görmek hoşuna gider ama bir meydan okuma arar. Playette ve Social Butterfly’dan farklı olarak takılmak ya da oyun oynamak gerekmez: sakin kalıp onunla normal biri gibi konuşmak (hazır replik, yağcılık, içki ısmarlama yok) kontrast yoluyla seni ilginç kılar; bir şey isterse inisiyatifi almaktan çekinmez. Bağımsızdır, faturalarını kendi öder; besleyici yanını pratik yollarla gösterir: profesyonel bağlantılar kurmana yardım edebilir. Yazarın özeti: yardım etmesine izin ver, sakinliğini kaybetme, ona saygı duy.",
+   "context": "",
+   "hook": "Yaranma yok; normal konuş.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c16-05",
+   "topic": "flort",
+   "title": "Ateşleme: “bugün hoş görünüyorsun”",
+   "front": "Yazar Seductress’e nasıl yaklaşmayı önerir?",
+   "back": "Saldırgan yaklaşım işe yaramaz, özgüvenli yaklaşım yarar: maço gösteri ile gerçek duygusal dengeyi, kendini beğenmişlik ile kendinden eminliği ayırt eder. Çok sade ve rahat yaklaş; diğer erkekler gibi hayranlıkla eğilmediğine şaşırır. Yazarın sevdiği yöntem: içten ama “güzelliğe alışkınım, büyütmüyorum” tonunda bir iltifat: göz göze gelip rahat bir tonla “bu akşam hoş görünüyorsun” demek, göz temasını bir an fazla tutup başka yere bakmak.",
+   "context": "",
+   "hook": "Sakin ton, bir an fazla göz teması.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c16-06",
+   "topic": "flort",
+   "title": "İvme: kendine gülebilmek",
+   "front": "Seductress ile konuşmada baskınlık nasıl okunur?",
+   "back": "Yazara göre bir erkeğin baskınlığını kendisiyle (ve daha az ölçüde onunla) ne kadar rahat dalga geçebildiğinden okur. Hedeflerin, başarısızlıkların, ilgi alanların, saçma çocukluk anıların ve en son utandığın an hakkında açıkça konuş; onunkini de sor. Konuyu tutkular, hedefler ve bizi insan yapan hatalarda tut. Ayrıca kilit anlarda dikkatini biraz geri çek: ortalama erkeğin “hamle” yapacağı ya da etkileyici bir şey söylemeye çalışacağı anda gevşe ve rahatla.",
+   "context": "",
+   "hook": "Utandığın anı anlat; kendine gül.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c16-07",
+   "topic": "flort",
+   "title": "Bağ: tutku ama aceleci istek değil",
+   "front": "Yazar Seductress ile sohbetin derinleşmesini nasıl anlatır?",
+   "back": "Yazara göre bu tip cinselliği rahatça konuşabilir; burada belirleyici olan senin sakinliğindir: aşırı heyecanlanma, kıkırdama, ona çok ilgili olduğunu belli etme. Kendinle ilgili övünmeyi aşırı telafi olarak görür; kendine gülebilmeyi güvenlik işareti sayar. Tutkuyu (hedefler, ilgi alanları, hayat) coşkuyla anlat; “azgınlık” ile “tutku” arasındaki farkı göster. Bencil olmayan, karşısındakini önemseyen bir partner arar.",
+   "context": "Kitaptaki açık örnekler bu derlemeye alınmadı. Bir yabancıyla açık cinsel konuşma onun açık daveti olmadan taciz olarak algılanabilir; o başlatmadıysa konu açma.",
+   "hook": "Coşku evet; aceleci istek hayır.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c16-08",
+   "topic": "flort",
+   "title": "Beden dili: gizemli orta mesafe",
+   "front": "Seductress ile beden dili nasıl olmalı?",
+   "back": "Tek kelime: gizemli. Göz temasını “nezaket” sınırından bir an fazla tut, sonra başka yere bak. Yüzünde sakin, hafif muzip bir ifade olsun: herkesten farklı bir şey biliyormuşsun gibi. Çok yakın ile mesafeli/ilgisiz arasındaki orta mesafeyi bul ve orada kal: elektrik o bölgededir. Bedenine bakarken yakalanma; onu sıkıcı bulur.",
+   "context": "",
+   "hook": "Bir an fazla bak; orta mesafede kal.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Fiziksellik"
+  },
+  {
+   "id": "pb-c16-09",
+   "topic": "flort",
+   "title": "Eleştirel not: dokunuş ve “kazara” temas",
+   "front": "Yazar Seductress’e dokunuşu nasıl anlatır, doğrusu nedir?",
+   "back": "Yazar dokunuşu hafif ve seyrek tutmayı, “oyalanmamayı” önerir; bunu gerilimi korumak için ister. Ama aynı bölümde kalabalıkta bedenini onun bedenine bastırmayı ve göğüs/kalçaya “kazara” sürtünmeyi de önerir; yakınlaşma anında onu “yakalayıp duvara yaslamayı” anlatır. (Açık cinsel kısım bu derlemeye alınmadı.)",
+   "context": "DOĞRUSU: rızasız mahrem temas, “kazara” görünse bile taciz ve birçok ülkede suçtur. Kalabalıkta mahrem bölgelere temas asla. Kitabın geçerli kısmı şu: dokunuş hafif, kısa ve onun tepkisine göre olur. Yakınlaşmada yavaş git, gözlerine bak, onun açık ve istekli karşılığını gör: bu tip zaten istediğinde inisiyatif alan biri olarak tarif ediliyor.",
+   "hook": "Hafif, kısa, rızalı; “kazara” mahrem temas yok.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Fiziksellik"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c16-q01",
+   "topic": "flort",
+   "q": "Seductress’in üç harfi nedir?",
+   "opts": [
+    "TJI",
+    "TJR",
+    "TDR",
+    "NJR"
+   ],
+   "a": 1,
+   "why": "Test eden, gerekçelendiren, gerçekçi.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c16-q02",
+   "topic": "flort",
+   "q": "Yazara göre Seductress “güç”ü nerede görür?",
+   "opts": [
+    "Maço tavırda",
+    "Kusurlarını kabul edip rahat olmakta",
+    "Pahalı kıyafette",
+    "Kıskandırmakta"
+   ],
+   "a": 1,
+   "why": "Kendinden eminlik = kusurla barışıklık.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c16-q03",
+   "topic": "flort",
+   "q": "Seductress ile uzun vadeli ilişkinin temeli nedir?",
+   "opts": [
+    "Sürekli birlikte olmak",
+    "Birbirinin hedeflerine karşılıklı saygı",
+    "Ona ödeme yapmak",
+    "Kıskançlık"
+   ],
+   "a": 1,
+   "why": "Zamanına ve hedeflerine saygı.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c16-q04",
+   "topic": "flort",
+   "q": "Kalabalık barda yanındasın. Hangisi kabul edilebilir?",
+   "opts": [
+    "“Kazara” kalçasına sürtünmek",
+    "Göz teması ve sakin sohbet; dokunuş ancak hafif, kısa ve sosyal (kol)",
+    "Bedenini ona bastırmak",
+    "Saçını tutmak"
+   ],
+   "a": 1,
+   "why": "Rızasız mahrem temas tacizdir.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Fiziksellik"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c16-s01",
+   "topic": "flort",
+   "scene": "İş etkinliğinde sakin ve özgüvenli bir kadınla konuşuyorsun; herkes ona iltifat yağdırıyor. Sana kariyerini soruyor.",
+   "q": "Hangi cevap en çok kitabın “güç” tanımına uyar?",
+   "opts": [
+    "Başarılarını sıralamak",
+    "Bir hedefini ve son yaptığın komik bir hatayı rahatça anlatmak",
+    "Konuyu ona iltifata çevirmek",
+    "Ne iş yaptığını gizlemek"
+   ],
+   "a": 1,
+   "why": "Kusurla rahat olmak + hedef: kendinden eminlik.",
+   "src": "DiCarlo, Bölüm 16 — Seductress (TJR: test eden, gerekçelendiren, gerçekçi) / Konuşma"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+www/
+__pycache__/
+# Signing key seed: never commit. Keep a private backup.
+android/signing_seed.txt
+*.apk
+*.zip

@@ -1,0 +1,180 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c17-01",
+   "topic": "flort",
+   "title": "Connoisseur (NDR): seçici, pratik, verici",
+   "front": "Connoisseur kimdir?",
+   "back": "Yatırım yapan + inkâr eden + gerçekçi. Çok seçicidir; flörte pratik ve temkinli yaklaşır. Diğer inkâr eden-gerçekçi (Private Dancer) gibi vericidir: seninle geçirdiği zamanı herkese veremeyeceği bir hediye sayar; inkâr eden için yakınlık özeldir (gerekçelendiren için eğlencedir). Private Dancer’dan farkı: test eden duygularını korur, geri durur; yatırım yapan ise ilişkiye dalar, duygusal ve başka yollarla çok katkı verir. Yazara göre yetkin, becerikli, sadık ve bakım veren bir partnerdir.",
+   "context": "",
+   "hook": "Seçici ama dalınca tam dalar.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c17-02",
+   "topic": "flort",
+   "title": "Bağlanma ve gerçekçi denge",
+   "front": "Connoisseur’da bağlanma nasıl işler?",
+   "back": "Yakınlaştıkça çok bağlanma eğilimindedir (her iki yatırım yapan-inkâr eden tipte yaygındır). İyi haber: gerçekçi tarafı fazla yapışkan olmanın erkeği uzaklaştıracağını bilir; kendini kandırmaz, bu isteği makul ölçüde tutmaya çalışır. Kovalamayı sevmez: peşinden gelinmek ve “ayaklarından yerden kesilmek” ister. Yazara göre onun için yakınlık duygusal bağla eşittir; aradığı da odur.",
+   "context": "",
+   "hook": "Kovalanmak ister; dalınca bağlanır.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c17-03",
+   "topic": "flort",
+   "title": "İhtiyaç duyulmak ve takdir edilmek",
+   "front": "Connoisseur’un en temel arzusu nedir?",
+   "back": "İdeal erkeği ona ihtiyaç duyan biridir: yardım edebileceği, besleyebileceği, hatta kurtarabileceği bir erkek; yazara göre bu onun için değil kendisi içindir: bunu yapmaya ihtiyacı vardır. Bu yüzden yalnızca ihtiyaç duyulduğunu değil takdir edildiğini de hissetmesi hayati önemdedir. Büyük jestler gerekmez; en çok şu tür sözleri duymaya ihtiyacı vardır: “bana çok iyi geliyorsun”, “seni özledim”, “tanıdığım en şefkatli kadınsın”.",
+   "context": "Bu sözleri ancak içten söyle: içi boş takdir, en çok bu tipi yaralar.",
+   "hook": "İhtiyaç + takdir, içten.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c17-04",
+   "topic": "flort",
+   "title": "Yazarın kendi uyarısı: onu istismar etmek kolay",
+   "front": "Yazar Connoisseur hakkında hangi uyarıyı yapar?",
+   "back": "Yazar bu kadını istismar etmenin kolay olduğunu kendisi söyler: esnek görünebilir; başka kadınlarla görüştüğün için üzülse bile sesini çıkarmayabilir, bir gün yalnızca onu seçeceğini kendine söyler. Ama akşamını seni iyi hissettirmeye harcayıp ertesi gün aranmadığında bu onu derinden yaralar. Etiket ya da bağlılık şart değildir (etiketler gerçekçileri motive etmez); onu takdir ettiğini, onu terk etmeyeceğini ve onu düşündüğünü bilmesi gerekir. “Sevgilim” demek bunların yerini tutmaz.",
+   "context": "Bunu bir zayıflık değil bir sorumluluk olarak oku: onun bakımını karşılıksız bırakmak, kitabın kendi ifadesiyle onu incitir.",
+   "hook": "Esnek görünür; incinir.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c17-05",
+   "topic": "flort",
+   "title": "Eleştirel not: “yakınlık = ödül” çerçevesi",
+   "front": "Yazar Connoisseur ile yakınlığı nasıl çerçeveler, sorun nedir?",
+   "back": "Yazar bu tipin yakınlığı, kendi emeğinin (yemek yapmak, bakım vermek) “ödülü” gibi görmeye yatkın olduğunu söyler ve bunu kullanmayı önerir; “ona ihtiyacım var” gibi ifadelerin onu harekete geçirdiğini anlatır. (Açık örnekler bu derlemeye alınmadı.)",
+   "context": "SORUN: karşı tarafın verici doğasını ve bağlanma eğilimini bilerek yakınlığı “ödül” gibi sunmak duygusal manipülasyondur. Sağlıklısı: karşılıklılık. Onun emeğine sen de emekle ve ilgiyle karşılık ver; “ihtiyacım var” gerçekse söyle. Yazar da bölüm sonunda bunu kabul eder: onu bir insan olarak gerçekten sevmiyorsan, yalnızca incineceğini söyler.",
+   "hook": "Ödül değil karşılıklılık.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c17-06",
+   "topic": "flort",
+   "title": "İstediğini nasıl elde eder",
+   "front": "Connoisseur partnerini nasıl tartar?",
+   "back": "Uzun vadeli potansiyel arar: illa sevgili değil, onunla bir insan olarak ilgilenen bir erkek. Yakınlaştıktan sonra hayatında kalacağından emin olmak ister. Gerçekçi bakışla, fazla hızlı yakınlaşırsa senin gözünde değer kaybedeceğinden korkar. Yazara göre yakınlıktan sonra en çok duygulanan tip budur. Yakınlıkta kendini savunmasız hisseder; güç kazanmalı, çaresiz hissetmemelidir; yaptığı her şey geri alamayacağı bir yatırımdır. Aynı zamanda kariyerli, çalışkan ve büyük olasılıkla mali olarak bağımsızdır: tek bir onu takdir eden erkek ister.",
+   "context": "Ona hız dayatma: korkusunu kitap da açıkça yazıyor. Onun temposu belirleyicidir.",
+   "hook": "Onun temposu; onun gücü.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c17-07",
+   "topic": "flort",
+   "title": "Ateşleme: doğrudan, samimi, spesifik iltifat",
+   "front": "Connoisseur’a nasıl yaklaşılır?",
+   "back": "Doğrudan, samimi bir iltifat iyi bir açılıştır: ona odaklandığını ve özellikle onu seçtiğini bilmek ister. Fazla cinsel bir şey söylersen seni yalnızca yakınlaşma peşinde bir “çapkın” sanar (inkâr edenlerin çoğu erkeklerin niyetine şüpheyle bakar). Olabildiğince spesifik ol: üzerinde düşündüğü belli bir parça. Sokakta ya da kafede ise onu fark ettiğin andan beri gözünü alamadığını söyleyebilirsin; ama gerilim onu rahatsız etmeden hemen daha az romantik bir konuya geç.",
+   "context": "",
+   "hook": "Spesifik iltifat, hemen hafif konuya geç.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c17-08",
+   "topic": "flort",
+   "title": "İvme ve bağ: hedefler, takım, karşılıklı katkı",
+   "front": "Connoisseur ile sohbet ve bağ nasıl kurulur?",
+   "back": "Hedefleri vardır, kendi ayakları üzerinde durmaktan gurur duyar: bunu sor, kendi tutkularını paylaş. Gerçekçi için iş/okul sıkıcı değildir, yeter ki nasıl düşündüğüne odaklan. Bağ için: aynı takımda ya da ortak hedefle fiziksel bir şey YAPIN (inkâr eden için cinsel olmadan fiziksel; yatırım yapan için “iyi takım”; gerçekçi için somut). Birbirinizin hayatına nasıl katkı sağlayabileceğinizi konuşun: satış üzerine bir kitap okuduysan ve o pazarlamadaysa öğrendiğini anlat; onun uzmanlık alanını sana öğretmesini iste. İlk sohbetler biraz arkadaşça hissedebilir; başta ilgini açıkça belli ettiysen bunu romantik bir yöne gidiş olarak okur.",
+   "context": "Kitap “yalnız kalınca hiçbir fırsatı kaçırma” der: doğrusu, yalnızken de tempoyu onun açık isteği belirler.",
+   "hook": "Birbirinize öğretin.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Konuşma"
+  },
+  {
+   "id": "pb-c17-09",
+   "topic": "flort",
+   "title": "Beden dili: baskısız ve otantik",
+   "front": "Connoisseur ile beden dili nasıl olmalı?",
+   "back": "Yatırım yapanlarla güçlü göz teması gerekir ama inkâr edenlerle fazla flörtöz olma: konuşurken de dinlerken de gözlerine bak. Muhtemelen sakin, parti kızı değil; çoğu zaman zeki, yaratıcı, sanatçı ruhlu; kendini biraz “dışarıda” hissedebilir, kolayca gevşeyip saçmalamaz. Buna çok rahat ve iddiasız beden diliyle uyum sağla: ilgilisin ama baskı yok, acele yok, gösterişli hareket ya da aşırı özgüvenli poz yok. Bir persona oynadığını sezerse otantik bağ olasılığını ve seninle teması tamamen eler.",
+   "context": "",
+   "hook": "İlgili ama baskısız; persona yok.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Fiziksellik"
+  },
+  {
+   "id": "pb-c17-10",
+   "topic": "flort",
+   "title": "Dokunuş: pratik, koruyucu, oyalanmadan",
+   "front": "Connoisseur ile dokunuş nasıl olmalı?",
+   "back": "Hafif ve durumsal tut, koruyucu ol, oyalanma. Dokunuşu pratik nedenlerle kullan: yalnızca dokunmak hoşuna gittiği için dokunmak bu tip için fazla cinseldir. Gömleğindeki tüyü almak, ceketini çıkarmasına yardım etmek, insanlar geçerken kendine çekmek, başka bir yere geçerken elini tutmak uygundur; ama oyalanma. Yazara göre en büyük hata: dokunurken eline bakmak; bunu “gizlice dokunma” çabası olarak görür.",
+   "context": "Kitabın “Seks” kısmı bu derlemeye alınmadı; ana fikri: yavaş, şefkatli, bağlı ve karşılıklı; onu bir insan olarak sevmiyorsan hiç başlama.",
+   "hook": "Pratik dokun; eline bakma.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Fiziksellik"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c17-q01",
+   "topic": "flort",
+   "q": "Connoisseur’un üç harfi nedir?",
+   "opts": [
+    "NDI",
+    "NDR",
+    "NJR",
+    "TDR"
+   ],
+   "a": 1,
+   "why": "Yatırım yapan, inkâr eden, gerçekçi.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Profil"
+  },
+  {
+   "id": "pb-c17-q02",
+   "topic": "flort",
+   "q": "Connoisseur’un en çok duymaya ihtiyaç duyduğu şey nedir?",
+   "opts": [
+    "Pahalı hediye",
+    "İçten takdir: “bana çok iyi geliyorsun”, “seni özledim”",
+    "“Sevgilim” etiketi",
+    "Övünme"
+   ],
+   "a": 1,
+   "why": "Takdir, etiketten önemlidir.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Arzuları"
+  },
+  {
+   "id": "pb-c17-q03",
+   "topic": "flort",
+   "q": "Yazara göre Connoisseur’a dokunurken en büyük hata nedir?",
+   "opts": [
+    "Hiç dokunmamak",
+    "Dokunurken eline bakmak",
+    "Koruyucu dokunmak",
+    "Elini tutmak"
+   ],
+   "a": 1,
+   "why": "“Gizlice dokunma” izlenimi verir.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Fiziksellik"
+  },
+  {
+   "id": "pb-c17-q04",
+   "topic": "flort",
+   "q": "Yakınlığı “emeğinin ödülü” gibi sunmak neden sorunludur?",
+   "opts": [
+    "Sorunlu değildir",
+    "Verici doğasını ve bağlanmasını kullanan duygusal manipülasyondur",
+    "Çok romantiktir",
+    "Zaman kaybıdır"
+   ],
+   "a": 1,
+   "why": "Sağlıklısı karşılıklılıktır.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Arzuları"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c17-s01",
+   "topic": "flort",
+   "scene": "Connoisseur tipi biriyle görüşüyorsun; sana uzun bir akşam yemek hazırladı. Ertesi gün işin yoğun.",
+   "q": "Kitabın kendi uyarısına göre ne yapmalısın?",
+   "opts": [
+    "Hiç aramamak",
+    "Kısa da olsa arayıp teşekkür etmek ve onu düşündüğünü söylemek",
+    "Bir hafta sonra mesaj atmak",
+    "Başka biriyle plan yapmak"
+   ],
+   "a": 1,
+   "why": "Aranmamak onu derinden incitir; takdir ve süreklilik ister.",
+   "src": "DiCarlo, Bölüm 17 — Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi) / Arzuları"
+  }
+ ]
+}

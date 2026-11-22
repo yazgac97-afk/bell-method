@@ -1,0 +1,223 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c22-01",
+   "topic": "flort",
+   "title": "Odak: onay arama değil, arkadaşlık",
+   "front": "Yazar flörtte en büyük hatayı ve doğru odağı nasıl tanımlar?",
+   "back": "En büyük hata ters odak ya da odaksızlıktır: buluşmadan önceki saatler/günler kaygı ve aşırı strateji kurmakla geçer. Yazar ilk teklif ettiği zamanların sinir bozucu olduğunu, artık ikinci doğası hâline geldiğini anlatır. Zihniyet: zamanını ve deneyimlerini bir arkadaş gibi paylaşmak; bir kadını gerçekten tanımaya niyet etmek ve yatak odası dışında birlikte eğlenmek, onun ilgisini artırır. Rehberin iki varsayımı: kadınlara zarar vermek niyetinde değilsin; ve onları etkilemekle meşgul değilsin. “Benden hoşlanıyor mu?” kaygısı asıl sorundur; onay arayışı evrensel olarak iticidir.",
+   "context": "Yazarın kendi varsayımı (“zarar verme niyeti yok”) bu derlemenin de ölçüsüdür.",
+   "hook": "Tanımak + eğlenmek; onay aramak değil.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Giriş ve kurallar"
+  },
+  {
+   "id": "pb-c22-02",
+   "topic": "flort",
+   "title": "Tempo: acele etme",
+   "front": "Yazarın yakınlaşma temposuyla ilgili kuralı nedir?",
+   "back": "Acele etme: yavaş hareket edip yavaş konuşur, kendine ve ona yakınlaşma baskısı yapmaz. Bazen kadın onun hamle yapmasını açıkça ister ama o istemeyebilir; ilgilendiği ve onun hazır olduğunu sezdiği bir anda ise tereddüt etmez.",
+   "context": "Doğru ilke: baskı yok, karşılıklı ve açık hazırlık. “Sezmek” yerine sormak da olur ve gayet çekicidir.",
+   "hook": "Yavaş; baskısız; karşılıklı.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Giriş ve kurallar"
+  },
+  {
+   "id": "pb-c22-03",
+   "topic": "flort",
+   "title": "Yeni kurallar",
+   "front": "Yazarın tüm kadınlar için geçerli saydığı buluşma kuralları nelerdir?",
+   "back": "1) Ucuz tut ama ucuz görünme: parayla ya da şarap bilgisiyle etkilemeye çalışma. 2) Daha rahat hissetmesi için ikinci bir mekân/etkinlik hazır olsun. 3) Buluşma fikirleri en iyi ilk etkileşimden ya da telefonda takipten çıkar: ortak bir ilgi ya da onun bahsettiği bir şey; bu hem kişiliğine uyar hem onu dinlediğini gösterir. 4) Buluşmada koruyucu, centilmen dokunuş: karşıdan karşıya geçerken elini tutmak, kapıyı açıp belinden hafifçe yönlendirmek, ceketini almak. Yazar ayrıca iki buluşma içinde onu yalnız kalabileceğiniz bir yere götürmeyi önerir (illa yakınlaşmak için değil; ama ne kadar uzarsa o kadar “büyük mesele” olur der).",
+   "context": "“İki buluşma” kuralı bir kural değil, yazarın tercihi: tempo iki kişinin rahatlığına göre belirlenir. Yalnız kalmak her zaman bir davet ve kabul meselesidir.",
+   "hook": "Ucuz ama özenli; ikinci mekân; ilgisinden fikir; centilmen dokunuş.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Giriş ve kurallar"
+  },
+  {
+   "id": "pb-c22-04",
+   "topic": "flort",
+   "title": "Zaman çizgisi: aktivite mi sohbet mi",
+   "front": "Zaman çizgisi ilk buluşma seçimini nasıl etkiler?",
+   "back": "Test edenler hemen yoğun sohbetten hoşlanmaz: birlikte oyun oynadığınız, fiziksel olarak ilgi çeken bir etkinlik en iyisidir (maç izlemek de olur). Konuşma baskısı olmadan duygularınızı harekete geçiren bir deneyim: sokak festivali, eğlenceli bir alışveriş caddesi, barda bilardo; romantik baskı yok. Yatırım yapanlar uzun vadeli potansiyeli görmek için konuşmak ister: oturup konuşabileceğiniz sakin, samimi bir yer; etkilemeye çalışma, en pahalı şarap barına gitme. Rahat bir yer (salaş bir bar, esnaf lokantası) daha otantik olmanızı sağlar ve kendisi olabileceğini hissettirir.",
+   "context": "",
+   "hook": "T: birlikte yap; N: birlikte konuş.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Çizgilere göre"
+  },
+  {
+   "id": "pb-c22-05",
+   "topic": "flort",
+   "title": "Cinsellik çizgisi (eleştirel okuma)",
+   "front": "Yazar cinsellik çizgisini buluşmalarda nasıl ele alır?",
+   "back": "Yazara göre bu çizgi kaç buluşma sonra yakınlaşacağını belirler. İnkâr eden mümkün olduğunca beklemek ister; yazar iki yol sayar: ilk buluşmada birkaç farklı “bölüm” (deneyim) yaşatıp gecenin sonunda bu duygusal ivmeden yararlanmak ya da birçok buluşma. Gerekçelendirenler ise genelde hızlıdır; yazar o hazır olduktan sonra bile onu özel hissettirmek için bir buluşma daha yapmayı önerir ve her buluşmada “uyum” (küçük katkılar) almayı, yakınlığın onun için olduğundan daha önemli görünmemesini öğütler.",
+   "context": "ELEŞTİREL: “duyguları onu sürükleyince” yakınlaşmayı planlamak, düşünülmüş bir rıza değil anlık bir ivmeyi hedefler. Sağlıklısı: onun kendi temposuna saygı; inkâr eden biriyle yavaşlık bir engel değil onun sınırıdır.",
+   "hook": "Tempo onundur.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Çizgilere göre"
+  },
+  {
+   "id": "pb-c22-06",
+   "topic": "flort",
+   "title": "İlişki çizgisi: katkı mı sürpriz mi",
+   "front": "İlişki çizgisi buluşmada neyi belirler?",
+   "back": "Neyi konuşacağınızı ve etkinlikte onun rolünü. Gerçekçi: ortak hedefe birlikte çalıştığınız, katkı yapıp değerini gösterebileceği bir etkinlik; daha da iyisi sana bir şey öğretmesi ya da birlikte yemek yapmak. Gerçekçi bazen kaygılanıp keyfini kaçırabilir: şaka yap, anda tut, güldür, sohbeti hafif tut. İdealist: ayaklarının yerden kesilmesini ister: sürpriz planla, onu gezdir, daha önce görmediği bir şey göster (yol üstü olmayan bir restoran, hayvanat bahçesinde bir sergi); hedeflerinden, tutkularından, olmak istediğin adamdan bahset.",
+   "context": "",
+   "hook": "R: birlikte yapalım; I: seni bir yere götüreyim.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Çizgilere göre"
+  },
+  {
+   "id": "pb-c22-07",
+   "topic": "flort",
+   "title": "Playette ve Social Butterfly: buluşma",
+   "front": "Yazar Playette (TDI) ve Social Butterfly (TJI) için hangi buluşmaları önerir?",
+   "back": "Playette: konuşma baskısı olmayan hafif, eğlenceli, çok yoğun olmayan fiziksel bir etkinlik; ilk buluşmada 2–3 etkinlik ve deneyim; idealist olduğu için güçlü öncülük ve önceden plan; ilk buluşmada hesabı ödemeyi bekle (ucuz tut). Fikirler: güzel bir parkta yürüyüş (ıssız bir yerde yürüyüş değil), sevdiğin barda bilardo, atari salonu, grupla sahil gezisi, şarap tadımı ve ardından yürüyüş. Social Butterfly: tipik parti kızı; meşgul ve son dakika iptallerine yatkın; çok rahat tut, muhtemelen arkadaşlarıyla gelip seninkilerle buluşmayı tercih eder; maçlar, spor etkinlikleri, bar ortamında maç, bilardo/dart, arkadaş gruplarının dans kulübünde buluşması, konserler. Gösterişli, entelektüel buluşmalar (müze) ona uymaz. İdealist: sen yönet, onu gezdir, takıl; plan yap ama doğaçlamaya açık ol.",
+   "context": "Kitap SB için yasa dışı madde teklifini de anlatır: derlemeye alınmadı; Türkiye’de yasa dışıdır ve rıza/karar verme yetisini de bozar.",
+   "hook": "TDI: hafif fiziksel 2–3 durak; TJI: grupla, gündelik.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Tiplere göre"
+  },
+  {
+   "id": "pb-c22-08",
+   "topic": "flort",
+   "title": "Hopeful Romantic ve Cinderella: buluşma",
+   "front": "Yazar Hopeful Romantic (NDI) ve Cinderella (NJI) için hangi buluşmaları önerir?",
+   "back": "Hopeful Romantic: uzun vadeli potansiyeline bakar; birbirinizin gözlerine bakıp konuşabileceğiniz, estetik, arka planda sakin müzik olan bir yer. Dokunuş hafif, koruyucu ve yönlendirici. İdealist: her adımda kontrol sende olsun; yeni şeyler denemede çekingen olabilir, onu konfor alanının biraz dışına (yeni bir yemek, farklı bir mekân) çıkarabilirsin. Fikirler: sakin şarap barı, salaş bar, kafe, parkta/sahilde piknik, evde yemek (2–3 etkinlik planla). Cinderella: o da uzun vadeye bakar; sohbet geçmişe (çocukluk anıları) ve geleceğe (hayaller) odaklansın, onunkileri de öğren; en güçlü sohbet sessiz olanıdır: göz temasıyla rahat sessizlik. Fikirler: fiziksel ve sohbet ortamlarını karıştır: müze, hayvanat bahçesi, bilardo; sakin bar ya da esnaf lokantası, göl/parkta yürüyüş, balkonda mangal.",
+   "context": "SORUNLU: yazar HR için yalnız kalınca “arkadan sarılıp boynunu öpmeyi” ve “başını çevirirse dudaklarını takip etmeyi” anlatır (aynı paragrafta “hayır hayırdır” der: bu ikisi çelişir; baş çevirmek durmak demektir). “Yeni şeylerde hayırı kabul etme” öğüdü de bir yemek için bile olsa sınıra saygısızlıktır: teklif et, ısrar etme. Cinderella için “ayrıntıları az ver, boşluğu kendi fantezisiyle doldursun” önerisi bilerek yanlış imaj kurdurmaktır.",
+   "hook": "NDI: sakin, göz göze; NJI: fiziksel + sohbet karışımı.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Tiplere göre"
+  },
+  {
+   "id": "pb-c22-09",
+   "topic": "flort",
+   "title": "Private Dancer ve Seductress: buluşma",
+   "front": "Yazar Private Dancer (TDR) ve Seductress (TJR) için hangi buluşmaları önerir?",
+   "back": "Private Dancer: çok seçicidir; reddetme eğilimini tetiklememek için plan yap, hafif ama uyarıcı tut, cinsel baskı yapma; 2–3 mekân/etkinlik; gerçekçi olduğu için buluşmada bir rolü olsun (yazarın benzetmesi: hiç oynatılmayan bir basketbol oyuncusu). Playette fikirlerinin aynısı ama katkıyla: yürüyüşe atıştırmalık getirmesi, atari için bozuk para hazırlaması, sahil gezisine örtü/yiyecek getirmesi; evde birlikte yemek. Seductress: ürkütücü olabilir ama işin onu etkilemek değil tanımak ve eğlenmek; yazara göre bu tip çoğu zaman fiziksel değil entelektüel olarak uyarılır: kafası çalışan, onun nasıl düşündüğüyle ilgilenen biri ister. Tek ama sizi saran, düşündüren bir etkinlik: müze/galeri, kült ya da yabancı film, belli bir konuda uzmanlaşmış bir bar ya da restoran. Ona eşit gibi konuş, fikirlerine saygı göster.",
+   "context": "SORUNLU: yazar Seductress için “yakınlığı senden hak etmeli” zihniyetini önerir; bu, ilişkiyi bir ödül-ceza düzeneğine çevirir. Doğrusu karşılıklılıktır.",
+   "hook": "TDR: plan + katkı; TJR: entelektüel tek etkinlik, eşit sohbet.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Tiplere göre"
+  },
+  {
+   "id": "pb-c22-10",
+   "topic": "flort",
+   "title": "Connoisseur ve Modern Woman: buluşma",
+   "front": "Yazar Connoisseur (NDR) ve Modern Woman (NJR) için hangi buluşmaları önerir?",
+   "back": "Connoisseur: kaçamak istemez; uzun yolu bekler ve senin ilişkiye katkını onunkine denk getirip getiremeyeceğine bakar. Özgünlük ve kişisel, ilgili sohbet: hedeflerini pratik bir dille anlat; ne tür biri olduğunu, neyde iyi olduğunu sor; kendinle (ölçülü) dalga geç, zaaflarını anlat: o da açılır ve “çılgın bir dünyada ayakta kalmaya çalışan iki otantik insan” olarak bağ kurarsınız. Fikirler: çocuk bilim müzesindeki uygulamalı sergiler, akvaryum, birlikte alışveriş (kıyafet seçmene ya da bir yakınına hediye almana yardım etsin). Modern Woman: uzun vadeli birini arar ama kolay anlaşılır, aceleci değildir; fiziksel ya da sohbetli her buluşma olur. Rahat ol, acele yok; muhtemelen en az bir yeteneği/uzmanlığı vardır: onunla ilgilen, takdir et, buluşmaya kat. Yazarın katkı fikirleri: bir şey getirmesi, çift buluşma, seni alması, ikinci buluşmada yemeğe onun götürmesi, alışveriş/yemek yapmada yardım.",
+   "context": "Yazar bir “uyum” fikri olarak ne giyeceğini (etek, topuklu) söylemeyi de önerir: bir partnere ne giyeceğini dayatmak kontrol davranışıdır; bırak kendisi seçsin. Yazarın “sen ödülsün” çerçevesi yerine karşılıklı katkı.",
+   "hook": "NDR: özgün + kişisel; NJR: rahat + yeteneğini kat.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Tiplere göre"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c22-q01",
+   "topic": "flort",
+   "q": "Yazara göre flörtte en büyük “ters odak” nedir?",
+   "opts": [
+    "Plan yapmak",
+    "“Benden hoşlanıyor mu?” diye onay aramak",
+    "Ucuz mekân seçmek",
+    "Sessiz kalmak"
+   ],
+   "a": 1,
+   "why": "Onay arayışı evrensel olarak iticidir.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Giriş ve kurallar"
+  },
+  {
+   "id": "pb-c22-q02",
+   "topic": "flort",
+   "q": "Yazara göre en iyi buluşma fikirleri nereden çıkar?",
+   "opts": [
+    "İnternetten",
+    "İlk etkileşimde ya da telefonda öğrendiğin ortak ilgilerden",
+    "En pahalı mekândan",
+    "Arkadaşlarından"
+   ],
+   "a": 1,
+   "why": "Hem ona uyar hem dinlediğini gösterir.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Giriş ve kurallar"
+  },
+  {
+   "id": "pb-c22-q03",
+   "topic": "flort",
+   "q": "Test eden biriyle ilk buluşma için hangisi daha uygundur?",
+   "opts": [
+    "Sessiz bir şarap barında derin sohbet",
+    "Sokak festivali ya da bilardo gibi birlikte yapılan bir etkinlik",
+    "Evde film",
+    "Mum ışığında akşam yemeği"
+   ],
+   "a": 1,
+   "why": "Konuşma baskısı olmadan ortak deneyim.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Çizgilere göre"
+  },
+  {
+   "id": "pb-c22-q04",
+   "topic": "flort",
+   "q": "İdealist biri için buluşmada hangi yaklaşım öne çıkar?",
+   "opts": [
+    "Ondan katkı istemek",
+    "Sürpriz ve yeni deneyimler; onu gezdirmek",
+    "Her şeyi ona bırakmak",
+    "Hiç plan yapmamak"
+   ],
+   "a": 1,
+   "why": "Ayaklarının yerden kesilmesini ister.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Çizgilere göre"
+  },
+  {
+   "id": "pb-c22-q05",
+   "topic": "flort",
+   "q": "Seductress (TJR) için yazar hangi tür buluşmayı önerir?",
+   "opts": [
+    "Spor barı",
+    "Entelektüel, düşündüren tek bir etkinlik (müze, kült film, uzman bar)",
+    "Kalabalık parti",
+    "Atari salonu"
+   ],
+   "a": 1,
+   "why": "Çoğu zaman entelektüel olarak uyarılır.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Tiplere göre"
+  },
+  {
+   "id": "pb-c22-q06",
+   "topic": "flort",
+   "q": "Buluşmada partnerine ne giymesi gerektiğini söylemek neden sorunludur?",
+   "opts": [
+    "Sorunlu değil",
+    "Bir partnere giyimi dayatmak kontrol davranışıdır",
+    "Pahalıdır",
+    "Uzun sürer"
+   ],
+   "a": 1,
+   "why": "Bırak kendisi seçsin.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Tiplere göre"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c22-s01",
+   "topic": "flort",
+   "scene": "İlk buluşmayı planlıyorsun. İlk sohbetinizde Instagram’da sadece seyahat paylaştığını ve kalabalıkta biraz çekingen olduğunu fark ettin; aquarium’dan bahsetmişti.",
+   "q": "Kitabın “fikir ilk etkileşimden çıkar” kuralına en uygun plan hangisi?",
+   "opts": [
+    "En pahalı restoran",
+    "Akvaryum + yakında sakin bir kafe; sıkılırsa diye ikinci mekân hazır",
+    "Kalabalık bir kulüp",
+    "Evde buluşma"
+   ],
+   "a": 1,
+   "why": "Onun bahsettiği ilgi + ikinci mekân + baskısız.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Çizgilere göre"
+  },
+  {
+   "id": "pb-c22-s02",
+   "topic": "flort",
+   "scene": "Buluşmanın sonunda evine yakın yürüyorsunuz; kapıda sarılıyor ama öpmek için yaklaştığında başını hafifçe çeviriyor.",
+   "q": "Ne yaparsın?",
+   "opts": [
+    "Dudaklarını takip etmek",
+    "Gülümseyip “iyi geceler, çok güzeldi” deyip ayrılmak",
+    "Israr etmek",
+    "Kırgın davranmak"
+   ],
+   "a": 1,
+   "why": "Baş çevirmek bir “hayır/henüz değil”dir.",
+   "src": "DiCarlo, Bölüm 22 — Buluşma stratejileri / Tiplere göre"
+  }
+ ]
+}

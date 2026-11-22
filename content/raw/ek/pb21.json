@@ -1,0 +1,360 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c21-01",
+   "topic": "flort",
+   "title": "Duygu > mantık (yazarın genellemesi)",
+   "front": "Yazar erkek ve kadın konuşma tarzlarını nasıl ayırır?",
+   "back": "Yazara göre erkekler bilgi paylaşımı, ikna ve problem çözmeye, gözlenebilir ve kanıtlanabilir gerçeklere odaklanır; kadınlar empatiye, duygusal anlayışa, fikir ve duyguları keşfetmeye. Bu yüzden erkeklere kadınlarla konuşma amaçsız gelebilir. Ama yazar ortak noktaların da çok olduğunu, erkeğin yapılandırılmış ve hedefli bir yaklaşımla da bu duygusal ihtiyacı karşılayabileceğini, “amaçsızlığı” bir amaç yapabileceğini söyler.",
+   "context": "Bu bir genelleme: bireyler arasındaki fark cinsiyetler arasındakinden büyüktür. Pratik ders herkes için geçerli: olgular yerine nasıl hissettiğini ve düşündüğünü paylaşmak sohbeti canlandırır.",
+   "hook": "Olgu değil his.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Temeller"
+  },
+  {
+   "id": "pb-c21-02",
+   "topic": "flort",
+   "title": "En yakın arkadaşınla konuştuğun gibi",
+   "front": "Yazara göre yeni tanıştığın biriyle nasıl konuşmalısın?",
+   "back": "Yazara göre en büyük fark: erkekler rekabet ve statüye, kadınlar empati ve duygu keşfine odaklanır. Ama erkek bunu en yakın arkadaşlarıyla zaten yapar: şakalaşıp birbirine takılmak, dikkatle dinleyip en derin düşünce, umut ve korkuları paylaşmak, rahat sessizlikler. Yeni tanıştığın biriyle de böyle konuş. Karizmatik insanlar sansürsüzdür, güvende oldukları için kırılganlık göstermekten korkmaz, kendileriyle de başkalarıyla da dalga geçebilir; bir şey söyleme ihtiyacını bırakabilir: küçük sohbet de olur, bazen hiç konuşmamak bağın en iyi göstergesidir.",
+   "context": "",
+   "hook": "Kanka gibi: şaka, dinleme, sessizlik.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Temeller"
+  },
+  {
+   "id": "pb-c21-03",
+   "topic": "flort",
+   "title": "İç süreç cümleleri",
+   "front": "“İç süreç dili” nedir?",
+   "back": "Bir sohbetin iki temel öğesi cümle ve sorudur; onları ilginç kılan iç süreç dilidir. Hikâye anlatıyorsan olaylar boyunca ne hissettiğini, ne düşündüğünü, nasıl bir insan olduğunu ve kişilik özelliklerinin hikâyede nasıl rol oynadığını kat. Gözlem yapıyorsan izlenimlerini ve iç sesini ekle. Tutkuyla konuş: ton, yüz ifadesi ve el hareketleriyle hissettiğini vurgula. Yazara göre kadınlarla konuşmak, “konuşmaktan” çok “iletişim kurmak”tır.",
+   "context": "Bu kartı Beden Dili modülleriyle birlikte düşün: ton, yüz ve el hareketleri anlattığının yarısıdır.",
+   "hook": "Ne oldu + ne hissettim.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Temeller"
+  },
+  {
+   "id": "pb-c21-04",
+   "topic": "flort",
+   "title": "Soruların ve cümlelerin amacı",
+   "front": "Yazara göre sorular ve kendinle ilgili cümleler ne işe yarar?",
+   "back": "Sorular karşındakinin otantik ifadesini ortaya çıkarmak içindir. Yazara göre üç şey yapar: seni daha baskın ve ilginç gösterir (başkalarının ne düşündüğünü değil onlarda ne olduğunu önemsersin; az kişi bunu yapar); insanların yanında rahatlamasını ve seni aramasını sağlar; o kendinden daha çok paylaştıkça ilerlemek için gerekçe olur. Cümleler de aynı amaçla kullanılır: çoğu insan değerini kanıtlamak için konuşur (kötü); sen kendini anlatırken dürüst, kırılgan ve kendin olmanın güvenli olduğunu göster. “Havalı” oynama; dürüst ol, kendinle dalga geç: bu reddedilmeyi önemsemediğini gösterir ve başkalarının kabuğundan çıkmasına yardım eder.",
+   "context": "Yazar “sorular ilerlemek için gerekçe yaratır” der: bizim okumamızda soru sormanın amacı karşındakini tanımaktır; ilerlemek ise onun açık isteğine bağlıdır.",
+   "hook": "Soru = merak; cümle = “burada güvenli”.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Temeller"
+  },
+  {
+   "id": "pb-c21-05",
+   "topic": "flort",
+   "title": "Herkes seni sevmeyecek",
+   "front": "Yazar ifade gücünün bedeli hakkında ne söyler?",
+   "back": "Herkes seni sevmeyecektir: ne kadar ifadeci olursan insanların sana dair görüşleri o kadar güçlü olur (yazar bunu sevilen ve sevilmeyen ünlülerle örnekler). Bunu kabullen ve üzerine odaklanma. Yazar kendine ölüm döşeğinde geriye bakıp “sonuna kadar kendim oldum” diyebilmeyi hatırlattığını anlatır.",
+   "context": "",
+   "hook": "Kendin ol; herkesi memnun edemezsin.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Temeller"
+  },
+  {
+   "id": "pb-c21-06",
+   "topic": "flort",
+   "title": "Dört tetik duygu",
+   "front": "Yazarın “Duygu Tetik Dizisi”ndeki dört duygu nedir?",
+   "back": "Yazar bir kadının yakınlaşmaya açılması için seninle hissetmesi gereken dört duyguyu, her birine eşlik eden iç sesle tarif eder. Merak (Intrigue): “Bu adam kim? Benimle ilgili ne düşünüyor? Neden diğerleri gibi etkilemeye çalışmıyor?” Rahatlık (Comfort): “Beni ben olduğum için seviyor; onunla güvendeyim, beni zorlamaz.” Uyarılma (Arousal): “Tutkulu görünüyor; benden etkilendiğini görüyorum, yanında kendimi çekici hissediyorum.” Bağlılık (Devotion): “Onunla daha iyiyim; olmak istediğim kişi olmama yardım edebilir; bir yere gidiyor ve onunla gitmek istiyorum; bana ihtiyacı var, ben de ona yardım edebilirim.”",
+   "context": "Yazar bunu bir kasanın şifresine benzetir. Bizim okumamızla: dört duygu sağlıklı bir ilişkinin de bileşenleridir; bir “kilit açma” şifresi değil, karşılıklı olarak hissedilmesi gereken şeylerdir.",
+   "hook": "Merak, Rahatlık, Uyarılma, Bağlılık.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Duygu tetik dizisi"
+  },
+  {
+   "id": "pb-c21-07",
+   "topic": "flort",
+   "title": "Konuşmanın dört evresi",
+   "front": "Yazar konuşmayı hangi dört evreye ayırır?",
+   "back": "Ateşleme (Ignition): yaklaşmadan ~2 dakikaya. İvme (Momentum): ~2–20 dakika. Bağ (Connection): 20 dakika+ ve ilk buluşma. Kenetlenme (Bonding): ilişki ilerledikçe, sürekli. Yazara göre her tip dört duyguya farklı bir sırayla en iyi tepkiyi verir; bazı tiplerin sırası aynıdır ama nedenleri farklıdır.",
+   "context": "",
+   "hook": "Ateşleme → İvme → Bağ → Kenetlenme.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Duygu tetik dizisi"
+  },
+  {
+   "id": "pb-c21-08",
+   "topic": "flort",
+   "title": "Baştan çıkarmanın öğeleri",
+   "front": "Yazarın “Elements of Seduction” üst yapısı nedir?",
+   "back": "Dört duyguyu ikişerli gruplar: Duygusal uyum = Rahatlık + Bağlılık; Heyecan = Uyarılma + Merak; Uyum gösterme (compliance) = Bağlılık + Merak; Cinsel uyum = Rahatlık + Uyarılma. Yazar bu öğeleri ezberlemenin şart olmadığını, ama çizgilerin birlikte nasıl çalıştığını sezgisel kavramak için anlaşılması gerektiğini söyler. Çizgileri ayrı parçalar olarak değil, her kadında birleşip etkileşen bütünler olarak düşün (yazarın benzetmesi: sarı + mavi = yeşil).",
+   "context": "",
+   "hook": "Uyum, Heyecan, Uyum gösterme, Cinsel uyum.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Çizgiler arası"
+  },
+  {
+   "id": "pb-c21-09",
+   "topic": "flort",
+   "title": "Dizinin mantığı: önce R/I",
+   "front": "Yazar tiplerin duygu sırasını nasıl türetir?",
+   "back": "1) Önce ilişki çizgisi: idealistler önce heyecana (uyarılma + merak) tepki verir, ayaklarının yerden kesilmesini ve hayal güçlerinin uyarılmasını isterler; gerçekçiler önce duygusal uyuma (rahatlık + bağlılık), ilişkiyi ortaklık olarak gördükleri için. 2) Gerçekçilerde ikinci önemli çizgi cinsellik çizgisidir: inkâr edenlerde önce uyum gösterme sonra uyarılma; gerekçelendirenlerde önce cinsel uyum sonra uyum gösterme. 3) İdealistlerde ikinci önemli çizgi zaman çizgisidir: yatırım yapanlar (ilk bakışta tersine) meraktan önce uyarılmak ister; test edenler meraka öncelik verir, çünkü erkeklerin öngörülebilirliğinden sıkılırlar.",
+   "context": "ELEŞTİREL: yazar burada evrensel kural olarak “kadın yakınlığın kendi emeğinin ödülü olduğunu hissetmeli” der ve bunu “kullanmayı” önerir. Bu, karşı tarafın emeğini bilinçli bir ödül-ceza düzeneğine bağlamaktır; ilişkide manipülasyon olarak tanınmalıdır.",
+   "hook": "R/I → sonra D/J ya da T/N.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Çizgiler arası"
+  },
+  {
+   "id": "pb-c21-10",
+   "topic": "flort",
+   "title": "Duygu dizisi tablosu (kopya kâğıdı)",
+   "front": "Yazarın tablosuna göre her tipin dört evredeki duygu sırası nedir?",
+   "back": "Gerçekçiler: Connoisseur NDR: Rahatlık → Bağlılık → Uyarılma → Merak. Private Dancer TDR: Bağlılık → Rahatlık → Uyarılma → Merak. Modern Woman NJR: Rahatlık → Bağlılık → Merak → Uyarılma. Seductress TJR: Bağlılık → Rahatlık → Merak → Uyarılma. İdealistler: Hopeful Romantic NDI: Uyarılma → Merak → Rahatlık → Bağlılık. Cinderella NJI: Uyarılma → Merak → Bağlılık → Rahatlık. Playette TDI: Merak → Uyarılma → Rahatlık → Bağlılık. Social Butterfly TJI: Merak → Uyarılma → Bağlılık → Rahatlık.",
+   "context": "Ezber ipucu: gerçekçiler Rahatlık/Bağlılık ile, idealistler Uyarılma/Merak ile başlar; N’ler “sakin” olanla (Rahatlık ya da Uyarılma), T’ler diğeriyle başlar.",
+   "hook": "R: R/B başlar; I: U/M başlar.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-11",
+   "topic": "flort",
+   "title": "Playette (TDI): merak → uyarılma → rahatlık → bağlılık",
+   "front": "Playette için yazarın dört evre önerisi nedir?",
+   "back": "Ateşleme (Merak): her şeyi duymuştur; yazar fikrini söylemeden onunla ilgili (iyi ya da kötü) bir görüşün olduğunu ima eden “punchy opener” önerir (ör. “Hmm, senden emin değilim…”), mutlu ve kararlı görünerek ama ondan hoşlanıp hoşlanmadığından emin değilmiş gibi. İvme (Uyarılma): övünme yerine sorular, ayakları yere basan cümleler, güçlerini küçümse, kendinle dalga geç, hedeflerine ve hayat tarzına gerçekten ilgi göster; çok çabalama; odaklı göz teması, inkâr edenlerde koruyucu dokunuş. Bağ (Rahatlık): kendini açmaktan ve reddedilmekten korkar: iyi sorular sor, açıldığında güven ver (“seni ne motive eder?”, “senin en tuhaf/sevimli yanın ne?”, “nasıl bir çocuktun?”, “ailende en yakın olduğun kim?”). Kenetlenme (Bağlılık): idealist: hedeflerin, yaşadığın değerler ve heyecanlı bir hayatın olduğunu göster.",
+   "context": "“Ondan hoşlanıp hoşlanmadığından emin değilmiş gibi” yapmak bir oyundur; bu soruları ise dürüst merakla her ilişkide kullanabilirsin.",
+   "hook": "Merak → uyarılma → rahatlık → bağlılık.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-12",
+   "topic": "flort",
+   "title": "Social Butterfly (TJI): merak → uyarılma → bağlılık → rahatlık",
+   "front": "Social Butterfly için yazarın önerileri ve sorunlu kısımlar nelerdir?",
+   "back": "Ateşleme (Merak): çok sosyal olduğu için erkekler bunu ilgi sanır; her şeyi duymuştur. Cinsel ilgiye hemen iyi tepki vermez ama macera ister: yazar cesur ve fiziksel bir şey önerir (arkadaşlarınızla shot ısmarlamak, dans pistinde döndürmek), sonra hiçbir şey olmamış gibi normal davranmak. İvme (Uyarılma): hayatı, okulu, arkadaşları hakkında normal sorular; tatlı/ilginç bir şey söylediğinde hafif dokunuş. Bağ (Bağlılık): hafif, pozitif, ritmik sohbet içinde bir-iki derin konuyu keşfetmek; test edenlerin genelde içlerinde sakladığı bir-iki tutkusu vardır. Kenetlenme (Rahatlık): önce sen açıl, o açıldığında dinle ve güven ver; peşinden koştuğunu hissederse çekim kaybolur.",
+   "context": "SORUNLU: yazar bir kadını “omzuna atıp” kaldırdığını ve “hipnotize olduğu” için fiziksel olarak daha agresif olunabileceğini anlatır; yalnız kalındığında “fırsatı kaçırma” der. Bir yabancıyı rızası olmadan kaldırmak ya da “büyülendi” diye sınırı zorlamak tacizdir. Dokunuş her zaman onun açık karşılığına bağlıdır.",
+   "hook": "Merak → uyarılma → bağlılık → rahatlık; rızasız temas yok.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-13",
+   "topic": "flort",
+   "title": "Hopeful Romantic (NDI): uyarılma → merak → rahatlık → bağlılık",
+   "front": "Hopeful Romantic için yazarın önerileri nelerdir?",
+   "back": "Ateşleme (Uyarılma): hafif ama doğrudan, spesifik bir iltifat (“o elbise sana çok yakışmış”, “gülüşünü seviyorum”) ve söyledikten sonra bir an göz temasını tutmak. İvme (Merak): kendini az anlat, tamamen ona odaklan, onu sor. Bağ (Rahatlık): yatırım yapanı rahat tutmanın en iyi yolu asla cinsel baskı yapmamaktır. Rahatlık soruları: “arkadaş grubunda hangi rolü oynuyorsun, seni nasıl anlatırlar?”, “rahatlamak için ne yaparsın?”, “gizli zevklerin var mı?”, “en sevdiğin yer neresiydi, nereyi görmek istersin?” Kenetlenme (Bağlılık): hayatta bir yere gittiğini göster ve vizyonunda ona da yer olduğunu, yardımına ihtiyaç duyduğunu hissettir (“bir iş fikrim var, okuyup ne düşündüğünü söyler misin?”).",
+   "context": "SORUNLU: yazar “kendini az anlat, o kafasında senin hayali bir versiyonunu kursun, bozma” der. Birinin bilerek yanlış bir imaj kurmasına izin vermek, bu tipin dürüstlüğe verdiği önemle (kitabın kendi bölümü) çelişir. Merak yaratmak için gizemli kalmak yerine onu dinle, ama sorulduğunda kendini dürüstçe anlat.",
+   "hook": "Sorular harika; hayal satma.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-14",
+   "topic": "flort",
+   "title": "Cinderella (NJI): uyarılma → merak → bağlılık → rahatlık",
+   "front": "Cinderella için yazarın önerileri nelerdir?",
+   "back": "Ateşleme (Uyarılma): çok doğrudan, sıcak bir yaklaşım; tamamen ona odaklandığını hissetmeli (“içeri girdiğimde seni fark ettim, gözümü alamadım, sen kimsin?”). İvme (Merak): onu sor, kendini az anlat; çok hafif ve sıcak takılmalar güçlüdür ama azı yeter (ör. dans ederken yaptığı ciddi yüz ifadesine sevimli bir yorum). Bağ (Bağlılık): sohbet ikinizin geçmişi ve ortak deneyimleri, gelecek ve aynı yolda olmanız etrafında; yolu olan bir erkek gördüğünde o yolda olmak ister; katkısı duygusal destek ve ilhamdır: ona seni rahatlattığını, yanındayken dertlerini unuttuğunu söyle. Kenetlenme (Rahatlık): hafif, zahmetsiz, dürüst “yastık sohbeti”.",
+   "context": "SORUNLU: yazar bir öneride hiç konuşmadan gözlerine kilitlenmeyi, bakışını kaçırınca gözleriyle takip etmeyi önerir. Bakış kaçırmak çoğu zaman rahatsızlık sinyalidir; takip etmek ürkütücüdür. Gözünü kaçırırsa bırak.",
+   "hook": "Uyarılma → merak → bağlılık → rahatlık; kaçan bakışı takip etme.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-15",
+   "topic": "flort",
+   "title": "Private Dancer (TDR): bağlılık → rahatlık → uyarılma → merak",
+   "front": "Private Dancer için yazarın önerileri nelerdir?",
+   "back": "Ateşleme (Bağlılık): test eden olduğu için hemen odaklı ilgi onu gerer; basit, durumsal bir açılış (maç, ne içtiği), sonra hayatına geçiş: “buralı mısın?”, “burada ne yapıyorsun?”, “işin dışında ne yaparsın?” Sonra “neden” soruları (hemşireyse işinin nesini sevdiği); düşünce ve duygularını kendi düşünce ve duygularınla ilişkilendir, hedeflerini öğren. İvme (Rahatlık): her konu geçerli (seyahat, iş, okul, spor, köpeği); şimdilik cinsel hiçbir şey söyleme; onu bir takım arkadaşı olarak gör; mekânda dolaşın ya da birlikte bir etkinlik yapın. Bağ (Uyarılma): “biz” çerçevesi: bir takımsınız, yaptığınız şeyde başarılı olun; daha sıcak bakış. Kenetlenme (Merak): planlarını ve hedeflerini merak uyandıran bir dille anlat ve yardımını iste.",
+   "context": "SORUNLU: yazar “bilişsel uyumsuzluğu” kullanıp ilişkiden hiçbir zaman tam memnun olmadığını hissettirmeyi önerir ki o daha çok çabalasın. Bu, partneri sürekli yetersizlik hissiyle çalıştırmaktır: duygusal manipülasyondur. Yazarın aynı paragraftaki doğru kısmı: yaptıklarını içtenlikle takdir et ve birlikte yeni şeyler yapın.",
+   "hook": "Takdir et; yetersiz hissettirme.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-16",
+   "topic": "flort",
+   "title": "Seductress (TJR): bağlılık → rahatlık → merak → uyarılma",
+   "front": "Seductress için yazarın önerileri nelerdir?",
+   "back": "Ateşleme (Bağlılık, örnekle): onun olmak istediği kadının erkek versiyonu ol: özgüvenli, ifadeci; yazar bunun ya gerçekten o erkek olmakla ya da ilk birkaç dakika “rol yapmakla” olacağını söyler. Keskin ve esprili atışmayı sever; bunun için onay ihtiyacını %100 bırakmak gerekir. Replik yok: gözlerine bak, bedenini gevşet, dik dur; basit bir “merhaba” yeter. İvme (Rahatlık): ilk izlenimde özgüvenli ve ifadeci, birebirde alçakgönüllü ve ayakları yere basan: bu kontrast çok çekicidir; onunla iyi bir arkadaşla konuşur gibi konuş; kilit anlarda dikkatini geri çek. Bağ (Merak): tutkuyu coşkuyla anlat ama kendini övme. Kenetlenme (Uyarılma): hayatındaki her şeyi tutkuyla yap; onu asla kovalama.",
+   "context": "SORUNLU: yazar “onu kovalamaya devam etsin diye başka kadınlarla görüş ya da seçeneklerini açık tut” der. Kıskançlıkla motive etmek güveni aşındırır. Açık ilişki istiyorsan bunu dürüstçe konuş; strateji olarak kullanma.",
+   "hook": "Önce sen ol; kıskançlık oyunu yok.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-17",
+   "topic": "flort",
+   "title": "Connoisseur (NDR): rahatlık → bağlılık → uyarılma → merak",
+   "front": "Connoisseur için yazarın önerileri nelerdir?",
+   "back": "Ateşleme (Rahatlık): yeni tanıştığı birinin yanında rahat hissetmek nadirdir, bu yüzden çok güçlüdür. Spesifik, samimi bir iltifat; üç adım: önce göz göze gel ve seni görmesine izin ver; iltifatı bütün sıcaklığınla söyle; gülümse, başka yere bak ve bedenini hafifçe çevir (yazarın “fallback”i: baskıyı alır). İvme (Bağlılık): kendi ayakları üzerinde durmaktan gurur duyar; “neden” sorularıyla nasıl düşündüğünü öğren, kendi tutku ve hedeflerini paylaş. Bağ (Uyarılma): ortak hedefli fiziksel bir şey yapın; güçlü ve zayıf yanlarınızı konuşun. Kenetlenme (Merak): keşfedilecek daha çok şeyin olduğunu hissetmeli: ilginç bir hayat, sağlıklı bir sosyal çevre, sürekli öğrenmek; fikirlerini onunla konuş. Yazar bunu “sahteleme” tekniklerini bilerek vermediğini, uzun vadede işe yaramayacağını söyler.",
+   "context": "Kitap “yalnız kalınca kontrolü al” der: yalnız kalmak rıza değildir; onun açık isteğini gör.",
+   "hook": "Rahatlık → bağlılık → uyarılma → merak; katmanlı bir hayat.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-18",
+   "topic": "flort",
+   "title": "Modern Woman (NJR): rahatlık → bağlılık → merak → uyarılma",
+   "front": "Modern Woman için yazarın önerileri nelerdir?",
+   "back": "Ateşleme (Rahatlık): her tipte biraz Modern Woman vardır; dengelidir; ona göre her şey kiminle rahat hissettiğidir. Çok basit bir açılış: merhaba deyip adını sor ya da ortama dair bir yorum yap; göz göze gel. Biriyle birlikteyse ya görmezden gelir ya da açıkça söyler: kişisel alma. İvme (Bağlılık): yönü ve ilgi alanları olan bir erkek ister; şimdilik kendinle ilgili cümlelere odaklan (tuhaf film zevkin, çaldığın enstrüman, gergin olsan da başvurduğun bir iş). Bağ (Merak): artık onu öğrenme sırası: “en utanç verici anın?”, “kahramanın kim?”, “en sevdiğin söz?”, “kendini iyi hissetmek için hangi şarkıyı dinlersin, neden?” Kenetlenme (Uyarılma): ilişki ilerledikçe cinsel uyum ilişkinin temeli olarak sürer; onu çekici bulduğunu fark ettiğinde söyle.",
+   "context": "Bu bölümün soruları bu uygulamanın “AI’ye sor” ve senaryo pratikleri için harika bir bankadır.",
+   "hook": "Önce sen anlat, sonra onu merak et.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c21-q01",
+   "topic": "flort",
+   "q": "Yazarın dört tetik duygusu hangileridir?",
+   "opts": [
+    "Korku, öfke, sevinç, üzüntü",
+    "Merak, Rahatlık, Uyarılma, Bağlılık",
+    "Güven, saygı, sevgi, tutku",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "why": "Her biri bir iç sesle tarif edilir.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Duygu tetik dizisi"
+  },
+  {
+   "id": "pb-c21-q02",
+   "topic": "flort",
+   "q": "“İvme” evresi kabaca hangi zaman aralığıdır?",
+   "opts": [
+    "0–2 dk",
+    "2–20 dk",
+    "20 dk+ ve buluşma",
+    "Yakınlıktan sonra"
+   ],
+   "a": 1,
+   "why": "Ateşleme → İvme → Bağ → Kenetlenme.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Duygu tetik dizisi"
+  },
+  {
+   "id": "pb-c21-q03",
+   "topic": "flort",
+   "q": "Gerçekçiler hangi öğeyle başlar?",
+   "opts": [
+    "Heyecan (uyarılma + merak)",
+    "Duygusal uyum (rahatlık + bağlılık)",
+    "Cinsel uyum",
+    "Uyum gösterme"
+   ],
+   "a": 1,
+   "why": "İlişkiyi ortaklık olarak görürler.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Çizgiler arası"
+  },
+  {
+   "id": "pb-c21-q04",
+   "topic": "flort",
+   "q": "Connoisseur (NDR) duygu dizisi hangisi?",
+   "opts": [
+    "Rahatlık → Bağlılık → Uyarılma → Merak",
+    "Merak → Uyarılma → Rahatlık → Bağlılık",
+    "Uyarılma → Merak → Bağlılık → Rahatlık",
+    "Bağlılık → Rahatlık → Merak → Uyarılma"
+   ],
+   "a": 0,
+   "why": "İlk izlenimde rahatlık nadir ve güçlüdür.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-q05",
+   "topic": "flort",
+   "q": "Playette (TDI) duygu dizisi hangisi?",
+   "opts": [
+    "Uyarılma → Merak → Rahatlık → Bağlılık",
+    "Merak → Uyarılma → Rahatlık → Bağlılık",
+    "Merak → Uyarılma → Bağlılık → Rahatlık",
+    "Rahatlık → Bağlılık → Merak → Uyarılma"
+   ],
+   "a": 1,
+   "why": "Her şeyi duymuştur: önce merak.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-q06",
+   "topic": "flort",
+   "q": "Seductress (TJR) duygu dizisi hangisi?",
+   "opts": [
+    "Bağlılık → Rahatlık → Merak → Uyarılma",
+    "Bağlılık → Rahatlık → Uyarılma → Merak",
+    "Rahatlık → Bağlılık → Merak → Uyarılma",
+    "Merak → Uyarılma → Bağlılık → Rahatlık"
+   ],
+   "a": 0,
+   "why": "Örnekle bağlılık: onun erkek versiyonu ol.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-q07",
+   "topic": "flort",
+   "q": "Cinderella (NJI) duygu dizisi hangisi?",
+   "opts": [
+    "Uyarılma → Merak → Rahatlık → Bağlılık",
+    "Uyarılma → Merak → Bağlılık → Rahatlık",
+    "Merak → Uyarılma → Rahatlık → Bağlılık",
+    "Rahatlık → Bağlılık → Uyarılma → Merak"
+   ],
+   "a": 1,
+   "why": "Yastık sohbeti en sonda.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-q08",
+   "topic": "flort",
+   "q": "Private Dancer için yazarın “bilişsel uyumsuzluk” önerisi neden sorunludur?",
+   "opts": [
+    "Sorunlu değil",
+    "Partneri sürekli yetersizlik hissiyle çalıştırmak duygusal manipülasyondur",
+    "Çok pahalıdır",
+    "Sıkıcıdır"
+   ],
+   "a": 1,
+   "why": "Doğrusu içten takdir ve birlikte yeni şeyler yapmak.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-q09",
+   "topic": "flort",
+   "q": "İç süreç dili ne demektir?",
+   "opts": [
+    "Sadece olguları anlatmak",
+    "Hikâyeye ne hissettiğini ve düşündüğünü katmak",
+    "Sessiz kalmak",
+    "Soru sormamak"
+   ],
+   "a": 1,
+   "why": "Konuşmak değil iletişim kurmak.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Temeller"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c21-s01",
+   "topic": "flort",
+   "scene": "Kafede durumsal bir açılışla sohbet başladı; o hemşire olduğunu söylüyor. Gerçekçi bir tip gibi duruyor.",
+   "q": "Kitabın Private Dancer/Connoisseur önerisine uygun devam hangisi?",
+   "opts": [
+    "Hemen iltifat yağdırmak",
+    "“Bu işin en çok nesini seviyorsun?” diye sorup kendi işindeki benzer bir hissi paylaşmak",
+    "Cinsel bir şaka",
+    "Konuyu değiştirmek"
+   ],
+   "a": 1,
+   "why": "“Neden” sorusu + kendi düşünce ve duygun.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-s02",
+   "topic": "flort",
+   "scene": "Bir partide çok sosyal, herkesle konuşan bir kadın var. Ona yaklaşmak istiyorsun.",
+   "q": "Hangisi hem kitabın “macera” fikrine uyar hem saygılıdır?",
+   "opts": [
+    "Onu omzuna alıp götürmek",
+    "Grubuna katılıp eğlenceli bir şey önermek (kadeh kaldırmak, oyun); katılmazsa zorlamamak",
+    "Arkadaşlarından ayırmak",
+    "Sürekli takip etmek"
+   ],
+   "a": 1,
+   "why": "Macera evet; rızasız fiziksel temas hayır.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  },
+  {
+   "id": "pb-c21-s03",
+   "topic": "flort",
+   "scene": "İkinci buluşmada sessizce gözlerine bakıyorsun, o bakışını kaçırıyor.",
+   "q": "En doğru tepki hangisi?",
+   "opts": [
+    "Gözleriyle takip etmek",
+    "Bakışı bırakıp rahat bir konuya geçmek",
+    "Daha da yaklaşmak",
+    "“Neden kaçıyorsun?” diye üstüne gitmek"
+   ],
+   "a": 1,
+   "why": "Bakış kaçırma çoğu zaman rahatsızlık sinyali.",
+   "src": "DiCarlo, Bölüm 21 — Konuşma ustalığı ve Duygu Tetik Dizisi / Tip dizileri"
+  }
+ ]
+}

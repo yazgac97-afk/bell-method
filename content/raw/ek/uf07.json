@@ -1,0 +1,407 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf07-01",
+   "topic": "duygu",
+   "title": "En tehlikeli duygu",
+   "front": "Ekman öfkeyi neden belki de en tehlikeli duygu sayar?",
+   "back": "Öfkeliyken başkalarına kasten zarar verme olasılığı en yüksektir. Birinin öfkeli olduğunu ve neden öfkelendiğini bilirsen saldırısı, kendini kontrol edememesini kınasan bile anlaşılırdır; bilinen bir kışkırtma olmadan saldıran kişiyi tuhaf ya da deli sayarız. Öfkenin bir parçası kontrolü kaybetme riskidir: “Biliyorum söylememeliydim (vurmamalıydım) ama çok öfkeliydim, aklımı kaybettim.”",
+   "context": "",
+   "hook": "Öfke = kontrolü kaybetme riski.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-02",
+   "topic": "duygu",
+   "title": "Öfke eğitimi ve öfke tipleri",
+   "front": "Çocuklara öfke konusunda ne öğretilir ve yetişkinler öfkeyle nasıl tanımlanır?",
+   "back": "Çocuklara öfkeliyken anne-babaya ya da yetişkinlere fiziksel saldırmamaları, hatta öfkenin görünür izlerini kontrol etmeleri öğretilir. Kız ve erkek çocuklar farklı eğitilir: kızlara kimseye öfke göstermemeleri, erkeklere kışkırtılırsa akranlarına öfke göstermeleri öğretilir. Yetişkinler öfkeyi nasıl yönettikleriyle bilinir: için için yanan, fitili kısa, patlayıcı, sıcakkanlı/kafası kızgın, soğukkanlı.",
+   "context": "",
+   "hook": "Fitil uzunluğu insanları tanımlar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-03",
+   "topic": "duygu",
+   "title": "Öfke kaynağı 1: engellenme",
+   "front": "Engellenme öfkeyi nasıl tetikler? Öfkeyi artıran nedir?",
+   "back": "Bir faaliyetine ya da hedefine (belirli bir işte ya da hayatın genel yönünde) müdahale edilmesi. Müdahale edenin keyfi, haksız ya da kötü niyetle davrandığına inanırsan öfke daha olası ve yoğundur; seni bilerek engelliyor ya da yaptığının seni nasıl etkileyeceğini düşünmüyorsa, başka seçeneği olmadığını düşündüğün durumdan daha çok öfkelenirsin. Engel bir insan olmak zorunda değildir: bir nesneye ya da doğa olayına da öfkelenebilirsin, biraz mahcup hissetsen de.",
+   "context": "",
+   "hook": "Keyfi engel = daha çok öfke.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-04",
+   "topic": "duygu",
+   "title": "Öfkenin hedefleri",
+   "front": "Engelleyene karşı öfke hangi yollarla dışa vurulabilir?",
+   "back": "Engeli fiziksel ya da sözlü saldırıyla kaldırmak. Engelleyen senden güçlüyse bile öfke doğrudan ona gösterilebilir (küfür, dövmek); dolaylı olarak, o yokken bağırıp küfrederek; simgesel olarak, onu temsil eden bir şeye saldırarak; ya da daha güvenli bir hedefe, günah keçisine kaydırarak.",
+   "context": "",
+   "hook": "Patrona değil kapıya tekme: yer değiştirme.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-05",
+   "topic": "duygu",
+   "title": "Öfke kaynağı 2: fiziksel tehdit",
+   "front": "Fiziksel tehdit öfkeyi ne zaman, korkuyu ne zaman uyandırır?",
+   "back": "Tehdit eden önemsiz ve zarar veremeyecek kadar zayıfsa öfke yerine aşağılama; çok daha güçlüyse öfke yerine korku; güçler denkse öfke-korku karışımı daha olasıdır. Tepki saldırıp dövüşmek, sözle uyarmak ya da blöf yapmak, kaçmak olabilir; kaçarken bile öfke sürebilir.",
+   "context": "",
+   "hook": "Zayıf rakip → aşağılama, eşit → öfke+korku, güçlü → korku.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-06",
+   "topic": "duygu",
+   "title": "Öfke kaynağı 3: psikolojik incinme",
+   "front": "Hakaret ya da reddedilme ne zaman öfke uyandırır, ne zaman başka duygu?",
+   "back": "Seni inciten kişiyi bir biçimde önemsemelisin. Pek saymadığın birinin hakareti, asla arkadaş ya da sevgili düşünmeyeceğin birinin reddi en fazla aşağılama ya da şaşkınlık uyandırır. Çok önemsediğin biri incitirse öfke yerine ya da ona ek olarak üzüntü duyabilirsin. Bazen o kadar önemsersin ya da ona (veya kimseye) öfkelenemezsin ki davranışını kendi hatanla açıklarsın: öfke yerine suçluluk, yani kendine öfke. Kasten incitmiş gibi görünüyorsa öfke daha olasıdır.",
+   "context": "",
+   "hook": "Yabancının hakareti → küçümseme; sevdiğinin hakareti → üzüntü ya da suçluluk.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-07",
+   "topic": "duygu",
+   "title": "Öfke kaynağı 4: ahlaki öfke",
+   "front": "Ahlaki değerlerin çiğnenmesi nasıl öfke uyandırır?",
+   "back": "Biri başka birine ahlaksız saydığın şekilde davranırsa, doğrudan etkilenmesen de öfkelenebilirsin: bir yetişkinin çocuğu aşırı sert cezalandırması (ya da farklı değerlerle aşırı hoşgörülü davranması), evliliği “ölüm ayırana dek” sayan birinin eşini terk edene öfkesi, zengin birinin bile belirli grupların sömürülmesine ya da devletin müsrifleri şımartmasına öfkesi. Ahlaki öfke çoğu zaman kendini haklı görür (bu adı genelde katılmadığımız değerler için kullanırız). Toplumsal reformdan dua etmeye, suikastten terörizme kadar toplumsal ve siyasal eylemlerin önemli bir güdüsüdür.",
+   "context": "",
+   "hook": "Başkasına yapılan haksızlık da bizim öfkemiz olur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-08",
+   "topic": "duygu",
+   "title": "Öfke kaynağı 5-6: beklenti ve karşı öfke",
+   "front": "Öfkenin daha az önemli iki kaynağı nedir?",
+   "back": "Birinin beklentilerini karşılamaması: sana zarar vermesi gerekmez; en sık anne-babanın çocuğa sabırsızlık ve kızgınlığıdır. Ve birinin sana yönelttiği öfke: bazı insanlar öfkeye öfkeyle karşılık verir; özellikle öfkesinin görünür bir dayanağı yoksa ya da haksız görünüyorsa. Bunlar yalnızca örneklerdir: kişinin hayat öyküsüne göre her şey öfke uyandırabilir.",
+   "context": "",
+   "hook": "Söz dinlemeyen çocuk ve “sen bana nasıl bağırırsın!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-09",
+   "topic": "duygu",
+   "title": "Öfkenin bedensel duyumları",
+   "front": "Öfkede bedende neler olur?",
+   "back": "Darwin öfkenin fizyolojisini anlatırken Shakespeare’in V. Henry’sinden savaş çağrısını aktarır (kaplanı taklit et, damarları ger, kanı çağır, gözüne korkunç bir bakış ver, dişlerini sık, burun deliklerini aç). Kan basıncı artar, yüz kızarabilir, alındaki ve boyundaki damarlar belirginleşebilir; nefes değişir, beden dikleşir, kaslar gerilir, saldırgana doğru hafif bir hareket olur. Yoğun öfkede (hiddet) yerinde durmak imkânsızlaşabilir, vurma dürtüsü çok güçlüdür.",
+   "context": "",
+   "hook": "Kaplan kipi: kızaran yüz, şişen damar, dikleşen beden.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-10",
+   "topic": "duygu",
+   "title": "Öfke saldırı demek değildir",
+   "front": "Öfkeli kişi her zaman saldırır mı?",
+   "back": "Hayır. Yalnızca sözle öfkesini gösterebilir: bağırır, çığlık atar; daha kontrollüyse yalnızca kötü sözler söyler; daha da kontrollüyse sözünde ya da sesinde hiç belli etmez. Bazıları öfkeyi alışkanlıkla içeri, kendine çevirir; en fazla kışkırtanın ya da kendisinin hesabına şaka yapar. Bazı psikosomatik kuramlar, öfkesini ifade edemeyen ve kışkırtana değil kendine yönelenlerde bazı fiziksel hastalıkların görüldüğünü öne sürer; öfkeyi ifade etmeyi ve başkalarının öfkesine katlanmayı öğreten terapiler de vardır.",
+   "context": "",
+   "hook": "Öfke: yumruk, bağırış, sinsi söz ya da sessiz şaka.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-11",
+   "topic": "duygu",
+   "title": "Öfkenin yoğunluğu ve süresi",
+   "front": "Öfkenin yoğunluğu ve süresi bakımından insanlar nasıl farklılaşır?",
+   "back": "Hafif kızgınlıktan hiddete uzanır; yavaş yavaş birikebilir ya da birden tam güçle gelebilir. Fitili kısa olanlar kızgınlık aşamasından geçmeden patlar; bazıları ise ne olursa olsun (kendi gözünde) kızgınlıktan öteye geçmez. Öfkenin ne kadar sürdüğü de farklıdır: bazıları çabuk geçer; bazılarında saatlerce sürer, özellikle öfkeyi tam gösteremeden kışkırtma bittiyse.",
+   "context": "",
+   "hook": "Kısa fitil ve uzun kuyruk: patlama ve için için yanma.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-12",
+   "topic": "duygu",
+   "title": "Öfke karışımları",
+   "front": "Öfke hangi duygularla karışabilir?",
+   "back": "Hepsiyle: öfke-korku, öfke-üzüntü, öfke-iğrenme; ayrıca öfke-şaşkınlık ve aynı anda öfkeli ve mutlu olmak (alay ya da kendini beğenmişlik).",
+   "context": "",
+   "hook": "Öfke + mutluluk = kibirli gülüş.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-13",
+   "topic": "duygu",
+   "title": "Öfkeden keyif almak ya da korkmak",
+   "front": "Öfkeden keyif alanlar ve ondan korkanlar nasıldır?",
+   "back": "Bazıları tartışmadan, düşmanca karşılıklı laf atmadan, hatta yumruk yumruğa kavgadan zevk alır. Sert bir öfke alışverişi yakınlık kurabilir ya da yeniden kurabilir: bazı çiftler şiddete varan kavgaları hemen ardından tutku ve yakınlıkla izler; öfkeyle cinsel uyarılmanın birlikte yaşanması yaygın mı sadizme mi özgü bilinmez. Öfke bitince rahatlama hissetmek, öfkeden keyif almakla aynı şey değildir. Öte yandan birçok kişi öfkelenince kendine çok kızar; öfke hissetmemeyi ya da göstermemeyi hayat felsefesi yapar; öfkeden korkar, öfkelendiğinde üzülür, utanır ya da kendinden iğrenir. Genelde saldırı dürtüsünün kontrolünü kaybetmekten endişe ederler; bu endişe haklı ya da abartılı olabilir.",
+   "context": "",
+   "hook": "Kavgadan sonra barışan çift ve öfkesinden utanan kişi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-14",
+   "topic": "yuz",
+   "title": "Öfke üç bölgede görünmeli",
+   "front": "Öfke yüzde nasıl görünür ve diğer duygulardan önemli farkı nedir?",
+   "back": "Kaşlar iner ve birbirine çekilir, göz kapakları gerilir, göz sert ve delici bakar; dudaklar ya sıkıca bastırılmıştır ya da kare biçiminde açıktır. Önemli fark: üç bölgenin hepsinde değişim olmadıkça kişinin gerçekten öfkeli olup olmadığı belli değildir.",
+   "context": "",
+   "hook": "Öfke için üç anahtar da dönmeli.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-15",
+   "topic": "yuz",
+   "title": "Öfke kaşı",
+   "front": "Öfke kaşı korku kaşından nasıl ayrılır?",
+   "back": "İkisinde de kaşların iç uçları birbirine çekilir; ama öfkede kaş iner, korkuda kalkar. Öfkede kaş aşağı doğru açılı ya da düz biçimde inik görünebilir. İç uçların çekilmesi genelde kaşlar arasında dikey kırışıklıklar oluşturur. Öfkede alında yatay kırışıklık olmaz; varsa yüzün kalıcı çizgileridir.",
+   "context": "",
+   "hook": "Dikey çizgi = öfke; yatay çizgi = şaşkınlık/korku.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-16",
+   "topic": "yuz",
+   "title": "Yalnız öfke kaşının beş anlamı",
+   "front": "İnip birbirine çekilmiş kaş yüzün geri kalanı nötrken görülürse ne anlama gelebilir?",
+   "back": "Kişi öfkeli ama öfkesini kontrol etmeye ya da gizlemeye çalışıyor; hafifçe kızgın ya da öfke başlangıç aşamasında; ciddi bir ruh hâlinde; bir şeye yoğun biçimde odaklanmış ya da konsantre olmuş; ya da bir an görünüp hemen nötre dönüyorsa bir kelimeyi vurgulayan noktalama işareti.",
+   "context": "",
+   "hook": "Çatık kaş tek başına: öfke mi, odak mı, vurgu mu? Belirsiz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-17",
+   "topic": "yuz",
+   "title": "Öfke gözü",
+   "front": "Öfkede göz kapakları nasıldır?",
+   "back": "Kapaklar gerilir; göz delici, sert bakar. İki tür vardır: alt kapağın daha çok kalktığı dar göz ve daha az kalktığı geniş göz. İkisinde de üst kapak inik görünür; bu, inen kaşın üst kapağa bastırmasından kaynaklanır, bu yüzden bu göz görünümü kaş katılmadan olamaz. Gergin, kalkık alt kapak ve sert sabit bakış tek başına olabilir ama anlamı belirsizdir: hafif öfke mi, kontrol edilen öfke mi, odaklanma güçlüğü mü, konsantrasyon, kararlılık, ciddiyet mi?",
+   "context": "",
+   "hook": "Sert bakış = kaş + gergin alt kapak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-18",
+   "topic": "yuz",
+   "title": "İki öfke ağzı",
+   "front": "Öfkenin iki temel ağız türü nedir ve ne zaman görülür?",
+   "back": "Kapalı, dudak dudağa bastırılmış ağız: kişi fiziksel şiddet uygularken, birine bedenen saldırırken ya da bağırmamak, düşmanca bir şey söylememek için kendini tutarken. Açık, kare ağız: konuşurken, bağırırken ya da öfkeyi sözle dile getirirken.",
+   "context": "",
+   "hook": "Sıkılmış dudak: vurmak ya da susmak. Kare ağız: bağırmak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-19",
+   "topic": "yuz",
+   "title": "Yalnız öfke ağzı",
+   "front": "Öfke yalnızca ağızda görülürse ne anlama gelebilir?",
+   "back": "Belirsizdir. Bastırılmış dudaklar hafif öfke, kontrol edilen öfke, fiziksel efor (ağır bir şey kaldırmak) ya da konsantrasyon olabilir. Kare açık ağız da öfkesiz bağırma (maçta tezahürat) ya da bazı konuşma sesleri olabilir.",
+   "context": "",
+   "hook": "Ağır kutu kaldıran da dudaklarını bastırır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-20",
+   "topic": "yuz",
+   "title": "İki bölgede öfke belirsizdir",
+   "front": "Öfke yalnızca iki bölgede görünürse neden belirsizdir? Belirsizlik nasıl azalır?",
+   "back": "Şaşkınlık ve korku kaş/göz ya da göz/ağızla, iğrenme ağız/gözle, üzüntü ve mutluluk da iki bölgeyle açıkça gösterilebilir; yalnızca öfke iki bölgeyle sınırlıysa belirsiz kalır. Belirsizliği ses tonu, beden duruşu, el hareketleri, söylenen sözler ve bağlam azaltır: kişi kızgın olmadığını söylerken yumruklarını sıkıyorsa ya da hoşlanmayacağı bir şeyi söylediğin hemen sonra bu ifade geliyorsa öfke tahmini muhtemelen doğrudur. Bazıları öfkeyi kontrol ederken onu hep belirli bir bölgede gösterir; aile ve yakın arkadaşlar bunu öğrenebilir.",
+   "context": "",
+   "hook": "Yumruk sıkılıyken çatık kaş: belirsizlik biter.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-21",
+   "topic": "yuz",
+   "title": "Hafif ama üç bölgede öfke",
+   "front": "Öfkenin anlaşılması için her bölgede güçlü işaret gerekir mi?",
+   "back": "Hayır, her bölgede bir miktar kayıt yeterlidir. Kaş inmiş ama birbirine çekilmemiş, göz fırlak ve alt kapak gergin, alt yüzde hafif gerginlik (üst dudakta ve dudak köşelerinde hafif gerilme, alt dudakta öne çıkma, burun deliklerinde hafif açılma) birlikte öfkeyi açıkça gösterir. Aynı kaş ve göz, alt yüz katılmadan kontrol edilen öfke, hafif öfke, yoğun konsantrasyon ya da kararlılık olabilir.",
+   "context": "",
+   "hook": "Üç bölgede fısıltı, bir bölgede bağırıştan nettir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-22",
+   "topic": "yuz",
+   "title": "Öfkenin yoğunluğu",
+   "front": "Öfkenin yoğunluğu yüzde nasıl görünür?",
+   "back": "Göz kapaklarındaki gerginlik ve gözün fırlaklığı; dudakların ne kadar sıkı bastırıldığı (güçlü bastırmada alt dudağın altında şişlik ve çenede kırışma olur, hafifte olmaz ya da az olur); açık ağızlı öfkede ağzın açıklığı. Daha hafif öfke tek ya da iki bölgede de görülebilir ama o zaman hafif öfke mi, kontrol edilen yoğun öfke mi, yoksa öfkesiz konsantrasyon, kararlılık ya da şaşkınlık mı olduğu belli değildir.",
+   "context": "",
+   "hook": "Çenede portakal kabuğu = sert bastırılmış dudak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-23",
+   "topic": "yuz",
+   "title": "Öfke kolay maskelenir",
+   "front": "Öfke karışımlarında öfke mesajı neden çoğu zaman kaybolur?",
+   "back": "Öfke üç bölgede görünmezse belirsizleştiği için, bir ya da iki bölgede başka duygu gösteren karışımlarda öfke genelde diğer duygu tarafından bastırılır. Bu yüzden öfke kolay maskelenir: tek bir bölgeyi kontrol etmek ya da örtmek, öfke mesajının kesinliğini azaltmaya yeter. İki istisna: iğrenme-öfke karışımları ve iki duygunun her bölgede iç içe karıştığı karışımlar.",
+   "context": "",
+   "hook": "Tek bölgeyi sakla, öfke kaybolur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-24",
+   "topic": "yuz",
+   "title": "Öfke-iğrenme karışımı",
+   "front": "En yaygın öfke karışımı hangisidir ve nasıl görünür?",
+   "back": "Öfke-iğrenme. Her bölgede iki duygu karışabilir: ağız hem öfkedeki gibi bastırılmış hem iğrenmedeki gibi üst dudağı kalkık; burun kırışık; alt kapakta hem öfkenin gerginliği hem iğrenmenin torbalanması ve kıvrımları; üst kapak inik ve gergin; kaş öfke ile iğrenme arası, kısmen birbirine çekik. Mesajı: “Bana böyle iğrenç bir şeyi göstermeye nasıl cüret edersin!” Bölgelere ayrılmış türlerde kaş ve gözde öfke, ağızda iğrenme; ya da kaş ve gözde öfke, ağızda aşağılama.",
+   "context": "",
+   "hook": "“Nasıl cüret edersin!”: buruşuk burun + bastırılmış dudak + çatık kaş.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-25",
+   "topic": "yuz",
+   "title": "Öfke-şaşkınlık karışımı",
+   "front": "Kaş ve gözde öfke, ağızda şaşkınlık varsa ne görünür?",
+   "back": "Zaten öfkeliyken yeni, beklenmedik bir kışkırtma olduğunda görülebilir. Ama baskın mesaj şaşkınlık, şoktur; öfkenin de olduğu kesin değildir: çatık kaşın anlamlarından biri şaşkınlık/kafa karışıklığı olduğundan bu ifade şaşkın bir hayret de olabilir.",
+   "context": "",
+   "hook": "Çatık kaş + düşen çene: çoğu zaman “ne oluyor?!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-26",
+   "topic": "yuz",
+   "title": "Öfke-korku karışımı",
+   "front": "Öfke ile korku karışımı nasıl görünür? Hangi kombinasyon gerçek karışım değildir?",
+   "back": "Birçok kışkırtma ya da tehdit hem korku hem öfke uyandırır ve kişi durumla başa çıkmaya çalışırken uzun süre karışık kalabilir. Ağızda korku, kaş ve gözde öfke: öfke kısmı zayıftır, öfkesiz şaşkın ya da konsantre korku da olabilir. Kaş ve gözde korku, ağızda öfke (bastırılmış dudak): muhtemelen gerçek karışım değil, korkmuş kişinin çığlık atmamak için dudaklarını bastırıp korkusunu kontrol etmesidir.",
+   "context": "",
+   "hook": "Korkan göz + sıkılmış dudak = çığlığını yutan kişi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-27",
+   "topic": "yuz",
+   "title": "Tam öfke özeti",
+   "front": "Tam öfke ifadesinin ipuçlarını say.",
+   "back": "Kaşlar inik ve birbirine çekik; kaşlar arasında dikey çizgiler; alt kapak gergin, kalkık olabilir de olmayabilir de; üst kapak gergin, kaşın etkisiyle inik olabilir; gözler sert bakışlı, fırlak görünebilir; dudaklar ya sıkıca bastırılmış (köşeler düz ya da aşağı) ya da kare biçiminde açık ve gergin, bağırır gibi; burun delikleri açılabilir ama bu öfkeye özgü değildir, üzüntüde de olur; öfke üç bölgede görünmedikçe belirsizdir.",
+   "context": "",
+   "hook": "Çatık kaş, sert bakış, sıkılmış ya da kare ağız: üçü birden.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf07-q01",
+   "topic": "duygu",
+   "q": "Seni tehdit eden kişi senden çok daha güçlüyse kitaba göre en olası duygu nedir?",
+   "opts": [
+    "Öfke",
+    "Korku",
+    "Aşağılama",
+    "Şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Zayıf tehdit aşağılama, denk tehdit öfke-korku, güçlü tehdit korku uyandırır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-q02",
+   "topic": "duygu",
+   "q": "Pek saymadığın birinin hakareti genelde ne uyandırır?",
+   "opts": [
+    "Yoğun öfke",
+    "Aşağılama ya da şaşkınlık",
+    "Üzüntü",
+    "Suçluluk"
+   ],
+   "a": 1,
+   "why": "Psikolojik incinmeden öfkelenmek için kişiyi önemsemek gerekir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin deneyimi"
+  },
+  {
+   "id": "ek-uf07-q03",
+   "topic": "duygu",
+   "q": "Öfke kaşını korku kaşından ayıran nedir?",
+   "opts": [
+    "İç uçlar birbirine çekilmez",
+    "Öfkede kaş iner, korkuda kalkar",
+    "Öfkede yatay alın çizgileri olur",
+    "Fark yoktur"
+   ],
+   "a": 1,
+   "why": "İkisinde de iç uçlar yakınlaşır; yön farklıdır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-q04",
+   "topic": "duygu",
+   "q": "Öfke neden diğer duygulardan farklı olarak üç bölgede birden görünmelidir?",
+   "opts": [
+    "Çünkü çok kısa sürer",
+    "İki bölgeyle sınırlı öfke belirsizdir (konsantrasyon, kararlılık vb. olabilir)",
+    "Çünkü hep maskelenir",
+    "Çünkü yalnız ağızda görünür"
+   ],
+   "a": 1,
+   "why": "Yalnızca öfke iki bölgede belirsiz kalır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-q05",
+   "topic": "duygu",
+   "q": "Bastırılmış dudaklar tek başına neyi gösterebilir?",
+   "opts": [
+    "Yalnızca öfkeyi",
+    "Hafif ya da kontrol edilen öfke, fiziksel efor ya da konsantrasyon",
+    "Yalnızca korkuyu",
+    "Mutluluğu"
+   ],
+   "a": 1,
+   "why": "Ağır bir şey kaldırmak bile aynı ağzı yapar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-q06",
+   "topic": "duygu",
+   "q": "Öfke neden kolay maskelenir?",
+   "opts": [
+    "Çünkü ses tonunda görünmez",
+    "Tek bir bölgeyi kontrol etmek öfke mesajını belirsizleştirmeye yeter",
+    "Çünkü hep gülümsemeyle gelir",
+    "Çünkü mikro ifade olmaz"
+   ],
+   "a": 1,
+   "why": "Üç bölge gerektiği için tek bölgeyi örtmek yeter.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-q07",
+   "topic": "duygu",
+   "q": "Kaş ve göz korkulu, dudaklar sıkıca bastırılmış. Kitaba göre en olası yorum?",
+   "opts": [
+    "Gerçek öfke-korku karışımı",
+    "Korkan kişinin çığlığını bastırması",
+    "İğrenme",
+    "Mutluluk"
+   ],
+   "a": 1,
+   "why": "Kitap bu kombinasyonun muhtemelen korkuyu kontrol etme olduğunu söyler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf07-s01",
+   "topic": "duygu",
+   "scene": "Bir toplantıda müdür bütçe kesintisini açıklarken bir çalışanın kaşları çatılıyor, alt göz kapakları geriliyor; ağzı nötr. Bir şey söylemiyor ama masanın altında yumruğunu sıkıyor.",
+   "q": "Kitaba göre en doğru yorum hangisidir?",
+   "opts": [
+    "Sadece konsantre oluyor",
+    "Bağlam ve beden ipucu (yumruk) iki bölgeli öfkenin belirsizliğini azaltıyor: muhtemelen öfkeli",
+    "Korkuyor",
+    "Şaşırmış"
+   ],
+   "a": 1,
+   "why": "İki bölgeli öfke tek başına belirsizdir; bağlam ve yumruk sıkma belirsizliği azaltır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  },
+  {
+   "id": "ek-uf07-s02",
+   "topic": "duygu",
+   "scene": "Bir öğrenci zor bir matematik problemine bakarken kaşlarını çatıyor, dudaklarını hafifçe birbirine bastırıyor.",
+   "q": "Bu ifadenin en olası anlamı nedir?",
+   "opts": [
+    "Öfke",
+    "Konsantrasyon",
+    "Korku",
+    "İğrenme"
+   ],
+   "a": 1,
+   "why": "Çatık kaş ve bastırılmış dudak öfkesiz konsantrasyonda da görülür; bağlam bunu destekler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 7 — Öfke / Öfkenin görünüşü"
+  }
+ ]
+}

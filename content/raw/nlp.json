@@ -1,0 +1,236 @@
+{
+ "book": "nlp",
+ "cards": [
+  {
+   "id": "nlp-001",
+   "topic": "nlp",
+   "title": "NLP göz erişim fikri",
+   "front": "NLP'ye göre göz hareketleri neyi gösterir?",
+   "back": "Kişinin aklının nerede olduğunu: gördüğü, duyduğu ya da hissettiği bir şeyi mi hatırladığını. Tekniği psikologlar Grinder ve Bandler geliştirdi.",
+   "context": "Kitap bunu ayrı ele alınması gereken bir iletişim aracı olarak anlatır; yalan tespiti iddiası bilimsel olarak desteklenmedi (bkz. Wiseman kartı).",
+   "src": "Etkili Beden Dili — Aklın Nerede",
+   "anim": ""
+  },
+  {
+   "id": "nlp-002",
+   "topic": "nlp",
+   "title": "Görsel hatırlama: yukarı",
+   "front": "Kişi gördüğü bir şeyi hatırlarken gözleri nereye gider (NLP)?",
+   "back": "Yukarı doğru.",
+   "context": "Etkili Beden Dili'nin basit anlatımı; yön ayrıntısı kişiden kişiye değişebilir.",
+   "src": "Etkili Beden Dili — Aklın Nerede",
+   "anim": "eyes glance upward and hold briefly, head still"
+  },
+  {
+   "id": "nlp-003",
+   "topic": "nlp",
+   "title": "İşitsel hatırlama: yana",
+   "front": "Kişi duyduğu bir şeyi hatırlarken ne yapar (NLP)?",
+   "back": "Yana bakar ve sanki dinliyormuş gibi başını hafifçe yana eğer.",
+   "context": "",
+   "src": "Etkili Beden Dili — Aklın Nerede",
+   "anim": "eyes move sideways toward ear level, head tilts slightly to one side as if listening"
+  },
+  {
+   "id": "nlp-004",
+   "topic": "nlp",
+   "title": "His/duygu: sağ-aşağı",
+   "front": "Bir duyguyu ya da fiziksel hissi hatırlayan kişi nereye bakar (NLP)?",
+   "back": "Sağa ve aşağı doğru.",
+   "context": "Kitap yönü kişinin kendi sağı olarak verir.",
+   "src": "Etkili Beden Dili — Aklın Nerede",
+   "anim": "eyes look down and to the person's own right"
+  },
+  {
+   "id": "nlp-005",
+   "topic": "nlp",
+   "title": "İç konuşma: sol-aşağı",
+   "front": "İçinden kendi kendine konuşan kişi nereye bakar (NLP)?",
+   "back": "Sola ve aşağı doğru.",
+   "context": "",
+   "src": "Etkili Beden Dili — Aklın Nerede",
+   "anim": "eyes look down and to the person's own left"
+  },
+  {
+   "id": "nlp-006",
+   "topic": "nlp",
+   "title": "Canlı okumak neden zor?",
+   "front": "Göz erişim hareketlerini konuşma sırasında okumanın zorluğu nedir?",
+   "back": "Hareketler saniyeler içinde ve art arda gelir; canlı yakalamak zordur. Kayıt izlenirse söylenenle düşünülen arasındaki farkı görmek kolaylaşır.",
+   "context": "",
+   "src": "Etkili Beden Dili — Aklın Nerede",
+   "anim": ""
+  },
+  {
+   "id": "nlp-007",
+   "topic": "nlp",
+   "title": "Klasik şema: kurgu ve hatıra",
+   "front": "NLP uygulayıcılarının klasik şemasında sağ elini kullanan biri için yukarı-sağ ve yukarı-sol ne anlama gelir?",
+   "back": "Kişinin kendi yukarı-sağı kurgulanmış (hayal edilen) bir görüntü, yukarı-solu hatırlanan bir görüntü olarak yorumlanır. Sağa bakış kurgulanmış ses, sola bakış hatırlanan ses diye okunur.",
+   "context": "Karşıdan bakan gözlemci için yönler aynadaki gibi ters görünür. Bu bir iddiadır; aşağıdaki araştırma kartına bak.",
+   "src": "Wiseman ve ark. (2012), PLoS ONE 7(7): e40259 — giriş",
+   "anim": "eyes glance up and to the person's own right"
+  },
+  {
+   "id": "nlp-008",
+   "topic": "nlp",
+   "title": "Yalan iddiası nereden çıktı?",
+   "front": "'Yukarı-sağa bakan yalan söylüyor' fikri NLP'nin kurucularına mı ait?",
+   "back": "Hayır. Araştırmaya göre kurucular 'kurgulanmış' düşünceyi yalanla eşitlemedi; yalan yorumu sonradan yayıldı ve birçok uygulayıcı tarafından öğretildi.",
+   "context": "",
+   "src": "Wiseman ve ark. (2012), PLoS ONE — giriş",
+   "anim": ""
+  },
+  {
+   "id": "nlp-009",
+   "topic": "nlp",
+   "title": "Araştırma ne buldu?",
+   "front": "Wiseman ve arkadaşlarının 2012 çalışmaları NLP göz-yalan iddiası için ne buldu?",
+   "back": "Üç çalışmanın hiçbiri desteklemedi: yalan ve doğru söyleyenlerin göz hareketleri NLP kalıbına uymadı, NLP iddiasını öğrenen grup yalanı daha iyi yakalamadı, gerçek basın toplantılarında da fark çıkmadı.",
+   "context": "Sonuç: göz yönünü tek başına yalan işareti diye okuma. Hughes de bu tekniğin güvenilmez olduğunu söyler, ama kişiye özgü göz alışkanlıklarını (baz çizgisi) kullanır.",
+   "src": "Wiseman ve ark. (2012), PLoS ONE 7(7): e40259",
+   "anim": ""
+  },
+  {
+   "id": "nlp-010",
+   "topic": "nlp",
+   "title": "Doğru kullanım: baz çizgisi",
+   "front": "Göz hareketlerini en savunulabilir şekilde nasıl kullanırsın?",
+   "back": "Kişinin kendi normal bakış alışkanlığını (baz çizgisi) öğren ve sadece ondan sapmaları not et. Sapma bir soru sormak için nedendir, hüküm için değil.",
+   "context": "Hughes'un 'göz evi' ve GHT fikirleri bu mantıkla çalışır (Hughes, Bölüm 4).",
+   "src": "Hughes, Bölüm 4 — Gözler; Wiseman ve ark. (2012)",
+   "anim": ""
+  }
+ ],
+ "quiz": [
+  {
+   "id": "nlpq-01",
+   "topic": "nlp",
+   "q": "Etkili Beden Dili'ne göre kişi duyduğu bir şeyi hatırlarken ne yapar?",
+   "opts": [
+    "Yukarı bakar",
+    "Yana bakıp başını dinler gibi eğer",
+    "Sağ-aşağı bakar",
+    "Gözlerini kapatır"
+   ],
+   "a": 1,
+   "why": "Kitaba göre işitsel hatırlamada bakış yana kayar ve baş dinler gibi eğilir.",
+   "src": "Etkili Beden Dili — Aklın Nerede"
+  },
+  {
+   "id": "nlpq-02",
+   "topic": "nlp",
+   "q": "İçinden kendi kendine konuşan kişi kitaba göre nereye bakar?",
+   "opts": [
+    "Sağa ve aşağı",
+    "Yukarı",
+    "Sola ve aşağı",
+    "Karşıdakinin gözlerine"
+   ],
+   "a": 2,
+   "why": "Etkili Beden Dili iç konuşmayı sol-aşağı bakışla eşler.",
+   "src": "Etkili Beden Dili — Aklın Nerede"
+  },
+  {
+   "id": "nlpq-03",
+   "topic": "nlp",
+   "q": "Wiseman ve ark. (2012) NLP iddiasını öğrenen grubun yalan yakalama başarısı hakkında ne buldu?",
+   "opts": [
+    "Belirgin şekilde arttı",
+    "Kontrol grubundan farklı değildi",
+    "Azaldı",
+    "Sadece kadınlarda arttı"
+   ],
+   "a": 1,
+   "why": "İkinci çalışmada iki grup arasında anlamlı fark çıkmadı.",
+   "src": "Wiseman ve ark. (2012), PLoS ONE"
+  },
+  {
+   "id": "nlpq-04",
+   "topic": "nlp",
+   "q": "Göz hareketlerini en güvenli şekilde nasıl yorumlarsın?",
+   "opts": [
+    "Yukarı-sağ = yalan",
+    "Kişinin baz çizgisinden sapmaları not edip soru sorarak",
+    "Sadece solaklarda yorumlayarak",
+    "Hiçbir zaman bakmayarak"
+   ],
+   "a": 1,
+   "why": "Tek bir yön yalan işareti değildir; kişinin kendi normalinden sapma bir soru için nedendir.",
+   "src": "Hughes, Bölüm 4; Wiseman ve ark. (2012)"
+  },
+  {
+   "id": "nlpq-05",
+   "topic": "nlp",
+   "q": "NLP'nin kurucuları 'kurgulanmış' görüntüye bakışı nasıl görüyordu?",
+   "opts": [
+    "Kesin yalan işareti",
+    "Yalanla eşit görmüyorlardı",
+    "Sadece suçlularda geçerli",
+    "Hiç tanımlamamışlardı"
+   ],
+   "a": 1,
+   "why": "Makale, kurucuların kurgulanmış düşünceyi yalan saymadığını; bu yorumun sonradan yaygınlaştığını belirtir.",
+   "src": "Wiseman ve ark. (2012), PLoS ONE"
+  },
+  {
+   "id": "nlp-q01",
+   "topic": "gozler",
+   "q": "NLP göz erişim fikrine göre göz hareketleri neyi gösterir?",
+   "opts": [
+    "Kişinin yalan söylediğini",
+    "Aklının nerede olduğunu: gördüğü, duyduğu ya da hissettiği bir şeyi mi hatırladığını",
+    "Kişinin zekâsını",
+    "Yorgunluğu"
+   ],
+   "a": 1,
+   "why": "Teknik Grinder ve Bandler’a dayanır.",
+   "src": "Etkili Beden Dili — Aklın Nerede"
+  },
+  {
+   "id": "nlp-q02",
+   "topic": "gozler",
+   "q": "Kartlardaki şemaya göre his/duygu erişiminde bakış nereye gider?",
+   "opts": [
+    "Yukarı",
+    "Yana",
+    "Sağa ve aşağı",
+    "Sola ve aşağı"
+   ],
+   "a": 2,
+   "why": "İç konuşma sola-aşağı.",
+   "src": "Etkili Beden Dili — Aklın Nerede"
+  },
+  {
+   "id": "nlp-q07",
+   "topic": "gozler",
+   "q": "Göz erişim ipuçlarını canlı okumak neden zordur?",
+   "opts": [
+    "Çok yavaştırlar",
+    "Saniyeler içinde ve art arda gelirler",
+    "Herkeste aynıdırlar",
+    "Sadece karanlıkta görülürler"
+   ],
+   "a": 1,
+   "why": "Kayıt izlemek farkı görmeyi kolaylaştırır.",
+   "src": "Etkili Beden Dili — Aklın Nerede"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "nlps-01",
+   "topic": "nlp",
+   "scene": "Bir aday mülakatta önceki işini anlatırken sürekli sağ tarafa bakıyor. 'Maaşınız neydi?' sorusunda bir an yukarı-sağa bakıp cevap veriyor.",
+   "q": "En savunulabilir yorum hangisi?",
+   "opts": [
+    "Kesin yalan söylüyor",
+    "Bu bakış tek başına bir şey kanıtlamaz; baz çizgisine göre değerlendirip gerekirse açık bir soru sor",
+    "Görsel hafızası güçlü",
+    "Solaktır"
+   ],
+   "a": 1,
+   "why": "Araştırmalar yukarı-sağ bakışın yalanı göstermediğini buldu. Değerli olan, kişinin kendi normalinden sapmadır ve bu bile sadece soru sormak için bir nedendir.",
+   "src": "Wiseman ve ark. (2012); Hughes, Bölüm 4"
+  }
+ ]
+}

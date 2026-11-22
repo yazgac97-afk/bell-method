@@ -1,0 +1,258 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf03-01",
+   "topic": "temel",
+   "title": "Altı birincil duygu",
+   "front": "Son otuz yılda yüz ifadeleriyle ilişkili duygu sözcüklerini araştıran her araştırmacının bulduğu duygular hangileridir?",
+   "back": "Mutluluk, üzüntü, şaşkınlık, korku, öfke ve iğrenme. Utanç ve heyecan gibi başka duygular da yüzde görünüyor olabilir ama henüz o kadar sağlam gösterilmemiştir. Kitap bu altı duygunun yanında bunların 33 farklı karışımını da gösterir.",
+   "context": "Ekman sonraki çalışmalarında aşağılamayı (contempt) da evrensel listeye ekledi; Emotions Revealed bölümünde gelecek.",
+   "hook": "Altı + 33 karışım = yüzün repertuvarının büyük kısmı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz hangi duyguları gösterir"
+  },
+  {
+   "id": "ek-uf03-02",
+   "topic": "temel",
+   "title": "Hangi duyguların okunabildiği nasıl bulunur",
+   "front": "Yüzden hangi duyguların okunabildiği tipik olarak nasıl araştırılır?",
+   "back": "Gözlemcilere yüz fotoğrafları gösterilir, hazır bir listeden ya da serbestçe duygu sözcüğü seçmeleri istenir. Örneğin gözlemcilerin %80’i bir yüze “korkmuş” diyorsa o duygu okunabiliyor demektir; başka bir yüzde (“ilgisizlik”) anlaşma olmayabilir.",
+   "context": "",
+   "hook": "Fotoğraf + sözcük listesi + uzlaşma oranı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz hangi duyguları gösterir"
+  },
+  {
+   "id": "ek-uf03-03",
+   "topic": "temel",
+   "title": "Doğruluk nasıl test edilir",
+   "front": "Yüzden yapılan duygu yargılarının doğru olup olmadığı nasıl test edilir?",
+   "back": "Araştırmacı, duygusal deneyimini bildiği kişileri çekip gözlemcilere gösterir; gözlemcinin yargısı bilinen deneyime uyuyorsa doğruluk kanıtlanır. Çoğu çalışma bu bilgi hatalı olduğu için sonuçsuz kaldı; ama elli yıllık deneylerin analizinde yüzden doğru yargı yapılabildiğine dair tutarlı ve kesin kanıt bulundu.",
+   "context": "",
+   "hook": "Bilinen duygu + yabancı gözlemci = doğruluk testi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yargılar doğru mu"
+  },
+  {
+   "id": "ek-uf03-04",
+   "topic": "temel",
+   "title": "Doğruluk deneyleri",
+   "front": "Ekman’ın laboratuvarındaki hangi deneyler yüz yargılarının doğru olduğunu gösterdi?",
+   "back": "Psikiyatri hastalarının hastaneye yatışta ve taburculukta çekilen fotoğrafları: eğitimsiz gözlemciler hangisinin yatış hangisinin taburculuk olduğunu, başka gözlemciler de hangisinin daha nahoş olduğunu doğru bildi. Stres görüşmesindeki psikiyatri asistanlarının stresli anlardaki yüzleri daha nahoş bulundu. Üniversite öğrencilerinin ameliyat filmi mi gezi filmi mi izledikleri yüzlerinden doğru anlaşıldı. Kasıtlı olarak gösterilen duygular da doğru okunabiliyor.",
+   "context": "",
+   "hook": "Hastane girişi/çıkışı, stres görüşmesi, ameliyat/gezi filmi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yargılar doğru mu"
+  },
+  {
+   "id": "ek-uf03-05",
+   "topic": "temel",
+   "title": "Darwin ve evrensellik",
+   "front": "Darwin yüz ifadeleri hakkında ne iddia etmişti ve bugünkü sonuç nedir?",
+   "back": "Yüz ifadelerinin evrensel, biyolojik ve evrimin ürünü olduğunu; her kültürde ayrı öğrenilmediğini. Sonradan birçok yazar karşı çıktı; ama yeni araştırmalar en azından bu kitaptaki duyguların yüz görünüşünün evrensel olduğunu kesin biçimde gösterdi. Kültürler bu ifadelerin ne zaman gösterildiğinde farklılaşır.",
+   "context": "",
+   "hook": "Darwin haklıydı: yüz dili kültüre göre değişmez, kuralları değişir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-06",
+   "topic": "temel",
+   "title": "Japon-Amerikan deneyi",
+   "front": "Japon ve Amerikalı öğrencilerle yapılan stres filmi deneyi neyi gösterdi?",
+   "back": "Öğrenciler stres yaratan filmleri bazen yalnız, bazen kendi kültüründen bir araştırma görevlisiyle konuşarak izledi. Yalnızken Japonların ve Amerikalıların yüz kas hareketleri neredeyse aynıydı. Başkası varken (gösterim kuralları devreye girince) ifadeler pek örtüşmedi: Japonlar nahoş duygularını daha çok maskeledi. Evrensel olan her duygunun kendine özgü görünüşü, kültürden kültüre değişen ise yönetme kurallarıdır.",
+   "context": "",
+   "hook": "Yalnızken aynı yüz, birlikteyken farklı maske.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-07",
+   "topic": "temel",
+   "title": "Beş ülke ve Izard",
+   "front": "Farklı ülkelerde fotoğraf yargılama deneyi neyi buldu?",
+   "back": "ABD, Japonya, Şili, Arjantin ve Brezilya’daki gözlemciler altı duygudan birini seçti; aynı yüzler dil ve kültürden bağımsız olarak aynı duyguya atandı. Carroll Izard aynı dönemde bağımsız olarak sekiz kültürde aynı kanıtı buldu.",
+   "context": "",
+   "hook": "Rio’da da Tokyo’da da öfke öfke.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-08",
+   "topic": "temel",
+   "title": "Medya açığı ve Yeni Gine",
+   "front": "Bu bulgulardaki “medya açığı” neydi ve nasıl kapatıldı?",
+   "back": "Tüm katılımcılar filmler, televizyon ve dergiler aracılığıyla birbirlerinin ifadelerini öğrenmiş ya da aynı oyuncuları taklit etmiş olabilirdi. Bu yüzden medyayla ve dış dünyayla hiç ya da çok az teması olan, Yeni Gine’nin Güneydoğu Yaylaları’ndaki insanlarla çalışıldı. Onlara üç fotoğraf gösterilip bir duygu hikâyesi okundu (“Birinin annesi öldü”) ve uyan fotoğrafı göstermeleri istendi: diğer kültürlerle aynı yüzleri seçtiler.",
+   "context": "",
+   "hook": "Annesi ölen kişinin yüzünü Yeni Gine’de de herkes aynı seçti.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-09",
+   "topic": "yuz",
+   "title": "Yeni Gine istisnası: korku ve şaşkınlık",
+   "front": "Yeni Gine deneylerinde hangi tek istisna çıktı?",
+   "back": "Yeni Gineliler korku ve şaşkınlık yüzlerini birbirinden ayırt etmedi. Hikâyeye uygun duyguyu kendi yüzlerinde göstermeleri istendiğinde de aynı yüzleri ürettiler; yalnızca korku ve şaşkınlık birbirine karıştı.",
+   "context": "Korku-şaşkınlık ayrımı 4. ve 5. bölümün ana konusudur.",
+   "hook": "Korku ve şaşkınlık: Yeni Gine’de bile karışan ikiz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-10",
+   "topic": "temel",
+   "title": "Heider ve diğer kanıtlar",
+   "front": "Evrenselliği başka kimler doğruladı?",
+   "back": "Kuşkucu olan Karl ve Eleanor Heider, Yeni Gine’nin batısındaki (Batı İrian) daha da yalıtılmış bir kültürde aynı deneyleri yaptı ve evrensellik kanıtı buldu. Etolog Eibl-Eibesfeldt çok farklı yöntemlerle aynı sonuca vardı.",
+   "context": "",
+   "hook": "Kuşkucular bile aynı sonucu buldu.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-11",
+   "topic": "duygu",
+   "title": "Kültürler neyde farklılaşır",
+   "front": "Birincil duyguların yüz görünüşü evrenselse kültürler hangi iki konuda farklılaşır?",
+   "back": "Duyguyu neyin tetiklediği: farklı kültürlerde insanlar farklı şeylerden iğrenir ya da korkar. Ve yüzü yönetme kuralları: iki kültürde de yakınının ölümünde üzüntü hissedilir ama birinde baş yas tutanların yüzlerini hafif mutlu bir ifadeyle maskelemesi beklenebilir.",
+   "context": "",
+   "hook": "Aynı yüz, farklı tetik ve farklı kural.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-12",
+   "topic": "yuz",
+   "title": "Yüz Atlası nasıl kuruldu",
+   "front": "Ekman ve ekibi Yüz Atlası’nı nasıl oluşturdu?",
+   "back": "Darwin, Duchenne (Fransız anatomist), Huber ve Plutchik’in yazdıklarından tüm yüz kaslarını ve altı duyguyu içeren bir tablo kurdular; boşlukları Silvan Tomkins’le birlikte kültürler arası bulgular ve ortak izlenimlerle doldurdular. Sonra modellerden belirli kasları oynatmalarını isteyip yüzün bağımsız hareket edebilen üç bölgesini ayrı ayrı fotoğrafladılar.",
+   "context": "",
+   "hook": "Kas tablosu + üç bölge fotoğrafı = Atlas.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz Atlası"
+  },
+  {
+   "id": "ek-uf03-13",
+   "topic": "yuz",
+   "title": "Yüzün üç bölgesi",
+   "front": "Atlas’ta yüz hangi üç bağımsız bölgeye ayrılır?",
+   "back": "1) Kaş/alın, 2) gözler/göz kapakları ve burun kökü, 3) alt yüz: yanaklar, ağız, burnun çoğu ve çene. Her duygu için en az bir bölgede birden fazla Atlas fotoğrafı vardır: örneğin şaşkınlık için bir kaş/alın, bir göz/kapak, ama dört farklı alt yüz fotoğrafı.",
+   "context": "Bundan sonraki her duygu bölümü bu üç bölgeyi tek tek işler; videolarımız da yakın plan bu üç bölgeyi gösterir.",
+   "hook": "Üç kat: alın katı, göz katı, ağız katı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz Atlası"
+  },
+  {
+   "id": "ek-uf03-14",
+   "topic": "temel",
+   "title": "Atlas’ın deneyimsel geçerliliği",
+   "front": "Atlas’ın deneyimsel geçerliliği hangi iki deneyle sınandı?",
+   "back": "1) Japon ve Amerikalı öğrencilerin gezi filmi (ilginç, hoş, orta mutluluk) ve ameliyat filmi (iğrenme, acı, korku, üzüntü, şaşkınlık) sırasındaki videoları ağır çekimde, üç bölge için üç ayrı teknisyen tarafından ölçüldü (bir dakikalık video için yaklaşık beş saat). Atlas iki durumu net ayırdı, iki kültürde de aynı başarıyla. 2) Kalp hızı ölçümleri: Atlas’ın şaşkınlık ve iğrenme dediği anlarda beklenen farklı kalp hızı örüntüleri görüldü.",
+   "context": "",
+   "hook": "Gezi mi ameliyat mı? Atlas yüzden bildi; kalp de doğruladı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz Atlası"
+  },
+  {
+   "id": "ek-uf03-15",
+   "topic": "temel",
+   "title": "Atlas’ın sosyal geçerliliği",
+   "front": "Atlas’ın sosyal geçerliliği nasıl sınandı?",
+   "back": "3) Farklı araştırmacıların çektiği ve gözlemcilerin hangi duyguyu gösterdiği konusunda anlaştığı fotoğraflarda, Atlas ölçümleri gözlemcilerin gördüğü duyguyu büyük başarıyla tahmin etti. 4) Diş hekimliği ve hemşirelik öğrencilerinin kasıtlı olarak gösterdiği altı duygunun hangisi olduğunu Atlas doğru tahmin etti. Deneyimsel ve sosyal geçerlilik ayrı sınanmalıdır çünkü her zaman hissettiğimiz gibi görünmeyiz.",
+   "context": "",
+   "hook": "Hem “ne hissediyor” hem “ne görüyoruz” testi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz Atlası"
+  },
+  {
+   "id": "ek-uf03-16",
+   "topic": "temel",
+   "title": "Hjortsjö’nün bağımsız atlası",
+   "front": "İsveçli anatomist Hjortsjö’nün çalışması neden önemlidir?",
+   "back": "Ekman’dan habersiz, çok farklı bir yöntemle (kendi yüzündeki her kası kasıp fotoğraflayarak ve hangi duyguyu gösterdiğine kendisi karar vererek) bir atlas çıkardı. Karşılaştırınca iki atlasın neredeyse tamamen örtüştüğü görüldü. Dört deney ve bu bağımsız keşif birlikte Atlas’ın geçerliliğini güçlü biçimde destekler; kitaptaki fotoğraflar en iyi desteklenen kısımlardır, hikâyenin yalnızca bir kısmını anlatıyor olabilirler.",
+   "context": "",
+   "hook": "İki farklı yol, aynı harita.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz Atlası"
+  },
+  {
+   "id": "ek-uf03-17",
+   "topic": "yalan",
+   "title": "Sızıntı araştırması",
+   "front": "Yüzün “sızdırıp sızdırmadığı” nasıl araştırıldı?",
+   "back": "Önce, sonradan yaşanan olaylardan görüşmeciyi yanılttıkları anlaşılan psikiyatri hastalarının görüşme filmleri incelendi; buradan sözsüz sızıntı kuramı doğdu. Sonra katılımcıların çok nahoş stres filmleri izleyip görüşmeciye filmin hoş olduğunu ve keyif aldıklarını inandırmaya çalıştığı görüşmelerle test edildi. Bulgular hipotezlerle tutarlı ama çalışma tamamlanmadığından 11. bölüm (Yüzde Aldatma) temkinli okunmalıdır.",
+   "context": "Telling Lies bu çalışmanın sonuçlarını ayrıntılı verir (modülün üçüncü kitabı).",
+   "hook": "Nahoş film, “çok güzeldi” yalanı, yüzde sızan gerçek.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Kontrol ve sızıntı araştırması"
+  },
+  {
+   "id": "ek-uf03-18",
+   "topic": "duygu",
+   "title": "Duygu deneyimi bölümleri",
+   "front": "Her duygu bölümündeki “… deneyimi” kısımları neye dayanır ve nasıl değerlendirilmeli?",
+   "back": "Bilimsel literatür her duyguyu neyin tetiklediği, yoğunluk farkları, duyumların farkı ve kişinin ne yapacağı gibi temel sorulara az eğilmişti; en yararlı kaynaklar Darwin ve Tomkins’ti. Çoğu yazarların kendi deneyimlerinden ve yıllarca düşünmelerinden çıkarıldı; arkadaşlar ve meslektaşlar kendi hayatlarına uyduğunu doğruladı. Okur kendi ve arkadaşlarının deneyimiyle karşılaştırmalı: sana uymuyor ama arkadaşlarına uyuyorsa, o duyguyu senin özel bir biçimde yaşadığını keşfetmişsindir.",
+   "context": "",
+   "hook": "Kendi deneyiminle karşılaştır: farkın, senin imzan.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Duygunun deneyimi"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf03-q01",
+   "topic": "temel",
+   "q": "Japon-Amerikan deneyinde Japonlar ve Amerikalılar yalnız izlerken ifadeleri nasıldı?",
+   "opts": [
+    "Çok farklı",
+    "Neredeyse aynı",
+    "Japonlar hiç ifade göstermedi",
+    "Amerikalılar maskeledi"
+   ],
+   "a": 1,
+   "why": "Yalnızken ifadeler neredeyse aynıydı; fark başkası varken gösterim kurallarıyla ortaya çıktı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-q02",
+   "topic": "temel",
+   "q": "Yeni Gine’de hangi iki duygu birbirine karıştı?",
+   "opts": [
+    "Öfke ve iğrenme",
+    "Korku ve şaşkınlık",
+    "Üzüntü ve korku",
+    "Mutluluk ve şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Tek istisna korku ve şaşkınlığın ayırt edilmemesiydi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-q03",
+   "topic": "temel",
+   "q": "Evrenselliği sınamak için neden Yeni Gine’de çalışıldı?",
+   "opts": [
+    "Dil kolaylığı için",
+    "Medyaya maruz kalmamış, görsel olarak yalıtılmış insanlar gerektiği için",
+    "Ucuz olduğu için",
+    "Darwin orada çalıştığı için"
+   ],
+   "a": 1,
+   "why": "Medya üzerinden öğrenilmiş ifadeler olasılığını dışlamak için.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  },
+  {
+   "id": "ek-uf03-q04",
+   "topic": "temel",
+   "q": "Atlas yüzü hangi üç bölgeye ayırır?",
+   "opts": [
+    "Alın, burun, çene",
+    "Kaş/alın; göz/kapak/burun kökü; alt yüz",
+    "Sağ yüz, sol yüz, orta",
+    "Gözler, ağız, kulaklar"
+   ],
+   "a": 1,
+   "why": "Bağımsız hareket edebilen üç bölge.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Yüz Atlası"
+  },
+  {
+   "id": "ek-uf03-q05",
+   "topic": "temel",
+   "q": "Kültürler duyguların hangi yönünde farklılaşır?",
+   "opts": [
+    "Yüz görünüşünde",
+    "Tetikleyicilerde ve yüzü yönetme kurallarında",
+    "Kas yapısında",
+    "Hiçbirinde"
+   ],
+   "a": 1,
+   "why": "Görünüş evrenseldir; tetikleyiciler ve gösterim kuralları kültüre göre değişir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 3 — Yüz ifadeleri üzerine araştırmalar / Evrensel ifadeler"
+  }
+ ],
+ "scenarios": []
+}

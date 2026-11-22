@@ -1,0 +1,292 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf12-01",
+   "topic": "yuz",
+   "title": "Neden herkesin ifadesi biraz farklı",
+   "front": "Evrensel haritalar varken bireylerin ifadeleri neden farklılaşır?",
+   "back": "Üç nedenle: durağan sinyaller (elmacık kemiklerinin yüksekliği, gözlerin derinliği, deri altı yağ, kasların tam bağlandığı yerler); kişisel deneyim (herkes aynı şeylere öfkelenmez); ve kişisel gösterim kuralları (çocuklukta öğrenilen, kültürce paylaşılmayan yüz yönetme alışkanlıkları). Bölüm özellikle kişisel kuralların abartılmasından doğan karakteristik stillerle ilgilenir.",
+   "context": "",
+   "hook": "Kemik, geçmiş ve aile kuralı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Bireysel farklar"
+  },
+  {
+   "id": "ek-uf12-02",
+   "topic": "yuz",
+   "title": "Özel ve genel kişisel kurallar",
+   "front": "Kişisel gösterim kuralları ne kadar dar ya da geniş olabilir?",
+   "back": "Yalnızca belirli bir durumdaki belirli bir duyguyla ilgili olabilir (babana ya da tüm otorite figürlerine öfkelenince yüzünde göstermemek); ya da çok abartılı ve genel: öfkeyi hiç göstermemek, hatta hissedilen hiçbir duyguyu yüzde göstermemek. Bu kurallar yüzde karakteristik bir hava yaratabilir. Stiller en uç biçimleriyle anlatılır; çoğu kişide hafif, bazı durumlarda, stres altında ya da hayatın belirli dönemlerinde görülür.",
+   "context": "",
+   "hook": "Dar kural: “babama kızmam”; geniş kural: “hiç belli etmem”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Bireysel farklar"
+  },
+  {
+   "id": "ek-uf12-03",
+   "topic": "yuz",
+   "title": "Saklayıcı (withholder)",
+   "front": "Saklayıcı yüz stili nedir?",
+   "back": "Yüzü nadiren ne hissettiğini gösteren kişi; kasten kandırmaya ya da gizlemeye çalışmaz, duyguları yüzüne pek yansımaz. Önemli olan durağan özellikler (iri göz, belirgin elmacık) değil hızlı sinyallerdir: yüzünü oynatıyor musun, oynatmıyor musun? Koyu, kalın kaşlar ifadeyi daha görünür kılsa da asıl etken bu değildir. Saklayıcılar çoğunlukla bunu bilir ama her zaman değil.",
+   "context": "",
+   "hook": "Kilitli kasa: his var, yüz yok.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-04",
+   "topic": "yuz",
+   "title": "Açığa vuran (revealer)",
+   "front": "Açığa vuran yüz stili nedir?",
+   "back": "Ne hissettiği her zaman yüzünde yazan kişi; çocuklar gibi ifadesini ayarlayamaz. Bu bazen onu ya da seni utandırır; kültürel gösterim kurallarını sık sık çiğner. Genelde bunun farkındadır, duygularını gösterdiği için başı derde girdiğini bilir ve elinden bir şey gelmediğini söyler.",
+   "context": "",
+   "hook": "Açık kitap: her şey yüzde.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-05",
+   "topic": "yuz",
+   "title": "Farkında olmadan ifade eden (unwitting)",
+   "front": "Farkında olmadan ifade eden kişi nasıldır?",
+   "back": "Bir duyguyu gösterirken gösterdiğini bilmez. Başkasının öfkesini (korkusunu, üzüntüsünü) nasıl anladığını merak eder; arkadaşı böyleyse “nereden bildin?” diye sorar. Genelde bir ya da iki duyguda uzmanlaşır.",
+   "context": "",
+   "hook": "“Kızgın olduğumu nereden anladın?”",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-06",
+   "topic": "yuz",
+   "title": "Boş ifade eden (blanked)",
+   "front": "Boş ifade eden kişi nasıldır?",
+   "back": "Bir duyguyu yüzünde gösterdiğinden emindir ama başkalarına yüzü nötr ya da tamamen belirsiz görünür. Belirli bir duyguda uzmanlaşır. Başkalarının “sesin gibi görünmüyorsun”, “yüzün söylediğine uymuyor” gibi yorumlarından öğrenebilir; ama Ekman’ın tahminine göre çoğu farkında değildir.",
+   "context": "",
+   "hook": "“Çok kızgındım!” — yüz ise bomboş.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-07",
+   "topic": "yuz",
+   "title": "Yerine ifade eden (substitute)",
+   "front": "Yerine ifade eden kişi nasıldır? Ekman onları nasıl ikna etti?",
+   "back": "Bir duygunun görünüşünü farkında olmadan başka bir duygunun yerine koyar: öfkeliyken iğrenmiş ya da üzgün, üzgünken öfkeli görünür; kendini hissettiği gibi göründüğünü sanır. Öfkeliyken çekilmiş videoları gösterilip üzgün göründükleri söylendiğinde inkâr ettiler; ancak videoyu izleyen çoğu kişinin onları üzgün bulduğu gösterilince ikna oldular.",
+   "context": "",
+   "hook": "Öfke hisset, üzgün görün.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-08",
+   "topic": "yuz",
+   "title": "Donuk duygulu ifade (frozen affect)",
+   "front": "Donuk duygulu ifade eden kişi nasıldır?",
+   "back": "Hiçbir duygu yokken yüzünün bir bölgesinde hep bir duygunun izi vardır: hafif aşağı dudak köşeleri ya da hafif kalkık iç kaşlar (üzgün), hafif kalkık kaş (şaşkın), hafif kalkık üst dudak (iğrenmiş/aşağılayan), hafif inik kaş ya da hafif sıkı dudak (öfkeli), hafif kalkık ve birbirine çekik kaş (endişeli). Ya yüzün yapısından (doğanın bir oyunu) ya da duygu yokken hafif bir kas kasılmasını sürdüren uzun bir alışkanlıktan kaynaklanır. Genelde farkında değillerdir.",
+   "context": "",
+   "hook": "Hep hafif üzgün görünen nötr yüz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-09",
+   "topic": "yuz",
+   "title": "Hep hazır ifadeci (ever-ready)",
+   "front": "Hep hazır ifadeci nasıldır?",
+   "back": "Neredeyse her olaya ilk tepkisi hep aynı duygudur; bu hazır ifade gerçekte hissettiğinin yerine geçer, gerçek duygu ancak sonra görünür. Örneğin iyi habere, kötü habere, kışkırtmaya, tehdide hep önce şaşkın yüzle tepki verir. Hazır ifade herhangi bir duygu ya da yalnızca bir parça olabilir (yalnızca şaşkınlık kaşı, yalnızca iğrenme burun kırışması). Muhtemelen farkında değillerdir; tespit için gerçek hayat videoları gerekir.",
+   "context": "11. bölümde şaşkınlığın maske olarak kullanılmasıyla bağlantılı.",
+   "hook": "Her habere önce kalkan kaş.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-10",
+   "topic": "yuz",
+   "title": "Duygu taşkını ifadeci (flooded affect)",
+   "front": "Duygu taşkını ifadeci nasıldır?",
+   "back": "Neredeyse her zaman bir ya da iki duyguyu belirgin biçimde gösterir; hiç nötr hissetmez; taşkın duygu diğer duyguları da boyar: korkuya boğulmuş biri hep biraz korkmuş görünür, öfkelenince öfkeli-korkmuş görünür ya da korku öfkeyi bastırır. Ekman bunu yalnızca ağır rahatsızlığı olanlarda ya da büyük bir hayat krizinin ortasındakilerde gördü; kendileri ve çevreleri bunun farkındadır.",
+   "context": "",
+   "hook": "Her duyguyu aynı renge boyayan sel.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-11",
+   "topic": "yuz",
+   "title": "Stiller çoğu zaman hafiftir",
+   "front": "Herkes bu stillerden birine sahip midir?",
+   "back": "Muhtemelen herkes bazen ya da hafif ölçüde birini gösterir: yalnızca stres altında korkuyu farkında olmadan ifade etmek, yalnızca otoriteyle uğraşırken öfkeyi boş ifade etmek ya da kimsenin fark etmeyeceği kadar hafif bir yerine koyma. Bazı kişilerde ise belirgindir ve ifadelerini güçlü biçimde boyar; o zaman bunu bilmek önemlidir. Taşkın duygulu ve açığa vuranlar zaten bilir; diğer altısı çoğu zaman bilmez ve öğrenmesi kolay değildir.",
+   "context": "",
+   "hook": "Stil = bir eğilim, bir etiket değil.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-12",
+   "topic": "yuz",
+   "title": "Kendini sınamanın üç aşaması",
+   "front": "Ekman kendi yüz stilini bulmak için hangi yöntemi önerir?",
+   "back": "İdeali gerçek durumlarda çekilmiş videoları bir uzmana göstermektir. Kendin yap alternatifi üç aşamalıdır: yüzünün fotoğraflarını çekmek, bu fotoğrafları başkalarına değerlendirtmek, ayna çalışması. Ayna çalışması tek başına da yarar ama üçü yapılacaksa ayna en sona bırakılmalıdır; önce yapılırsa ilk iki aşamadan öğrenme şansı bozulur. Hep hazır ifadeciyi bu yöntem bulamaz (gerçek hayat videosu gerekir).",
+   "context": "",
+   "hook": "Fotoğraf → hakem → ayna (sıra bozulmaz).",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-13",
+   "topic": "yuz",
+   "title": "Aşama 1: fotoğraflar",
+   "front": "Birinci aşamada nasıl fotoğraflar çekilir?",
+   "back": "On dört tam yüz fotoğrafı: ikisi hiçbir duygu yokken, ikişer tane şaşkınlık, korku, öfke, iğrenme, üzüntü ve mutluluk; her birinde tek duygu, karışım değil; utanmadan, tercihen çekildiğini bilmeden. Rahat edeceğin bir partner, aynı mesafeden düz açıyla çeker; sen yüzünü oynatmadan bir işaretle (işaret parmağı kaldırmak) anı belirtirsin; her fotoğraf için ne yapmaya çalıştığını ve ne kadar başardığını bir kayda yazarsın. Ayna kullanılmaz, fotoğraflara bakılmaz, partner yorum yapmaz: değerlendirme içeriden gelen hisse dayanmalıdır.",
+   "context": "Bugün telefon kamerası ve video kaydı aynı işi görür.",
+   "hook": "İçeriden hisset, dışarıdan çektir, aynaya bakma.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-14",
+   "topic": "yuz",
+   "title": "Duyguyu uyandırma teknikleri",
+   "front": "Fotoğraf için duygu nasıl uyandırılır?",
+   "back": "Gözlerini kapatıp o duyguyu en son ya da en güçlü yaşadığın anı canlı biçimde hatırla; nefesinde, kalbinde, derinde ve yüzünde hisset; duygu seni ele geçirince gözlerini aç ve işaret ver. İşe yaramazsa hayatında o duyguyu en yoğun yaşatacak bir durumu hayal et. Ya da bölümlerdeki deneyim kısımlarını yeniden oku (bazılarına duygu geçer). Son çare: yalnızca yüz kaslarına odaklanıp ifadeyi takın; bu bazen içeride de duyguyu başlatır, durdurma. Hiç başarılı fotoğrafın yoksa muhtemelen saklayıcısın ya da çok utangaçsın; doğrudan ayna aşamasına geç.",
+   "context": "Emotions Revealed’da Ekman bu yöntemi (yüz hareketinin duyguyu başlatabilmesi) ayrıntılı anlatır.",
+   "hook": "Hatırla, hayal et, oku, takın.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-15",
+   "topic": "yuz",
+   "title": "Aşama 2: hakemler",
+   "front": "İkinci aşamada fotoğraflar nasıl değerlendirilir?",
+   "back": "En az üç-dört, tercihen on hakem (yakın akraba olmasın, çünkü tuhaflıklarını bilirler). Kaydına göre en iyi gösterdiğin fotoğrafları seç, karıştır; hakeme yardım etme, tahmin etmesini iste. Hakemlere “nötr” seçeneği verilmez: belirsiz kaldıkları her yerde onu seçerler ve donuk duygu bu durumda tespit edilemez. Sonra her fotoğraf için kaç hakemin hangi duyguyu söylediğini kaydına yaz.",
+   "context": "",
+   "hook": "Nötr seçeneği yok: tahmin zorunlu.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-16",
+   "topic": "yuz",
+   "title": "Nötr fotoğrafların yorumu",
+   "front": "Nötr fotoğraflarına hakemler ne derse donuk duygu olasıdır?",
+   "back": "Çoğu “mutlu” dediyse donuk duygu olası değildir (zorunlu seçimde nötr yüze sık verilen cevaptır). Çoğu “üzgün” ya da “mutlu veya üzgün” dediyse de büyük olasılıkla yoktur (üzgün de sık cevaptır), ama siyah kâğıttan üç maske yapıp (yalnız alın, yalnız göz, yalnız alt yüz görünecek şekilde) her bölgeyi üzüntü şekilleriyle karşılaştır. Neredeyse her duygu söylendiyse donuk duygu yoktur. Hakemlerin yarısı ya da fazlası şaşkınlık, korku, öfke ya da iğrenme dediyse o duygu yüzünde sık görülüyordur: ya hep bir iz tutuyorsundur (donuk duygu) ya da yüzünün yapısıdır (derin göz ve alçak kaş öfkeli gösterebilir). Her durumda bu izlenimi verdiğini bilmek değerlidir.",
+   "context": "",
+   "hook": "Nötr yüzüne “öfkeli” diyorlarsa: kaş yapısı mı, alışkanlık mı?",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-17",
+   "topic": "yuz",
+   "title": "Duygu fotoğraflarının yorumu",
+   "front": "Duygu fotoğraflarına hakemlerin verdiği cevaplar hangi stilleri düşündürür?",
+   "back": "Güçlü çoğunluk istediğin duyguyu söylediyse stil işareti yoktur. Hakemler arasında hiç uzlaşma yoksa (kimse üçte birden fazla aynı cevabı vermediyse) ve sen hissettiğini ve gösterdiğini düşünüyorduysan o duygu için muhtemelen boş ifade edicisin (ama yapay ortam da neden olabilir); o duyguda arkadaşlarına nasıl göründüğünü sor. Bütün duygularda (ya da mutluluk hariç hepsinde) böyleyse muhtemelen saklayıcısın. Çoğunluk doğru ama kalanların hepsi başka bir duygu dediyse, iki duygu arasında eşit bölündüyse ya da çoğunluk başka bir duygu dediyse yerine ifade edici olabilirsin (sırayla artan olasılıkla). Maskelerle her bölgeyi karşılaştırıp neden öyle görüldüğünü bul; karışım uyandırmayan bir deneyimle yeniden çektirip yeni hakemlere göster: sonuç tekrarlanırsa olasılık yüksektir.",
+   "context": "",
+   "hook": "Öfke fotoğrafına “iğrenme” diyorlarsa: alt yüzü maskeyle karşılaştır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-18",
+   "topic": "yuz",
+   "title": "Aşama 3: ayna ve yüz geri bildirimi",
+   "front": "Ayna çalışması neden önemlidir ve nasıl yapılır?",
+   "back": "Günlük hayatta yüzünü bilmek ve kontrol etmek için kaslarından gelen içsel duyumlara güvenirsin; bu geri bildirim zayıfsa sorun çıkar: öfkeyi gösterdiğini bilmezsin (farkında olmadan), öfkeliyken iğrenme gösterirsin (yerine koyma), hiçbir şey göstermezsin (boş), öfkeni niteleyemez ya da taklit edemezsin. Adımlar: duygunun özet şeklindeki yüzleri aynaya bakmadan taklit et, sonra aynayla kontrol et; olmuyorsa aynaya bakarak dene. Yapabildiysen his tanıdık mı ve o duyguya mı benziyor? Değilse kaşı, sonra gözü, sonra alt yüzü ayrı ayrı taklit et; sonra birini tutup diğerlerini ekle.",
+   "context": "",
+   "hook": "Ayna sana kaslarının dilini öğretir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-19",
+   "topic": "yuz",
+   "title": "Ayna sonuçlarının yorumu",
+   "front": "Ayna çalışmasının sonuçları hangi stillere işaret eder?",
+   "back": "İfadeyi yapabildin, tanıdık geldi ve o duyguya benzediyse (bütün halde ya da bölge bölge, iki bölgede bile) stil işareti yoktur; yalnızca korku ya da üzüntü kaşını yapamamak muhtemelen yüz yapısından kaynaklanır. Yaptın ama çok yabancı geldiyse o duyguda farkında olmadan ifade edici olabilirsin. Yaptın, tanıdık geldi ama başka bir duygu gibi hissettirdiyse (öfke yüzü iğrenme gibi) yerine ifade edici olabilirsin. Üç bölgenin hiçbirinde yapamadıysan o duygu için muhtemelen boş ifade edicisin; çoğu duyguda yapamıyorsan muhtemelen saklayıcısın.",
+   "context": "",
+   "hook": "Yabancı his = farkında değilsin; yanlış his = yerine koyuyorsun.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-20",
+   "topic": "yuz",
+   "title": "Stil değişebilir mi",
+   "front": "Ekman bu stillerin değişip değişemeyeceği hakkında ne der?",
+   "back": "Bilmiyoruz der; araştırma yeni başlamıştır ama iyimserdir. Haritaları öğrenip tanıma pratiği yapmak, bu üç aşamanın kendisi ya da yüz kaslarını oynatma üzerine özel eğitim stili azaltabilir. Kesin olan: yüz ifadesinin karmaşıklığına ve kendi yüzüne ne kadar duyarlı olursan duygusal deneyimin o kadar zenginleşir.",
+   "context": "",
+   "hook": "Yüzünü tanıdıkça duygun zenginleşir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf12-q01",
+   "topic": "yuz",
+   "q": "Bir duyguyu yüzünde gösterdiğinden emin olup başkalarına nötr görünen kişi hangi stildedir?",
+   "opts": [
+    "Saklayıcı",
+    "Boş ifade eden (blanked)",
+    "Açığa vuran",
+    "Taşkın"
+   ],
+   "a": 1,
+   "why": "Boş ifade eden belirli bir duyguda gösterdiğini sanır ama yüzü nötrdür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-q02",
+   "topic": "yuz",
+   "q": "Öfkeliyken başkalarına üzgün görünen kişi hangi stildedir?",
+   "opts": [
+    "Yerine ifade eden (substitute)",
+    "Farkında olmadan ifade eden",
+    "Donuk duygulu",
+    "Hep hazır"
+   ],
+   "a": 0,
+   "why": "Bir duygunun görünüşünü başkasının yerine koyar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-q03",
+   "topic": "yuz",
+   "q": "Her habere önce şaşkın yüzle tepki veren kişi?",
+   "opts": [
+    "Taşkın",
+    "Hep hazır ifadeci (ever-ready)",
+    "Saklayıcı",
+    "Boş"
+   ],
+   "a": 1,
+   "why": "Hazır ifade gerçek duygunun yerine geçer.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-q04",
+   "topic": "yuz",
+   "q": "Duygu yokken nötr yüzünde hep hafif kalkık iç kaş olan kişi?",
+   "opts": [
+    "Donuk duygulu (frozen affect)",
+    "Açığa vuran",
+    "Yerine ifade eden",
+    "Hep hazır"
+   ],
+   "a": 0,
+   "why": "Nötr yüzde hep bir duygunun izi donuk duygudur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Sekiz yüz ifadesi stili"
+  },
+  {
+   "id": "ek-uf12-q05",
+   "topic": "yuz",
+   "q": "Hakemlere neden “nötr” seçeneği verilmez?",
+   "opts": [
+    "Zaman kazanmak için",
+    "Belirsiz her durumda onu seçerler ve donuk duygu tespit edilemez",
+    "Ekman nötrü duygu saymaz",
+    "Fotoğraf kalitesi için"
+   ],
+   "a": 1,
+   "why": "Zorunlu seçim donuk duyguyu yakalamayı sağlar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  },
+  {
+   "id": "ek-uf12-q06",
+   "topic": "yuz",
+   "q": "Ayna çalışmasında ifadeyi yapabiliyor ama çok yabancı hissediyorsan ne olabilirsin?",
+   "opts": [
+    "Saklayıcı",
+    "Farkında olmadan ifade eden",
+    "Taşkın",
+    "Açığa vuran"
+   ],
+   "a": 1,
+   "why": "O duyguyu gösterdiğinde yüzünün nasıl hissettiğini tanımıyorsun.",
+   "src": "Ekman · Unmasking the Face, Bölüm 12 — Kendi yüz ifadeni denetlemek / Kendi stilini bulmak"
+  }
+ ],
+ "scenarios": []
+}

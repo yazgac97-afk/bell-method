@@ -1,0 +1,627 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf11-01",
+   "topic": "yalan",
+   "title": "Yüz sözden güvenilir sayılır ama kandırır",
+   "front": "Yüzle yalanın iki türü nedir?",
+   "back": "İnsanlar yüz ifadelerini sözlerden güvenilir sayar ama neredeyse herkes yüzle kandırılmıştır. Eklemeyle yalan: yüz, hiç hissedilmeyen bir duyguyu gösterir. Eksiltmeyle yalan: yüz, gerçekten hissedilen duygudan hiçbir iz göstermez. Yalnızca oyuncular ve politikacılar değil, neredeyse herkes bazen dener.",
+   "context": "",
+   "hook": "Takılan yüz (ekleme) ve silinen yüz (eksiltme).",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-02",
+   "topic": "yalan",
+   "title": "Yüz kontrolü çocuklukta öğretilir",
+   "front": "Çocuklara yüz kontrolü nasıl öğretilir?",
+   "back": "Yalnızca ne söylememeleri gerektiği değil, yüzlerinde hangi bakışa izin vermemeleri gerektiği de öğretilir: “Bana öfkeyle bakma!”, “Sil o ifadeyi yüzünden!” Bastırmanın yanında sahte yüz, genelde gülümseme takmak da öğretilir: “Şu nazik amcaya gülümse, sana yardım etmek istiyor.” Yetişkinliğe gelmeden çoğu kişi yüzünü toplumun beklentilerine göre yönetmeyi öğrenir.",
+   "context": "",
+   "hook": "“Sil o ifadeyi yüzünden!”",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-03",
+   "topic": "yalan",
+   "title": "Söz, yüz ve beden: pratik sırası",
+   "front": "İnsanlar en çok hangi kanalla yalan söylemekte pratik yapmıştır ve neden?",
+   "back": "En çok sözle, sonra yüzle, en az bedenle. Çünkü sözlerimizden yüzümüzden daha çok, yüzümüzden de bedenimizden daha çok sorumlu tutuluruz; söylediklerimiz yüzümüzdekinden, yüzümüzdeki bedenimizdekinden daha çok yorumlanır. Ama söz ile yüz arasındaki fark büyük değildir.",
+   "context": "Telling Lies bu sıralamayı ayrıntılı işler: beden ve ses en az izlenen kanallardır.",
+   "hook": "Söz > yüz > beden: en çok çalışılan yalan.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-04",
+   "topic": "yalan",
+   "title": "Yüzü izlemek zordur",
+   "front": "Sözü izlemek neden yüzü izlemekten kolaydır?",
+   "back": "Yüz ifadeleri saniyenin altında yanıp sönebilir. Konuşurken kendini duyar, mesajı alanın yerine geçip kelime kelime, hatta kelimenin ortasında değiştirebilirsin; ama kendi yüzünü göremezsin, görmeye çalışmak da bozar. Yüz kaslarından gelen daha az doğru geri bildirime güvenmek zorundasın.",
+   "context": "",
+   "hook": "Kendi sesini duyarsın, kendi yüzünü göremezsin.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-05",
+   "topic": "yalan",
+   "title": "Söz sahtelemek daha kolaydır",
+   "front": "Sözle sahtecilik neden yüzle sahtecilikten kolaydır?",
+   "back": "Konuşmak açıkça öğretilmiştir: sözcük, dilbilgisi, sözlük ve eş anlamlılar sözlüğü vardır; söyleyeceğini önceden yazabilir, sesli prova yapabilir, bir arkadaştan hangi kelimenin yanlış olduğunu duyabilirsin. Yüz için ne sözlük var ne terimler; eleştirmen yalnızca seziye dayanır. Yüzle “konuşmak” öğretilmemiştir; öğrendiğin şey hangi kası oynatacağın değil, görünüşünü kontrol etme gereğidir.",
+   "context": "",
+   "hook": "Sözün sözlüğü var, yüzün yok.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-06",
+   "topic": "yalan",
+   "title": "Yüz istemsizdir, söz değil",
+   "front": "Yüzü bastırmak sözü bastırmaktan neden zordur? Kuduz köpek örneği nedir?",
+   "back": "Hızın yanında daha önemli neden: bir duygu sırasında tetiklenen yüz ifadeleri istemsizdir (müdahale edilebilse de), sözler değildir. Sokakta salyalı, havlayan bir köpek üstüne koşarsa kalbin hızlanır, nefesin sıklaşır, yüz kasların korku haritasını kendiliğinden oluşturur; ağzından ise otomatik bir cümle fırlamaz (belki bir soluk ya da çığlık). İstemsiz demek kontrol edilemez demek değildir: istediğin zaman hızlı nefes alabilir ya da bir yüz takınabilirsin; ama korkarken nefesi ya da yüzü kontrol etmek karşıt dürtülerle boğuşmak demektir.",
+   "context": "",
+   "hook": "Köpek koşar: kalp ve yüz kendiliğinden, söz değil.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-07",
+   "topic": "yalan",
+   "title": "Yüz hem doğru hem yanıltıcı",
+   "front": "Yüz konuşmada neden hem en doğru hem en yanıltıcı kanal olabilir?",
+   "back": "İnsanlar yüzü sözden daha az izleyebildiği, sahteleyebildiği ve bastırabildiği için yüz gerçek duyguyu ele verebilir. Ama yüz kontrolü öğretildiği, istemsiz tepki bastırılabildiği ve hissedilmeyen bir yüz takınılabildiği için yüz kandırabilir de. Sözde de aldatma ipuçları vardır (dil sürçmeleri).",
+   "context": "",
+   "hook": "Yüz: en dürüst tanık ve en iyi aktör.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-08",
+   "topic": "yalan",
+   "title": "Halkın basit kuralları",
+   "front": "Çoğu insan yüz ile söz çeliştiğinde hangi basit kuralları uygular?",
+   "back": "Gözler en doğrusudur. Söz bir duygu söylüyor ama yüz hiç göstermiyorsa söze güvenme (öfkeliyim der ama nötr görünür). Söz olumsuz duygu söylüyor, yüz gülümsüyorsa duruma bağlıdır: dişçiden korktuğunu söyleyip gülümseyen kişinin gülümsemesi sosyal yorumdur, söze güvenilir; ama sevimli biçimde hayal kırıklığına uğratılan kişi “öfkeliyim” deyip gülümsüyorsa söze güvenilmez. Söz söylemiyor ama yüz gösteriyorsa, özellikle söz inkâr ediyorsa (“Hiç şaşırmadım” deyip şaşkın görünmek) yüze inanılır. Bu kurallar bir kısmında işe yarar ama geliştirilebilir.",
+   "context": "",
+   "hook": "“Hiç şaşırmadım” diyen şaşkın yüz: yüze inan.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-09",
+   "topic": "yalan",
+   "title": "Kültürel gösterim kuralları",
+   "front": "Kültürel gösterim kurallarına örnekler nelerdir?",
+   "back": "Belirli durumlarda belirli duyguların görünüşünü yönetme gereğine dair erken öğrenilen kurallar; araba kullanmak gibi alışkanlığa dönüşür, yalnızca yabancı bir ortamda ya da durumu çözemediğinde düşünürsün. ABD’de orta sınıf, kentli, beyaz yetişkin erkekler toplum içinde korku göstermez; aynı kesimden genç kadınlar öfke göstermez. Düğünde gelin ve ailesi ağlayabilir ya da üzgün görünebilir, damat ve ailesi göremez.",
+   "context": "",
+   "hook": "Düğünde gelin ağlar, damat ağlamaz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Kontrolün dört nedeni"
+  },
+  {
+   "id": "ek-uf11-10",
+   "topic": "yalan",
+   "title": "Güzellik yarışması: neden kazanan ağlar",
+   "front": "Güzellik yarışmalarında neden kaybedenler değil kazananlar ağlar?",
+   "back": "Gösterim kuralı yalnızca yasaklanan duyguyu değil yerine gösterilecek duyguyu da belirler. Kaybedenler sıkıntıyı gizleyip en azından hafif mutluluk göstermeli; kazananın tek derdi kendini beğenmiş görünmemektir. Açıklamadan önce hepsi ağlamamaya ve gülümsemeye yoğunlaşır; kazanan açıklanınca gözyaşını bastırması gerekmeyen odur ve gözyaşları boşalır.",
+   "context": "",
+   "hook": "Taç kimdeyse gözyaşı ondadır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Kontrolün dört nedeni"
+  },
+  {
+   "id": "ek-uf11-11",
+   "topic": "yalan",
+   "title": "Yoğunluğu ayarlayan kurallar: cenaze",
+   "front": "Gösterim kuralları yoğunluğu nasıl ayarlar? Cenaze örneği nedir?",
+   "back": "Kural bir duyguyu kesin yasaklamak yerine yoğunluğunu ayarlatabilir: yas tutanlar kederlerini başkalarınınkine göre ayarlar; yasa meşru hak iddiasının bir sıralaması vardır. Ani ölen orta yaşlı bir adamın cenazesinde sekreteri eşinden daha çok keder gösterirse ilişkileri hakkında uygunsuz bir şey ima eder; daha ölçülü olmalıdır.",
+   "context": "",
+   "hook": "Sekreterin gözyaşı eşinkini geçmemeli.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Kontrolün dört nedeni"
+  },
+  {
+   "id": "ek-uf11-12",
+   "topic": "yalan",
+   "title": "Kişisel gösterim kuralları",
+   "front": "Kişisel gösterim kuralları nedir?",
+   "back": "Aile hayatının özelliklerinden doğan alışkanlıklar: otoriteye ya da karşı cinsten birine asla öfkeyle bakmamak. Genel de olabilir: teatral kişiler bütün duygu ifadelerini abartır; poker yüzlüler hep nötr bir ifade korumaya çalışır.",
+   "context": "",
+   "hook": "Teatral abartır, poker yüzlü siler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Kontrolün dört nedeni"
+  },
+  {
+   "id": "ek-uf11-13",
+   "topic": "yalan",
+   "title": "Mesleki gereklilik ve anlık ihtiyaç",
+   "front": "Yüz kontrolünün üçüncü ve dördüncü nedeni nedir?",
+   "back": "Mesleki gereklilik: oyuncular, iyi diplomatlar, ceza avukatları, satış elemanları, politikacılar, doktorlar, hemşireler, belki öğretmenler yüzünü yönetmede usta olmalıdır (bu yeteneğin mesleğe yönelten mi, eğitimle gelişen mi olduğu bilinmez). Anlık ihtiyaç: suçlu sanığın masumiyetini anlatırken yüzüyle de yalan söylemesi; zimmetçinin hırsızlık ortaya çıkınca sahte şaşkınlık göstermesi; eşinin yanında sevgilisiyle karşılaşan kocanın hoşnut gülümsemesini bastırması. Toplum kişisel çıkar için yapılan yalanı daha çok kınar.",
+   "context": "",
+   "hook": "Oyuncu (meslek), zimmetçi (an).",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Kontrolün dört nedeni"
+  },
+  {
+   "id": "ek-uf11-14",
+   "topic": "yalan",
+   "title": "Yalan değil “mesaj kontrolü”",
+   "front": "Ekman neden “yalan” yerine “mesaj kontrolü” demeyi önerir?",
+   "back": "“Yalan” yalnızca alttaki gerçek duygunun önemli olduğunu ima eder; oysa sahte olduğunu bilirsen sahte mesaj da önemlidir. Örnek: ağır depresyondaki biri hâlâ üzgünken mutlu görünmeye çalışıyor. Onu mutlu sanırsan yanılırsın; ama mutlu görünme çabasını görmezden gelirsen de yanılırsın: daha iyi hissetmeye başladığını, güvenilmez olduğunu, seni memnun etmek istediğini ya da onun için o kadar endişelenmene gerek olmadığını söylüyor olabilir. Soru iki mesajı da tanımaktır.",
+   "context": "",
+   "hook": "Sahte gülümseme de bir mesajdır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Kontrolün dört nedeni"
+  },
+  {
+   "id": "ek-uf11-15",
+   "topic": "yalan",
+   "title": "Niteleme (qualifying)",
+   "front": "Nitelemek nedir? Gülümseme niteleyicisinin anlamları nelerdir?",
+   "back": "Gösterilen ifadeye yorum olarak bir ifade daha eklemek: dişçi yaklaşırken korkup ardından kendine korktuğu için iğrenme eklemek. Hissedilen ifadenin yoğunluğu değişmez, gizlenmez. En sık niteleyici gülümsemedir: olumsuz duygunun sonuçlarını, sınırlarını, ne kadar ciddiye alınacağını, kontrolün sende olduğunu bildirir. Öfkeye eklenen gülümseme “çok ileri gitmeyeceğim”; öfkeyle karışırsa “öfkelenmekten zevk alıyorum”. Üzüntüye: “katlanabilirim, bir daha ağlamayacağım, kendimi öldürmeyeceğim”. Korkuya: “yine de yapacağım, kaçmayacağım”. En hafif yönetim biçimidir; çarpıtma azdır.",
+   "context": "",
+   "hook": "Duygu + arkasından gülümseme = “kontrol bende.”",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  },
+  {
+   "id": "ek-uf11-16",
+   "topic": "yalan",
+   "title": "Düzenleme (modulating)",
+   "front": "Bir ifadenin yoğunluğu hangi üç yolla ayarlanır?",
+   "back": "Kaç bölgenin katıldığı, ifadenin süresi ve kasların ne kadar çektiği. Çok korkan John korkuyu tedirginliğe indirmek isterse ağızdaki (belki gözlerdeki) korkuyu kaldırır ya da yalnızca ağızda gösterir; ifadeyi kısaltır; ağzı daha az gerer, alt kapağı daha az gerer, kaşı daha az kaldırır. Yalnızca tedirginken korkmuş görünmek isterse tersini yapar. İnsanlar genelde üç tekniği birlikte kullanır.",
+   "context": "",
+   "hook": "Bölge sayısı, süre, kas gücü: yoğunluğun üç düğmesi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  },
+  {
+   "id": "ek-uf11-17",
+   "topic": "yalan",
+   "title": "Simülasyon",
+   "front": "Simülasyon nedir ve başarılı olmak için ne gerekir?",
+   "back": "Hiç duygu yokken bir duygu yaşıyormuş izlenimi vermek: “yakın” arkadaşının talihsizliğini dinlerken hiçbir şey hissetmeyip üzgün yüz takınmak. Her ifadenin yüzde içeriden nasıl hissettirdiğini hatırlayıp yüzünü buna göre ayarlayabilmek gerekir. Çoğu zaman önceden bilmez, aynada prova edemezsin; çocuklar ve gençler böyle çalışır, yetişkinler önceden bildikleri özel durumlar için çalışır. Genelde içeriden gelen (proprioseptif) duyumlara güvenirsin.",
+   "context": "",
+   "hook": "Hissetmediğin yüzü kas hafızasından çizmek.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  },
+  {
+   "id": "ek-uf11-18",
+   "topic": "yalan",
+   "title": "Nötrleştirme",
+   "front": "Nötrleştirme nedir ve hangi üç yolla yapılır? Neden zordur?",
+   "back": "Güçlü bir duygu varken hiçbir şey hissetmiyormuş gibi görünmek; yoğunluk azaltmanın uç noktası. Yollar: kasları gevşek tutup kasılmayı bastırmak; kasları duygusuz bir poker yüzünde dondurmak (çeneyi kilitlemek, dudakları bastırmadan sıkmak, kapakları germeden sabit bakmak); yüzü kamufle etmek (dudak ısırmak ya da emmek, gözleri silmek, yüzün bir yerini ovmak). Güçlü bir olay varken çok zordur; genelde öyle tahta gibi ya da gergin görünürsün ki gerçek duygu belli olmasa da sahtecilik yaptığın belli olur.",
+   "context": "",
+   "hook": "Poker yüzü bile “bir şey saklıyorum” der.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  },
+  {
+   "id": "ek-uf11-19",
+   "topic": "yalan",
+   "title": "Maskeleme ve gülümseme maskesi",
+   "front": "Maskeleme nedir ve en sık maske neden gülümsemedir?",
+   "back": "Hissedilen bir duyguyu, hissedilmeyen bir duygunun görünüşüyle örtmek (talihsizliği duyunca iğrenip üzgün yüz takınmak). Bir ifadeyi başka bir ifadeyle saklamak hiçbir şey göstermemeye çalışmaktan kolaydır ve gizlemenin nedeni çoğu zaman yerine sahte bir ifade gerektirir: depresyondaki kişinin intiharı hâlâ düşündüğünden şüphelenilmemesi için hem üzüntüyü silmesi hem mutluluk göstermesi gerekir. En sık maske gülümsemedir: Darwin’e göre gülümsemenin kasları olumsuz duyguların kaslarından en farklı olanlardır, alt yüzdeki öfke, iğrenme, üzüntü ya da korkuyu en iyi örter; sosyal durum da dostça bir mesaj ister. Olumsuz duygu başka olumsuz duyguyla (korkuyu öfkeyle, öfkeyi üzüntüyle) ya da mutluluk olumsuz bir duyguyla da maskelenebilir.",
+   "context": "",
+   "hook": "Gülümseme: alt yüzün en iyi örtüsü.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  },
+  {
+   "id": "ek-uf11-20",
+   "topic": "yalan",
+   "title": "Çoğu yönetimi görürüz ama görmezden geliriz",
+   "front": "Yüz yönetimini tanımanın en büyük engeli nedir?",
+   "back": "Yönetimin çoğu kültürel gösterim kurallarından gelir ve pek iyi yapılmaz; fark ederiz ama aynı sosyal güçler hatalarını görmezden gelmemize neden olur. Belki kandırılmak, ya da en azından bildiğimizi kabul etmemek isteriz: “Bugün nasılsın?” derken bilmek istemeyiz, selamlaşma kuralının istediği mecburi gülümseme dışında her şeyi görmezden geliriz. Kişi kasten kandırıyorken bile bu suç ortaklığına girebiliriz: aldatan kocasının yüzündeki pürüzleri görmezden gelen eş, yüzleşmek istemediği için; bunun farkında olabilir ya da olmayabilir.",
+   "context": "",
+   "hook": "“Nasılsın?” deyip cevabı görmemek.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yönetimi tanımanın engelleri"
+  },
+  {
+   "id": "ek-uf11-21",
+   "topic": "yalan",
+   "title": "Görülmesi istenen yönetim",
+   "front": "Bazen yüz yönetimi neden bilerek belli edilir?",
+   "back": "Niteleme neredeyse hep görülmek içindir (korkuya eklenen gülümseme). Bazen yoğunluğu azaltılmış öfke azaltmanın belli olacağı şekilde gösterilir: kışkırtan kişi öfkeni ve onu yönettiğini, fiziksel karşılık vermeyeceğini bilsin diye. Bazen sahte olduğu herkesçe bilinsin diye sahteleme yapılır: gerçekten yas tutan biri kendisine başsağlığına gelen eski bir dostu karşılarken kederini bir an yarım ağızla, selamlaşma ritüeline bir jeton gibi gülümsemeyle maskeler; gizleme çabası yoktur.",
+   "context": "",
+   "hook": "Yarım gülümseyen yaslı: maske ama saydam.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yönetimi tanımanın engelleri"
+  },
+  {
+   "id": "ek-uf11-22",
+   "topic": "yalan",
+   "title": "Profesyonel yüz yalancıları",
+   "front": "Herkesin yüz yönetimini fark edebilir miyiz?",
+   "back": "Hayır. Bazıları fark edemeyeceğin kadar iyidir: çok iyi bir oyuncu, satış elemanı ya da ceza avukatı. Böyle bir uzmana karşı tek bildiğin, yüzünü olduğu gibi kabul etmemen gerektiğidir. Meslekleri olmadan da yüzle kandırmada usta olan “profesyonel yüz yalancıları” vardır; genelde bunu bilirler ve arkadaşları da öğrenir. Neyin onları böyle yaptığı araştırılmaktadır. Neyse ki çoğu insan o kadar iyi değildir.",
+   "context": "Telling Lies’ta bu kişiler “doğal yalancılar” olarak gelecek.",
+   "hook": "Bazı yüzler okunmaz: o zaman güvenme, yeter.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yönetimi tanımanın engelleri"
+  },
+  {
+   "id": "ek-uf11-23",
+   "topic": "yalan",
+   "title": "Sızıntı ve aldatma ipucu",
+   "front": "Sızıntı (leakage) ile aldatma ipucu (deception clue) arasındaki fark nedir?",
+   "back": "Sızıntı, kişinin gizlemeye çalıştığı duygunun istemeden ele verilmesidir. Aldatma ipucu ise yüz yönetiminin olduğunu ama gizlenen duygunun ne olduğunu söylemez; yalnızca bir şeylerin ters gittiğini gösterir. Öfkesini nötrleştirmeye çalışan biri kötü yaparsa öfkenin bir izi görünür (sızıntı); poker yüzünü başarsa bile yüzü yeterince tuhaf görünür (aldatma ipucu). Öfkeyi üzgün ifadeyle maskelerse öfke sızabilir ya da üzgün yüz inandırıcı olmaz (başka bir duygu saklandığına dair ipucu).",
+   "context": "",
+   "hook": "Sızıntı “ne” saklandığını, ipucu “bir şey” saklandığını söyler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yönetimi tanımanın engelleri"
+  },
+  {
+   "id": "ek-uf11-24",
+   "topic": "yalan",
+   "title": "Dört kaynak ve bağlam",
+   "front": "Yüz yönetimini ele veren dört kaynak nedir ve nasıl yorumlanmalıdır?",
+   "back": "Morfoloji (yüzün görünüş biçimi), zamanlama (ifadenin belirmesi, sürmesi ve kaybolması), konuşmadaki yeri ve kesintilerden doğan mikro ifadeler. Hepsi sosyal bağlam ışığında yorumlanmalıdır: öfkeli görünen bir yüzdeki korku izi korkuyu gizleme sızıntısı mı, korku-öfke karışımı mı? Durum karışık duygu doğurur mu, kişi karışık duygularını kabul ediyor mu, korktuğunu inkâr ediyor mu, bedeni ne gösteriyor? Bağlam; baş, duruş, hareket, ses ve sözleri, önceki ve sonraki davranışları, diğer kişilerin davranışını, durumun tanımını ve beklenen duyguları belirleyen normları kapsar.",
+   "context": "",
+   "hook": "Biçim, zaman, yer, mikro: dördü + bağlam.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-25",
+   "topic": "yalan",
+   "title": "Morfoloji: alt yüze dikkat",
+   "front": "Yüz yönetimi en çok hangi bölgede yapılır ve neden?",
+   "back": "Alt yüzde: dudaklar, burun çevresindeki çizgiler ve yanağın alt kısmı. Henüz kanıtlanmamış olsa da yüzünü kontrol eden kişi çabasını göz kapakları ya da alından çok ağız ve dudaklara yoğunlaştırır: ağız konuşmada kullanıldığı için ondan daha çok haberdarızdır ve en uç kontrolsüz ifadelerde ağızdan çıkanı (öfkede bağırma, dehşette çığlık, sıkıntıda inleme ve ağlama, iğrenmede kusma ya da tükürme, mutlulukta kahkaha) bastırmak yaygın bir alışkanlıktır. Bu yüzden düzenleme ve sahtelemede (nötrleştirmede ifade önce ağızdan kaybolur, simülasyonda önce ağızda belirir) ağız odaktır; alın daha az yönetilir.",
+   "context": "",
+   "hook": "Ağız kontrol edilir; alın ele verir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-26",
+   "topic": "yalan",
+   "title": "Ağız hareketleri yanağı ve alt kapağı da değiştirir",
+   "front": "Ağız hareketleri neden alt kapakta da iz bırakır? Ekman’ın önerdiği deney nedir?",
+   "back": "Dudak ve ağız çevresindeki kasların birçoğu yanakların, çenenin ve alt kapakların biçimini de değiştirir. Ellerini parmak uçların alt kapaklarına, avuç içi ağzına ve çenene değecek şekilde yüzüne koyup hafifçe bastırarak her duygunun alt yüz hareketini yap; parmak uçlarında alt kapaktaki değişimi hisset. Yanak üstü ve alt kapak en çok açık ağızlı öfke, iki iğrenme ağzı ve (en hafifi hariç) tüm mutluluk ağızlarıyla değişir; bu duygularda düzenleme ve sahteleme yanakta ve alt kapakta da görünür. Kaş kasları da özellikle öfke ve üzüntüde üst kapağı etkiler.",
+   "context": "",
+   "hook": "Parmak ucu göz altında, avuç ağızda: kasların bağlantısını hisset.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-27",
+   "topic": "yalan",
+   "title": "Pratik edilen hareketlerle iyi yalan söylenir",
+   "front": "Bir kişinin hangi yüz hareketiyle daha iyi yalan söyleyebileceğini ne belirler?",
+   "back": "Ne kadar pratik ettiği. Bir kaş hareketini noktalama işareti olarak kullanan kişi (yaygın şaşkınlık ya da öfke kaşı, daha nadir üzüntü kaşı) o hareketle daha iyi yalan söyleyebilir. Bir hareket aynı zamanda amblemse (soru için kalkık kaş, apışmışlık için düşen çene) onunla iyi yalan söylenir ve o bölgede sızıntı olası değildir.",
+   "context": "",
+   "hook": "Her gün kullandığın kaş, yalanda da iyi çalışır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-28",
+   "topic": "yalan",
+   "title": "Mutluluk: maskede alın ele verir",
+   "front": "Mutluluk sahtelenirken ya da maske olarak kullanılırken sızıntı nerede aranır?",
+   "back": "Mutluluğun kendine özgü bir kaş/alın hareketi yoktur. Hiç duygu yokken mutluluk taklit ediliyorsa alının katılmaması ipucu değildir. Ama mutluluk başka bir duyguyu örtüyorsa “mutlu alın” takınılamaz; gerçek duygu üst kapaklarda ve alında sızabilir. Mutluluk azaltılırken gülümseme silinse bile yanaklarda hafif kalkma, dudak köşelerinde hafif çukur ve alt kapakta hafif kırışma kalabilir.",
+   "context": "",
+   "hook": "Gülümseme maskesinin altından alın konuşur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-29",
+   "topic": "yalan",
+   "title": "Şaşkınlık: kolay taklit, ipucu zamanlamada",
+   "front": "Sahte şaşkınlık nasıl ele verilir? Şaşkınlık maske olarak ne zaman başarısız olur?",
+   "back": "Hem ağız hem kaş hareketi amblem olduğu için kolay taklit edilir. Tek morfolojik ipucu açık ama gevşek göz kapaklarının olmaması olabilir; ama bu sersem şaşkınlık da olabilir, bağlam belirler. En iyi ipucu zamanlamadır. Şaşkınlık korkuyu maskelemek için sık kullanılır ama kaslar benzediği için korku muhtemelen sızar. Her duyguyu örtebilir (birinin talihsizliğine sevinirken şaşkın görünmek); bazıları her habere alışkanlıkla şaşkın tepki verir (12. bölümdeki “hep hazır ifadeci”). Maske şaşkınlığın ipucu süresidir: örtmek için uzatılmalıdır ama şaşkınlık kısa bir duygudur; uzarsa büyük olasılıkla sahtedir.",
+   "context": "",
+   "hook": "Uzun süren şaşkınlık = maske.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-30",
+   "topic": "yalan",
+   "title": "Korku kaşı güvenilirdir",
+   "front": "Sahte korku nasıl ele verilir? Korku kaşı neden güvenilir bir işarettir?",
+   "back": "Korku taklit eden kişi genelde korku ağzı ve sabit bakan gözler yapar; boş bir alına bak. Bu aldatma ipucu olabilir ama kaşın katılmadığı donmuş dehşet de olabilir (bağlam belirler) ya da kişi o kaş hareketini hiç yapmıyor olabilir: kişinin gerçek ifade repertuvarını bilmek tespiti çok kolaylaştırır. Korku kaşı istemli yapılması zor, amblem ya da noktalama işareti değildir; bu yüzden göründüğünde güvenilir bir korku işaretidir. Nötr yüzde tek başına hafif ya da kontrol edilen gerçek korku; başka bir duyguyla birlikteyse karışım ya da maske (gülümseyen ağızla birlikteyse büyük olasılıkla gülümseme maskedir). Korku maske olarak kullanılırsa kaş kullanılmaz; gerçek duygu orada görünebilir.",
+   "context": "Telling Lies’ta bu “güvenilir yüz kasları” olarak gelecek.",
+   "hook": "Korku kaşı taklit edilmez: görünürse inan.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-31",
+   "topic": "yalan",
+   "title": "Öfke: taklit kolay, sızıntı gözde",
+   "front": "Sahte öfke ve öfke maskesi nasıl ele verilir?",
+   "back": "Çatık kaş aynı zamanda kararlılık, konsantrasyon ya da kafa karışıklığı amblemi ve noktalama işaretidir; kolay yapılır. Kapalı bastırılmış dudak da kolay taklit edilir. Simüle öfkede eksik tek öğe alt kapaktaki gerginliğin yokluğu olabilir: çok ince bir ipucu. Öfke maske olarak kullanılırsa alt yüzde ve alında görünür; gerçek duygu yalnızca göz kapaklarında sızabilir. Başka bir duygu öfkeyi örtüyorsa öfke gözlerin sabit bakışında, alt kapağın gerginliğinde ve kaşların birbirine çekilmesinde sızabilir.",
+   "context": "",
+   "hook": "Taklit öfkenin eksiği: gergin alt kapak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-32",
+   "topic": "yalan",
+   "title": "İğrenme: üç amblem, maske olarak öfkeyi örter",
+   "front": "İğrenme yönetiminde nelere bakılır?",
+   "back": "Üç amblemi (burun kırıştırma, üst dudağı kaldırma, üst dudağın bir tarafını kaldırma) olduğu için kolay taklit edilir; alın küçük rol oynadığından yokluğu fark edilmez. Maske olarak en çok öfkeyi örter: kaş iğrenmedeki gibi inmekle kalmayıp birbirine de çekilmişse ya da iğrenme alt yüzüne öfkenin sert, gergin kapaklı bakışı eşlik ediyorsa öfke sızıyordur; ama durum ikisini de doğuruyorsa karışım olabilir. Açıkça öfke uyandıran bir durumda kişi öfkeyi inkâr edip yalnızca iğrenmeden söz ediyorsa maske olasılığı artar. İğrenme korkuyu örtüyorsa korku alında ve irisin üstündeki beyazda görünür. İğrenmeyi başka bir yüzle maskelemek muhtemelen başarılı olur; en fazla hafif dudak kalkışı ya da burun kırışığı izi kalır.",
+   "context": "",
+   "hook": "“İğrenç” diyen yüzde birbirine çekilmiş kaş: altında öfke.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-33",
+   "topic": "yalan",
+   "title": "Üzüntü kaşı güvenilirdir",
+   "front": "Sahte üzüntü nasıl ele verilir? Üzüntü kaşı ne kadar güvenilirdir?",
+   "back": "Üzüntü taklit edilirken genelde alt yüzde ve aşağı bakan gözlerde gösterilir; üzgün alın ve üst kapağın yokluğu iyi bir ipucudur. Üzüntü kaşı istemli yapılması zor, amblem değil ve nadiren noktalama işareti olduğu için güvenilir bir göstergedir. Ama bazıları gerçekten üzgünken bile o kaşı yapmaz; onlarda üst kapağın iç köşesinin yukarı çekilmesine bak (daha ince). Kaşı noktalama işareti olarak kullanan nadir kişiler üzüntüyü iyi taklit edebilir. Üzüntü azaltılırken ya da başka bir duyguyla örtülürken en çok kaş ve üst kapak sızar; üzüntü maske olarak kullanılırsa gerçek duygu alında sızar.",
+   "context": "",
+   "hook": "Üçgen kaş kolay takılmaz: görünürse üzüntü gerçek.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-34",
+   "topic": "yalan",
+   "title": "Zamanlama: başlangıç, süre, bitiş",
+   "front": "Zamanlama aldatma ipucu olarak nasıl kullanılır?",
+   "back": "İfadenin belirme süresi (onset), yüzde kalma süresi (duration) ve kaybolma süresi (offset: yavaş mı söner, aniden mi gider). “Öfke 1,3 saniyede belirmeli” gibi genel kural yoktur; zamanlama bağlama bağlıdır ama her durumun gereği oldukça kesindir. Kötü fıkra anlatan birine sahte keyif gösterirken gülümsemenin ne zaman belireceği girişin yapısına ve espriye, ne kadar kalacağı fıkranın komikliğine ve ardından başka fıkra gelip gelmediğine, ne kadar sürede kaybolacağı söylenecek söze ve ilişkiye bağlıdır. Herkes gülümsemenin biçimini bilir ama zamanlamayı ayarlamakta iyi değildir.",
+   "context": "",
+   "hook": "Biçim doğru, saat yanlış: sahte gülümseme.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-35",
+   "topic": "yalan",
+   "title": "Konuşmadaki yer ve bedenle senkron",
+   "front": "İfadenin konuşmadaki yeri ve beden hareketiyle uyumu neden önemlidir?",
+   "back": "“Senden bıktım” deyip 1,5 saniye sonra öfkeli yüz göstermek sahte görünür. İfade cümleden önce başlar ve cümle boyunca sürerse ipucu değildir; kişi düşünüyor ya da öfkesini nasıl ifade edeceğine karar veremiyor gibi görünür. Beden hareketiyle uyumda daha az esneklik vardır: masaya yumruk vururken öfkeli yüz yumruktan önce ya da sonra gelip yumruk sırasında yoksa ifade takılmış görünür.",
+   "context": "",
+   "hook": "Yumruk masaya inerken yüz de öfkeli olmalı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-36",
+   "topic": "yalan",
+   "title": "Mikro ifadeler",
+   "front": "Mikro ifade nedir, ne kadar sürer ve nasıl yakalanır?",
+   "back": "İfade daha başlamadan değil, oluşurken kesildiğinde ortaya çıkar: korkarsın, ifade belirmeye başlar, kaslarından korkmuş görünmeye başladığını sezersin ve azaltır, nötrleştirir ya da maskelersin; saniyenin bir kesri boyunca korku yüzündedir. Bir saniyenin çok altında, belki 1/5 ile 1/25 saniye sürer. Genelde konuşmanın parçası olan yüz hareketlerine gömülüdür ve hemen ardından bir maske gelir. Çoğu insan onlara dikkat etmez ya da görmez ama iyi gören herkes görebilir; pratik gerekir: 10. bölümdeki resimlere göz kırparak bakmak mikro ifade hızındadır.",
+   "context": "Uygulamadaki Göz kırpma testi bu alıştırmanın video sürümüdür.",
+   "hook": "1/5 ile 1/25 saniye: bir göz kırpması.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-37",
+   "topic": "yalan",
+   "title": "Mikro ifadenin sınırları",
+   "front": "Mikro ifadeler hakkında hangi uyarılar yapılır?",
+   "back": "Bazıları duyguyu ele vermeyecek kadar erken yakalanır; bu bastırılmış parçalar yine de yüz yönetimine işarettir. Bazıları duyguyu sızdıracak kadar tamdır. Belki (kanıtlanmamış) kişi duygusunun farkında değilken, kendini kandırırken de görülür. Mikro ifade güvenilir bir ipucudur ama yokluğundan sonuç çıkarılamaz: profesyonel yalancılar, çok iyi yüz yöneticileri, başka ipuçları gösterip hiç mikro ifade göstermeyenler ve bir durumda gösterip başka durumda göstermeyenler vardır.",
+   "context": "",
+   "hook": "Mikro ifade varsa anlamlı; yoksa bir şey kanıtlamaz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-38",
+   "topic": "yalan",
+   "title": "Yüz tek kaynak değildir",
+   "front": "Yüz dışında hangi kaynaklar sızıntı ve aldatma ipucu verir?",
+   "back": "Konuşmadaki, beden hareketindeki ve sesteki tutarsızlıklar ve çelişkiler. İnsanlar (en azından bu kültürde) yüzlerini beden hareketlerinden, belki seslerinden de daha çok yönetir; bedeni izlersen duyguların kontrol edildiğini görebilirsin. Bu ayrı bir kitabın konusudur.",
+   "context": "Bu kitap Telling Lies’tır: modülün üçüncü bölümü.",
+   "hook": "Yüz yönetilir, beden ve ses daha az.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-39",
+   "topic": "yalan",
+   "title": "Yüz yönetimini tanıma kontrol listesi",
+   "front": "Ekman’ın yüz yönetimini tanımak için sorulması gereken sorular nelerdir?",
+   "back": "Kişinin yüzüne bakmaya gerçekten istekli misin? Gerçekten ne hissettiğini mi bilmek istiyorsun, yoksa yalnızca bilmeni istediğini mi? Kişi (mesleği gereği ya da değil) profesyonel bir yüz yalancısı mı? O kişinin o duyguyu kontrol etmeden yaşarken nasıl göründüğünü biliyor musun (bilmiyorsan çok daha temkinli ol)? Her duygunun üç bölgedeki görünüşünü biliyor musun? Zamanlamayı (başlangıç, süre, bitiş) fark ediyor musun? İfadenin konuşmadaki yerini dikkate alıyor musun? Mikro ifadelere dikkatli misin? Yüzü beden hareketleri, duruş ve ses tonuyla karşılaştırıyor musun? Alternatif açıklamaları sosyal bağlamla sınıyor musun? Ne kadar çok kanalda ve ne kadar sık yönetim görürsen o kadar emin olabilirsin. Bunların çoğu kanıtlanmamış önerilerdir; herkes ve her durum için işlemez.",
+   "context": "",
+   "hook": "On soru: isteklilik, niyet, uzman mı, temel çizgi, biçim, zaman, yer, mikro, beden, bağlam.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf11-q01",
+   "topic": "yalan",
+   "q": "Kitaba göre insanlar en çok hangi kanalla yalan söylemekte pratik yapmıştır?",
+   "opts": [
+    "Beden",
+    "Yüz",
+    "Söz",
+    "Ses"
+   ],
+   "a": 2,
+   "why": "Sözlerimizden daha çok sorumlu tutulduğumuz için sözle en çok pratik yaparız; sonra yüz, en az beden.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-q02",
+   "topic": "yalan",
+   "q": "Biri “hiç şaşırmadım” derken şaşkın görünüyorsa halkın kuralına göre neye inanılır?",
+   "opts": [
+    "Söze",
+    "Yüze",
+    "İkisine de",
+    "Hiçbirine"
+   ],
+   "a": 1,
+   "why": "Söz inkâr ederken yüz gösteriyorsa yüze inanılır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Neden yüzle yalan söyleriz"
+  },
+  {
+   "id": "ek-uf11-q03",
+   "topic": "yalan",
+   "q": "Güzellik yarışmasında neden kazanan ağlar?",
+   "opts": [
+    "Daha duygusal olduğu için",
+    "Kaybedenler sıkıntıyı gizleyip gülümsemek zorundadır; kazananın gözyaşını bastırması gerekmez",
+    "Kurallar gereği",
+    "Şaşkınlıktan"
+   ],
+   "a": 1,
+   "why": "Gösterim kuralı kaybedene gülümsemeyi, kazanana yalnızca kendini beğenmiş görünmemeyi şart koşar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Kontrolün dört nedeni"
+  },
+  {
+   "id": "ek-uf11-q04",
+   "topic": "yalan",
+   "q": "Güçlü korkuyu poker yüzüyle hiç göstermemeye çalışmak hangi tekniktir?",
+   "opts": [
+    "Niteleme",
+    "Simülasyon",
+    "Nötrleştirme",
+    "Maskeleme"
+   ],
+   "a": 2,
+   "why": "Nötrleştirme yoğunluk azaltmanın uç noktasıdır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  },
+  {
+   "id": "ek-uf11-q05",
+   "topic": "yalan",
+   "q": "En sık kullanılan maske hangisidir ve neden?",
+   "opts": [
+    "Öfke; çünkü güçlü görünür",
+    "Gülümseme; çünkü kasları olumsuz duygulardan en farklıdır",
+    "Şaşkınlık; çünkü kısadır",
+    "Üzüntü; çünkü kabul görür"
+   ],
+   "a": 1,
+   "why": "Darwin’in önerisi: gülümseme alt yüzdeki olumsuz duyguları anatomik olarak en iyi örter.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  },
+  {
+   "id": "ek-uf11-q06",
+   "topic": "yalan",
+   "q": "Sızıntı ile aldatma ipucu arasındaki fark nedir?",
+   "opts": [
+    "Aynı şeydir",
+    "Sızıntı gizlenen duyguyu, ipucu yalnızca bir şeyin gizlendiğini gösterir",
+    "İpucu her zaman mikro ifadedir",
+    "Sızıntı yalnızca seste olur"
+   ],
+   "a": 1,
+   "why": "Aldatma ipucu gizlenen duygunun ne olduğunu söylemez.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yönetimi tanımanın engelleri"
+  },
+  {
+   "id": "ek-uf11-q07",
+   "topic": "yalan",
+   "q": "Yüzünü kontrol eden kişi çabasını en çok nereye yoğunlaştırır?",
+   "opts": [
+    "Alın",
+    "Göz kapakları",
+    "Ağız ve alt yüz",
+    "Kulaklar"
+   ],
+   "a": 2,
+   "why": "Ağız konuşmada kullanıldığı ve kontrolsüz ifadeleri bastırma alışkanlığı olduğu için.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-q08",
+   "topic": "yalan",
+   "q": "Neden korku kaşı ve üzüntü kaşı güvenilir işaretlerdir?",
+   "opts": [
+    "Çok sık görüldükleri için",
+    "İstemli yapılması zor, amblem değil ve nadiren noktalama işareti oldukları için",
+    "Hep mikro ifade oldukları için",
+    "Sesle birlikte geldikleri için"
+   ],
+   "a": 1,
+   "why": "Kolay taklit edilemeyen hareketler gerçek duyguya işaret eder.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-q09",
+   "topic": "yalan",
+   "q": "Şaşkınlık maske olarak kullanıldığında en iyi ipucu nedir?",
+   "opts": [
+    "Göz beyazı",
+    "Süresinin uzaması",
+    "Kaşların inmesi",
+    "Dudak ısırma"
+   ],
+   "a": 1,
+   "why": "Şaşkınlık kısa bir duygudur; örtmek için uzatılınca sahteliği belli olur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-q10",
+   "topic": "yalan",
+   "q": "Mikro ifadeler ne kadar sürer?",
+   "opts": [
+    "2-3 saniye",
+    "Yaklaşık 1/5 ile 1/25 saniye",
+    "5-10 saniye",
+    "Tam 1 saniye"
+   ],
+   "a": 1,
+   "why": "Bir saniyenin çok altında sürerler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-q11",
+   "topic": "yalan",
+   "q": "Birinde hiç mikro ifade görmemek neyi kanıtlar?",
+   "opts": [
+    "Dürüst olduğunu",
+    "Hiçbir şeyi; yokluğundan sonuç çıkarılamaz",
+    "Profesyonel yalancı olduğunu",
+    "Duygusuz olduğunu"
+   ],
+   "a": 1,
+   "why": "Mikro ifade varsa güvenilir ipucudur; yokluğu bir şey kanıtlamaz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-q12",
+   "topic": "yalan",
+   "q": "“Senden bıktım” dedikten 1,5 saniye sonra gelen öfkeli yüz ne düşündürür?",
+   "opts": [
+    "Gerçek öfke",
+    "Sahte öfke (yer/zamanlama ipucu)",
+    "Korku",
+    "Şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Sözden sonra gecikmeyle gelen ifade takılmış görünür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf11-s01",
+   "topic": "yalan",
+   "scene": "Bir arkadaşın kötü bir haberi duyunca “şaşırdım!” diyor; kaşları kalkık, ağzı açık ve bu ifade 6-7 saniye boyunca yüzünde kalıyor.",
+   "q": "En olası yorum nedir?",
+   "opts": [
+    "Gerçek şaşkınlık",
+    "Şaşkınlık maskesi: süresi çok uzun",
+    "Korku",
+    "Öfke"
+   ],
+   "a": 1,
+   "why": "Şaşkınlık en kısa duygudur; bu kadar uzun sürmesi maske olduğunu düşündürür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-s02",
+   "topic": "yalan",
+   "scene": "Bir müşteri temsilcisi şikâyetini dinlerken geniş gülümsüyor ama kaşlarının iç uçları kalkık ve birbirine çekik, alında üçgen beliriyor.",
+   "q": "Kitaba göre ne olabilir?",
+   "opts": [
+    "Saf mutluluk",
+    "Gülümseme maskesinin altından üzüntü ya da korku sızıyor",
+    "Aşağılama",
+    "Simüle şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Mutluluğun kendi alın hareketi yoktur; maskede gerçek duygu alında sızar. Kaş biçimi üzüntüye (ya da korkuya) işaret eder.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-s03",
+   "topic": "yalan",
+   "scene": "Bir sanık “masumum” derken masaya yumruğunu vuruyor; öfkeli yüz ifadesi yumruktan yarım saniye sonra beliriyor.",
+   "q": "Bu zamanlama ne düşündürür?",
+   "opts": [
+    "Gerçek öfke",
+    "İfade takılmış görünüyor: yüz ile beden hareketi senkron değil",
+    "Korku",
+    "Hiçbir şey"
+   ],
+   "a": 1,
+   "why": "Beden hareketiyle senkron olmayan yüz ifadesi sahte görünür.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Sızıntı ve aldatma ipuçlarının kaynakları"
+  },
+  {
+   "id": "ek-uf11-s04",
+   "topic": "yalan",
+   "scene": "Ağır depresyon geçiren bir arkadaşın son günlerde zorla gülümsüyor; gözleri hâlâ üzgün.",
+   "q": "Ekman’ın “mesaj kontrolü” yaklaşımına göre doğru tutum nedir?",
+   "opts": [
+    "Mutlu olduğuna inanmak",
+    "Gülümsemeyi tamamen yok saymak",
+    "İki mesajı da ciddiye almak: hâlâ üzgün ama gülümseme çabası da bir şey söylüyor (iyileşme, seni memnun etme, endişelenme isteği ya da güvenilmezlik)",
+    "Yalan söylediğini söylemek"
+   ],
+   "a": 2,
+   "why": "Sahte mesaj da bilgi taşır; hem gerçek hem gösterilen duygu tanınmalıdır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 11 — Yüzde aldatma / Yüz yönetim teknikleri"
+  }
+ ]
+}

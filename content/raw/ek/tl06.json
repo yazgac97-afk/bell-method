@@ -1,0 +1,313 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl06-01",
+   "topic": "yalan",
+   "title": "Çoğu yalancı çoğu insanı kandırır",
+   "front": "Yalan yakalamadaki hatalar neden önemlidir?",
+   "back": "Çoğu yalancı çoğu insanı çoğu zaman kandırır; 8-9 yaşından itibaren (bazı ebeveynlere göre çok daha erken) çocuklar ebeveynlerini başarıyla kandırabilir. Hata yalnızca yalancıya inanmak değil, çoğu zaman daha kötüsü dürüst birine inanmamaktır: inanılmayan dürüst çocuk sonradan düzeltilse de yaralanabilir; yetişkin için bir dostluk, iş ya da hayat kaybedilebilir. İlk önlem: davranışsal işaretleri yorumlamayı açık hâle getirmek; sezgiye değil bilinen ipuçlarına dayanan yalan yakalayıcı deneyimle öğrenir, haksız suçlanan da yargının dayanağını sorgulayabilir. Ekman’ın ve çoğu araştırmacının bulgusu: çok az kişi şanstan iyi yapar ve çoğu kişi yapamadığı hâlde doğru yargıladığını düşünür; birkaç istisnai kişi oldukça iyidir ve bu yetenek ruh sağlığı mesleklerinin olağan eğitimiyle gelmez.",
+   "context": "",
+   "hook": "Dürüste inanmamak, yalancıya inanmaktan da kötü olabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / İki tür hata"
+  },
+  {
+   "id": "ek-tl06-02",
+   "topic": "yalan",
+   "title": "Yalana inanmak ve doğruya inanmamak",
+   "front": "Ekman’ın iki hata türü nedir ve tarihten örnekleri nelerdir?",
+   "back": "Doğruya inanmamak: dürüst birini yalancı sanmak (yanlış alarm). Yalana inanmak: yalancıyı dürüst sanmak (kaçırma). Poligraf da davranış ipuçları da ikisine açıktır. İkinci Dünya Savaşı’nda Müttefikler sahte birlik yığınakları, söylentiler ve Alman ajanlarına sızdırılan sahte planlarla çıkarmanın Normandiya değil Calais’de olacağına Almanları inandırdı; Almanlar çıkarmadan altı hafta sonra bile Normandiya’nın oyalama olduğunu düşünüp birlikleri Calais’de tuttu: Hitler’in yalana inanma hatası. Stalin, kendi casuslarından gelenler dahil Hitler’in Rusya’ya saldırmak üzere olduğu uyarılarına inanmadı: doğruya inanmama hatası. İkisinden tamamen kaçınmanın yolu yoktur; seçim hangisini daha çok göze alacağındır: yalana, yalancıya ve yalan yakalayıcıya bağlıdır.",
+   "context": "Ekman “yanlış pozitif/negatif” terimlerini kafa karıştırıcı bulduğu için bu ifadeleri tercih eder.",
+   "hook": "Hitler yalana inandı, Stalin doğruya inanmadı.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / İki tür hata"
+  },
+  {
+   "id": "ek-tl06-03",
+   "topic": "yalan",
+   "title": "Brokaw tehlikesi iki yönlü",
+   "front": "Bireysel farklar hangi hatalara yol açar?",
+   "back": "Yalana inanma: bazı kişiler yalan söylerken hata yapmaz: psikopatlar, doğal yalancılar, Stanislavski tekniğini kullananlar ve kendi yalanına inananlar; ipucu yokluğu doğruluk kanıtı değildir. Doğruya inanmama: bir dolandırıcı yalan ipucunu bilerek kurabilir; pokerde “sahte tell”: oyuncu saatlerce blöf yaparken öksürür; rakip örüntüyü öğrenir; kritik ve büyük elde yine öksürür ama bu kez blöf yapmıyordur ve büyük potu kazanır. Daha sık olarak dürüst kişi kurnazlıktan değil üslubundaki bir tuhaflıktan yalancı sanılır. Bazı insanlar her zaman: dolambaçlı konuşur; kelimeler arasında çok durak verir; çok konuşma hatası yapar; az açıklayıcı kullanır; çok manipülatör yapar; nasıl hissettiklerinden bağımsız olarak yüzlerinde korku, sıkıntı ya da öfke işaretleri gösterir; asimetrik ifadeler gösterir. Akıcı konuşan yalancının konuşması yalanda bozulsa da çoğu insanınkinden hâlâ pürüzsüz olduğu için fark edilmeyebilir.",
+   "context": "",
+   "hook": "Pokerde sahte tell: öksürük her zaman blöf değil.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Bireysel farklar (Brokaw)"
+  },
+  {
+   "id": "ek-tl06-04",
+   "topic": "yalan",
+   "title": "Mutlak değil göreli yargı",
+   "front": "Brokaw tehlikesini azaltmanın tek yolu nedir?",
+   "back": "Yargıyı şüphelinin davranışındaki değişime dayandırmak: olağan davranışını şüphe altındayken gösterdiğiyle karşılaştırmak. Mutlak yargı (“o kadar çok manipülatör yapıyor ki bir şey saklıyor olmalı”) muhtemelen yanlıştır; göreli yargı (“kendisi için olağandan çok daha fazla manipülatör yapıyor”) doğruya inanmama hatasını azaltmanın tek yoludur. Usta pokerciler düzenli rakiplerinin kişisel “tell”lerini ezberler. İlk karşılaşmada karar vermek gerekiyorsa görüşme olağan davranışı görecek kadar uzun olmalı; bir süre stres yaratmayan konulara odaklanılabilir; tüm görüşme şüpheli için stresliyse yalan yakalayıcı bu tehlikeye açık olduğunu bilmeli. İlk karşılaşmalarda bazıları en iyi davranışını sergiler, bazıları kaygılanır: ikisi de kötü taban çizgisidir; mümkünse birkaç görüşme. Yakınlık her zaman kolaylaştırmaz: âşıklar, aile, dostlar ve yakın iş arkadaşları kör noktalar ve önyargılar geliştirebilir.",
+   "context": "",
+   "hook": "“Ondan fazla” değil, “kendisinden fazla”.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Bireysel farklar (Brokaw)"
+  },
+  {
+   "id": "ek-tl06-05",
+   "topic": "yalan",
+   "title": "Karşılaştırma gerektirmeyen dört sızıntı",
+   "front": "Hangi ipuçları önceden tanımadan yorumlanabilir?",
+   "back": "Dil sürçmeleri, öfke patlamaları (tiradlar), amblem sürçmeleri ve mikro ifadeler: anlamları kendi içlerindedir; ne sıklıkta olduklarından bağımsız olarak bilgi verir ve gizlemeyi kırarlar. Dr. R.’nin “o boşandı” sürçmesi (zamanın boşanma yasalarını bilmeden de) kocanın boşanmasını istediğini söyler; dizindeki orta parmak, Mary’nin mikro üzüntüsü (mikro olması gizlemeye çalıştığını da gösterir) kendi başına anlamlıdır. Bu dördü için şüphelinin bunları sık gösteren biri olmasından endişe etmek gerekmez: tersine, sürçme ve mikroya yatkın biriyse yalan yakalayıcının şansıdır. Ama yokluklarından dürüstlük çıkarılamaz: her yalancı sürçmez, mikro göstermez, patlamaz.",
+   "context": "",
+   "hook": "Sürçme, tirad, amblem sürçmesi, mikro: taban çizgisi gerekmez.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Bireysel farklar (Brokaw)"
+  },
+  {
+   "id": "ek-tl06-06",
+   "topic": "yalan",
+   "title": "Othello hatası",
+   "front": "Othello hatası nedir ve Shakespeare’deki sahne neyi gösterir?",
+   "back": "Stres altındaki dürüst birinin yalancı gibi görünebileceğini hesaba katmamak. Yalan hakkındaki her duygu, şüphelenildiğini bilen dürüstte başka nedenlerle olabilir: inanılmama korkusu (yakalanma korkusuyla karışır); başka konulardan çözülmemiş güçlü suçluluk (aldatma suçluluğuyla karışır); haksız suçlayana küçümseme, onları yanıltmanın heyecanı, aklanmayı beklemenin hazzı (kandırma keyfine benzer); şaşkınlık, öfke, hayal kırıklığı, sıkıntı, iğrenme. Othello Desdemona’yı Cassio’yu sevmekle suçlar; Desdemona Cassio’nun tanıklığını ister; Othello onu öldürttüğünü söyler; Desdemona ağlar ve canını bağışlamasını yalvarır. Othello bunu sevgilisinin ölümüne tepki sayar; oysa masum Desdemona da inanılmadığı, son umudunun gittiği ve öldürüleceği için aynı sıkıntı, umutsuzluk ve korkuyu gösterirdi: aşkı için değil hayatı için ağlıyordu.",
+   "context": "",
+   "hook": "Desdemona hayatı için ağlıyordu, sevgilisi için değil.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Othello hatası ve önyargı"
+  },
+  {
+   "id": "ek-tl06-07",
+   "topic": "yalan",
+   "title": "Önyargı ve kıskançlık",
+   "front": "Önyargılar yalan yakalayıcıyı nasıl yanıltır?",
+   "back": "Othello zaten sadakatsizliğe inanmıştı: inancını test etmeye değil doğrulamaya çalıştı, alternatif açıklamaları yok saydı. Önyargı, inanan için acı verici olsa bile, onu uymayan fikir ve olguları görmezden gelmeye iter; Othello en az istediği şeyi doğrulayacak şekilde yorumladı. Önyargıyı kendi çıkarı için İago yarattı ve besledi; ama yeterince kıskanç olanların İago’ya ihtiyacı yoktur: en büyük korkularını doğrulamaya çalışır, herkesin onlara yalan söylediğini keşfederler. Kuşkucu insanlar doğruya inanmama hatasına yatkın kötü yalan yakalayıcılar olmalı; saf olanlar ise tersine yalana inanma hatası yapar.",
+   "context": "",
+   "hook": "Kıskanç olan test etmez, doğrular.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Othello hatası ve önyargı"
+  },
+  {
+   "id": "ek-tl06-08",
+   "topic": "yalan",
+   "title": "Duygu yangını",
+   "front": "Duygu yangını (emotion wildfire) nedir?",
+   "back": "Risk yüksekse kıskanç olmayanlar bile yanlış yargıya koşabilir: öfkelenen, ihanetten korkan, korkuları doğruysa yaşayacağı aşağılanmayı şimdiden yaşayan yalan yakalayıcı, onu rahatlatacak her şeyi görmezden gelip daha çok üzecek olanı arar; daha da aldatılmanın aşağılanmasını riske etmektense ihanet kanıtlanmadan aşağılanmayı kabul eder; belirsizliğin işkencesindense şimdi acı çekmek. Aldatılmaktan (yalana inanmaktan) haksız suçlayan koca olmaktan (doğruya inanmamaktan) daha çok korkar; bunlar akılcı seçimler değildir. Duygular kontrolden çıkar, kendi ivmesini kazanır, zamanla sönmek yerine büyür: korku dehşete, öfke hiddete, iğrenme tiksintiye, sıkıntı ıstıraba döner; nesneleri, yabancıları, sevdiklerini ve kişinin kendisini tüketir. Neyin başlattığı ya da bitirdiği bilinmez; bazıları buna çok daha yatkındır. Böyle biri yalnızca kendini daha kötü hissettireni inandığı için korkunç bir yargıçtır.",
+   "context": "",
+   "hook": "Duygu yangınında rahatlatıcı kanıt aranmaz.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Othello hatası ve önyargı"
+  },
+  {
+   "id": "ek-tl06-09",
+   "topic": "yalan",
+   "title": "Aldatma: kolay açıklama",
+   "front": "Aldatma şüphesi neden cazip bir açıklamadır?",
+   "back": "28 yıllık bir CIA çalışanına göre aldatma nedensel açıklama olarak doyurucudur çünkü düzenli ve akılcıdır; başka ikna edici açıklama yoksa (olaylar aslında hatalardan, emirlere uyulmamasından ya da bilinmeyen etkenlerden doğmuş olabilir) uygun ve kolaydır: istihbaratçılar aldatmaya duyarlıdır ve onu bulmak derin analiz sayılır; hemen her kanıt aldatma hipotezine uydurulabilir; bir kez ciddi bir olasılık olarak ortaya atılınca neredeyse çürütülemez. Bu yalnızca istihbarat ya da polis için değil: çocuğunun, ebeveyninin, dostunun ya da sevgilisinin güvene ihanet ettiğini kabul etmek anlamına gelse de açıklanamayanı açıkladığı için yanlış yere aldatma şüphelenilebilir; önyargı başlayınca bilgiyi çürütülmeyi engelleyecek şekilde süzer.",
+   "context": "",
+   "hook": "“Kesin yalan” demek her şeyi açıklar; o yüzden tehlikelidir.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Othello hatası ve önyargı"
+  },
+  {
+   "id": "ek-tl06-10",
+   "topic": "yalan",
+   "title": "Kişiliğe göre duyguyu iskonto et",
+   "front": "Dürüst bir şüphelinin hangi duyguları hissedeceği nasıl tahmin edilir?",
+   "back": "Önce kendi önyargılarının farkına var (kişilik, duygu yangını, başkalarından gelenler, geçmiş, iş baskısı, belirsizliği azaltma ihtiyacı); en azından yargına güvenemeyeceğini fark edebilirsin. Sonra her duygu işaretinin yalana dair mi yoksa haksız suçlanmaya dair mi olduğunu sor. Kişilik: kendini çok haklı gören biri şüphelenilince öfkelenebilir ama inanılmama korkusu ya da serbest yüzen suçluluk duymaz; ürkek, kendine güvensiz ve başarısızlık bekleyen biri inanılmamaktan korkabilir ama öfke ya da suçluluk duymaz; suçluluk yüklü biri işlemediği bir şeyden şüphelenilince suçluluk duyar ama pek korkmaz ya da öfkelenmez. Kural: şüphelinin kişiliği dürüst olsa bile o duyguyu hissettirecekse, o duygunun işaretini yalan ipucu olarak sayma.",
+   "context": "",
+   "hook": "Haklılık duygusu yüksek masum öfkelenir; ürkek masum korkar.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Dürüstün duygularını tahmin etmek"
+  },
+  {
+   "id": "ek-tl06-11",
+   "topic": "yalan",
+   "title": "İlişkiye ve beklentiye göre iskonto",
+   "front": "Geçmiş ilişki ve beklentiler duygu işaretlerinin anlamını nasıl değiştirir?",
+   "back": "Winslow Boy’daki baba oğlunu hiç haksız yere suçlamamış ya da cezalandırmamıştı: Ronnie’nin inanılmamaktan korkması için neden yoktu; korku yakalanma korkusu olarak okunabilirdi. Sık haksız suçlayan biri korku işaretlerini belirsiz kılar: masum olduğu hâlde defalarca ilişki yaşamakla suçlanıp sözlü ya da fiziksel istismara uğrayan bir eşin yalan söylese de doğruyu söylese de korkması için nedeni vardır; koca korkuyu yalan kanıtı olarak kullanma zeminini kaybetmiştir. İlk karşılaşmada (evli olup olmadığını gizlediğinden şüphelenilen ilk randevu, “başka adaylarla da görüşeceğiz” diyen işveren, “arkadaşın itiraf etti” diyen sorgucu, “mal sahibi bu teklifi düşünmez bile” diyen emlakçı) ne kişilik ne geçmiş bilinir; ama şüphelinin yalan yakalayıcıya dair beklentileri ipucu verebilir: FBI’ın asla yanılmadığına inanan şüphelide korku yakalanma korkusu olabilir; FBI’ın beceriksiz ya da komplocu olduğuna inanan şüphelide korku iskonto edilmelidir.",
+   "context": "",
+   "hook": "Hep haksız suçlanan biri, doğruyu söylerken de korkar.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Dürüstün duygularını tahmin etmek"
+  },
+  {
+   "id": "ek-tl06-12",
+   "topic": "yalan",
+   "title": "Winslow Boy analizi",
+   "front": "Babanın Ronnie hakkındaki bilgisi hangi ipuçlarını kullanılabilir kıldı?",
+   "back": "Ronnie doğal yalancı ya da psikopat değildi, suçluluk yüklü değildi ve değerleri paylaşıyordu: yalan söylerse hem yalandan hem hırsızlıktan suçluluk duyardı; doğruysa suçluluk duymazdı. Babasına güvenirdi: inanılmamaktan korkmazdı; babası yanılmaz olduğunu söyleyerek yakalanma korkusunu artırdı ve itirafa af sunarak yalanın riskini (babasının öfkesi) yükseltti; çalmışsa utanç itirafı yine engelleyebilirdi (baba, bir çocuğun ayartılabileceğini anladığını ama önemli olanın gizlememek olduğunu söyleyebilirdi). Doğruysa Ronnie haksız suçlayan okul yönetimine öfke ve durumundan genel sıkıntı duyabilirdi: bunlar iskonto edilmeli. Terleme, sık yutkunma (her duygu), manipülatörler (her olumsuz duygu), alçalan ses (suçluluk ya da sıkıntı) işe yaramaz. Yalnızca korku ya da suçluluğu öfke ve sıkıntıdan ayırabilecek kesinlikteki ipuçları işe yarar: dil sürçmeleri, amblem sürçmeleri, mikro ifadeler ve güvenilir yüz kasları. Poligraf da işe yaramayabilirdi: yalnızca uyarılmayı ölçer.",
+   "context": "",
+   "hook": "Yalnız korku/suçluluğu öfke/sıkıntıdan ayıran ipucu işe yarar.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Dürüstün duygularını tahmin etmek"
+  },
+  {
+   "id": "ek-tl06-13",
+   "topic": "yalan",
+   "title": "Duygu ipuçları ne zaman kullanılamaz",
+   "front": "Duyguya dayalı ipuçları hangi durumlarda kullanılamaz?",
+   "back": "Şüphelinin duygularını tahmin edecek kadar bilgi yoksa; tahmin, yalan da söylese doğru da söylese aynı duyguların hissedileceğini gösteriyorsa (Desdemona gibi); ya da farklı duygular beklense bile davranış ipuçları belirsizse (hiçbiri yalnızca ayırt edici duygulara özgü değilse). Bu durumda olduğunu fark etmek doğruya inanmama hatasından kaçınmanın ve yalana inanmaya açık olduğunu bilmenin tek yoludur. Duygu içermeyen ipuçları (dil sürçmeleri, amblem sürçmeleri, tiradlar) yine kullanılabilir. Analiz bazen de yalancıyı yakalamaya yardım eder: hangi davranışları araması gerektiğini gösterir.",
+   "context": "",
+   "hook": "Bazen doğru cevap: “Duygulardan bir şey çıkaramam.”",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Dürüstün duygularını tahmin etmek"
+  },
+  {
+   "id": "ek-tl06-14",
+   "topic": "yalan",
+   "title": "Şüpheyi gizlemenin kazancı ve kaybı",
+   "front": "Şüphelinin şüphelenildiğini bilmemesi yalan yakalamayı nasıl etkiler?",
+   "back": "Kazanç: yalancı izlerini örtmez, soruları öngörmez, bahane hazırlamaz; zamanla aşırı özgüvenden dikkatsiz hatalar yapar; dürüst şüpheli inanılmama korkusu, şüpheye öfke ya da sıkıntı duymaz: duygu işaretleri daha güvenle yalan ipucu sayılır (daha az doğruya inanmama hatası). Kayıp: özgüvenli yalancı yakalanma korkusu duymaz: korkunun ipuçları, düzensizleştirici etkisi ve itirafa iten işkencesi kaybolur (daha çok yalana inanma hatası). Suçluluk ve keyif iki yöne de gidebilir: bazıları güvenen hedefi kandırmaktan daha çok suçluluk duyar, bazıları “bilmediği sürece zarar yok” der; güvenen kurbanı kandırmak aşağılama keyfi, şüpheliyi kandırmak meydan okuma heyecanı verebilir. Kurbanlar da şüphelerini gizleyerek yalancıyı yanlış bir hamleye çekmek için yalan söyleyebilir; karşı istihbarat yakalanan casusu düşmana sahte bilgi akıtmak için kullanabilir.",
+   "context": "",
+   "hook": "Şüpheyi gizle: dürüst sakin kalır ama yalancı da.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Şüpheyi göstermek ya da gizlemek"
+  },
+  {
+   "id": "ek-tl06-15",
+   "topic": "yalan",
+   "title": "Truva atı stratejisi",
+   "front": "Mullaney’nin Truva atı stratejisi nedir?",
+   "back": "Polis sorgucularını eğiten Ross Mullaney: sorgucu şüpheliye inanıyormuş gibi yapar, onu ileri çeker, uydurmalarında daha çok ayrıntı ister; şüpheli kendi uydurmalarına dolanır. Yakalanma korkusu azalsa da ele verici hata olasılığı artar; Mullaney’e göre dürüst kaynağa zarar vermez, yalnızca aldatan korkmalıdır. Schopenhauer’un öğüdü: birinin yalan söylediğinden şüpheleniyorsan her sözüne inanıyormuş gibi görün; cesaretlenir, iddialarını daha ateşli savunur ve sonunda kendini ele verir.",
+   "context": "",
+   "hook": "İnanıyormuş gibi yap, ayrıntı iste.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Şüpheyi göstermek ya da gizlemek"
+  },
+  {
+   "id": "ek-tl06-16",
+   "topic": "yalan",
+   "title": "Şüpheyi gizlemenin sorunları",
+   "front": "Şüpheyi gizlemek neden her zaman mümkün ya da iyi değildir?",
+   "back": "Her durum izin vermez; herkes yalancıyı yakalamak için yalan söylemek istemez; her yalan yakalayıcı da fark edilmeden yalan söyleyecek yetenekte değildir. Daha kötüsü, gizleme başarısız olur da fark edilmezse: yalancı şüpheyi fark edince hedefi yüzleştirebilir, haklılık ve kırgınlık pozuna bürünüp “bana aklanma şansı vermedin” diyebilir; ikna etmese de bir süre yıldırır; ya da fark ettiğini gizleyip izlerini örtmek ve kaçmak için zaman kazanır. Dürüst kişiler de şüphelenildiklerini fark ettiklerini gizleyebilir: olay çıkmasın, lehlerine kanıt toplayacak zaman kazansınlar ya da habersizmiş gibi davrandıkları için lehlerine yorumlanacak şeyler yapsınlar. Şüpheyi açıkça söylemek bu belirsizlikleri ortadan kaldırır; ama o zaman dürüst kişi de inanılmama korkusunu, öfke ve sıkıntısını yanlış anlaşılmasın diye gizlemeye çalışabilir.",
+   "context": "",
+   "hook": "Gizlediğin şüphe fark edilirse oyun tersine döner.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Şüpheyi göstermek ya da gizlemek"
+  },
+  {
+   "id": "ek-tl06-17",
+   "topic": "yalan",
+   "title": "Suçlu bilgi tekniği",
+   "front": "Suçlu bilgi tekniği nedir ve neden değerlidir?",
+   "back": "Fizyolojik psikolog ve poligraf eleştirmeni David Lykken’in yöntemi: şüpheliye suçu işleyip işlemediği değil, yalnızca suçlunun bileceği bilgiler sorulur; çoktan seçmeli sorularda bir seçenek gerçekte olanı, diğerleri eşit inandırıcı ama olmamış şeyleri anlatır (“Maktul yüzüstü mü, sırtüstü mü, yan mı, oturur mu yatıyordu?”); şüpheli her seçenekten sonra “Hayır” ya da “Bilmiyorum” der. Laboratuvarda suçlu bilgisi olanlar doğru seçenekte otonom değişim gösterdi; masumlar hepsine benzer tepki verdi. Değeri: masumun şüpheye dair korkusu, öfkesi ya da sıkıntısı ancak şans eseri doğru seçenekte yoğunlaşır; çok soru kullanılınca dağılır: en büyük tehlike, dürüstün duygularını yalancınınkiyle karıştırmak, ortadan kalkar. Ama az araştırılmıştır; Teknoloji Değerlendirme Ofisi raporuna göre suçluları olağan poligraf testinden biraz daha az yakaladı: daha çok yalana inanma, daha az doğruya inanmama hatası. Yalnızca ne olduğunu kesin bilip kimin yaptığını bilmediğinde kullanılabilir: Jerry Ruth’un kiminle ilişkisi olduğunu bilmediği için kullanamaz.",
+   "context": "",
+   "hook": "Suçlu yalnızca doğru seçenekte titrer.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Şüpheyi göstermek ya da gizlemek"
+  },
+  {
+   "id": "ek-tl06-18",
+   "topic": "yalan",
+   "title": "On önlem (1–5)",
+   "front": "Ekman’ın yalan yakalama önlemlerinin ilk beşi nedir?",
+   "back": "Kesin olan nadirdir; olduğunda (yalanla çelişen tam bir makro ifade ya da tiradda ağızdan kaçan gizli bilgi) şüpheli de bunu fark edip itiraf eder. 1) Sezgilerinin dayanağını açık hâle getir: hatalarını ve doğru yargı şansının az olduğu durumları görmeyi öğrenirsin. 2) İki tehlikeyi hatırla (doğruya inanmamak, yalana inanmak); ikisinden tamamen kaçınılamaz; hangisini göze almanın sonuçlarını düşün. 3) İpucu yokluğu doğruluk kanıtı değildir (bazıları sızdırmaz); ipucu varlığı her zaman yalan kanıtı değildir (bazıları dürüstken de huzursuz ya da suçlu görünür); Brokaw tehlikesini davranıştaki değişime dayanarak azalt. 4) Şüpheli hakkındaki önyargılarını ara; kıskançlık ya da duygu yangını içindeysen yargılamaya çalışma; açıklanamayanı açıkladığı için yalan şüphesine kapılma. 5) Duygu işaretinin dürüst birinin şüphelenilmeye dair hissi olabileceğini hep düşün; kişiliği, geçmiş ilişkiniz ya da beklentileri dürüst şüpheliye o duyguyu hissettirebilecekse iskonto et.",
+   "context": "",
+   "hook": "Açık ol, iki hatayı tart, değişime bak, önyargını ara, Othello’yu unutma.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Önlemler"
+  },
+  {
+   "id": "ek-tl06-19",
+   "topic": "yalan",
+   "title": "On önlem (6–10)",
+   "front": "Ekman’ın yalan yakalama önlemlerinin son beşi nedir?",
+   "back": "6) Birçok ipucu birden fazla duygunun işaretidir; biri dürüstken, diğeri yalan söylerken hissedilebiliyorsa iskonto et. 7) Şüphelinin şüphelenildiğini bilip bilmediğini ve iki durumun yalan yakalamada kazanç ve kayıplarını düşün. 8) Yalnızca yalan söyleyenin bileceği bir bilgin varsa ve sorgulayabiliyorsan suçlu bilgi testi kur. 9) Yalnızca davranış ipuçlarına dayanarak asla kesin sonuca varma: ipuçları yalnızca daha fazla bilgi ve araştırma gerektiğini bildirmelidir; poligraf gibi mutlak kanıt veremez. 10) Ekteki kontrol listesiyle (tablo 4) yalanı, yalancıyı ve kendini değerlendirip hata ya da doğru yargı olasılığını tahmin et.",
+   "context": "",
+   "hook": "İpucu karar değil, araştırma çağrısıdır.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Önlemler"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl06-q01",
+   "topic": "yalan",
+   "q": "Stalin’in Hitler’in saldırı uyarılarına inanmaması hangi hatadır?",
+   "opts": [
+    "Yalana inanmak",
+    "Doğruya inanmamak",
+    "Othello hatası",
+    "Brokaw tehlikesi"
+   ],
+   "a": 1,
+   "why": "Doğru raporları yalan saydı.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / İki tür hata"
+  },
+  {
+   "id": "ek-tl06-q02",
+   "topic": "yalan",
+   "q": "Brokaw tehlikesini azaltmanın yolu nedir?",
+   "opts": [
+    "Daha çok soru sormak",
+    "Şüphelinin davranışındaki değişime göre (göreli) yargılamak",
+    "Poligraf",
+    "Göz temasına bakmak"
+   ],
+   "a": 1,
+   "why": "Mutlak yargılar muhtemelen yanlıştır.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Bireysel farklar (Brokaw)"
+  },
+  {
+   "id": "ek-tl06-q03",
+   "topic": "yalan",
+   "q": "Hangisi önceden tanımadan yorumlanabilen bir ipucudur?",
+   "opts": [
+    "Açıklayıcı azalması",
+    "Manipülatör artışı",
+    "Mikro ifade",
+    "Duraklar"
+   ],
+   "a": 2,
+   "why": "Sürçme, tirad, amblem sürçmesi ve mikro.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Bireysel farklar (Brokaw)"
+  },
+  {
+   "id": "ek-tl06-q04",
+   "topic": "yalan",
+   "q": "Othello Desdemona’nın gözyaşlarını neden yanlış yorumladı?",
+   "opts": [
+    "Görmedi",
+    "Masumun da aynı korku ve sıkıntıyı göstereceğini hesaba katmadı",
+    "Desdemona yalan söylüyordu",
+    "Işık kötüydü"
+   ],
+   "a": 1,
+   "why": "Önyargısını doğrulamaya çalıştı.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Othello hatası ve önyargı"
+  },
+  {
+   "id": "ek-tl06-q05",
+   "topic": "yalan",
+   "q": "Winslow Boy’da hangi ipuçları ayırt edici olabilirdi?",
+   "opts": [
+    "Terleme ve yutkunma",
+    "Manipülatörler",
+    "Dil sürçmeleri, amblem sürçmeleri, mikro ifadeler, güvenilir kaslar",
+    "Alçalan ses"
+   ],
+   "a": 2,
+   "why": "Korku/suçluluğu öfke/sıkıntıdan ayırabilenler.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Dürüstün duygularını tahmin etmek"
+  },
+  {
+   "id": "ek-tl06-q06",
+   "topic": "yalan",
+   "q": "Suçlu bilgi testinin en büyük avantajı nedir?",
+   "opts": [
+    "Her durumda kullanılabilir",
+    "Masumun şüpheye dair duygularını yalan sanma hatasını ortadan kaldırır",
+    "Her suçluyu yakalar",
+    "Makine gerektirmez"
+   ],
+   "a": 1,
+   "why": "Masumun tepkisi seçeneklere dağılır.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Şüpheyi göstermek ya da gizlemek"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl06-s01",
+   "topic": "yalan",
+   "scene": "Eşin defalarca haksız yere seni aldatmakla suçlamış biri. Bu akşam yine soruyor ve sen gerçekten masumsun; yüzünde korku var.",
+   "q": "Ekman’a göre eşin bu korkuyu nasıl yorumlamalı?",
+   "opts": [
+    "Yalan kanıtı olarak",
+    "Geçmiş haksız suçlamalar yüzünden korku belirsizdir; iskonto edilmelidir",
+    "Masumiyet kanıtı olarak",
+    "Önemsiz"
+   ],
+   "a": 1,
+   "why": "Geçmiş ilişki dürüst kişiye de korku hissettirir.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Dürüstün duygularını tahmin etmek"
+  },
+  {
+   "id": "ek-tl06-s02",
+   "topic": "yalan",
+   "scene": "Yeni tanıştığın bir iş ortağı görüşme boyunca sürekli kalemle oynuyor, sık duraksıyor ve dolambaçlı konuşuyor.",
+   "q": "Bu konuda ne yapmalısın?",
+   "opts": [
+    "Yalan söylediğine karar ver",
+    "Taban çizgisini bilmiyorsun; stres yaratmayan konularda olağan davranışını gözle ve değişime bak",
+    "Hemen sözleşmeyi iptal et",
+    "Sürçmeyi bekle"
+   ],
+   "a": 1,
+   "why": "Mutlak yargı Brokaw tehlikesine açıktır.",
+   "src": "Ekman · Telling Lies, Bölüm 6 — Tehlikeler ve önlemler / Bireysel farklar (Brokaw)"
+  }
+ ]
+}

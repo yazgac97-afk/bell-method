@@ -1,0 +1,298 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl02-01",
+   "topic": "yalan",
+   "title": "“Yalan” kelimesinden kaçınmak",
+   "front": "Nixon ve sözlük “yalan” kelimesi hakkında ne gösterir?",
+   "back": "İstifasından sekiz yıl sonra Nixon yalan söylediğini reddetti ama her politikacı gibi “örtbas ettiğini” (dissemble) kabul etti: bir gün kullanman gerekebilecek biri hakkında düşündüğünü söyleyemezsin. Oxford sözlüğüne göre “yalan” sert bir ahlaki kınama ifadesidir; kibar konuşmada yerine “gerçek dışı” gibi örtmeceler kullanılır. Sevmediğimiz birine yalancı demek kolay, sevdiğimiz ya da hayran olduğumuz birine zordur: Demokratlar için Nixon yalancının simgesiydi, Cumhuriyetçiler gizleme becerisini siyasi ustalık sayıyordu. Ekman’ın tanımı bunlardan bağımsızdır; yalan ve aldatma kelimelerini eş anlamlı kullanır.",
+   "context": "",
+   "hook": "Sevdiğimiz yalancıya “yalancı” demeyiz.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Yalanın tanımı"
+  },
+  {
+   "id": "ek-tl02-02",
+   "topic": "yalan",
+   "title": "Gerçek dışı her şey yalan değildir",
+   "front": "Hangi gerçek dışı şeyler yalan sayılmaz?",
+   "back": "Farkında olmadan yanlış bilgi veren yalan söylemez: Mecdelli Meryem olduğu sanrısındaki kadın yalancı değildir; yatırım danışmanı tavsiyenin yanlış olduğunu bilmiyorsa yalan yoktur; görünüşü yanlış izlenim veren (yaprak gibi kamufle olmuş peygamberdevesi, yüksek alnı olduğundan zeki gösteren adam) yalan söylemez. Yalancı yalan söylememeyi seçebilir; yanıltmak kasıtlıdır ve farkı bilir. Davranışını denetleyemeyen patolojik yalancılar ve kendini aldatanlar tanıma uymaz (varlıkları tartışılmaz ama kanıtlamak zordur; yakalanan her yalancı bunu iddia edebilir). Zamanla kendi yalanına inanan artık yalancı değildir ve yakalanması çok daha zordur; ama bu her zaman yararlı değil: Mussolini tümen sayısını şişirmek için alay sayısını üçten ikiye indirdi, sonra bunu unutup kuvvetlerini trajik biçimde yanlış hesapladı.",
+   "context": "İnce dudak = zalim, kalın dudak = şehvetli kalıp yargıları geçici bir duygu işaretini (öfkede incelen, uyarılmada kalınlaşan dudak) kalıcı bir kişilik özelliği sanmaktır.",
+   "hook": "Yalan: bilerek, seçerek yanıltmak.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Yalanın tanımı"
+  },
+  {
+   "id": "ek-tl02-03",
+   "topic": "yalan",
+   "title": "Ekman’ın yalan tanımı",
+   "front": "Ekman yalanı nasıl tanımlar?",
+   "back": "Bir kişi bir başkasını kasıtlı olarak yanıltmaya niyet eder; bunu önceden bildirmeden ve hedef açıkça istemeden yapar. Oyuncular yalancı değildir: seyirci bir süreliğine yanıltılmayı kabul eder; dolandırıcı ise bir rol olduğunu bildirmez. Mary doktoruna sahip olmadığı duyguları iddia edeceğini söyleseydi yalan olmazdı. Ekman, Goffman’ın “yüzsüz yalan” dediği, söyleyenin yalan söylediğini bildiğine dair şüphe götürmez kanıt olabilecek yalanlara odaklanır. Poker yalanları tanıma uymaz: oyunun kendisi önceden bildirimdir.",
+   "context": "",
+   "hook": "Kasıt + bildirimsiz + istenmemiş = yalan.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Yalanın tanımı"
+  },
+  {
+   "id": "ek-tl02-04",
+   "topic": "yalan",
+   "title": "İki temel yol: gizlemek ve sahtelemek",
+   "front": "Gizleme ile sahteleme nasıl ayrılır ve gizleme neden yalandır?",
+   "back": "Gizlemede yalancı gerçek dışı bir şey söylemeden bilgiyi saklar; sahtelemede ayrıca yanlış bilgiyi doğruymuş gibi sunar. Çoğu zaman ikisi birlikte gerekir. Herkes gizlemeyi yalan saymaz; ama ölümcül hastalığı söylemeyen doktor, öğle arasını eşinin en iyi arkadaşıyla motelde geçirdiğini söylemeyen koca, avukatla görüşmeyi dinlediğini söylemeyen polis tanıma uyar. İstisnalar: açık evlilik anlaşması varsa ya da hasta kötü haberi söylenmemesini istediyse yalan değildir; ama şüphelinin avukatıyla özel görüşme hakkının ihlalini gizlemek her zaman yalandır. Eve Sweetser: hedef gizleme yalanına sahtelemeden daha çok öfkelenebilir; yalan söylendiğinden şikâyet edemez, karşısındakinin yasal bir boşluktan sıyrıldığını hisseder.",
+   "context": "",
+   "hook": "Saklamak da yalandır.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Gizleme ve sahteleme"
+  },
+  {
+   "id": "ek-tl02-05",
+   "topic": "yalan",
+   "title": "Yalancılar neden gizlemeyi tercih eder",
+   "front": "Gizlemenin yalancıya avantajları nelerdir?",
+   "back": "Daha kolaydır: hiçbir şey uydurmak gerekmez, hikâyeyi önceden kurmadan yakalanma riski yoktur (Lincoln yalancı olacak kadar iyi hafızası olmadığını söylemiş). Daha az kınanacak görünür: pasiftir, yalancı daha az suçluluk hisseder; hedefin aslında gerçeği bildiğini ama yüzleşmek istemediğini düşünüp kendini rahatlatabilir. Ortaya çıkarsa örtmek çok daha kolaydır: bilgisizlik, sonra açıklama niyeti, unutma gibi bahaneler. Yemin altında “hatırladığım kadarıyla” demek kaçış kapısıdır.",
+   "context": "",
+   "hook": "Gizleme kolay, az suçluluk verir, bahanesi hazır.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Gizleme ve sahteleme"
+  },
+  {
+   "id": "ek-tl02-06",
+   "topic": "yalan",
+   "title": "Hatırlamıyorum stratejisi",
+   "front": "Hatırlamıyormuş gibi yapmak neden ara bir yalan türüdür ve ne zaman inandırıcıdır?",
+   "back": "Soru sorulunca susmak artık mümkün değildir; yalancı yalnızca hatırlamama konusunda sahteleme yapar: yanlış bir hikâyeyi değil yalnızca kötü hafıza iddiasını hatırlaması gerekir; gerçek ortaya çıkarsa hafıza sorunuydu der. Watergate kayıtlarında Haig Nixon’a Dean’in iddialarıyla ilgili soruları “hatırlayamıyorum” diyerek geçiştirmesini önerdi. Yalnızca önemsiz ya da uzun zaman önceki şeyler için inandırıcıdır; testler negatif mi diye sorulan doktor ya da oda dinleniyor mu diye sorulan polis unuttum diyemez; olağanüstü olaylar zaman geçse de unutulmaz.",
+   "context": "",
+   "hook": "“Hatırlamıyorum”: önemsiz ve eskiyse inandırıcı.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Gizleme ve sahteleme"
+  },
+  {
+   "id": "ek-tl02-07",
+   "topic": "yalan",
+   "title": "Sorulunca seçim kalkar",
+   "front": "Ne zaman gizleme yetmez ve sahteleme gerekir?",
+   "back": "Kurban doğrudan sorduğunda (“Öğle yemeğinde sana neden ulaşamadım?”) yalancı ya sahtelemek ya doğruyu söylemek zorundadır; “Günün nasıldı?” gibi genel bir soru başka konulara geçerek atlatılabilir. Bazı yalanlar baştan sahteleme ister: Mary daha iyi hissettiğini ve ailesiyle hafta sonu geçirmek istediğini uydurmak zorundaydı; işe girmek için deneyim yalanı iş geçmişi uydurmayı; sıkıcı bir partiden ev sahibini kırmadan kaçmak kabul edilebilir bir bahane (sabah erken randevu, bakıcı sorunu) uydurmayı gerektirir.",
+   "context": "",
+   "hook": "Yönlendirilmiş soru gizlemeyi bitirir.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Gizleme ve sahteleme"
+  },
+  {
+   "id": "ek-tl02-08",
+   "topic": "yalan",
+   "title": "Duygu gizlemek için sahte duygu",
+   "front": "Sahte duygu gizlenen duyguyu örtmeye neden yardım eder?",
+   "back": "Artık hissedilmeyen bir duyguyu gizlemek kolaydır, şu an ve güçlü hissedileni zordur: dehşet endişeden, hiddet rahatsızlıktan zor gizlenir. Duygu ne kadar güçlüyse en iyi çabaya rağmen bir işaretin sızma olasılığı o kadar yüksektir. Hissedilmeyen başka bir duyguyu takınmak hissedileni kamufle eder: sahte duygu gizlenen duygunun sızıntısını örter.",
+   "context": "",
+   "hook": "Güçlü duygu sızar; sahte duygu örter.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Gizleme ve sahteleme"
+  },
+  {
+   "id": "ek-tl02-09",
+   "topic": "yalan",
+   "title": "Ruth’un paniği",
+   "front": "Updike’ın “Marry Me” romanındaki Ruth örneği neyi gösterir?",
+   "back": "Kocası Jerry sevgilisiyle telefon konuşmasının sonunu duyup “Kimdi?” diye sorunca Ruth paniğe kapıldı ve pazar okulundan bir kadın dedi. Sahtelemeyi beklemediği için cümlesini hazırlamamıştı; panik saklanması çok zor bir duygudur ve yakalanma olasılığını artırır. Panik yalanın kanıtı değildir (masum insanlar sorgulanınca korkabilir ve sorgucular bunu çoğu zaman hesaba katmaz) ama Jerry fark ederse şüphelenir: saklayacak bir şeyi yoksa neden panik? Bir taktik: duygusu hakkında dürüst olup nedeni hakkında yalan söylemek (“bana inanmayacaksın diye korkuyorum”); ama bu ancak Jerry’nin geçmişte sık sık haksız yere ona inanmadığı bir geçmiş varsa işe yarar.",
+   "context": "",
+   "hook": "Hazırlıksız yakalanan yalancı panikler; panik saklanmaz.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Maske"
+  },
+  {
+   "id": "ek-tl02-10",
+   "topic": "yalan",
+   "title": "Poker yüzü değil maske",
+   "front": "Güçlü bir duyguyu gizlemenin en iyi yolu nedir?",
+   "back": "Soğuk, ifadesiz, etkilenmemiş görünmek muhtemelen işe yaramaz: titreyen elleri hareketsiz bırakmaktansa yumruk yapmak ya da kavuşturmak; dudaklar gerilirken ve üst kapak ve kaşlar korkuyla kalkarken yüzü sabit tutmaktansa başka hareketler eklemek (dişleri sıkmak, dudak bastırmak, kaş indirmek, dik bakmak) daha kolaydır. Yüzü elle kapatmak ya da başını çevirmek çoğu zaman yalanı ele verir. En iyi maske sahte bir duygudur: hem yanıltır hem en iyi kamuflajdır; güçlü duygu varken duygusuz, nötr görünmek sürdürülmesi en zor görünümdür. Jerry inanmadığını söyleyince Ruth paniğini öfke, şaşkınlık ya da hayretle maskeleyebilirdi: dinlediği için ona öfkelenerek ya da inanmamasına şaşırmış görünerek.",
+   "context": "",
+   "hook": "Nötr görünmek en zoru; en iyi maske başka bir duygu.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Maske"
+  },
+  {
+   "id": "ek-tl02-11",
+   "topic": "yalan",
+   "title": "Maske kullanılamayan durumlar",
+   "front": "Weizman ve poker oyuncusu neden maske kullanamaz?",
+   "back": "Eski İsrail savunma bakanı Ezer Weizman, Mısır heyeti başkanı Gamasy Sina’da yeni bir yerleşim kurulduğunu söyleyince Kudüs’teki meslektaşlarına öfkelendi; öfkesini ve kendisine danışılmadığını gizlemesi gerekiyordu; mutlu, korkmuş, üzgün, şaşkın ya da iğrenmiş görünemezdi: dikkatli ama ifadesiz görünmeliydi (başarıp başarmadığını yazmaz). Pokerde büyük el alan oyuncu heyecanını gizlemeli; hayal kırıklığı ya da sinirle maskelemek diğerlerine kötü el aldığını düşündürür: tamamen poker yüzü gerekir. Kötü elde blöf yapan ise mutluluk ya da heyecan takınarak hayal kırıklığını gizleyebilir; ama deneyimli oyuncunun eli hakkında hiç duygu göstermemesi beklendiği için ancak acemi sanılırsa inandırıcı olur. Hayano’ya göre bazı profesyoneller sürekli konuşup abartılı jestlerle rakipleri tedirgin eder.",
+   "context": "",
+   "hook": "Bazen tek seçenek ifadesizlik: en zor olanı.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Maske"
+  },
+  {
+   "id": "ek-tl02-12",
+   "topic": "yalan",
+   "title": "En yaygın maske gülümsemedir",
+   "front": "Gülümseme neden en sık kullanılan maskedir?",
+   "back": "Tüm olumsuz duyguların (korku, öfke, sıkıntı, iğrenme) karşıtıdır; birçok aldatmada gereken mesaj bir tür mutluluktur: terfi alamayan çalışan incinmediğini göstermek için gülümser, zalim arkadaş acımasız eleştirisini kaygılı bir gülümsemeyle sunar. Selamlaşmanın ve kibar alışverişin standart parçasıdır: “İyiyim, teşekkürler” cevabındaki kibar gülümseme fark edilmez çünkü insanlar orada gerçekte nasıl hissettiğini nadiren önemser (selamlaşmanın örtük kuralları bir bildirim sayılabilir). İstemli yapılması en kolay yüz ifadesidir: bebekler bir yaşından önce bilerek gülümser. Hatalar zamanlamada (çok hızlı ya da yavaş) ve yerleşimde (sözden çok önce ya da çok sonra) olur.",
+   "context": "",
+   "hook": "Gülümseme her olumsuz duygunun maskesi.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Maske"
+  },
+  {
+   "id": "ek-tl02-13",
+   "topic": "yalan",
+   "title": "Olumsuz duyguyu taklit etmek zordur",
+   "front": "Olumsuz duygular neden sahte yapılması zordur?",
+   "back": "Ekman’ın araştırmasına göre çoğu insan sıkıntı ya da korkuyu gerçekçi taklit etmek için gereken belirli kasları istemli hareket ettiremez; öfke ve iğrenme biraz daha kolaydır ama hata sık yapılır. İstisnalar var: Hitler olumsuz duyguları inandırıcı biçimde sahteleyebilen üstün bir oyuncuydu; İngiliz büyükelçisiyle görüşmede tamamen öfkeden kudurmuş göründü; kapı kapanır kapanmaz dizine vurup gülerek Chamberlain’in bu görüşmeyi atlatamayacağını söyledi.",
+   "context": "",
+   "hook": "Gülümseme kolay; korku ve sıkıntı zor taklit edilir.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Maske"
+  },
+  {
+   "id": "ek-tl02-14",
+   "topic": "yalan",
+   "title": "Duygunun nedenini yanlış göstermek",
+   "front": "“Yanlış yönlendirme” nasıl bir yalandır?",
+   "back": "Duyguyu kabul edip neyin yol açtığı hakkında yalan söylemek: Ruth paniğini kabul edip yalnızca Jerry’nin ona inanmayacağından korktuğunu söyleyebilirdi; Mary neden gergin göründüğü sorulsa “ailemle yeniden vakit geçirmeyi o kadar çok istiyorum ki” diyebilirdi. Duygu konusunda dürüst, nedeni konusunda yanıltıcı.",
+   "context": "",
+   "hook": "Duygu doğru, nedeni yalan.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Diğer yalan yolları"
+  },
+  {
+   "id": "ek-tl02-15",
+   "topic": "yalan",
+   "title": "Doğruyu yanlış söylemek",
+   "front": "“Doğruyu yalan gibi söylemek” nasıl işler?",
+   "back": "Doğruyu öyle bir abartı ya da mizahla söylemek ki hedef inanmasın: Ruth “Sevgilimle konuşuyordum, her saat arar” diye abartsa Jerry’yi gülünç duruma düşürür, şüphesini sürdürmesi zorlaşır; alaycı bir ses tonu ya da ifade de işe yarar. “Prince of the City”de muhbir polis Robert Leuci, kayıt cihazı taşıdığından şüphelenilince jukebox’ın yanında oturmayalım çünkü kayıt alamıyorum dedi ve hükümet için çalıştığını, barmen kadının da vericiyi sakladığını söyleyerek övündü; herkes güldü (DeStefano’nun gülüşü kuruydu). Açıkça kabul etmek, şüphe edeni aptal göstermeden şüphesini sürdürmesini zorlaştırır.",
+   "context": "",
+   "hook": "Doğruyu abartarak söyle; kimse inanmaz.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Diğer yalan yolları"
+  },
+  {
+   "id": "ek-tl02-16",
+   "topic": "yalan",
+   "title": "Yarım gizleme ve yanlış çıkarım",
+   "front": "Yarım gizleme ve yanlış çıkarım kaçamağı nedir?",
+   "back": "Yarım gizleme: doğrunun yalnızca bir kısmını söylemek; küçümseme ya da kritik öğeyi dışarıda bırakmak. Ruth sevdiklerini uzun uzun sayar (güvercinler, köpekler, cankurtaranlar…); sevgilisi sorulunca “Ona bir itirazım yok” der. Yanlış çıkarım kaçamağı: doğruyu söylemek ama tersini ima edecek şekilde; bir köşe yazarının önerisi: beğenmediğin arkadaşının sergisinde gözlerinin içine bakıp duygulanmış gibi “Jerry, Jerry, Jerry” demek ya da “Ne denebilir ki?”, “Söz bulamıyorum”, “Herkes, herkes bundan bahsediyor”. Hiçbir yanlış şey söylenmez ama Ekman bunları da yalan sayar: önceden bildirmeden kasıtlı yanıltma.",
+   "context": "",
+   "hook": "“Söz bulamıyorum”: doğru ama yanıltıcı.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Diğer yalan yolları"
+  },
+  {
+   "id": "ek-tl02-17",
+   "topic": "yalan",
+   "title": "Sızıntı ve aldatma ipucu",
+   "front": "Ekman’ın iki tür yalan ipucu nedir?",
+   "back": "Sızıntı: yalancı yanlışlıkla gerçeği açığa vurur. Aldatma ipucu: davranış yalnızca söylenenin doğru olmadığını gösterir, gerçeği göstermez. Mary iyi olduğunu söylerken ellerini ovuşturursa doktorun bir aldatma ipucu olur; ama gerçek duygusu (hastaneye öfke, kendinden iğrenme, gelecek korkusu) ancak sızıntıyla (yüz ifadesi, ses tonu, dil sürçmesi, bazı jestler) anlaşılır. Çoğu zaman aldatma ipucu yeter: işveren adayın yalan söylediğini sezerse işe almamak için neyi gizlediğini bilmesi gerekmez. Ama bazen ne gizlendiğini bilmek gerekir: zimmetine para geçiren çalışan kovulsa da işveren nasıl yaptığını ve parayı ne yaptığını bilmek isteyebilir; Chamberlain için Hitler’in fetih planlarının ne kadar ileri gittiğini bilmek de yararlı olurdu.",
+   "context": "",
+   "hook": "Aldatma ipucu “yalan var” der; sızıntı “ne” olduğunu.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Sızıntı ve aldatma ipucu"
+  },
+  {
+   "id": "ek-tl02-18",
+   "topic": "yalan",
+   "title": "Kısmi sızıntı: Ruth’un sesi",
+   "front": "Jerry Ruth’un sesinden ne anladı?",
+   "back": "Panik işareti (titreyen dudak ya da kalkık üst kapak) bağlam içinde yalnızca aldatma ipucu olurdu. Jerry ise sesinden kısmi sızıntı elde etti: Ruth’un sesi farklıydı, daha sıcak, bir kadın sesi; onunla konuşurken sesi kız gibiydi. Ses pazar okuluna değil bir sevgiliye uyuyordu: aldatmanın muhtemelen bir ilişki hakkında olduğunu sızdırdı ama ilişkinin başlamak üzere mi ortasında mı olduğunu ve sevgilinin kim olduğunu söylemedi.",
+   "context": "",
+   "hook": "Ses kime konuştuğunu ele verdi, kim olduğunu değil.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Sızıntı ve aldatma ipucu"
+  },
+  {
+   "id": "ek-tl02-19",
+   "topic": "yalan",
+   "title": "İpuçları her zaman olmaz",
+   "front": "Sızıntı ve aldatma ipuçları hakkında unutulmaması gereken nedir?",
+   "back": "İkisi de hatadır ve her zaman gerçekleşmez; her yalan başarısız olmaz. Özet: yalan, hedefi bildirmeden yanıltma seçimidir; iki ana biçim gizleme ve sahteleme; diğer yollar yanlış yönlendirme, doğruyu yanlış söyleme, yarım gizleme ve yanlış çıkarım kaçamağı.",
+   "context": "Jody Powell (Carter’ın basın sözcüsü) hükümetin bazı durumlarda yalan söyleme hakkı hatta yükümlülüğü olduğunu yazdı (İran rehine kurtarma planları).",
+   "hook": "İpucu bir hatadır; hata olmak zorunda değil.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Sızıntı ve aldatma ipucu"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl02-q01",
+   "topic": "yalan",
+   "q": "Hangisi Ekman’ın tanımına göre yalan değildir?",
+   "opts": [
+    "Ölümcül hastalığı söylemeyen doktor",
+    "Sahnede rol yapan oyuncu",
+    "Motel ziyaretini anlatmayan koca",
+    "Görüşmeyi dinlediğini söylemeyen polis"
+   ],
+   "a": 1,
+   "why": "Seyirci yanıltılmayı kabul etmiştir.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Yalanın tanımı"
+  },
+  {
+   "id": "ek-tl02-q02",
+   "topic": "yalan",
+   "q": "Yalancılar neden gizlemeyi sahtelemeye tercih eder?",
+   "opts": [
+    "Daha heyecanlı olduğu için",
+    "Daha kolay, daha az suçluluk verir ve ortaya çıkarsa örtmesi kolaydır",
+    "Daha etkili olduğu için",
+    "Hedef istediği için"
+   ],
+   "a": 1,
+   "why": "Lincoln’ün hafıza esprisi.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Gizleme ve sahteleme"
+  },
+  {
+   "id": "ek-tl02-q03",
+   "topic": "yalan",
+   "q": "Güçlü bir duyguyu gizlemenin en iyi yolu nedir?",
+   "opts": [
+    "İfadesiz kalmak",
+    "Yüzü elle kapatmak",
+    "Sahte bir duyguyla maskelemek",
+    "Başını çevirmek"
+   ],
+   "a": 2,
+   "why": "Nötr görünmek sürdürülmesi en zor görünümdür.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Maske"
+  },
+  {
+   "id": "ek-tl02-q04",
+   "topic": "yalan",
+   "q": "En sık kullanılan maske hangisidir?",
+   "opts": [
+    "Öfke",
+    "Gülümseme",
+    "Şaşkınlık",
+    "Üzüntü"
+   ],
+   "a": 1,
+   "why": "Kolay yapılır ve selamlaşmanın parçasıdır.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Maske"
+  },
+  {
+   "id": "ek-tl02-q05",
+   "topic": "yalan",
+   "q": "“Jerry, Jerry, Jerry… söz bulamıyorum” hangi yalan türüdür?",
+   "opts": [
+    "Sahteleme",
+    "Yanlış çıkarım kaçamağı",
+    "Yanlış yönlendirme",
+    "Hatırlamama"
+   ],
+   "a": 1,
+   "why": "Doğruyu söyleyip tersini ima etmek.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Diğer yalan yolları"
+  },
+  {
+   "id": "ek-tl02-q06",
+   "topic": "yalan",
+   "q": "Ellerini ovuşturan Mary’nin “iyiyim” demesi doktora ne verir?",
+   "opts": [
+    "Sızıntı",
+    "Aldatma ipucu",
+    "Kanıt",
+    "Hiçbir şey"
+   ],
+   "a": 1,
+   "why": "Yalan olduğunu düşündürür ama gerçek duyguyu söylemez.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Sızıntı ve aldatma ipucu"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl02-s01",
+   "topic": "yalan",
+   "scene": "Bir arkadaşın iş yerinde neden gergin olduğunu soruyor; daha önce yöneticisiyle tartıştığını biliyorsun. “Gerginim çünkü sunumun iyi geçmesini çok istiyorum” diyor.",
+   "q": "Bu Ekman’ın hangi yalan yoluna uyabilir?",
+   "opts": [
+    "Doğruyu yanlış söylemek",
+    "Duygunun nedenini yanlış göstermek (yanlış yönlendirme)",
+    "Yarım gizleme",
+    "Bu kesin doğrudur"
+   ],
+   "a": 1,
+   "why": "Duygu kabul edilir, nedeni değiştirilir; ama tek başına kanıt değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 2 — Yalan, sızıntı ve aldatma ipuçları / Diğer yalan yolları"
+  }
+ ]
+}

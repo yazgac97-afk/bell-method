@@ -1,0 +1,254 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl08-01",
+   "topic": "yalan",
+   "title": "Yalan denetimi nedir",
+   "front": "Ekman’ın “yalan denetimi” (lie checking) ne işe yarar?",
+   "back": "Çoğu yalan kimse yakalamak için emek harcamadığı için başarılı olur; çoğu zaman bu önemli değildir. Ama risk yüksekse (kurban ağır zarar görecekse, yalancı yakalanırsa ağır zarar görecek ya da yanlışlıkla dürüst sayılırsa kazanacaksa) emek gerekir. Yalanın doğası, belirli yalancı ve belirli yalan yakalayıcı hakkında birçok soru sorup hata olasılığını, hangi hatanın bekleneceğini ve hangi ipuçlarında aranacağını tahmin etmek. Kesinlik değil bilgili bir tahmin verir; iki tür hatayı da azaltır ya da en azından yakalamanın ne kadar karmaşık olduğunu gösterir; bazen öğrenilen tek şey öğrenilemeyeceğidir (keşke Othello bunu bilseydi). Yalancı da kullanabilir: şansın aleyhine olduğunu görüp vazgeçebilir ya da hangi hatalara odaklanacağını öğrenebilir. Ekte 38 soruluk kontrol listesi vardır; yarıya yakını (18) duygu gizleme ya da sahtelemeyle ilgilidir.",
+   "context": "",
+   "hook": "Bazen sonuç: “Bunu anlayamam.”",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Yalan denetimi"
+  },
+  {
+   "id": "ek-tl08-02",
+   "topic": "yalan",
+   "title": "Kolay yalan: kelle avcısı Sara",
+   "front": "Kelle avcısı Sara’nın yalanı neden yakalanamaz?",
+   "back": "Rakip şirketteki yöneticileri ayartmak için bilgi toplayan Sara, kendini sanayi araştırmacısı olarak tanıtır (“eğitim ve kariyer yolunu ilişkilendiren bir çalışma yapıyoruz; adınızla ilgilenmiyorum”) ve maaş, medeni durum, yaş, çocuk sayısını öğrenir; bir başkası partilerde “geçimimi yalan, hile ve hırsızlıkla sağlıyorum” der. İdeal koşullar: gizlenecek duygu yok; tam bu yalanda pratik; prova zamanı; geçmiş başarılardan özgüven; doğal ve gelişmiş oyunculuk becerisi (bazen kendini de inandırır); yalanın iş gereği yetkili olması (suçluluk yok); şüphelenmeyen ve ilk karşılaşma yüzünden yanılmaya açık, insan yargılamada özellikle yetenekli olmayan bir kurban. Yakalansa tek kaybı o kişiden bilgi alamamaktır. Ekman kimsenin bir ipucu bulamayacağını öngörür.",
+   "context": "",
+   "hook": "Duygu yok, prova var, kurban habersiz: yakalanmaz.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Yalan denetimi"
+  },
+  {
+   "id": "ek-tl08-03",
+   "topic": "yalan",
+   "title": "Zor yalan: Mary",
+   "front": "Mary’nin yalanı neden zor ve yakalanabilirdi?",
+   "back": "Duygu hakkında yalan söylüyordu (intihar planını güdüleyen ıstırabı gizliyordu) ve yalan hakkında da güçlü duyguları vardı: yetkisiz yalan suçluluk doğurur (hasta yardım eden doktora dürüst olmalı ve Mary doktorunu seviyordu); yalandan ve ölmeyi planlamaktan utanç; pratiksizlikten yakalanma korkusu: dört duygu. Psikiyatrik hastalığı onu korku, suçluluk ve utanca özellikle açık kılıyordu. Doktorun soracaklarını öngörmemişti, uydurarak ilerliyordu. Doktorun üç avantajı: ilk karşılaşma değildi (Brokaw tehlikesine karşı), gizli duygu işaretlerini görme becerisi vardı ve intihara meyilli hastaların birkaç hafta sonra çıkmak için duygularını gizleyebileceğini bilip tetikteydi. Hatalar: konuşma hataları, dolambaç, tutarsızlık, duraklar, tizleşen ses; omuz silkme sürçmesi, manipülatörler, azalan açıklayıcılar; dört duyguyu gösteren mikro ifadeler ve güvenilir yüz kaslarında sızıntı. Doktor yine de yakalayamadı; Ekman bu bilgiyle uyarılsa onun ve çoğu kişinin yakalayacağını varsayar.",
+   "context": "Bu bir vaka anlatımıdır; intihar düşüncesi olan biri için profesyonel destek önemlidir.",
+   "hook": "Dört duygu, hazırlıksızlık, uyanık doktor: yakalanabilir yalan.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Yalan denetimi"
+  },
+  {
+   "id": "ek-tl08-04",
+   "topic": "yalan",
+   "title": "Ruth ve Hamrak: istekli kurban ve ayna oyunu",
+   "front": "Ruth’un zor yalanı neden fark edilmedi ve Hamrak neden kolay yalan söyledi?",
+   "back": "Ruth’un yalanı zordu: ilişkisi ortaya çıkarsa ceza (boşanma, nafaka, velayet, evliliğin zedelenmesi), yalanın kendisinin cezası (güven kaybı; bazı aldatılanlar ilişkiyi değil güven kaybını affedemediğini söyler), şüphelenen bir koca, hazırlıksızlık ve özgüven eksikliği. Ama büyük avantajı istekli bir kurbandı: Jerry de bir ilişkiyi gizliyordu, hem de Ruth’un sevgilisinin karısıyla. İstekli kurban yalancının korkusunu da (hatalarını görmez) suçluluğunu da (zaten istediğini yapıyor) azaltır. Macar dolandırıcı John Hamrak “ayna oyunu”: teknisyen kılığındaki ortağıyla belediyede tamire götürecekleri saati almaya geldi; saatin değeri yüzünden isteksiz meclis üyesine, tam da çok değerli olduğu için bizzat geldiğini söyledi: kurbanın gizli şüphesini önce kendisi dile getirdi; bir hırsızın bu kadar cüretkâr olmayacağı düşünülür. Aynı mantık, sızıntıyı “bir yalancı böyle hata yapmaz” diye görmezden getirir: askerî aldatmada büyük sızıntılar çoğu zaman “fazla bariz, kesin tuzak” sayıldı. Hamrak pratikli, muhtemelen doğal yalancı ya da psikopat; çevresinde enayilere yalan yetkilidir: suçluluk yok.",
+   "context": "",
+   "hook": "Şüpheyi önce kendin söyle: kurban rahatlar.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Yalan denetimi"
+  },
+  {
+   "id": "ek-tl08-05",
+   "topic": "yalan",
+   "title": "Gerald Anderson vakası",
+   "front": "Masum Anderson nasıl suçlu sayıldı?",
+   "back": "Komşusunun karısı Nancy Johnson’ın tecavüz ve cinayetiyle suçlandı. Ertesi gün işe gitmedi, barda fazla içip cinayetlerden söz etti, eve getirildiğinde ağlarken karısına “istemedim ama mecburdum” dediği duyuldu (içkiden söz ettiğini söyledi, inanılmadı). Arabasındaki leke için yalan söyledi; sonra kavgada karısına tokat atıp burnunu kanattığını söylemekten utandığını itiraf etti; sorgucular bunun onun hem şiddetli hem yalancı olduğunu kanıtladığını tekrarladı. Gençken zarar vermeyen ve tekrarlanmayan küçük bir cinsel suçu kabul etti; yaşını yanlış söylediği için yine yalancı ilan edildi. “Hiç yanılmamış” diye tanıtılan poligrafçı Townsend’in testinde cinayet sorularında yalan işaretleri vardı ama silahla ilgili sorularda (nereden aldın, ne tür, nereye attın: “bilmiyorum”) temiz çıktı; üç kez tekrarlandı; yine de testte kaldığı söylendi. Yirmi dört saat kesintisiz sorgudan sonra test; toplam altı gün; hafıza yokluğu “bayılma olabilir” diye geçiştirildi; karısının onun öldürdüğünü bildiğini söylediği iddia edildi (karısı söylemediğini belirtti); itiraf etti, birkaç gün sonra geri aldı; yedi ay sonra başka bir tecavüz-cinayetle yakalanan gerçek katil itiraf etti.",
+   "context": "",
+   "hook": "Utanç ve suçluluk vardı; ama cinayet için değil.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Suç sorgusu"
+  },
+  {
+   "id": "ek-tl08-06",
+   "topic": "yalan",
+   "title": "Anderson’ın duyguları neden belirsizdi",
+   "front": "Yalan denetimi Anderson’ın tepkileri hakkında ne söyler?",
+   "back": "Poligraf yalanı değil uyarılmayı ölçer: masum olsa da uyarılması için nedenler vardı. Ceza çok ağır olduğundan suçlu da masum da korkar; görüşme (bilgi toplamak) yerine sorgu (suçluluğu varsayan, itiraf zorlayan) yapıldı; sorgucuların açık kanaati suçluyu yıldırsa da masumu korkutur. Başka iki “suç”undan (karısına vurmak, gençlikteki olay) utanıyordu ve bunları gizlemeye ya da çarpıtmaya çalıştığı için aldatma suçluluğu duyuyordu; sorgucular bunları tekrar tekrar kullanarak utanç ve suçluluğu cinayete bağladı. Sorgucuların bilmediği bir şey: o gece polisle komşunun evine gittiğinde Nancy’nin çıplak cesedine birkaç kez bakmıştı; bunu korkunç bir şey sayıyordu; zihninde bir suç işlemişti ve bunu gizleyip yalan söylediği için suçluluk duyuyordu. Korku, utanç ya da suçluluk, ifadede, seste, jestte ya da poligrafta, masum da suçlu da olsa çıkabilirdi: Othello hatası. Sorgucuların suçlu bilgisi (cinayet silahı ayrıntıları) vardı; testi üç kez tekrarlamak yerine suçlu bilgi testi kurulmalıydı.",
+   "context": "Bu ve benzeri vakalarda katil olanların hepsi korkmaz: profesyonel ve psikopat korkmaz.",
+   "hook": "Doğru duyguyu görüp yanlış nedene bağlamak.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Suç sorgusu"
+  },
+  {
+   "id": "ek-tl08-07",
+   "topic": "yalan",
+   "title": "Davranış ipuçları yasaklanmamalı, açık olmalı",
+   "front": "Ekman sorgularda davranış ipuçlarının kullanımı hakkında ne önerir?",
+   "back": "Hamrak inanılacak yalancıyı, Anderson inanılmayan masumu temsil eder. Amaç poligrafı ya da davranış ipuçlarını yasaklamak değil: herkesin izlenimi kısmen ifade davranışına dayanır (dostluk, dışadönüklük, baskınlık, çekicilik, zekâ, anlama…) ve genelde farkında olmadan oluşur. Yargılar açık hâle gelirse düzeltilmesi, meslektaşlarca, yargılanan kişice ve deneyimle sorgulanması mümkün olur. Çoğu polis eğitimi davranış ipuçlarını vurgulamaz; dedektif önsezisinin dayanağını genelde bilmez; bazı poligraf eğitimleri vurgular ama bilgisi eski ya da dayanaksızdır ve ipuçlarının ne zaman işe yaramayacağına az önem verir. Masumun hapsedilebileceği ya da katilin kurtulabileceği ölümcül aldatmalarda her yasal yol denenmeli; ama yorum daha açık, bilinçli ve temkinli olmalı; eğitim ve yalan denetiminin iki hatayı da azaltacağını Ekman tahmin eder (başlanan ama tamamlanmayan bir saha çalışması umut vericiydi).",
+   "context": "",
+   "hook": "Önseziyi yasaklama, açık et.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Suç sorgusu"
+  },
+  {
+   "id": "ek-tl08-08",
+   "topic": "yalan",
+   "title": "Diplomaside yalan",
+   "front": "Diplomatlar ve devletler yalan hakkında ne der?",
+   "back": "Siyaset bilimci Groth: karşı tarafın tutumunu, niyetini ve samimiyetini kestirmek her politika tahmininde kritiktir. Jervis: başarılı bir aldatma uluslararası güç ilişkilerini değiştirebiliyorsa yalancı ünü pek önemli olmayabilir. Kissinger hilenin diplomatik felaket olduğunu, aynı kişiyle tekrar tekrar uğraşıldığı için en fazla bir kez işe yarayacağını yazar; ama anıları gizleme ve yarım gizleme örnekleri ve karşı tarafın yalan söyleyip söylemediğini merak ettiği anlarla doludur. Stalin: diplomatın sözleri eylemleriyle ilgisiz olmalı; samimi diplomasi kuru su ya da tahta demir kadar imkânsızdır (Ekman fazla uç bulur). Ulusal çıkar belirsizse sözler ve kamusal eylemler yetmez: Jervis’e göre Ruslar nükleer test yasağında hile yapacak olsalar da yapmayacak olsalar da dürüst izlenimi vermeye çalışırdı; dürüst de yalancı da “doğruyu söyleyecek misin” sorusuna evet der.",
+   "context": "",
+   "hook": "Dürüst de yalancı da “evet, doğruyu söyleyeceğim” der.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-09",
+   "topic": "yalan",
+   "title": "Dayan ve Luftwaffe gösterisi",
+   "front": "Sürpriz saldırı ve askerî güç yalanlarına örnekler nelerdir?",
+   "back": "Michael Handel: 1967’de savaşın kaçınılmaz olduğu anlaşılınca İsrail niyetini gizlemek için aldatma planı yaptı; Savunma Bakanı Dayan bir İngiliz gazeteciye ve basın toplantısında İsrail’in savaşa girmesi için hem çok erken hem çok geç olduğunu söyledi; birkaç gün sonra tam bir sürpriz saldırı başarıldı. Barton Whaley: Almanya 1919–1939 arasında gizlice silahlandı. 1938’de Göring Fransız hava kuvvetleri komutanı General Vuillemin’i Luftwaffe’yi gezmeye davet etti; General Udet onu yavaş kurye uçağıyla stall hızına yakın uçururken bir Heinkel He-100 tam gazla yanlarından geçti; inişte Milch “seri üretim ne durumda?” diye sordu, Udet ezberlenmiş şekilde ikinci hattın hazır, üçüncüsünün iki haftaya hazır olacağını söyledi; Vuillemin “yıkıldığını” söyledi ve Luftwaffe’nin yenilmez olduğu haberiyle döndü. O uçaktan yalnızca üç tane üretilmişti; bu blöf Hitler’in diplomatik zaferlerinin ve yatıştırma politikasının bir parçasıydı.",
+   "context": "",
+   "hook": "Üç uçakla “seri üretim” blöfü.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-10",
+   "topic": "yalan",
+   "title": "Hitler–Chamberlain: yalan denetimi",
+   "front": "Yalan denetimi Hitler’in yalanını nasıl analiz eder?",
+   "back": "Berchtesgaden’de Hitler yalnızca Südet sorununu çözmek istediğini, plebisit kabul edilirse savaşmayacağını söyledi; gizlice ordusunu seferber etmişti. Chamberlain onun sözüne güvenilecek biri olduğunu yazdı; ikinci görüşmede Hitler yeni taleplerde bulununca kabinesine Hitler’in saygı duyduğu birini kasten aldatmayacağını söyledi (tarihçi Telford Taylor: Chamberlain mi kandırıldı, yoksa kabinesini mi kandırıyordu?). Risk büyüktü ama Hitler muhtemelen korkmadı: istekli kurbanı vardı (Chamberlain inanmazsa yatıştırma çökmüş olurdu); ne zaman ve ne söyleyeceğini bilip prova edebildi; suçluluk ya da utanç duymazdı (İngilizleri kandırmayı onurlu ve tarihsel bir görev sayıyordu; birçok analiste göre diplomaside yalan beklenir). Sızabilecek tek duygu kandırma keyfiydi (İngilizleri yanıltmaktan zevk aldığı, izleyen Almanların bunu artırabileceği aktarılır); usta bir yalancı olarak sızdırmadı. Tercüman avantajı: dil hatalarını örter ve her cümle çevrilirken bir sonrakini düşünmeye zaman verir; anadil olmayanda nüanslar kaçar; konuşma hızı, ton, açıklayıcılar ve gösterim kuralları kültürden kültüre değişir.",
+   "context": "",
+   "hook": "İstekli kurban + prova + suçluluk yok + tercüman = kusursuz yalan.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-11",
+   "topic": "yalan",
+   "title": "1938’de bilinebilir miydi",
+   "front": "Hitler–Chamberlain analizi o zaman yapılabilir miydi?",
+   "back": "Ekman’a göre kısmen evet. Chamberlain’in Hitler’e inanmak için o kadar çok nedeni vardı ki başkaları, o değilse, yargısına güvenmede temkinli olması gerektiğini görmeliydi (Chamberlain’in meslektaşlarına tepeden baktığı ve uyarıyı kabul etmeyeceği aktarılır). Hitler’in İngiltere’ye yalan söylemeye istekli olduğu (deniz anlaşması ihlallerini gizlemesi, Avusturya hakkındaki yalanları) ve yüz yüze de usta bir yalancı olduğu (cazibe ya da öfke takınabilen, duyguları ve planları bastırıp sahteleyebilen) biliniyordu; Chamberlain de görüşmeden önce şüphesini dile getirmişti. Yalan denetimi Hitler’in yalan söyleyeceğini kesin öngöremezdi ama söylerse Chamberlain’in onu yakalayamayacağını öngörebilirdi.",
+   "context": "Joseph Kennedy’nin raporu tek istisnadır: Chamberlain’in Hitler’den yoğun biçimde hoşlanmadığını aktarır.",
+   "hook": "Yalanı öngöremezsin; yakalayamayacağını öngörebilirsin.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-12",
+   "topic": "yalan",
+   "title": "Kennedy ve Gromyko: iki yalan",
+   "front": "Küba füze krizinde Beyaz Saray görüşmesinde kimler yalan söyledi?",
+   "back": "Kennedy U-2 fotoğraflarıyla Küba’da Sovyet füzeleri olduğunu öğrenmişti; Kruşçev saldırı füzesi koymayacağına dair güvence vermişti; Robert Kennedy’ye göre hepsi devasa bir yalan ağıydı. Kennedy ne yapılacağına karar verilene kadar bilgiyi gizlemeye karar verdi. Gromyko’yla görüşmesinde (Rusk, Thompson ve Sovyet tarafında Dobrynin ve diğerleri izlerken) Gromyko Küba’daki gerginliği azaltma çağrısı yaptı ve silahların yalnızca uçaksavar olduğu güvencesini tekrarladı; Kennedy şaşırmış, cesaretine biraz da hayran, sinirliydi ama soğukkanlı kaldı; kanıtları göstermedi; çekmecesindeki fotoğrafları göstermek için büyük bir istek duyduğunu, bu kadar kısa sürede bu kadar çok yüzsüz yalan duymadığını söyledi. Gromyko çıkarken alışılmadık neşedeydi, görüşmeyi “çok yararlı” diye niteledi. Ekman’a göre iki yalan vardı: Gromyko’nun ve Kennedy’nin gizleme yalanı. Dobrynin muhtemelen yalan söylemiyordu: hükümeti ona da söylememiş olabilirdi (Kennedy de Stevenson’a Domuzlar Körfezi’ni, Japonya Pearl Harbor’ı büyükelçisine söylememişti).",
+   "context": "Ekman sevilen birine “yalancı” demenin garip geleceğini kabul eder; yalanı doğası gereği kötü saymaz.",
+   "hook": "Masada iki yalancı, bir habersiz büyükelçi.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-13",
+   "topic": "yalan",
+   "title": "Kennedy neden daha çok ipucu verebilirdi",
+   "front": "Kennedy ve Gromyko’dan hangisinin ipucu verme olasılığı daha yüksekti?",
+   "back": "İkisi de hikâyesini önceden kurabilirdi. Kennedy’nin riski daha büyüktü: ABD henüz kararını vermemişti ve Kruşçev öğrenirse taktik avantaj kazanabilirdi; Sovyetler için öğrenilmesi o kadar önemli değildi. Kennedy daha az pratikli ve yalan becerisinden daha az emindi; Gromyko, Kruşçev’in Viyana zirvesinden kalma “Kennedy pek sert değil” kanaatini paylaşıyorsa daha özgüvenliydi. Kennedy’nin gizlemesi gereken başka duyguları da vardı: şaşkınlık, hayranlık, hoşnutsuzluk; bağlamda bunlardan biri sızsa Sovyet aldatmasını bildiğini ele verirdi. Gromyko kandırma keyfi hissetmiş olabilir (çıkıştaki neşesi). İkisi de yetenekli olduğu için sızıntı şansı büyük değildi; kültür ve dil farkı ipuçlarını örtebilirdi; ama ABD’yi ve dili iyi bilen, doğrudan katılmayıp izleyebilen Dobrynin Kennedy’yi, Thompson da Gromyko’yu yakalamak için en iyi konumdaydı. Sovyet tarafından bilgi olmadığı için Dobrynin’in sezip sezmediği bilinmez.",
+   "context": "",
+   "hook": "En iyi yalan yakalayıcı: dili ve kültürü bilen sessiz izleyici.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-14",
+   "topic": "yalan",
+   "title": "Liderler doğal yalancı mı",
+   "front": "Siyasi liderler yalan söylemede ve yakalamada nasıldır?",
+   "back": "Ekman’a göre tartışma, konuşma ve basın toplantısı becerisiyle iktidara gelen, parlak TV imajlı politikacılar doğal yalancı olmak için gereken konuşma yeteneğine sahiptir (yalan söyleyip söylememeyi seçmeleri ayrı); darbe, bürokrasi, miras ya da gizli manevralarla gelenler için gerekli değildir. Yüz yüze olmadan (yazı, aracılar, basın açıklamaları, askerî eylemler) aldatmada konuşma becerisi gerekmez ama stratejik düşünme her yalanda gerekir. Çoğu lider belirli hedeflere, belirli koşullarda yalan söylemeye isteklidir: hiç yalan söylemeyeceğine söz veren Carter bile İran rehinelerini kurtarma planını gizledi. Yalan yakalamada liderler iyi değildir: Groth’a göre müzakere ve iletişim becerileri ve arka plan bilgisinden yoksun olabilir, profesyonel diplomatlardan daha az temkinlidirler; Jervis: yükselişleri kısmen insanları iyi yargılamaya dayandıysa yeteneklerini abartabilirler; başka kültür ve dilden birini okumanın ne kadar zor olduğunu hesaba katmayabilirler. Yalan yakalama yeteneği yalan söyleme yeteneğiyle ilişkili değildir (çoğunlukla öğrencilerde araştırılmış).",
+   "context": "",
+   "hook": "İyi konuşmacı iyi yalancı olabilir; iyi yalan yakalayıcı olmayabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-15",
+   "topic": "yalan",
+   "title": "Churchill ve Stalin",
+   "front": "Churchill neden Stalin’in istekli kurbanı olmuş olabilir?",
+   "back": "Churchill, Stalin’in “Sovyetler Birliği” kadar sık “Rusya” demesinden ve Tanrı’ya göndermelerinden onun dinî inançlarını koruyup korumadığını merak etti; Yalta’dan sonra Rus hükümetinin sözüne kendi aleyhine bile en sağlam bağlı kalan hükümet olduğunu savundu; bir biyografi yazarına göre yüksek mevkideki muhataplarının dürüstlüğüne inanmamak ona zor geliyordu. Stalin karşılık vermedi: Djilas’a göre 1944’te İngilizlerin müttefiklerini kandırmaktan daha tatlı bir şey bulmadığını, Churchill’in dikkat etmezsen cebinden bir kopek aşıracak biri olduğunu söyledi. Hitler’i yok etme odağı ve Stalin’in yardımına ihtiyacı Churchill’i istekli kurban yapmış olabilir. Risk çok yüksekken lider en savunmasız olduğunda karşısındakinin aldatmasına istekli kurban olabilir.",
+   "context": "",
+   "hook": "Sana muhtaç olduğun kişi seni kolay kandırır.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-16",
+   "topic": "yalan",
+   "title": "Uzman kibrine karşı uyarı",
+   "front": "Ekman devletler arası yalan yakalama araştırması hakkında ne düşünür?",
+   "back": "En umut verici değil en tehlikeli alandır: hata en pahalıdır. Davranış ipuçlarından yararlanmak hiçbir ülkede durdurulamaz ve izlenimlerin önsezi olarak kalmasından bilinçli olması daha güvenlidir; ünlü aldatmalar düşünülünce her ülke bunları yakalayabilmek ister. Ekman, Chamberlain ve Churchill’in aşırı özgüveninin, geçimini yabancı liderlerdeki yalan işaretlerini okuyabildiğini iddia ederek sağlayan bir davranış bilimi uzmanının kibri yanında sönük kalacağından korkar. Bu araştırmanın acilen yapılmasını ister (bir kısmının gizli yapılmasını anlar) ama karar vericiler arasında iyi yalancıları ve yakalayıcıları belirlemenin neredeyse imkânsız, yüksek riskli ve farklı ülkelerden yetenekli katılımcılarla yapılan çalışmaların veriminin çok düşük çıkacağını tahmin eder; öyleyse sonuçlar gizlilikten çıkarılıp paylaşılmalıdır. Aldatmanın başarısı alana değil yalanın, yalancının ve yalan yakalayıcının ayrıntılarına bağlıdır.",
+   "context": "",
+   "hook": "En büyük tehlike: “Ben liderlerin yalanını okurum” diyen uzman.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl08-q01",
+   "topic": "yalan",
+   "q": "Kelle avcısı Sara’nın yalanı neden kolaydı?",
+   "opts": [
+    "Çok zekiydi",
+    "Gizlenecek duygu yoktu, pratikliydi, yalanı yetkiliydi ve kurban habersizdi",
+    "Kurban sarhoştu",
+    "Telefonla konuşuyordu"
+   ],
+   "a": 1,
+   "why": "Neredeyse ideal yalancı koşulları.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Yalan denetimi"
+  },
+  {
+   "id": "ek-tl08-q02",
+   "topic": "yalan",
+   "q": "Hamrak’ın “ayna oyunu” nasıl işler?",
+   "opts": [
+    "Kurbanı taklit eder",
+    "Kurbanın gizli şüphesini önce kendisi dile getirir",
+    "Ayna kullanır",
+    "Sessiz kalır"
+   ],
+   "a": 1,
+   "why": "Bir hırsızın bu kadar cüretkâr olmayacağı düşünülür.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Yalan denetimi"
+  },
+  {
+   "id": "ek-tl08-q03",
+   "topic": "yalan",
+   "q": "Anderson vakasında poligrafçı ne yapmalıydı?",
+   "opts": [
+    "Testi tekrarlamaya devam etmeli",
+    "Cinayet silahı ayrıntılarıyla suçlu bilgi testi kurmalıydı",
+    "Anderson’ı serbest bırakmalıydı",
+    "Karısını test etmeliydi"
+   ],
+   "a": 1,
+   "why": "Silah sorularında temiz çıkması masumiyete işaret ediyordu.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Suç sorgusu"
+  },
+  {
+   "id": "ek-tl08-q04",
+   "topic": "yalan",
+   "q": "Tercüman yalancıya hangi avantajı sağlar?",
+   "opts": [
+    "Hiçbir avantaj",
+    "Sözel hataları örter ve her cümle çevrilirken düşünme zamanı verir",
+    "Duyguyu gizler",
+    "Yüzü gizler"
+   ],
+   "a": 1,
+   "why": "Anadil olmayanda nüanslar da kaçar.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  },
+  {
+   "id": "ek-tl08-q05",
+   "topic": "yalan",
+   "q": "Kennedy–Gromyko görüşmesinde Ekman’a göre yalanı en iyi kim yakalayabilirdi?",
+   "opts": [
+    "Kennedy",
+    "Gromyko",
+    "Dili ve kültürü bilen, izleyici konumundaki Dobrynin ya da Thompson",
+    "Fotoğrafçılar"
+   ],
+   "a": 2,
+   "why": "Katılımcı olmayan izleyici şüpheliye odaklanabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Devletler arası aldatma"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl08-s01",
+   "topic": "yalan",
+   "scene": "Ortağın, ondan büyük bir finansman bekliyorken sana “bu yatırım çok sağlam” dediğinde fazla inanmak istediğini fark ediyorsun.",
+   "q": "Ekman’ın yalan denetimine göre ne yapmalısın?",
+   "opts": [
+    "İnanmak istediğin için inan",
+    "İstekli kurban olabileceğini kabul et; yargına güvenmeden bağımsız kanıt ve başkasının değerlendirmesini ara",
+    "Hemen suçla",
+    "Poligraf iste"
+   ],
+   "a": 1,
+   "why": "Chamberlain dersi: risk büyük ve inanma isteği güçlüyse en savunmasız olduğun an budur.",
+   "src": "Ekman · Telling Lies, Bölüm 8 — Yalan denetimi / Yalan denetimi"
+  }
+ ]
+}

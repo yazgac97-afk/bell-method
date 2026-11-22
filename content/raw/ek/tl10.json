@@ -1,0 +1,174 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl10-01",
+   "topic": "yalan",
+   "title": "“Hayat mı yalan mı”: North’un gerekçesi",
+   "front": "North’un “hayatlar ile yalanlar arasında tartmak zorundaydık” gerekçesine Ekman neden katılmaz?",
+   "back": "Klasik felsefi örnek: silahlı biri kardeşini öldürmek için yerini sorarsa yalan söylersin; evde yalnız kalan çocuğa kapıyı çalan yabancıya “annem uyuyor” demesi öğretilir. Ekman’ın üç itirazı: 1) Seçim açık değildi: Kontraların ölümcül yardım yasağı yüzünden öleceği konusunda uzmanlar arasında uzlaşma yoktu; siyasi bir yargıydı, ilan edilmiş katilin kesinliğine benzemez. 2) Yalanın hedefi öldürmeye niyetli kişi değil, Kongre’ydi; öldürme olacaksa onu yapacak olan Nikaragua ordusuydu ve yasaya oy verenlerin amacı bu değildi. 3) Kongre’ye yalan söylememe sözleşmesini çiğnedi: herkes Kongre önünde doğru tanıklık etmekle yükümlüdür; üstelik Anayasa’yı korumaya yemin etmiş bir subay olarak bütçe denetimiyle yürütmeyi dengeleyen yetki ayrılığını ihlal etti. Doğru bulmadığı politikalara karşı istifa edip açıkça konuşabilirdi. Eski CIA mensupları arasında görüşler ayrıydı; Carter’ın CIA direktörü Stansfield Turner CIA’nın Kongre’ye asla yalan söylemeye yetkilendirilmemesi gerektiğini savundu.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "Katile yalan başka, Kongre’ye yalan başka.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kamusal yalanların ahlakı"
+  },
+  {
+   "id": "ek-tl10-02",
+   "topic": "yalan",
+   "title": "Nixon: sorun yalanın kendisi değil",
+   "front": "Ekman Nixon’ın asıl hatasını neyle açıklar?",
+   "back": "Nixon yalnızca yalan söylediği ya da adamları Watergate’te yakalandığı için değil, yönettiği örtbas ve onu sürdürmek için söylediği yalanlar yüzünden istifa etti; kayıtlar örtbası açıkça istediğini gösterdi; sanıklardan McCord’un daha büyük bir komplodan söz etmesi ve Oval Ofis kayıtlarının ortaya çıkmasıyla azil maddeleri geldi; Yüksek Mahkeme kayıtları teslim etmesini emredince istifa etti. Ekman’a göre ulusal liderler bazen yalan söylemek zorundadır; sorun neyle, neden ve kime yalan söylediğiydi: başka bir hükümeti değil Amerikan halkını yanılttı; dış politika gerekçesi yoktu; bir suçu bildiğini gizledi; amacı görevde kalmaktı. Azil maddeleri adaleti engelleme, yetkiyi kötüye kullanma ve celplere uymamaktı.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "Kime, neden, ne hakkında yalan: asıl soru bu.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kamusal yalanların ahlakı"
+  },
+  {
+   "id": "ek-tl10-03",
+   "topic": "yalan",
+   "title": "Carter’ın haklı görülen yalanı",
+   "front": "Carter’ın rehine kurtarma yalanı neden farklı değerlendirilir?",
+   "back": "Kampanyada halka asla yalan söylemeyeceğine söz vermişti. Tahran’daki elçilik rehin alınınca gizlice kurtarma eğitimi başlattı; hükümet aylarca kurtarmanın lojistik olarak imkânsız olduğunu söyledi; Carter bir basın toplantısında askerî kurtarmanın neredeyse kesin başarısızlık ve rehinelerin ölümüyle sonuçlanacağını söylerken Delta birlikleri çölde prova yapıyordu; basın sözcüsü Powell operasyon sürerken bile planı yalanladı. Asıl hedef uluslararası hukuku çiğneyen İranlılardı; halkı ve Kongre’yi yanıltmadan onları yanıltmak mümkün değildi; amaç kendi askerlerini korumaktı ve yalan kısa sürecekti. Carter yalan söylediği için değil kurtarma başarısız olduğu için eleştirildi. Ekman: Hitler de sürpriz için yalan söyledi; onu yalanı yüzünden değil amaçları ve eylemleri yüzünden kınıyoruz; düşmana karşı avantaj için yalan kendi başına yanlış değildir. Turner aynı soru Kongre’de sorulsa planlardan söz etmenin sakıncalı olduğunu söyleyip başkana danışmayı umduğunu yazdı.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "Kısa, düşmana yönelik, askerini koruyan yalan.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kamusal yalanların ahlakı"
+  },
+  {
+   "id": "ek-tl10-04",
+   "topic": "yalan",
+   "title": "Johnson ve Vietnam: uzun yalanın bedeli",
+   "front": "Johnson’ın Vietnam hakkındaki gizlemesi neden daha tehlikeliydi?",
+   "back": "1964 kampanyasında Amerikan gençlerini Asya’ya göndermeyeceğini söyledi; seçildikten sonra yıllar içinde yarım milyon asker gönderdi. Müzakerede güçlü olmak için Kuzey Vietnam’ın kamuoyunun arkasında olduğuna inanmasını istedi; savaşın gidişatı hakkında seçici bilgi verdi; komutanlar onun en iyi tabloyu istediğini öğrenip yalnızca onu iletti. 1968 Tet saldırısı ABD’nin kazanmaktan ne kadar uzak olduğunu gösterdi; Robert Kennedy resmî yanılsama maskesinin parçalandığını, gerçek durumumuzu kendimizden bile gizlediğimizi söyledi; Johnson yeniden aday olmadı. Demokraside başka bir ulusu yanıltmak kendi halkını yanıltmadan zordur; uzun süreli aldatma seçmeni bilinçli seçim için gereken bilgiden yoksun bırakır: bir parti seçmenin oyuna kritik bilgiyi kontrol ederse demokrasi yaşayamaz. Ekman’a göre bir yalan ne kadar çok tekrarlanırsa o kadar kolaylaşır; yalancı yalan söylediğini fark etmez hâle gelebilir ama sıkıştırılınca uydurduğunu hatırlar; Johnson’ın kendini tamamen aldattığından şüphe eder.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "Uzun yalan seçmeni kör eder, yalancıyı da alıştırır.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kamusal yalanların ahlakı"
+  },
+  {
+   "id": "ek-tl10-05",
+   "topic": "yalan",
+   "title": "Challenger kararı",
+   "front": "Challenger fırlatma kararı nasıl alındı?",
+   "back": "Fırlatmadan önceki gece güçlendirici roketleri yapan Morton Thiokol’un mühendisleri soğuk havanın lastik O-halkaların esnekliğini azaltabileceği, yakıt sızarsa roketlerin patlayabileceği gerekçesiyle oybirliğiyle ertelemeyi önerdi. Fırlatma zaten üç kez ertelenmişti (rutin, öngörülebilir takvim vaadine aykırı). NASA roket proje yöneticisi Lawrence Mulloy kanıtın yetersiz olduğunu savundu; Thiokol yöneticisi Bob Lund’a “mühendis şapkasını çıkarıp yönetici şapkasını takmasını” söyledi; Lund kendi mühendislerini geçersiz kıldı; bir başkan yardımcısı onay belgesini imzaladı; proje direktörü Allan McDonald imzalamayı reddetti (iki ay sonra istifa etti). Fırlatmayı onaylayan dört üst düzey NASA yöneticisine anlaşmazlık hiç bildirilmedi. Mekik kalkıştan 73 saniye sonra patladı; içinde bir öğretmen de dahil yedi kişi öldü.",
+   "context": "",
+   "hook": "“Mühendis şapkasını çıkar, yönetici şapkasını tak.”",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kendini aldatma"
+  },
+  {
+   "id": "ek-tl10-06",
+   "topic": "yalan",
+   "title": "Kendini aldatma mı, kötü yargı mı",
+   "front": "Ekman Mulloy’un kendini aldattığı açıklamasını neden reddeder?",
+   "back": "Kendini aldatmada kişi kendine yalan söylediğini bilmez ve bunun güdüsünün de farkında değildir. Klasik örnek: hızla ilerleyen tedavi edilemez kanserin işaretlerine rağmen iyileşeceğine inanan hasta zayıfladığını, ağrının arttığını bilir ama bunları geçici sayar ve yanlış inancını yakın ölüm korkusuyla yüzleşememesinin güdülediğini bilinçli olarak bilmez. Mulloy da yanlış bir inancı karşı kanıta rağmen sürdürdü; ama bilinçsiz güdü öğesi eksikti: Lund’a yönetici şapkasını takmasını söylemesi inancı sürdürmek için ne yapması gerektiğinin farkında olduğunu gösterir. Feynman’a göre NASA, Ay projesinden sonra Kongre’yi ikna etmek için mekiğin ekonomisini, sıklığını, güvenliğini ve bilimsel kazançlarını abartmıştı; dördüncü erteleme ödenekleri tehdit edebilirdi; hava riski yalnızca bir olasılıktı (karşı çıkan mühendisler bile patlamanın kesin olduğunu düşünmüyordu). Uzman Hank Shuey: tasarım kusuru değil yargı hatası. Ekman: yanlış yargılar kendini aldatma örtüsüyle mazur gösterilmemeli. Gerçek kendini aldatma, başkasının yalanına kanmak gibi sorumluluğu azaltabilir; ama kendini aldatma, kusurlu kişilerin sonradan öne sürdüğünden çok daha nadirdir.",
+   "context": "Kendini aldatma Freud’un bastırmasından farklıdır: bastırma kişilik yapısındaki derin bir ihtiyaçtan doğar ve yüzleştirmeyle çözülmez; kendini aldatmada yüzleştirme aldatmayı kırabilir.",
+   "hook": "Güdüsünü biliyorsan kendini aldatmıyorsun, kötü yargıyı süslüyorsun.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kendini aldatma"
+  },
+  {
+   "id": "ek-tl10-07",
+   "topic": "yalan",
+   "title": "“Bana söyleme” kültürü",
+   "front": "Mulloy’un üstlerine söylememesi yalan mıdır ve sorumluluk kimdedir?",
+   "back": "Anlaşmazlığı üstlerine bildirmemek bir ihmal yalanı sayılabilir: yanlış bir şey söylemek ya da kritik bilgiyi atlamak yalnızca teknik farkıdır. Ama önceden bildirim önemlidir: Feynman’a göre Kongre’den onay almaya çalışanlar sorun duymak istemez ki Kongre’ye “dürüstçe” konuşabilsinler; tabandan gelen tatsız bilgi (“contalarda sorun var, uçmadan düzeltmeliyiz”) orta ve üst yöneticilerce bastırılır; açıkça “bana söyleme” demeseler de iletişimi caydırırlar. Böyleyse üstler aldatmayı yetkilendirmiş, söylenmeyeceğini biliyorlardı; Ekman’a göre o zaman Mulloy yalancı sayılmamalı ve üstler hem fırlatma kararının hem de Mulloy’un içinde çalıştığı atmosferin sorumluluğunu paylaşır. Feynman İran-Kontra’daki orta kademenin başkana söylememesiyle benzerliği belirtir: astların, suçlanacakları konuları üstlere söylememesi gerektiğine inandığı (başkana “makul inkâr edilebilirlik” sağlayan) bir atmosfer yönetimi yok eder; Truman: sorumluluk burada biter.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "“Bana söyleme” diyen üst, yalanın ortağıdır.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kendini aldatma"
+  },
+  {
+   "id": "ek-tl10-08",
+   "topic": "yalan",
+   "title": "Hill–Thomas: davranıştan karar verilemez",
+   "front": "Ekman Anita Hill ve Clarence Thomas’ın tanıklıklarını davranış açısından nasıl değerlendirir?",
+   "back": "Hill, yıllar önce yardımcısıyken Thomas’ın kendisini cinsel tacize uğrattığını sakin ve tutarlı biçimde anlattı; Thomas tüm iddiaları kesinlikle reddetti, komiteye öfkelendi ve ırkçı bir saldırının kurbanı olduğunu söyledi. Ekman yalnız tanıklık sırasındaki davranışlara baktı: basının da gördüğü gibi ikisi de inandırıcıydı; ikisi için de risk çok yüksekti. Thomas yalan söylüyorsa kitaptaki öğüdü uygulamış olurdu: yakalanma korkusunu başka bir duyguyla, öfkeyle, örtmek ve hedef olarak Hill’i değil Senato’yu seçmek; ama Hill yalan söylüyorsa Thomas’ın son anda, kamuoyu önünde gelen iddialar yüzünden Senato’ya öfkelenmesi de tamamen haklı olurdu. Hill yalan söylüyorsa inanılmama korkusu göstermesi beklenirdi; belirgin bir kaygı işareti yoktu; ama ipucu yokluğu doğruluk kanıtı değildir ve hazırlanma zamanı vardı. Ekman’a en olası görünen üçüncü bir ihtimal: bir şey oldu, Hill’in anlattığından az, Thomas’ın kabul ettiğinden fazla; abartı ve inkâr tekrarlandıkça ikisi de kendi versiyonuna inanmış olabilir: kimse yalan söylemiyor ama kimse tüm doğruyu da söylemiyor.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "Tekrarlanan anlatı zamanla “doğru” olur.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Davranış ve belirsizlik"
+  },
+  {
+   "id": "ek-tl10-09",
+   "topic": "yalan",
+   "title": "Belirsizliğe dayanamamak",
+   "front": "Güçlü görüşleri olan insanlar belirsiz tanıklıkları nasıl yorumlar?",
+   "back": "Taciz, Yüksek Mahkeme, senatörler, erkekler hakkında güçlü görüşü olanlar kimin doğru söylediğini bilmemeye dayanamaz; belirsizliği davranıştan kimin dürüst olduğunu anlayabileceklerine ikna olarak çözerler; genelde başta kime sempati duyuyorlarsa onu seçerler. Davranış ipuçları işe yaramaz değildir; ama ne zaman işe yarayıp yaramayacağını bilmek ve anlayamadığımızı kabul edebilmek gerekir. Ekman’a göre cinsel taciz şikâyetlerindeki 90 günlük süre sınırının iyi bir nedeni konuların taze, davranış ipuçlarının belki daha yakalanabilir olmasıdır.",
+   "context": "",
+   "hook": "Belirsizlikte herkes zaten inandığı tarafı “okur”.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Davranış ve belirsizlik"
+  },
+  {
+   "id": "ek-tl10-10",
+   "topic": "yalan",
+   "title": "Yalanlar ülkesi",
+   "front": "Ekman Rusya ziyaretinden güven hakkında ne sonuç çıkarır?",
+   "back": "ABD’de siyaset, iş dünyası ve spordaki yalanlardan sonra Amerika’nın bir yalanlar ülkesi olduğunu düşünüyordu; 1990’da Rusya’da beş hafta ders verirken insanlar “doğru ülkeye geldiniz, burası yetmiş yıllık yalanlar ülkesi” dedi; yine de yeni yalanları öğrenmek onları sarsıyordu (Leningrad kuşatması rakamları, Stalin’in savaştan önce subaylarını tasfiye etmesi). Çernobil: radyasyon bulutu yayılırken önce hiçbir şey açıklanmadı; İskandinav bilim insanları yüksek radyasyon ölçtü; birkaç gün sonra kaza kabul edildi; tahliyenin geç yapıldığı hiç kabul edilmedi. Bir Ukraynalı hekim parti yöneticilerinin ailelerini tahliye ettiğini, diğerlerine güvende olduklarının söylendiğini anlattı; bir psikolog hükümetin hatasını açıkça kabul edip özür dilemesini önerdi, cevap alınmadı; Ukrayna parlamentosu sonradan Gorbaçov ve diğer yetkililerin yargılanmasını istedi. Ekman: herkes her kuralın çiğnenmesi gerektiğine inandığında kurumlar işlemez; hiçbir liderin söylediğine inanılmayan bir ulus yaşayamaz ve güveni geri kazanacak kadar cüretkâr güçlü bir lidere kolayca bağlanabilir.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "Kimsenin liderine inanmadığı ülke güçlü adama hazırdır.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Güven"
+  },
+  {
+   "id": "ek-tl10-11",
+   "topic": "yalan",
+   "title": "Güven her ilişkinin temeli",
+   "front": "Ekman bölümü hangi sonuçla bitirir?",
+   "back": "Amerikalılar politikacıların yalanıyla dalga geçse de Ekman Rusya’dan sonra Amerikalıların, yapmayacaklarından şüphelenseler de, liderlerinden hâlâ dürüstlük beklediğine ikna oldu. Yasalar insanların çoğu onları adil bulduğunda işler; demokrasi insanların çoğu zaman doğrunun söylendiğine inanmasına bağlıdır. Güven tamamen kaybolursa hiçbir önemli ilişki yaşamaz: kendi çıkarı için defalarca yalan söyleyen dost, defalarca aldatan eş; halk liderlerinin hep yalan söylediğine inanırsa hiçbir yönetim zor kullanmadan uzun yaşayamaz. Kamu görevlilerinin yalanları hâlâ haber değeri taşır, kınanır, istisna sayılır. Watergate ve İran-Kontra sistemin başarısızlığı değil işlediğinin kanıtı da sayılabilir: Nixon istifa etti, Ford’a yemin ettiren Başyargıç Burger sistemin işlediğini söyledi; North ve Poindexter Kongre’ye yalandan yargılandı; Kongre Üyesi Lee Hamilton North’a Jefferson’dan, yönetim sanatının dürüst olma sanatı olduğunu hatırlattı.",
+   "context": "Bu bölüm Ekman’ın kendi deyişiyle bilimsel kanıta değil kişisel değerlendirmesine dayanır.",
+   "hook": "Güven tamamen giderse hiçbir ilişki kalmaz.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Güven"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl10-q01",
+   "topic": "yalan",
+   "q": "Ekman’a göre Nixon’ın asıl sorunu neydi?",
+   "opts": [
+    "Yalan söylemesi",
+    "Neyle, neden ve kime yalan söylediği: bir suçu örtmek için kendi halkına",
+    "Kayıt yapması",
+    "Seçimi kazanması"
+   ],
+   "a": 1,
+   "why": "Ekman liderlerin bazen yalan söylemek zorunda olduğunu düşünür.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kamusal yalanların ahlakı"
+  },
+  {
+   "id": "ek-tl10-q02",
+   "topic": "yalan",
+   "q": "Carter’ın kurtarma yalanını haklı kılan özellikler nelerdir?",
+   "opts": [
+    "Uzun sürmesi",
+    "Hedefin düşman olması, askerleri koruması ve kısa sürmesi",
+    "Başarılı olması",
+    "Kongre’nin onayı"
+   ],
+   "a": 1,
+   "why": "Carter yalandan değil başarısızlıktan eleştirildi.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kamusal yalanların ahlakı"
+  },
+  {
+   "id": "ek-tl10-q03",
+   "topic": "yalan",
+   "q": "Kendini aldatmanın temel şartı nedir?",
+   "opts": [
+    "Yanlış inanç",
+    "Karşı kanıt",
+    "Kişinin yanlış inancını sürdürme güdüsünün farkında olmaması",
+    "Başkasının yalan söylemesi"
+   ],
+   "a": 2,
+   "why": "Mulloy’da bu öğe eksikti.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Kendini aldatma"
+  },
+  {
+   "id": "ek-tl10-q04",
+   "topic": "yalan",
+   "q": "Ekman’a göre davranıştan Hill–Thomas tanıklıklarında ne anlaşılabilir?",
+   "opts": [
+    "Kimin yalan söylediği",
+    "Hiçbir yeni bilgi: ikisi de inandırıcıydı",
+    "Hill’in yalan söylediği",
+    "Thomas’ın yalan söylediği"
+   ],
+   "a": 1,
+   "why": "En olası: ikisi de kendi versiyonuna inanmış olabilir.",
+   "src": "Ekman · Telling Lies, Bölüm 10 — Kamusal hayatta yalanlar / Davranış ve belirsizlik"
+  }
+ ],
+ "scenarios": []
+}

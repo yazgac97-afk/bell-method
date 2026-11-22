@@ -1,0 +1,282 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er00-01",
+   "topic": "duygu",
+   "title": "Duygular hayatın kalitesini belirler",
+   "front": "Emotions Revealed’ın girişine göre duygular neden önemlidir ve kitap ne vaat eder?",
+   "back": "Duygular önem verdiğimiz her ilişkide vardır; hayat kurtarabilir ama ciddi zarar da verebilir, sonradan çok pişman olacağımız şeyler yaptırabilir. Çok hızlı başlarlar; bilinçli benliğimiz neyin tetiklediğini bazen görmez bile. Bu hız acil durumda hayat kurtarır, aşırı tepkide hayatı mahvedebilir. Neye duygusallaştığımız üzerinde fazla kontrolümüz yoktur ama kolay olmasa da tetikleyicileri ve duygusal davranışımızı biraz değiştirmek mümkündür.",
+   "context": "",
+   "hook": "Duygu hızlıdır: önce gelir, biz sonra fark ederiz.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular"
+  },
+  {
+   "id": "ek-er00-02",
+   "topic": "duygu",
+   "title": "Kitabın yol haritası",
+   "front": "Emotions Revealed’ın bölümleri ne anlatır?",
+   "back": "1: kültürler arası araştırma (konuşulan zemin). 2: ne zaman duygusallaşırız, tetikleyiciler nedir. 3: neye duygusallaştığımızı nasıl ve ne zaman değiştirebiliriz (sıcak tetikleyicileri bulmak). 4: duygusal tepkilerin (ifade, eylem, düşünce) nasıl örgütlendiği ve duygu sırasında daha dikkatli olmak. 5-9: üzüntü ve ıstırap, öfke, şaşkınlık ve korku, iğrenme ve aşağılama, keyifli duygular; her biri için tetikleyiciler, işlevi ve başımızı nasıl derde soktuğu, ruhsal bozukluklardaki rolü, bedensel duyumları fark etme alıştırmaları, en ince yüz işaretlerinin fotoğrafları ve bu bilgiyi iş, aile ve arkadaşlıkta kullanma. Sonuç: duygusal stil. Ek: ince ifadeleri tanıma testi.",
+   "context": "",
+   "hook": "Tetik → değişim → davranış → beş duygu ailesi → stil.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular"
+  },
+  {
+   "id": "ek-er00-03",
+   "topic": "duygu",
+   "title": "Neden bu duygular",
+   "front": "Kitap neden utanç, suçluluk, kıskançlık gibi duyguları ayrı bölüm olarak ele almaz?",
+   "back": "Yalnızca evrensel olduğu bilinen, açık evrensel ifadeleri olan duygular seçildi. Mahcubiyet, suçluluk, utanç ve haset muhtemelen evrenseldir ama evrensel ifadeleri açık değildir. Sevgi keyifli duygular bölümünde; şiddet, nefret ve kıskançlık öfke bölümünde ele alınır.",
+   "context": "",
+   "hook": "Evrensel yüzü olan duygular kitabın merkezinde.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular"
+  },
+  {
+   "id": "ek-er00-04",
+   "topic": "duygu",
+   "title": "Duygular dürtüleri yener",
+   "front": "Tomkins’e göre duygular hayatımızda ne rol oynar ve hangi temel dürtüleri yenebilir?",
+   "back": "Tomkins duyguların hayatımızı güdülediğini söyler: olumlu duyguları en çoğa, olumsuzları en aza indirecek şekilde yaşarız (Ekman bunun abartılı olduğunu, başka güdüler de olduğunu ekler). Duygular açlık, cinsellik ve yaşama isteğini bile yenebilir: iğrenç bulduğu yiyeceği yemeyen kişi ölebilir; korku ya da iğrenme cinsel teması engelleyebilir; umutsuzluk yaşama isteğini bile alt edip intihara götürebilir.",
+   "context": "",
+   "hook": "Duygu açlığı, cinselliği ve hayatta kalma isteğini bile yener.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular"
+  },
+  {
+   "id": "ek-er00-05",
+   "topic": "temel",
+   "title": "Gözlem mi, deney mi",
+   "front": "Ekman kitapta kanıtlanmış bilgiyle kendi gözlemini nasıl ayırır?",
+   "back": "Deneylere dayanan yerlerde dipnotta araştırmayı gösterir; yalnızca gözlemine dayanan yerlerde “gözlemledim”, “inanıyorum”, “bana öyle geliyor” der. Uzmanlığı yüz ifadesini okumak ve ölçmek olduğu için çoğu kişinin kaçırdığı incelikleri görüp henüz kanıtlayamadığı şeyler öğrenmiştir.",
+   "context": "Bu ayrım kartlarda da korunur: “Ekman’ın gözlemi” ile “araştırma bulgusu” farklıdır.",
+   "hook": "“İnanıyorum” = henüz kanıtlanmadı.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-06",
+   "topic": "temel",
+   "title": "Başta inanmıyordu",
+   "front": "Ekman araştırmaya hangi inançla başladı ve bu neden önemlidir?",
+   "back": "İfade ve jestlerin sosyal olarak öğrenildiğine ve kültürden kültüre değiştiğine inanıyordu; danıştığı Margaret Mead, Gregory Bateson, Edward Hall, Ray Birdwhistell ve Charles Osgood da öyle. Darwin’in tersini iddia ettiğini hatırlıyordu ama yanıldığından o kadar emindi ki kitabını okumadı bile. Silvan Tomkins ifadelerin doğuştan ve evrensel olduğunu kanıtsız savunuyordu. Ekman, davranış bilimlerinde bulguların araştırmacının beklentisine ters düştüğünde daha inandırıcı olduğunu, çünkü bu alanda deneylerin nadiren tekrarlandığını not eder.",
+   "context": "",
+   "hook": "Beklediğinin tersini bulmak: en güvenilir bulgu.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-07",
+   "topic": "temel",
+   "title": "Gösterim kurallarının doğuşu",
+   "front": "Ekman “gösterim kuralları” fikrini neden geliştirdi?",
+   "back": "Birdwhistell birçok kültürde insanların mutsuzken gülümsediğini görüp Darwin’i bıraktığını yazmıştı. Ekman evrensel ifade bulgusuyla bu gözlemi uzlaştırmak için gösterim kurallarını önerdi: kimin, hangi duyguyu, kime, ne zaman gösterebileceğine dair sosyal olarak öğrenilen, kültüre göre değişen kurallar. Spor karşılaşmalarında kaybedenin üzüntüsünü göstermemesi; ebeveynin “Sil o sırıtmayı yüzünden” demesi. Kurallar ifadeyi azaltmayı, abartmayı, tamamen gizlemeyi ya da maskelemeyi söyleyebilir. Japon-Amerikan deneyi bunu gösterdi: yalnızken doğuştan ifadeler, toplum içinde yönetilen ifadeler.",
+   "context": "",
+   "hook": "Yalnızken doğa, kalabalıkta kural.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-08",
+   "topic": "temel",
+   "title": "Simgesel jestler kültüre özgüdür",
+   "front": "Hangi ifade türlerinde Mead ve Birdwhistell haklıydı?",
+   "back": "Simgesel jestlerde (amblemler): başla “evet” sallama, “hayır” sallama, “tamam” işareti gibi jestler gerçekten kültüre özgüdür. Yüzdeki duygu ifadelerinde ise yanılmışlardı.",
+   "context": "Pease ve Etkili Beden Dili’ndeki kültürden kültüre değişen jest kartlarıyla birlikte düşün.",
+   "hook": "Jest kültürden, duygu yüzü doğadan.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-09",
+   "topic": "temel",
+   "title": "Gajdusek’in filmleri",
+   "front": "Yeni Gine’ye gitmeden önce Ekman evrenselliğin ilk güçlü kanıtını nereden buldu?",
+   "back": "Kuru hastalığını araştıran nörolog Carleton Gajdusek’in iki yalıtılmış kültürün günlük hayatını gösteren yüz bin feetten fazla filmini Wally Friesen’le altı ay inceledi. İki kanıt: hiç tanıdık olmayan bir ifade görmediler; ifadeden önce ve sonra ne olduğu görüldüğünde yorumları doğrulandı. Bağlamın ipucu verdiği itirazına karşı filmleri bağlamsız yakın yüz çekimlerine çevirip Tomkins’e gösterdiler: Tomkins her yorumu doğru yaptı ve hangi kas hareketinin duyguyu taşıdığını ekranda tek tek gösterdi. Bu buluşmadan sonra Ekman kendini yüz ifadesine adadı ve yüzü nesnel ölçmenin aracını geliştirmeye karar verdi.",
+   "context": "",
+   "hook": "Bağlamı kesilmiş yüz: Tomkins yine de okudu.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-10",
+   "topic": "temel",
+   "title": "Fore halkı ve hikâye yöntemi",
+   "front": "Ekman Fore halkıyla çalışırken hangi yöntemi kullandı?",
+   "back": "Yazılı dilleri olmadığı için kelime listesi kullanamadı. İlk denemede her fotoğraf için hikâye uydurmalarını istedi; zor ve yorucuydu ama çoğu hikâye duyguya uydu (üzüntü fotoğrafına “çocuğu öldü”). Sonra 1930’larda çocuklarla çalışan John Dashiel’in yöntemini uyguladı: bir hikâye okundu, kişi üç fotoğraftan uyanı gösterdi. Hikâyeler Fore’nin en sık anlattıklarından seçildi (arkadaşları geldi ve mutlu; öfkeli ve dövüşmek üzere; çocuğu öldü; sevmediği ya da kötü kokan bir şeye bakıyor; yeni ve beklenmedik bir şeye bakıyor). Korku için: evde yalnızken, silahsız, kapıda duran ve gitmeyen yaban domuzu.",
+   "context": "",
+   "hook": "Kapıdaki yaban domuzu: korkunun hikâyesi.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-11",
+   "topic": "temel",
+   "title": "Yanlı olmamak için önlemler",
+   "front": "Ekman Fore deneyinde ipucu vermemek için ne yaptı?",
+   "back": "Fotoğraflar şeffaf sayfalara yapıştırıldı; arkasında kodlar vardı; ekip hangi kodun hangi ifade olduğunu bilmiyordu. Sayfa katılımcıya çevrildi, cevabı yazan kişi sayfanın ön yüzünü göremedi. Hiçbir resim iki kez kullanılmadı ki eleme yoluyla seçim yapılmasın. Birkaç hafta içinde 300’den fazla kişi (kültürün yaklaşık %3’ü) görüldü. On beş yıl sonra bir eleştirmen yine de bir şekilde ipucu verildiğini, nasıl olduğunu bilmeden iddia etti.",
+   "context": "",
+   "hook": "Kör kodlama: kimse doğru cevabı bilmiyordu.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-12",
+   "topic": "temel",
+   "title": "Fore sonuçları ve poz deneyi",
+   "front": "Fore deneylerinin sonuçları neydi?",
+   "back": "Mutluluk, öfke, iğrenme ve üzüntü çok net ayırt edildi; korku ve şaşkınlık birbirinden ayrılmadı ama diğerlerinden ayrıldı. Ekman nedenini bugün de bilmediğini söyler: hikâyelerde bir sorun olabilir ya da bu iki duygu o insanların hayatında sık iç içe geçiyor olabilir. Medyayla teması olan 23 kişiyle olmayanlar ve kadınlarla erkekler arasında fark çıkmadı. İkinci deneyde dokuz adamdan hikâyedeki kişinin yüzünü yapmaları istendi; düzenlenmemiş videoları gören Amerikalı öğrenciler korku-şaşkınlık dışında duyguları doğru tanıdı.",
+   "context": "",
+   "hook": "Fore yüzlerini Amerikalılar okudu: korku-şaşkınlık hariç.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-13",
+   "topic": "temel",
+   "title": "Heider ve Dani",
+   "front": "Kuşkucu antropolog Karl Heider ne buldu?",
+   "back": "Batı İrian’daki Dani halkının duygu kelimeleri bile olmadığı için Ekman’ın araştırmasında bir hata olması gerektiğini söyledi. Ekman bütün malzemesini verip deneyi öğretti; Heider’in sonuçları Ekman’ınkini birebir tekrarladı, korku-şaşkınlık ayrımının yapılamaması dahil. Yirmiden fazla okuryazar Batılı ve Doğulu kültürde, çeviri sorunlarına rağmen iki kültürde çoğunluğun aynı ifadeye farklı duygu atadığı hiç görülmedi.",
+   "context": "",
+   "hook": "Karşı çıkan bile aynı sonucu buldu.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-14",
+   "topic": "duygu",
+   "title": "Duygu kelime değildir",
+   "front": "Ekman duyguyu nasıl tanımlar? Bir yüz ifadesini gördüğümüzde aldığımız mesaj ne olabilir?",
+   "back": "Duygu bir süreçtir: evrimsel ve kişisel geçmişimizin etkilediği, refahımız için önemli bir şey olduğunu sezdiğimiz otomatik bir değerlendirme ve durumla başa çıkmak için başlayan fizyolojik değişiklikler ve duygusal davranışlar. Kelimeler duyguların temsilidir, kendileri değil. Ekman’ın tahmini: ifadeyi görünce otomatik aldığımız mesaj “öfke” gibi soyut bir kelime değil, hikâyelerdekine benzer şekilde kişinin ne yapacağı ya da ona neyin bunu hissettirdiği hakkında bir sezgidir.",
+   "context": "",
+   "hook": "Yüz bize kelime değil hikâye fısıldar: “dövüşecek”, “çocuğu öldü”.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-15",
+   "topic": "temel",
+   "title": "Doğuştan görme engelliler",
+   "front": "Evrenselliği destekleyen hangi farklı kanıt vardır?",
+   "back": "Doğuştan kör olan insanlar, özellikle kendiliğinden ifadelerde, görenlerinkine benzer ifadeler gösterir; son altmış yılda yapılan pek çok çalışma bunu tekrar tekrar buldu. İfadeler öğrenilmek zorunda olsaydı bu olmazdı.",
+   "context": "",
+   "hook": "Hiç yüz görmemiş biri de aynı yüzü yapar.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-16",
+   "topic": "yuz",
+   "title": "FACS: on binden fazla ifade",
+   "front": "Yüz Hareketi Kodlama Sistemi (FACS) nedir?",
+   "back": "Ekman ve Friesen’in yüz hareketini anatomik terimlerle ölçmek için yazdığı ilk sistematik atlas (1978). Yüzün on binden fazla ifade yapabildiğini ve duygular için en merkezi olanları belirledi. Ekman her kas hareketini kendi yüzünde yapmayı öğrendi; bazen hangi kasın çalıştığını doğrulamak için yüzüne iğne batırıp kası elektrikle uyardı. Bugün dünya çapında yüzlerce bilim insanı kullanır; bilgisayarla otomatik ölçüm üzerinde çalışılmaktadır.",
+   "context": "",
+   "hook": "On bin yüz, kas kas kodlanmış.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-17",
+   "topic": "duygu",
+   "title": "Her duygunun kendi fizyolojisi",
+   "front": "Ekman’ın sonraki araştırmaları duygular ve beden hakkında ne gösterdi?",
+   "back": "Öfke, korku, iğrenme ve üzüntünün farklı ifadeleri olduğu gibi kalp atışında, terlemede, deri sıcaklığında ve kan akışında da farklı değişim profilleri olduğu bulundu; her duygu kendine özgü bir beden hissi üretir. Beyin etkinliği kalıpları henüz belirleniyor. (Ayrıntılar 4. bölümde.)",
+   "context": "",
+   "hook": "Her duygunun bedende ayrı bir imzası var.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-18",
+   "topic": "yalan",
+   "title": "Mikro ifade ve sahte ifade",
+   "front": "Ekman’ın yalanla ilgili bulguları neyi gösterdi?",
+   "back": "FACS ile yalanı ele veren yüz işaretleri belirlendi. Mikro ifadeler, beşte bir saniyeden kısa süren çok hızlı yüz hareketleri, gizlenmeye çalışılan bir duyguyu sızdıran önemli bir kaynaktır. Sahte bir ifade genelde çok hafif asimetrik olur ve yüze akışında, gelip gidişinde pürüzsüzlük eksiktir. Ekman yargıçlara, polise, avukatlara, FBI, CIA, ATF ve dost ülkelerin benzer kurumlarına doğruyu yalandan ayırmayı öğretti.",
+   "context": "Telling Lies bölümünde ayrıntılı gelecek.",
+   "hook": "Sahte ifade: hafif yamuk ve tutuk akış.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-19",
+   "topic": "duygu",
+   "title": "Dalai Lama ile buluşma",
+   "front": "Dalai Lama ile yapılan görüşmeler kitabı nasıl etkiledi?",
+   "back": "Kitabın yarısını geçmişken Ekman beş gün boyunca Dalai Lama ve altı bilim insanı ve filozofla yıkıcı duyguları tartıştı. Tibet Budist duygu görüşünü ilk kez öğrendi; 2. ve 3. bölümlerdeki fikirlerin kısmen Budist görüşle uyumlu olduğunu, Budist görüşün ise bu fikirleri genişletip incelttiğini gördü ve bu bölümleri büyük ölçüde yeniden yazdı. Kitap Budist bir kitap değildir ama örtüşmelere yer yer değinir.",
+   "context": "",
+   "hook": "Batı bilimi ve Tibet geleneği: aynı tetikleyiciye iki bakış.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er00-q01",
+   "topic": "duygu",
+   "q": "Ekman kitapta hangi duygulara ayrı bölüm ayırır?",
+   "opts": [
+    "Utanç, suçluluk, haset",
+    "Üzüntü, öfke, şaşkınlık-korku, iğrenme-aşağılama, keyifli duygular",
+    "Yalnızca mutluluk ve öfke",
+    "Sevgi ve nefret"
+   ],
+   "a": 1,
+   "why": "Açık evrensel ifadesi olan duygular seçilmiştir.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular"
+  },
+  {
+   "id": "ek-er00-q02",
+   "topic": "duygu",
+   "q": "Ekman “gösterim kuralları” fikrini hangi çelişkiyi çözmek için geliştirdi?",
+   "opts": [
+    "Kör çocukların ifadeleri",
+    "Evrensel ifade bulgusu ile bazı kültürlerde mutsuzken gülümsendiği gözlemi",
+    "Fore’nin korku-şaşkınlık karışıklığı",
+    "FACS ölçümü"
+   ],
+   "a": 1,
+   "why": "İfade evrensel, onu yönetme kuralları kültürel.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-q03",
+   "topic": "duygu",
+   "q": "Hangisi kültüre özgüdür?",
+   "opts": [
+    "Öfke yüzü",
+    "Baş sallayarak “evet” demek",
+    "Üzüntü yüzü",
+    "İğrenme yüzü"
+   ],
+   "a": 1,
+   "why": "Simgesel jestler (amblemler) kültüre özgüdür.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-q04",
+   "topic": "duygu",
+   "q": "Fore deneyinde korku hikâyesi neydi?",
+   "opts": [
+    "Çocuğun ölümü",
+    "Evde yalnız ve silahsızken kapıda duran yaban domuzu",
+    "Arkadaşların gelmesi",
+    "Kötü koku"
+   ],
+   "a": 1,
+   "why": "Hikâye şaşkınlık ve öfkeyle karışmasın diye bu şekilde düzenlendi.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-q05",
+   "topic": "duygu",
+   "q": "Mikro ifadeler kaç saniyeden kısa sürer (Emotions Revealed)?",
+   "opts": [
+    "2 saniye",
+    "Beşte bir saniye",
+    "1 saniye",
+    "5 saniye"
+   ],
+   "a": 1,
+   "why": "Beşte bir saniyeden kısa süren hareketler.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  },
+  {
+   "id": "ek-er00-q06",
+   "topic": "duygu",
+   "q": "Ekman’a göre sahte bir ifadeyi ne ele verir?",
+   "opts": [
+    "Fazla simetri",
+    "Hafif asimetri ve pürüzsüz olmayan akış",
+    "Gözyaşı",
+    "Ses tonu"
+   ],
+   "a": 1,
+   "why": "Sahte ifade genelde hafif asimetriktir ve akışı tutuktur.",
+   "src": "Ekman · Emotions Revealed, Giriş ve 1. bölüm: Kültürler arası duygular / Kültürler arası araştırma"
+  }
+ ],
+ "scenarios": []
+}

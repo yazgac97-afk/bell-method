@@ -1,0 +1,318 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er10-01",
+   "topic": "duygu",
+   "title": "Aynı duygu, farklı deneyim",
+   "front": "Ekman ve eşi öfkeyi nasıl farklı ve nasıl aynı yaşar?",
+   "back": "Yirmi yılı aşkın birlikte yaşasalar da farkı tarif etmekte zorlanırlar; çoğumuz gibi deneyimlerin nasıl ayrıştığını incelemek için bir çerçeveleri yoktur. Bildikleri: tetikleyicileri tamamen aynı değil, Ekman daha çabuk öfkelenir; öfke anında farkları görmek için fazla kapılmışlardır. Ortaklar da var: öfkeyi genelde yaptıkları şeye bir engel tetikler, yüzde benzer ifade, seste aynı keskinlik, kalp atışı hızlanır, eller ısınır. Bireysel farklar bu evrensellerin etrafında döner. Ekman son on yılda Robert Levenson’la bunun tersini, her bireyin duygu deneyiminin nasıl benzersiz olduğunu inceliyor: amaç neden değil, önce farkların ne olduğunu belirlemek ve bireysel duygu profilleri kurmak.",
+   "context": "",
+   "hook": "Evrensel çekirdek, bireysel yörünge.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duyguyla yaşamak: bireysel farklar"
+  },
+  {
+   "id": "ek-er10-02",
+   "topic": "duygu",
+   "title": "Duygu profilinin dört zaman boyutu",
+   "front": "Bireyler bir duyguyu yaşamakta hangi dört boyutta farklılaşır ve Ekman ne buldu?",
+   "back": "Başlama hızı, tepki gücü, tepki süresi ve taban hâline dönme süresi (toparlanma). Ekman hızlı tepki verenlerin genelde güçlü tepki vereceğini bekliyordu; yaklaşık aynı sayıda zayıf tepki veren çıktı; yavaşlar da güçlü ve zayıf diye bölündü. Güçlü tepkinin daha uzun süreceğini sandı; güçlüler de zayıflar da kısa ve uzun süre arasında yaklaşık eşit bölündü: “olabilecek her şey oldu”.",
+   "context": "",
+   "hook": "Hızlı öfkelenen mutlaka şiddetli öfkelenmez.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duyguyla yaşamak: bireysel farklar"
+  },
+  {
+   "id": "ek-er10-03",
+   "topic": "duygu",
+   "title": "Profilin diğer boyutları",
+   "front": "Bireysel duygu profiline başka neler girer?",
+   "back": "Duygu ataklarının sıklığı (yılda birkaç kez mi haftada birkaç kez mi); atak sırasında ne yaptığını, söylediğini ve hissettiğini denetleme becerisi; başkalarına ne kadar açık sinyal verdiğin (kimileri denetlemeye çalışmazken bile çok ince işaret verir, kimileri denetlemeye çalışırken bile çok güçlü yüz ve ses ifadeleri gösterir); her duyguyu en kolay tetikleyen olaylar. Açık sorular: öfke profili korku ve üzüntüye de uyuyor mu; güçlü yüz ve ses sinyali olan birinde otonom sinir sistemi değişimleri de güçlü mü, yoksa iki sistem kopuk mu? Ekman’ın sitesinde kendi profilini ve yakın birinin profilini çıkarmak için bir araç vardı (emotionsrevealed.com).",
+   "context": "",
+   "hook": "Sıklık, denetim, sinyal açıklığı, tetikleyiciler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duyguyla yaşamak: bireysel farklar"
+  },
+  {
+   "id": "ek-er10-04",
+   "topic": "duygu",
+   "title": "Duygunun on özelliği",
+   "front": "Ekman’a göre bir duygunun tanımlayıcı özellikleri nelerdir?",
+   "back": "1) Farkında olduğumuz bir his, duyumlar bütünü. 2) Kısa olabilir (birkaç saniye) ya da daha uzun; saatler sürerse ruh hâlidir. 3) Kişi için önemli olan bir şeyle ilgilidir. 4) Bize olur gibi yaşanır, seçilmez. 5) Değerlendirme genelde otomatiktir; zamana yayıldığı durumlar dışında farkında olmayız. 6) Bir refrakter dönem başta bilgiyi süzer, yalnızca duyguyu destekleyen bilgiye erişim verir; birkaç saniye ya da çok daha uzun sürebilir. 7) Duygu başladıktan, ilk değerlendirme bittikten sonra farkına varırız; o zaman durumu yeniden değerlendirebiliriz. 8) Evrimsel geçmişi yansıtan evrensel temalar ve kişisel deneyimi yansıtan kültürel öğrenilmiş çeşitlemeler vardır. 9) Bir duyguyu yaşama ya da yaşamama arzusu davranışın büyük kısmını güdüler. 10) Açık, hızlı ve evrensel verimli bir sinyal başkalarına nasıl hissettiğini bildirir.",
+   "context": "",
+   "hook": "On özellik; sonuncusu: verimli bir sinyal.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duygunun tanımlayıcı özellikleri"
+  },
+  {
+   "id": "ek-er10-05",
+   "topic": "duygu",
+   "title": "Suçluluk, utanç, mahcubiyet, kıskançlık",
+   "front": "Ekman bu duyguları neden kitaba almadı?",
+   "back": "Son kriteri, verimli bir sinyali karşılamıyorlar: birbirlerinden ya da üzüntüden kolayca ayrılmıyorlar. Suçluluk ve utançta mantıklı: kişi başkalarının bilmesini istemez, belki sinyal evrimleşmedi. Mahcubiyet daha sorunlu: kızarma koyu tenlilerde görülmediği için sinyal sayılmaz; Keltner’e göre öfke, korku, iğrenme, aşağılama, üzüntü ve keyifteki gibi tek anlık ifade yoktur, mahcubiyet zamanla bir ifade dizisiyle gösterilir; belki evrimsel olarak geç geldi. Darwin’e göre (Ekman katılır) mahcubiyeti kendine, özellikle görünüşe yönelen dikkat doğurur; övgüye de yergiye de aynı ölçüde. Haset (envy) özelliklerin çoğunu karşılar ama sinyali yok gibidir. Kıskançlık (jealousy) bir duygu değil üç oyunculu bir duygusal sahne ya da olay örgüsüdür: diğerinin ilgisini kaybetmekten korkan, diğeri ve rakip; her biri koşullara göre farklı duygular yaşar (rakip suçluluk, utanç, korku, öfke ya da aşağılama; kaybetmekten korkan öfke, korku, üzüntü ya da iğrenme). Ekman bunların duygu olduğundan şüphe etmez; kendisi araştırmadığı için bölüm ayırmadı.",
+   "context": "",
+   "hook": "Kıskançlık bir duygu değil, üç kişilik bir senaryo.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duygunun tanımlayıcı özellikleri"
+  },
+  {
+   "id": "ek-er10-06",
+   "topic": "duygu",
+   "title": "Kitabın iki zor sorunu",
+   "front": "Ekman kitabın sonunda hangi iki temel zorluğu özetler?",
+   "back": "Neye duygusallaştığımızı değiştirmek: imkânsız değil ama zor; kendi sıcak tetikleyicilerimizi ve onları zayıflatma olasılığını belirleyen etkenleri bilmeliyiz. Duygusalken nasıl davrandığımızı değiştirmek ki davranışımız başkalarına ya da kendimize zarar vermesin: anahtar, çok zaman geçmeden duygulandığımızı bilmemizi sağlayan dikkatlilik (attentiveness); her duygunun bedensel duyumlarına yönelik alıştırmalar bunu geliştirir. Ekman araştırmaya başladığında dünyada bir avuç duygu araştırmacısı vardı; şimdi binlerce; yeni bir el kitabının kırktan fazla bölümü var.",
+   "context": "",
+   "hook": "Tetikleyiciyi zayıflat, dikkatliliği büyüt.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duygunun tanımlayıcı özellikleri"
+  },
+  {
+   "id": "ek-er10-07",
+   "topic": "yuz",
+   "title": "Yüz okumak doğuştan mı?",
+   "front": "Yüz ifadelerini tanımak doğuştan mı öğrenilmiş mi?",
+   "back": "Ekman ifadeleri yapmayı öğrenmemiz gerekmediğinden emindir (evrimle hazırdır, duygu uyanınca kendiliğinden çıkar), ama tanımanın da hazır talimatlarla mı çalıştığı yoksa erken yaşta mı öğrenildiği belirsizdir; ağır biçimde bozuk erken deneyimin hazır talimatları zedeleyebileceği bir ara yol da olabilir. İhmal edilmiş ve istismar edilmiş çocuklar ifadeleri iyi bakılan çocuklar kadar doğru tanıyamaz. Çoğu insan yoğun ve gizlenmeyen ifadeleri tanır; ama Ekman’ın araştırması çoğu insanın ince ifadelerdeki bilgiyi kullanmadığını gösterir. Konuşmalarda ince ifadeler tam ve yoğun olanlardan çok daha sık ve çoğu zaman en önemlileridir: henüz söylenmeyeni ya da hiç söylenmeyecek olanı anlatırlar.",
+   "context": "",
+   "hook": "En önemli ifadeler en incelerdir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Ek: Yüz okuma testi"
+  },
+  {
+   "id": "ek-er10-08",
+   "topic": "yuz",
+   "title": "Hafif, kısmi ve mikro ifade",
+   "front": "Üç tür ince ifade nedir?",
+   "back": "Hafif: kaslar çok az kasılmış. Kısmi: yüzün yalnızca bir bölgesinde. İkisi de duygu yeni başlıyorsa ya da kişi ifadeyi zayıf göstermek için düzenliyorsa görülür (her duygu zayıf başlamaz; baştan güçlü olabilir). Mikro: çok kısa, genelde saniyenin beşte biri ya da daha az; kişi tüm işaretleri bilinçli olarak gizlemeye çalışırken (ne hissettiğini biliyor ama bilmeni istemiyor) ya da bastırma bilinç dışında olduğunda (kişi ne hissettiğini bilinçli olarak bilmiyor). Mikro ifade kısa tam ifade ya da kısa kısmi/hafif ifade olabilir; üçü bir aradayken tanımak en zordur ama öğrenilebilir.",
+   "context": "",
+   "hook": "Hafif = az kas; kısmi = tek bölge; mikro = ≤1/5 saniye.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Ek: Yüz okuma testi"
+  },
+  {
+   "id": "ek-er10-09",
+   "topic": "yuz",
+   "title": "Testin yapılışı",
+   "front": "Ekman’ın 14 fotoğraflık testi nasıl uygulanır?",
+   "back": "Kitabı okumadan önce ve sonra yap. 1’den 14’e numaralı kâğıt; üstte seçenekler: öfke, korku, üzüntü, iğrenme, aşağılama, şaşkınlık, keyif (daha uygun başka kelime de yazabilirsin). Yüz gerçek boyutunda görünsün diye kitabı kol mesafesinde tut. Birinci tur: her fotoğrafa olabildiğince kısa bak (mikro ifadeye benzer), hemen kapat, ikinci kez bakma; sezgine güven, gerekirse tahmin et: ifadeler evrenseldir, farkında olmadan tanımış olabilirsin. Ara ver, yeni kâğıtla ikinci tur: her birine bir saniye (“bir-bin” diye yavaşça say). Konuşmada ifadelerin çoğu yarım ile iki buçuk saniye sürer; uzun olanlar da sözlerle, sesle, beden hareketleriyle ve kendi düşüncelerinle dikkatini paylaşır. İsteğe bağlı üçüncü tur: istediğin kadar bak. Sezgiyle ve pratikle kaç doğru yaptığını ayrı say.",
+   "context": "Gym’deki “Göz kırpma testi” bu yöntemin videolu hâlidir.",
+   "hook": "Önce kırpışta, sonra bir saniyede, sonra serbest.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Ek: Yüz okuma testi"
+  },
+  {
+   "id": "ek-er10-10",
+   "topic": "yuz",
+   "title": "Foto 1, 3: hafif üzüntü",
+   "front": "İlk ve üçüncü fotoğraflarda üzüntü nerede görülür?",
+   "back": "Foto 1: hafif üzüntü (hüzünlü, keyifsiz de doğru), düşük üst göz kapaklarında; yorgun ya da uykulu da olabilir: yorgunlukta gözlerin odağını kaybetmesi, ara sıra esneme ya da baş sallama görülür. Foto 3: yine hafif üzüntü, bu kez dudak köşelerinin hafifçe aşağı çekilmesinde (foto 1’de dudaklar gevşek). Üzüntü kapaklarda, dudaklarda ya da ikisinde birden görülebilir.",
+   "context": "",
+   "hook": "Düşük kapak ya da inik dudak köşesi: hafif üzüntü.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-11",
+   "topic": "yuz",
+   "title": "Foto 2, 7: iğrenme",
+   "front": "İkinci ve yedinci fotoğraflardaki iğrenme işaretleri nelerdir?",
+   "back": "Foto 2: iğrenme (öfke ailesinden “sinirli” ya da “rahatsız” değil); burnu kırıştıran ve gözleri daraltan kasın hafif kasılması. Foto 7: yine iğrenme, bu kez göz ya da burunda değil, hafifçe kalkmış üst dudakta; “küçümseme” (disdain) de uygun.",
+   "context": "",
+   "hook": "Burun kırışığı ya da kalkık üst dudak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-12",
+   "topic": "yuz",
+   "title": "Foto 4: hafif keyif",
+   "front": "Dördüncü fotoğraf neyi gösterir?",
+   "back": "Hafif keyif (memnun, iyi hissediyor); foto 1’in gevşek dudaklarıyla karşılaştır.",
+   "context": "",
+   "hook": "Hafif kalkık köşeler: memnun.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-13",
+   "topic": "yuz",
+   "title": "Foto 5: bastırılmış dudaklar",
+   "front": "Dudakların hafifçe bastırılıp inceltilmesi neyi gösterir?",
+   "back": "Çok denetlenen ya da çok hafif öfke (rahatsızlık) ya da kararlılık; tek ipucu buysa emin olamazsın. Belirsiz olsa da kaçırma: gerçek hayatta ne zaman gösterildiğinden ya da ne söylendiğinden hangisi olduğunu çıkarabilirsin. Öfkenin en erken işaretlerinden biri olabilir; iş geri dönülmez olmadan seni uyarır; bazen kişi öfkelendiğini fark etmeden önce görülür.",
+   "context": "",
+   "hook": "İnce bastırılmış dudak: öfke mi kararlılık mı? Bağlama bak.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-14",
+   "topic": "yuz",
+   "title": "Foto 6: gerilmiş dudaklar",
+   "front": "Altıncı fotoğraftaki hafif dudak gerilmesi neyi gösterir?",
+   "back": "Hafif ya da çok denetlenen korku; en sık hata bunu iğrenme sanmaktır. İpucu hafifçe yana gerilmiş dudaklar. Kişi korktuğu bir anı anlatırken ya da düşünürken, o an hissetmese de bu ince korku ifadesini gösterebilir.",
+   "context": "",
+   "hook": "Yana gerilen dudak: korku, iğrenme değil.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-15",
+   "topic": "yuz",
+   "title": "Foto 8, 9: inik kaşlar",
+   "front": "Sekiz ve dokuzuncu fotoğraflarda inik kaşlar neyi anlatır?",
+   "back": "Foto 8: üzgün, mutsuz, perişan, şaşkın: hepsi öfkenin “amaç yolunda engel” temasına işaret eder; çok denetlenen öfke de olabilir; inik kaşlar ve gergin alt kapaklar öfke sinyalidir. Foto 9: maskelenmiş öfke: gülen dudaklar mutlu gösterir ama kaşlar keyifli bir duyguya uymaz; ya öfkeyi gülümsemeyle maskeleme girişimi, ya öfke-keyif karışımı, ya da şaşkın kalmaktan eğlenme. Kaşlar foto 8’dekiyle aynı ama hareket biraz daha güçlü.",
+   "context": "",
+   "hook": "Gülen ağız + çatık kaş = maskelenmiş öfke olabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-16",
+   "topic": "yuz",
+   "title": "Foto 10: kalkık üst kapak",
+   "front": "Yalnızca üst kapakların kalkması neyi gösterir?",
+   "back": "Korku ya da şaşkınlık ya da yalnızca pür dikkat; tek ipucu buysa emin olmak zordur; korku ya da şaşkınlıksa ya hafif hissedilen ya da çok denetlenen güçlü bir duygudur.",
+   "context": "",
+   "hook": "Kalkık üst kapak: korku, şaşkınlık ya da dikkat.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-17",
+   "topic": "yuz",
+   "title": "Foto 11: gergin kapaklar",
+   "front": "Gergin göz kapakları neyi gösterir?",
+   "back": "Denetlenen öfke, yeni başlayan çok hafif rahatsızlık ya da bir şeye (gerçek ya da mecazi anlamda) odaklanmakta zorlanma; bağlam doğru anlamı bulmaya yardım eder.",
+   "context": "",
+   "hook": "Gergin kapak: öfke ya da odaklanma çabası.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-18",
+   "topic": "yuz",
+   "title": "Foto 12: endişe kaşları",
+   "front": "On ikinci fotoğraftaki kaş düzeni neden önemlidir?",
+   "back": "Endişe, kaygı ya da denetlenen korku; bu kaş düzeni (kalkmış ve birbirine çekilmiş) bu duyguların en güvenilir işaretlerindendir; şaşkınlık kaşlarından nasıl ayrıldığı 7. bölümdedir.",
+   "context": "",
+   "hook": "Kalkık ve çatık kaş: endişe.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-19",
+   "topic": "yuz",
+   "title": "Foto 13: öne çıkan çene",
+   "front": "Çenenin öne itilmesi neyi gösterir?",
+   "back": "Denetlenen öfke ya da rahatsızlık; ipucu öne itilmiş çene; alt kapaklar da hafif gergin.",
+   "context": "",
+   "hook": "Öne çıkan çene: denetlenen öfke.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-20",
+   "topic": "yuz",
+   "title": "Foto 14: tek dudak köşesi",
+   "front": "Tek dudak köşesinin gerilmesi neyi gösterir?",
+   "back": "Aşağılama, kendini beğenmişlik ya da küçümseme: bu ilişkili duygular kümesini tek taraflı dudak köşesi gerilmesi işaret eder.",
+   "context": "",
+   "hook": "Tek köşe: aşağılama.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-21",
+   "topic": "yuz",
+   "title": "Skor ve ince ifadenin anlamı",
+   "front": "Testte kaç doğru normaldir ve ince bir ifade gördüğünde ne bilirsin?",
+   "back": "Kısa bakışta çoğu insan beşten fazla doğru yapamaz; uzun bakışta bile çoğu ondan fazla yapamaz: kısmi, hafif ve bazen iki duygunun karışımıdırlar. İnce bir ifade gördüğünde nedenini bilemezsin. Hafif ifade: duygunun başlangıcı, zayıf duygu, azaltılmış duygu ya da başarısız gizleme girişimi. Kısmi ifade: zayıf, azaltılmış ya da başarısız gizleme. Mikro ifade: bilinçli ya da bilinç dışı bastırma. Yine de duyguyu bilinçli tanımak iletişimde büyük adımdır: duygunun yeni başladığını görüp kişinin refrakter döneminde tepkini ayarlayabilirsin; bastırmadan gelen mikro ifadede kişi ne hissettiğini bilmeden sen bilebilirsin; ifadeyi azaltmaya ya da gizlemeye çalışma olasılığı söylediklerine ve yaptıklarına yanıtını etkileyebilir.",
+   "context": "",
+   "hook": "Beş doğru normal; ince ifade “ne” der, “neden” demez.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er10-q01",
+   "topic": "duygu",
+   "q": "Ekman’ın verisinde hızlı tepki verenlerin tepki gücü nasıldı?",
+   "opts": [
+    "Hep güçlü",
+    "Hep zayıf",
+    "Yaklaşık yarı güçlü yarı zayıf",
+    "Ölçülemedi"
+   ],
+   "a": 2,
+   "why": "“Olabilecek her şey oldu.”",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duyguyla yaşamak: bireysel farklar"
+  },
+  {
+   "id": "ek-er10-q02",
+   "topic": "duygu",
+   "q": "Saatler süren bir duygu durumu nedir?",
+   "opts": [
+    "Duygu",
+    "Ruh hâli",
+    "Kişilik özelliği",
+    "Bozukluk"
+   ],
+   "a": 1,
+   "why": "Duygu kısa olabilir; saatler sürerse ruh hâli.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duygunun tanımlayıcı özellikleri"
+  },
+  {
+   "id": "ek-er10-q03",
+   "topic": "duygu",
+   "q": "Ekman kıskançlığı (jealousy) nasıl tanımlar?",
+   "opts": [
+    "Temel bir duygu",
+    "Üç oyunculu duygusal bir sahne",
+    "Öfkenin bir türü",
+    "Bir ruh hâli"
+   ],
+   "a": 1,
+   "why": "Korkan, diğeri ve rakip.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Duygunun tanımlayıcı özellikleri"
+  },
+  {
+   "id": "ek-er10-q04",
+   "topic": "duygu",
+   "q": "Mikro ifade genelde ne kadar sürer?",
+   "opts": [
+    "2–3 saniye",
+    "Saniyenin beşte biri ya da daha az",
+    "1 saniye",
+    "Yarım dakika"
+   ],
+   "a": 1,
+   "why": "Bilinçli ya da bilinç dışı bastırmada görülür.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Ek: Yüz okuma testi"
+  },
+  {
+   "id": "ek-er10-q05",
+   "topic": "duygu",
+   "q": "Yalnızca hafifçe yana gerilmiş dudaklar en sık neyle karıştırılır?",
+   "opts": [
+    "Öfke",
+    "İğrenme",
+    "Keyif",
+    "Üzüntü"
+   ],
+   "a": 1,
+   "why": "Doğrusu hafif ya da denetlenen korku.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  },
+  {
+   "id": "ek-er10-q06",
+   "topic": "duygu",
+   "q": "Gülen dudaklar ama inik kaşlar neyi gösterebilir?",
+   "opts": [
+    "Saf keyif",
+    "Maskelenmiş öfke ya da öfke-keyif karışımı",
+    "Korku",
+    "Şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Foto 9.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er10-s01",
+   "topic": "duygu",
+   "scene": "Bir müşteriye fiyatı söylediğinde dudaklarını saniyenin bir anlığına hafifçe bastırıp inceltiyor, sonra nötr bir yüzle “anlıyorum” diyor.",
+   "q": "Ekman’ın testine göre bu ne olabilir ve ne yaparsın?",
+   "opts": [
+    "Kesin öfke; toplantıyı bitir",
+    "Çok hafif/denetlenen öfke ya da kararlılık; bağlama göre hangisi olduğunu yokla, öfkeyse geri dönülmez olmadan ele al",
+    "Korku",
+    "Keyif"
+   ],
+   "a": 1,
+   "why": "Foto 5: belirsiz ama en erken öfke işaretlerinden biri; kaçırma.",
+   "src": "Ekman · Emotions Revealed, Bölüm 10 — Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi / Testin cevapları"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf10-01",
+   "topic": "yuz",
+   "title": "Neden yeni yüzlerle alıştırma",
+   "front": "4-9. bölümlerden sonra neden farklı insanların yüzleriyle çalışmak gerekir?",
+   "back": "Haritalar o ana kadar yalnızca iki kişiyle (Patricia ve John) gösterilmiştir; farklı insanlarda küçük değişikliklerle görünürler. Öğrenilenin düşünmeden işleyen bir beceriye dönüşmesi için bu yeni, çeşitli yüzlerle pratik gerekir.",
+   "context": "Uygulamada bu iş için 25 farklı figüranımızın klipleri ve “Göz kırpma testi” var.",
+   "hook": "İki yüzden yirmi beş yüze.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırma yöntemi"
+  },
+  {
+   "id": "ek-uf10-02",
+   "topic": "yuz",
+   "title": "Göz kırpma yöntemi",
+   "front": "Ekman’ın “göz kırpma” alıştırması nasıl yapılır?",
+   "back": "Kartı görmeden destenin üstünden al; gözlerini kapatıp rahat bir mesafede tut; gözlerini bir kez hızla aç-kapa; duyguyu yargıla ve bu “göz kırpma yargısını” yaz. Sonra birkaç saniye bakıp fikrin değişirse ikinci yargını yaz. Cevaplara hemen bakma, bütün desteyi bitir. Sonra kontrol et: göz kırpma yargın doğruysa geç; yalnızca ikinci yargın doğruysa resmi birkaç kez göz kırparak tekrar bak ve neyi kaçırdığını ara; ikisi de yanlışsa bir yığına ayır.",
+   "context": "",
+   "hook": "Bir kırpışta karar, birkaç saniyede düzeltme.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırma yöntemi"
+  },
+  {
+   "id": "ek-uf10-03",
+   "topic": "yuz",
+   "title": "Hataları teşhis et",
+   "front": "Yanlış yaptığın resimlerle ne yapmalısın?",
+   "back": "Hatalar çoğunlukla bir ya da iki duyguda toplanıyorsa o bölümleri yeniden oku, kaçırdığın resimleri ilgili şekillerle karşılaştır. Hatalar duygulara eşit dağılmışsa yanlış resimleri ilgili şekillerle karşılaştırıp neden yanıldığını bulmaya çalış.",
+   "context": "",
+   "hook": "Hata yığınının hangi duyguda büyüdüğüne bak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırma yöntemi"
+  },
+  {
+   "id": "ek-uf10-04",
+   "topic": "yuz",
+   "title": "Tekrar ve aralık",
+   "front": "Alıştırma kaç kez ve nasıl tekrarlanmalı?",
+   "back": "İlk turda resimlerin yarısından fazlasını kaçırman olasıdır; cesaretin kırılmasın. Desteyi üç ila on kez, her turdan sonra çalışarak geç. Bir oturumda iki-üç turdan fazla yapma; belirli resimleri unutman için arada zaman geçsin.",
+   "context": "Uygulamanın aralıklı tekrar (SRS) sistemi bu ilkeyle çalışır.",
+   "hook": "3-10 tur, oturum başına en çok 2-3.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırma yöntemi"
+  },
+  {
+   "id": "ek-uf10-05",
+   "topic": "yalan",
+   "title": "Aldatma bölümünün ön koşulu",
+   "front": "Ekman 11. bölüm (Yüzde Aldatma) için hangi uyarıyı yapar?",
+   "back": "Aldatma bilgisini bu bölümdeki alıştırmayı yapmadan kullanamazsın; yalnızca bilmek yeterli olabilir ama kullanabilmek için önce gerçek ifadeleri beceri düzeyinde tanıman gerekir.",
+   "context": "",
+   "hook": "Önce gerçeği tanı, sonra sahteyi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırma yöntemi"
+  },
+  {
+   "id": "ek-uf10-06",
+   "topic": "yuz",
+   "title": "Derin gözlerde beyaz görünmeyebilir",
+   "front": "Şaşkınlıkta gözün beyazı hiç görünmüyorsa ifade şaşkınlık olamaz mı?",
+   "back": "Olabilir. Gözleri derinde olan birinde irisin üstünde ya da altında beyaz görünmeyebilir; şaşkınlık haritası kaş/alın ve alt yüzde yine görülür.",
+   "context": "",
+   "hook": "Derin göz: beyaz yok ama şaşkınlık var.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-07",
+   "topic": "yuz",
+   "title": "Düz kaşlı şaşkınlık",
+   "front": "Kaşları doğal olarak az kavisli birinin şaşkınlığı neden korkuyla karışabilir? Nasıl ayırt edilir?",
+   "back": "Kaşları şaşkınlıkta bile olağandan düz görünür. Ayırt etmek için: kaşlar birbirine çekilmemiş, kaşlar arasında dikey çizgi yok, yatay çizgiler kısa değil bütün alın boyunca uzanıyor: bu şaşkınlık alnıdır.",
+   "context": "",
+   "hook": "Çizgi bütün alında ve kaşlar arası boşsa: şaşkınlık.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-08",
+   "topic": "yuz",
+   "title": "Durağan sinyal tuzağı: alçak kaş",
+   "front": "Kaşları alnında doğal olarak alçak duran biri neden öfkeli sanılabilir? Çözüm nedir?",
+   "back": "Durağan sinyal (yapısal özellik) öfke kaşına benzer. Çözüm o kişinin nötr yüzüyle karşılaştırmaktır: iğrenme ifadesindeki alçak kaş öfke değil, yüzün yapısıdır.",
+   "context": "2. bölümdeki durağan-yavaş-hızlı sinyal ayrımının pratik sonucu.",
+   "hook": "Önce nötr yüzü gör, sonra ifadeyi oku.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-09",
+   "topic": "yuz",
+   "title": "Doğal olarak aşağı dönük dudaklar",
+   "front": "Dudak köşeleri doğal olarak aşağı dönük biri üzüntü okumasını nasıl yanıltabilir?",
+   "back": "Köşeler aşağıda görünse de nötr yüzü kontrol edilince bunun dudak şekli olduğu anlaşılır. Üzüntünün gerçek ipucu kaştaki ve üst kapaktaki üçgenleşme ve aşağı bakıştır.",
+   "context": "",
+   "hook": "Aşağı köşe kalıcıysa duygu değil, yapı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-10",
+   "topic": "yuz",
+   "title": "Hafif öfkeyi nötrle karşılaştır",
+   "front": "Hafif öfke ipuçları en kolay nasıl görülür?",
+   "back": "Kişinin nötr ifadesiyle karşılaştırarak: kaş biraz daha alçak ve biraz birbirine yakın, dudaklar hafif gergin; en belirgin işaret sabit bakan gözler ve gergin alt kapaklar.",
+   "context": "",
+   "hook": "Hafif öfke = sabit bakış + gergin alt kapak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-11",
+   "topic": "yuz",
+   "title": "Öfkenin delici bakışı ve korku",
+   "front": "Öfkenin delici bakışı neden korkuyla karıştırılır?",
+   "back": "Gergin alt kapak ikisinde de vardır. Öfkede kaşlar aşağıdadır (birbirine çekilmemiş olsa bile), alt kapak gergindir ve üst dudak alt dudağa hafifçe bastırılır; korkuda kaşlar kalkar.",
+   "context": "",
+   "hook": "Kaş aşağıdaysa korku değil öfke.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-12",
+   "topic": "yuz",
+   "title": "Kare ağzın çeşitleri",
+   "front": "Açık ağızlı öfkenin ağzı hep aynı mıdır?",
+   "back": "Hayır; kare biçimin birçok çeşidi vardır, örneğin dişlerin sıkıldığı açık ağız. Kaşlar aşağıda ama birbirine yakın olmayabilir.",
+   "context": "",
+   "hook": "Sıkılmış dişlerle kare ağız da öfkedir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-13",
+   "topic": "yuz",
+   "title": "Çok ince üzüntü",
+   "front": "Ağızda hiçbir şey yokken üzüntü nasıl fark edilir?",
+   "back": "Alt yüzü elinle kapatınca ipucunun göz kapakları ve alında olduğu görülür: yanakların hafif kalkmasıyla alt kapak hafifçe yükselir; kaşların iç uçları kalkmıştır ama kaşın kendisinde değil, kaş altındaki derinin üçgenleşmesinde görülür.",
+   "context": "",
+   "hook": "Ağzı kapat: üzüntü gözlerde.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-14",
+   "topic": "yuz",
+   "title": "Omega kalıbı",
+   "front": "Bazı insanlarda üzüntü kaşı kaşları hiç değiştirmiyorsa nasıl görülür?",
+   "back": "Kasların çekişi alnın derisi altında topaklanma olarak görülür; kaş altındaki deri üçgenleşir. Bazı kişilerde üzüntü kaşıyla alında Yunan harfi omegaya benzeyen bir kırışıklık kalıbı oluşur: omega kalıbı.",
+   "context": "",
+   "hook": "Alında Ω = üzüntü kaşı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-15",
+   "topic": "yuz",
+   "title": "Mutluluk-aşağılama ayrımı",
+   "front": "Mutluluk-aşağılama karışımında ağız aşağılamayla aynıysa mutluluk nereden anlaşılır?",
+   "back": "Yanağın kalkmasından ve buna bağlı olarak gözün hafifçe daralmasından.",
+   "context": "",
+   "hook": "Ağız küçümser, yanak güler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-16",
+   "topic": "yuz",
+   "title": "Üzüntü-korku karışımının bir türü",
+   "front": "Kitabın şekillerinde gösterilmeyen hangi üzüntü-korku karışımı alıştırmada çıkar?",
+   "back": "Kaş/alın ve göz kapaklarında üzüntü, alt yüzde korku (şaşkınlığa benzer, daha az gerilmiş korku ağzıyla). Üst dudaktaki hafif kalkış biraz aşağılama izi de verebilir. Daha önce gösterilen türde korku daha gerilmiş ağızla verilmişti.",
+   "context": "",
+   "hook": "Hüzünlü göz + hafif açık gergin ağız.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf10-q01",
+   "topic": "yuz",
+   "q": "Ekman’ın alıştırmasında ilk yargı nasıl yapılır?",
+   "opts": [
+    "Resme uzun uzun bakarak",
+    "Gözleri bir kez hızla açıp kapatarak (göz kırpma yargısı)",
+    "Cevaba bakarak",
+    "Arkadaşa sorarak"
+   ],
+   "a": 1,
+   "why": "Önce bir kırpışlık yargı, sonra birkaç saniyelik ikinci yargı yazılır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırma yöntemi"
+  },
+  {
+   "id": "ek-uf10-q02",
+   "topic": "yuz",
+   "q": "Bir oturumda deste en çok kaç kez geçilmeli?",
+   "opts": [
+    "Bir kez",
+    "İki-üç kez",
+    "On kez",
+    "Sınırsız"
+   ],
+   "a": 1,
+   "why": "Resimleri unutman için arada zaman bırakmalısın.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırma yöntemi"
+  },
+  {
+   "id": "ek-uf10-q03",
+   "topic": "yuz",
+   "q": "Kaşları doğal olarak alçak biri öfkeli sanılıyorsa ne yapılmalı?",
+   "opts": [
+    "Öfkeli say",
+    "Kişinin nötr yüzüyle karşılaştır",
+    "Göz beyazına bak",
+    "Sesine bak"
+   ],
+   "a": 1,
+   "why": "Durağan sinyal yanıltabilir; nötr yüz referanstır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  },
+  {
+   "id": "ek-uf10-q04",
+   "topic": "yuz",
+   "q": "Alında Yunan harfi omegaya benzeyen kırışıklık hangi duyguya işaret eder?",
+   "opts": [
+    "Öfke",
+    "Üzüntü",
+    "Şaşkınlık",
+    "Mutluluk"
+   ],
+   "a": 1,
+   "why": "Omega kalıbı bazı kişilerde üzüntü kaşıyla oluşur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 10 — Alıştırma yüzleri / Alıştırmadan dersler"
+  }
+ ],
+ "scenarios": []
+}

@@ -1,0 +1,491 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er04-01",
+   "topic": "duygu",
+   "title": "Toplantı öncesi: ilaç mı, kontrol mü",
+   "front": "Bölüm hangi soruyla açılır ve “ılımlı kişi” ölçütü nedir?",
+   "back": "Gündemini bilmediğin “çok önemli” bir toplantıya patronunla girmek üzeresin: korkmuş, öfkeli ya da üzgün mü görüneceksin, soğukkanlı mı yoksa fazla mesafeli mi? Duygularını tamamen kapatabilsen insanlar seni mesafeli, hatta insanlık dışı bulabilir (botoks yüzü tahtalaştırır; daha az canlı insanlar daha az çekici bulunur); bazılarının sorunu da tersidir: hissederler ama beklendiği gibi göstermezler, aşırı kontrollü görünürler. Aristoteles’in ılımlı kişisi ölçüttür: duygu doğru miktarda (olaya orantılı), doğru zamanda ve doğru biçimde (zarar vermeden) ifade edilmeli. İstisna: başkası bir hayatı tehdit ediyorsa ve başka yolu yoksa öfkeyle zarar vermek haklı olabilir; Dalai Lama biraz tereddütle buna katılır.",
+   "context": "",
+   "hook": "Doğru miktar, doğru zaman, doğru biçim.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-02",
+   "topic": "duygu",
+   "title": "Ses tonu ve yüz sözü geçersiz kılar",
+   "front": "Helen’in yumuşak bir cümle kurması yeter miydi?",
+   "back": "Jim’in öfkesini Helen’in sesindeki sertlik ve yüzündeki öfke tetikledi. Daha yumuşak sözler (“Keşke daha önce söyleyebilseydin” ya da “Ne oldu da önceden söyleyemedin?”) Jim’in bir nedeni olduğunu kabul ettiğini gösterirdi; ama sesinde ya da yüzünde öfke olsaydı yine işe yaramazdı. Hiç konuşmasa bile yüzü onu ele verebilirdi: duygular özel değildir.",
+   "context": "",
+   "hook": "Doğru cümle, yanlış ton: yine kavga.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-03",
+   "topic": "duygu",
+   "title": "Düşünce gizlidir, duygu değil",
+   "front": "Düşünceler ile duygular arasındaki temel fark nedir?",
+   "back": "Düşünceler tamamen özeldir: annemizi mi, kaçırdığımız diziyi mi, borsa yatırımlarımızı mı düşündüğümüzü kimse bilmez; düşündüğümüzü gösteren dış bir sinyal bile yoktur. Duyguların ise çoğunun kendine özgü bir sinyali vardır; bastırmak için yoğun çaba göstermezsek bize bakan ve dinleyen nasıl hissettiğimizi anlayabilir, çabalasak bile bir iz sızabilir. Evrimsel mirasımızın parçası olarak her duygunun başladığını sinyalleriz; tür olarak tarihimizde başkalarının duygumuzu bizim seçmemize gerek kalmadan bilmesi yararlı olmuştur.",
+   "context": "",
+   "hook": "Düşünce kasada, duygu vitrinde.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-04",
+   "topic": "duygu",
+   "title": "Sinyal sistemi hep açıktır",
+   "front": "Duygu sinyallerinin bir açma-kapama düğmesi olsaydı ne olurdu?",
+   "back": "Çocuk bakımı imkânsızlaşırdı; ergen çocuklara sinyallerini açmaları için yalvarırdık; arkadaşlıkta, flörtte, işte “sinyallerin açık mı kapalı mı?” temel soru olurdu; gazeteciyle yapılan önemsiz alışverişler dışında kimse nasıl hissettiğimizi bilmekten mahrum bırakılmak istemezdi. Neyse ki seçeneğimiz yok; sinyalleri bastırabiliriz ama nadiren mükemmel biçimde.",
+   "context": "",
+   "hook": "Kapatılamayan yayın: iyi ki öyle.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-05",
+   "topic": "duygu",
+   "title": "Taş duvar örmek (stonewalling)",
+   "front": "Eşi öfkelenince hiçbir şey göstermeyen erkekler gerçekten az mı hisseder?",
+   "back": "Hayır. John Gottman ve Robert Levenson, eşleri öfke gösterdiğinde pek bir şey göstermeyen (“taş duvar ören”) erkeklerin fizyolojik düzeyde duygularını çok yoğun yaşadığını buldu. Taş duvar örmenin kendisi bir duygu sinyali sayılabilir: bunalmışlık, meseleyle başa çıkamama ya da çıkmak istememe. Ekman (çalışmayı yapmadığını belirterek) öncesinde ya da sırasında ince yüz ya da ses ifadelerinde korku ya da öfke bulunacağını tahmin eder.",
+   "context": "",
+   "hook": "Sessiz duvarın arkasında fırtına.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-06",
+   "topic": "duygu",
+   "title": "Sinyaller başlangıcı işaretler",
+   "front": "Duygu sinyalleri ne zaman belirir ve ne kadar sürer?",
+   "back": "Duygu başlar başlamaz neredeyse anında: üzgünken sesimiz kendiliğinden yumuşar ve alçalır, kaşların iç uçları yukarı çekilir. Duygu birkaç saniyede yavaşça büyürse sinyal güçlenebilir ya da hızlı bir dizi sinyal gelebilir. Sinyaller başlangıcı net, bitişi daha az net gösterir. Duygu sürdükçe sesi renklendirir; yüzün de değişip değişmeyeceği daha belirsizdir. Duygunun bittiğini o duygunun sesteki ve yüzdeki yokluğundan ya da sıradaki duygunun ifadesinden anlarız.",
+   "context": "",
+   "hook": "Ses duygu boyunca konuşur; yüz bazen yalnız başlangıçta.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-07",
+   "topic": "yalan",
+   "title": "Othello hatası",
+   "front": "Othello hatası nedir?",
+   "back": "Duygu sinyalleri kaynağını söylemez. Othello, Desdemona’nın ıstırabını ve korkusunu doğru tanıdı; hatası duyguların tek bir kaynağı olduğuna inanmasıydı: ıstırabını sözde sevgilisinin ölüm haberine, korkusunu yakalanmış sadakatsiz bir eşin korkusuna bağladı. Oysa bunlar, aşırı kıskanç kocasının onu öldürmek üzere olduğunu ve masumiyetini kanıtlayamayacağını bilen masum bir kadının tepkileri olabilirdi. Hatadan kaçınmak için hemen sonuca atlamamalı, en çok şüphelendiğimiz dışındaki açıklamaları da düşünmeliyiz. Suçlunun yakalanma korkusu, masumun inanılmama korkusuna tıpatıp benzer. Bu yalan tespitinin her türünde ciddi bir sorundur: poligrafçılar masumun korkusunu makinenin doğruluğunu vurgulayarak azaltmaya çalışır ama makine çok doğru olmadığı ve insanlar bunu bildiği için masum da suçlu da aynı korkuyu gösterebilir.",
+   "context": "Telling Lies’ta ayrıntılı işlenir; tüm yalan modüllerinin temel uyarısı.",
+   "hook": "Korkuyu gördün; nedenini görmedin.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-08",
+   "topic": "duygu",
+   "title": "Johnny neden öfkeli",
+   "front": "Duygunun kaynağını bağlamdan nasıl tahmin ederiz?",
+   "back": "Bebek bakıcısı iptal ettiği için oğlunuz Johnny’ye arkadaşlarıyla sinemaya gidemeyeceğini, kardeşine bakacağını söylüyorsunuz. Öfkeli görünüyorsa büyük olasılıkla planlarını bozduğunuz ve sizin taahhüdünüzü onunkinden önemli saydığınız için size öfkelidir. Ama bu kadar önemsediği ve hayal kırıklığına uğradığı için kendine de öfkeli olabilir; olası değil ama mümkün. Sinyaller kişinin ne hissettiğini ve ne yapabileceğini söyler ama neredeyse her zaman birden fazla olasılık vardır: korkan biri kaçmak yerine saldırabilir.",
+   "context": "",
+   "hook": "Öfke görünür; hedefi tahmindir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-09",
+   "topic": "duygu",
+   "title": "Yedi evrensel ifade ve aşağılama",
+   "front": "Emotions Revealed’a göre kaç duygunun ayrı evrensel yüz ifadesi vardır? Aşağılama nedir?",
+   "back": "Yedi: üzüntü, öfke, şaşkınlık, korku, iğrenme, aşağılama ve mutluluk. Aşağılama, birinden üstün, genelde ahlaken üstün olma hissidir; zekâ ya da güç bakımından daha zayıf birine karşı da duyulabilir ve oldukça keyifli bir duygu olabilir. Her terim bir duygu ailesini temsil eder: öfke kızgınlıktan hiddete yoğunlukta, somurtkan, kırgın, öfkeli-haklı (indignant) ya da soğuk öfke gibi türlerde değişir. Yoğunluk farkları yüzde net görülür; aile içindeki türlerin ayrı ifadeleri olup olmadığı henüz araştırılmamıştır.",
+   "context": "Unmasking the Face altı duygu sayıyordu; aşağılama sonra eklendi.",
+   "hook": "Yediler: üzüntü, öfke, şaşkınlık, korku, iğrenme, aşağılama, mutluluk.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-10",
+   "topic": "duygu",
+   "title": "Olumlu-olumsuz ikiliği yetersizdir",
+   "front": "Duyguları “olumlu” ve “olumsuz” diye ikiye ayırmak neden yanıltıcıdır?",
+   "back": "Birincisi, “olumsuz” duygular arasındaki çok önemli farkları (tetikleyici, his, dürtü, yüz ve ses sinyali, başkalarının tepkisi) yok sayar. İkincisi, olumsuz denen duygular her zaman nahoş yaşanmaz: bazıları için öfkeli bir tartışma keyiflidir, birçok kişi hüzünlü bir filmde ağlamaktan hoşlanır; olumlu sayılan eğlence ise alay içeren acımasız bir şey olabilir. Hoş mu nahoş mu olduğunu anlamak için her duygusal olayın ayrıntısına bakmak gerekir. “Mutluluk” da yetersizdir: eğlence ve rahatlama, korku ve öfke kadar farklıdır.",
+   "context": "",
+   "hook": "Keyifli öfke ve acımasız kahkaha da var.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-11",
+   "topic": "dil",
+   "title": "Mutlu duyguların sinyali sestedir",
+   "front": "Farklı mutlu duygular yüzde nasıl ayırt edilir?",
+   "back": "Hepsi aynı tür gülümseyen yüzü paylaşır; farklı ifadeleri yoktur. Türler belki ifadenin zamanlamasında görünür; ama mutlu duyguların birincil sinyal sistemi yüz değil sestir.",
+   "context": "",
+   "hook": "Gülümseme aynı; sesin rengi farklı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-12",
+   "topic": "dil",
+   "title": "Ses ile yüzün farkları",
+   "front": "Ses ve yüz duygu sinyali olarak nasıl farklılaşır?",
+   "back": "Yüz kişi ortamdan ayrılmadıkça (ya da kültür maske, peçe gerektirmedikçe) hep görünür; ses aralıklıdır ve genelde isteyerek tamamen kapatılabilir (belki insanlar bu yüzden telefonu, e-postayı ya da telesekretere mesaj bırakmayı tercih eder). Tomkins her duygu uyandığında farklı bir ses çıkarma dürtüsü olduğunu söyler; bu sesler kolay bastırılır; ama konuşmaya başlayınca hissettiğini sesten uzak tutmak çok zordur. Hissedilmeyen bir duygunun sesini inandırıcı taklit etmek oyuncu becerisi ister (oyuncu çoğu zaman bir anıyı hatırlayıp duyguyu gerçekten yaratır); sahte yüz takmak ise daha kolaydır ve pratik yapmamış çoğu kişiyi kandırır. Ses nadiren yanlış mesaj verir ama konuşulmazsa hiç mesaj vermez; yüz daha sık yanlış mesaj verir ama hiç kapatılamaz. Ses, kişiyi görmezden gelirken bile dikkatimizi çeker; yüzü görmek için bakmak gerekir: bebeğin ağlaması görüş dışındaki bakıcıya ulaşır.",
+   "context": "",
+   "hook": "Yüz hep açık ama yalan söyleyebilir; ses kapanabilir ama nadiren yalan söyler.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-13",
+   "topic": "dil",
+   "title": "Ses sinyalleri de evrensel",
+   "front": "Klaus Scherer’in ses araştırmaları ne gösterdi?",
+   "back": "Sesteki duygu sinyalleri de yüz gibi evrenseldir. Scherer her duyguyu hangi ses değişikliklerinin sinyallediğini belirlemeye çalışmaktadır; yüz kadar çok bulgu yoktur, hem daha az çalışıldığı için hem de sesi pratik kullanılabilecek biçimde tarif etmek zor olduğu için. Yüzde olduğu gibi en iyi açıklama sesi duymaktır.",
+   "context": "",
+   "hook": "Ses de evrensel konuşur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-14",
+   "topic": "duygu",
+   "title": "Her duygunun eylem dürtüsü",
+   "front": "Ekman’a göre duyguların evrensel eylem dürtüleri nelerdir?",
+   "back": "Öfke ve bazı keyif türlerinde tetikleyiciye yaklaşma. Korkuda fark edilmemek işe yarayacaksa donma, yaramayacaksa zararın yolundan çekilme. İğrenmede daha zayıf bir uzaklaşma; amaç daha çok rahatsız edici nesneden kurtulmak (görselse yüz çevirmek, tat ya da kokuysa öğürmek, hatta kusmak). Üzüntüde (ıstırapta değil) genel kas tonusu kaybı, harekete geçmeden içe çekilen çökmüş duruş. Aşağılamada nesneye yukarıdan bakma. Şaşkınlık ve hayrette nesneye sabitlenmiş dikkat. Rahatlamada beden duruşunun gevşemesi. Dokunsal hazda kaynağa doğru hareket; diğer duyusal hazlarda en azından bakışla kaynağa yönelme. Gurur anında belki ellerle bir hareket (zor bir sayı yapan sporcular); yoğun eğlencede kahkahayla gelen tekrarlı beden hareketleri. Bunlar teknik olarak sinyal değildir (bilgi iletmek için evrilmemişlerdir) ama hangi duygunun olduğunu söyler; istemsizdir, evrenseldir ama yüz ve sesten daha kolay bastırılır.",
+   "context": "Pease ve Hughes’un beden dili kartlarıyla birleşen nokta: duygu yüzde, başa çıkma ve dürtü bedende.",
+   "hook": "Öfke yaklaşır, korku donar ya da kaçar, iğrenme iter, üzüntü çöker, aşağılama yukarıdan bakar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-15",
+   "topic": "duygu",
+   "title": "Öğrenilmiş eylemler",
+   "front": "Duygusal eylemlerin hangi kısmı öğrenilir?",
+   "back": "Yüz ve ses sinyalleri ile eylem dürtüleri dışında duygusalken yaptığımız her şey (fiziksel eylemler ve sözler) öğrenilir, kültüre ya da kişiye özgüdür: tetikleyiciyle ve olaylarla başa çıkarken neyin işe yaradığına dair ömür boyu deneyimimizin ürünü. Hazır dürtülerle uyumlu eylemleri öğrenmek daha kolaydır (korkuda saldırıdan çok geri çekilme), ama her duyguya her eylem kalıbı yerleşebilir; öğrenilince hazırmış gibi otomatik çalışır. Bilerek ya da aşırı öğrenilmiş bir alışkanlıkla (taş duvar ören adam gibi) müdahale edebiliriz; duygu yoğunsa bu bir mücadeledir. İstemsiz olan her şey evrimsel değildir: alışkanlıklar da öğrenilip farkındalık dışında otomatik çalışır.",
+   "context": "",
+   "hook": "Doğuştan dürtü + öğrenilmiş alışkanlık = ilk iki saniye.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-16",
+   "topic": "duygu",
+   "title": "Eylemi durdurmak yüzü silmekten kolay",
+   "front": "Duygusal davranışın hangi kısmını kontrol etmek daha kolaydır ve neden?",
+   "back": "Çoğu kişi için bir eylemi önlemek, yüzdeki ya da sesteki her izi tamamen silmekten daha kolaydır. Çünkü hayatta kalmak için gereken karmaşık ve becerili eylemler nedeniyle beden (iskelet) kasları ve sözlerimiz üzerinde, yüz kaslarımız ya da ses ayarlarımız üzerindekinden çok daha iyi istemli kontrolümüz vardır.",
+   "context": "Telling Lies’taki “beden sözden daha az, yüzden daha çok kontrol edilir” sıralamasıyla birlikte düşün.",
+   "hook": "Yumruğu tutmak kolay, kaşı tutmak zor.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-17",
+   "topic": "duygu",
+   "title": "Öfke eller, korku bacaklar",
+   "front": "Otonom sinir sistemi (OSS) öfke ve korkuda nasıl farklı çalışır?",
+   "back": "Ekman ve Levenson her duygu için farklı OSS örüntüleri buldu. Öfkede ve korkuda kalp hızlanır, harekete hazırlar. Öfkede kan ellere gider, elleri ısıtır ve vurmaya ya da nesneyle uğraşmaya hazırlar; korkuda kan bacaklara gider, eller soğur, bacak kasları kaçmaya hazırlanır. Terleme özellikle yoğun öfke ve korkuda artar; nefes korku, öfke ve ıstırapta hızlanır; rahatlamada farklı bir nefes (iç çekme) vardır. Kızarma da görünür bir işarettir (sonuç bölümünde).",
+   "context": "",
+   "hook": "Sıcak eller öfke, soğuk eller korku.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-18",
+   "topic": "duygu",
+   "title": "Düşünce ve anılar duyguya uyar",
+   "front": "Duygu sırasında düşünce ve hafıza nasıl değişir?",
+   "back": "Duyguyla ilgili anılar çağrılır, hatta duygu yokken kolay ulaşılamayan anılar bile. En önemlisi olanı hissettiğimiz duyguya uygun biçimde değerlendirir, onu haklı çıkarıp sürdürürüz; beklentiler ve yargılar genelde duyguyu azaltmak yerine korumaya hizmet eder.",
+   "context": "",
+   "hook": "Öfkeliyken yalnızca öfkeli anılar gelir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-19",
+   "topic": "duygu",
+   "title": "Başlangıçtaki düzenleme kalıbı",
+   "front": "Duygu düzenlemesi yalnızca duygu başladıktan sonra mı olur?",
+   "back": "Bilinçli kontrol duygu fark edildikten sonra olur; ama Richard Davidson, düzenlemenin diğer değişikliklerle aynı anda da başladığını öne sürer; Ekman da katılır (kanıtlanmamış olsa da). Bu ilk, istemsiz düzenleme kalıbı muhtemelen erken sosyal öğrenmeye dayanır ve belki değiştirilebilir: duyguyu ne kadar çabuk fark ettiğimiz, ne kadar kolay adlandırdığımız, eyleme hemen fren koyup koymadığımız ya da dürtüsel davranmaya izin verip vermediğimiz. Hayatından memnun olmayacak kadar duygusuz bir adam ya mizacından (genetik eğilim, değişme şansı az) ya da her duygu belirtisinde cezalandırılmak, küçümsenmek ya da görmezden gelinmekle öğrenilmiş aşırı kontrolden (değişebilir) böyledir. Bu, bebek ve çocuğun başkalarıyla etkileşiminin sonraki duygusal hayatı biçimlendirmedeki büyük önemine işaret eder.",
+   "context": "",
+   "hook": "Fren pedalı da bebeklikte takılır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-20",
+   "topic": "duygu",
+   "title": "Duygu çağlayanı",
+   "front": "Bir duygunun pençesindeyken saniyeler içinde neler değişir?",
+   "back": "Seçmeden ve hemen fark etmeden: yüz ve sesteki sinyaller; hazır eylemler; öğrenilmiş eylemler; bedeni düzenleyen OSS etkinliği; davranışı sürekli değiştiren düzenleme kalıpları; ilgili anılar ve beklentilerin çağrılması; içimizde ve dünyada olanı nasıl yorumladığımız (bir de nörokimyasal değişiklikler). Psikolog Robert Zajonc bunlara “kaçınılmaz” der. Ama genelde bölüm bitmeden fark ederiz ve o zaman müdahale etmeyi seçebiliriz.",
+   "context": "",
+   "hook": "Yedi kanal aynı anda çalar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-21",
+   "topic": "duygu",
+   "title": "Duygu programları (affect programs)",
+   "front": "Tomkins’in “duygu programı” kavramı nedir?",
+   "back": "Duygusal davranışı yöneten, kalıtsal merkezî mekanizma; “program” önceden yazılmış anlamında. Her duygu için farklı programlar olmalı. Ekman bunu bir benzetme olarak kullanır: beyinde bir bilgisayar programı ya da tek bir merkez yoktur; birçok beyin bölgesi rol oynar. Otomatik değerlendirme bu merkezî mekanizmaları harekete geçirir; içlerinde evrimsel geçmişimizde uyum sağlamış talimatlar saklıdır.",
+   "context": "",
+   "hook": "Her duygunun kendi yazılımı (benzetme olarak).",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-22",
+   "topic": "duygu",
+   "title": "Açık program: Maleo kuşu ve insan",
+   "front": "Ernst Mayr’ın açık ve kapalı program ayrımı duygular için ne anlama gelir?",
+   "back": "Kapalı programa deneyimle hiçbir şey eklenemez; açık genetik program yaşam boyu ek girdiye izin verir. Uzun ebeveyn bakımı olan canlılarda açık program avantajlıdır; duygusu olan tüm hayvanların duygu programları muhtemelen açıktır. Endonezya’nın Sulawesi adasındaki Maleo kuşu yumurtasını sıcak volkanik kuma gömüp bırakır; yavru kumdan çıktığında yalnızdır ve hayatta kalmak için gerekeni hemen bilmelidir. İnsanlar diğer uçtadır: doğumda terk edilirsek ölürüz. Programlarımız açıktır; yaşadığımız çevrede işe yarayanı öğrenip otomatik davranışa dönüştürürüz. Ama boş kabuk değildir: farklı tepkiler için gelişimle açılan, deneyimle etkilenen ama tamamen kurulmayan devreler vardır.",
+   "context": "",
+   "hook": "Maleo yavrusu her şeyi bilerek doğar; insan öğrenerek.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-23",
+   "topic": "duygu",
+   "title": "Önceden yazılanlar ve öğrenilenler",
+   "front": "Duygu programlarında neler önceden yazılıdır, neler sonradan eklenir?",
+   "back": "Evrimin önceden yazdıkları: duygu sinyalleri, eylem dürtüleri, OSS’deki ilk değişiklikler ve dünyayı duyguya uygun yorumlatan refrakter dönem; olağandışı deneyimler değiştirmedikçe herkeste benzer gelişir. Olağandışı deneyime örnek: erken yaşta istismara uğramış kadınlar topluluk önünde konuşurken karşılaştırma grubundan daha çok stres hormonu üretti (TSSB araştırmaları OSS eşiklerinin kökten değişebildiğini gösterir). Sonradan eklenenler: erken öğrenilen kişisel düzenleme kalıbı ve ömür boyu öğrenilen davranış kalıpları; girince otomatik çalışır ve değişime dirençlidir. Ekman önceden yazılanların yeniden yazılabileceğine inanmaz (beyin hasarı hariç); yazılabilseydi duyguları için de çevirmene ihtiyaç duyacağımız insanlar olurdu.",
+   "context": "",
+   "hook": "Evrimin yazdığı silinmez; hayatın yazdığı zor silinir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-24",
+   "topic": "duygu",
+   "title": "Talimatlar kesintisiz çalışır",
+   "front": "Duygu programının talimatları başladıktan sonra ne kadar süre durdurulamaz?",
+   "back": "Ekman’ın gözlemine göre (kesin kanıt değil): yüz ifadeleri ve eylem dürtüleri için bir saniyeden az (insanların bir ifadeyi ne kadar çabuk silip ya da başka ifadeyle maskelediğinden). Ses kontrolü daha uzun sürer: birkaç saniye ya da en fazla birkaç dakika (duygu çok güçlü değilse ya da yeni bir şey onu pekiştirmiyorsa). Nefes, terleme ve kalp etkinliği daha uzun: 10-15 saniyeye kadar. Helen’in yüzündeki kızgınlık, sesindeki sertlik, bedeninin hafifçe öne atılması, deri sıcaklığı, tansiyon ve nabız artışı programın hazır değişiklikleridir; Jim’in açıklamasıyla çoğu hemen kaybolabilir (fizyoloji biraz daha geç döner) ya da refrakter dönem sürerse öfke devam eder.",
+   "context": "",
+   "hook": "Yüz <1 sn, ses saniyeler-dakikalar, beden 10-15 sn.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-25",
+   "topic": "duygu",
+   "title": "Duygu hakkında duygu",
+   "front": "Duygular neden nadiren tek ve saf görülür?",
+   "back": "Yeniden değerlendirince yeni duygu eskisinin üstüne ya da içine karışır (Helen haksız kızgınlığı sürdükçe suçluluk duymaya başlar). İki duygu hızlı bir sırayla defalarca gelip gidebilir ya da karışabilir; Ekman hızlı tekrarlı sıraları karışımlardan daha sık görmüştür. Tomkins “duygu hakkında duygu”ya dikkat çeker: korkutulduğumuz için öfkelenmek, bu kadar öfkelendiğimiz için korkmak, çok üzgün olduğumuz için ne yapacağımızdan korkmak. Kişiliği belirli bir duyguya karşı tipik duygumuzla tanımlamayı da önermiştir; bazen yalnız ikincil duygunun farkındayızdır (korkuyu değil, korkuya verilen öfkeyi). Olaylar, anılar, değerlendirmeler değiştikçe tek bir duygu değil bir duygu akışı yaşarız.",
+   "context": "",
+   "hook": "Korktuğuna kızmak: duygunun duygusu.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-26",
+   "topic": "duygu",
+   "title": "Öğrenilenler unutulabilir",
+   "front": "Sonradan eklenen duygusal tepkiler kalıcı mıdır?",
+   "back": "Ekman bunların yalnızca yönetilebileceğine değil unutulabileceğine inanır; bazıları için daha kolay. Beden hareketi içerenler, ses ve yüz içerenlerden daha kolay unutulur (iskelet kaslarına daha iyi kontrol): sürüş eğitmenleri yolcu koltuğunda ayaklarını yere bastırmamayı öğrenir. Erken öğrenilen, çok yoğun ve sık duygusal olaylarla öğrenilen kalıplar daha zor değişir. Açık sistemin bedeli: eklenen davranışlar işe yaramadığında ya da istemediğimizde de çıkar.",
+   "context": "",
+   "hook": "Ayağı frenden çekmek mümkün; yüzden korkuyu silmek zor.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-27",
+   "topic": "duygu",
+   "title": "Herkesin bir kırılma noktası var mı",
+   "front": "Herkes yeterince kışkırtılırsa kontrolünü tamamen kaybedip yıkıcı olabilir mi?",
+   "back": "Ekman hayır der (kanıtlanamaz: kimse insanları giderek artan kışkırtmalarla şiddete sürükleyen bir deney yapamaz). Çoğumuz duygusal davranışımıza fren koyan düzenleme kalıpları edinmişizdir: hiddette, dehşette ya da ıstırapta bile geri dönüşü olmayan yıkıma varmadan dururuz. Yüzden ya da sesten duyguyu silemeyebiliriz, acımasız bir söz söyleyebilir ya da sandalyeye tekme atabiliriz, ama bunu fiziksel zarara dönüştürmeyiz. Dürtü kontrolü zayıf insanlar vardır; Ekman bunu norm değil sapma sayar. Yine de çoğumuz ara sıra psikolojik ya da kendimize zarar veririz: kontrolsüz korku tehlikeyle başa çıkmayı felç eder, üzüntü dünyadan çekilmemize yol açar.",
+   "context": "",
+   "hook": "Sandalyeye tekme evet, geri dönüşü olmayan zarar hayır.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-28",
+   "topic": "duygu",
+   "title": "Dikkatli farkındalık (attentiveness)",
+   "front": "Ekman duygusal davranışı yönetmek için hangi tür bilinci önerir?",
+   "back": "Duygu sırasında bir adım geri çekilip, dürtünün bizi götürdüğü yere gitmek isteyip istemediğimizi sorgulayabilmek. Budist düşünürlerin “farkındalık” (mindfulness) dediğine yakındır (B. Alan Wallace: zihnin ne yaptığının farkında olmak; öfkeye göre davranmak mı, yalnızca onu gözlemlemek mi?), ama Ekman terimi farklı bir felsefeye ve özel pratiklere bağlı olduğu için kullanmaz. Nigro ve Neisser’in anıyı dışarıdan, gözlemci olarak hatırlamasına, Henry Wyner’in bilinç akışını izleyen “gözcü”süne benzer. Peter Goldie’nin “yansıtıcı bilinci” (korktuğunun farkında olmak) ön koşuldur ama yetmez; Jonathan Schooler’ın “üst bilinci” (kitabın sayfalarını okumadan çevirdiğini fark etmek) gibi o anki deneyimin bilinci ve onu değiştirmeyi seçme. Ekman buna “duygusal hislerimizi dikkatle değerlendirmek”, kısaca dikkatlilik der.",
+   "context": "",
+   "hook": "İçindeki gözcü: “Şu an öfkeliyim; devam edecek miyim?”",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  },
+  {
+   "id": "ek-er04-29",
+   "topic": "duygu",
+   "title": "Farkındalığın üç düzeyi",
+   "front": "Duygu sürecinin hangi anlarında farkına varabiliriz?",
+   "back": "Otomatik değerlendirmenin kendisinin farkına varmak: Ekman bunun milisaniyelerde olduğu için kimsenin yapabileceğinden şüphe eder; Dalai Lama bazı yogilerin zamanı “uzatabildiğini” ama bunun çoğu insan, kendisi de dahil, için mümkün olmadığını söyledi. Değerlendirmeden hemen sonra, eylem ve söz dürtüleri ilk belirdiğinde fark etmek (dürtü farkındalığı): Budistler buna yıllarca meditasyonla ulaştıklarına inanır. Daha ulaşılabilir olanı: duygu başladıktan sonra, ideal olarak ilk birkaç saniyede duygusal olduğumuzu fark edip tepkinin haklı olup olmadığını düşünmek, yeniden değerlendirmek; olmazsa ne söyleyip yaptığımızı yönlendirmek. Pratikle alışkanlık olabilir.",
+   "context": "",
+   "hook": "Değerlendirme (imkânsız), dürtü (yıllar), duygu (öğrenilebilir).",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  },
+  {
+   "id": "ek-er04-30",
+   "topic": "duygu",
+   "title": "Dikkatliliği geliştirmenin yolları",
+   "front": "Dikkatli farkındalık nasıl geliştirilir?",
+   "back": "Her duygunun nedenlerini (5-9. bölümler) ve kendi sıcak tetikleyicilerimizi öğrenip zayıflatmak; her duyguyu ayıran beden duyumlarını tanıyıp onları “dikkat et” işareti olarak kullanmak (bölümlerdeki alıştırmalar); başkalarının duygularını daha iyi okuyup bunu kendi hislerimizi fark etmek için ipucu yapmak. Çoğumuz zirvedeki ifadeleri okuruz ama yalnızca göz kapağında ya da üst dudakta görünen ince işaretleri, söylenene odaklandığımız için kaçırırız. Ekman sınırlı meditasyon deneyimine ve çok meditasyon yapan dostlarına dayanarak meditasyonun da bir yol olduğuna inanır. Amaç duygusuz olmak değil, duyguyu nasıl yaşayacağımız konusunda daha çok seçeneğe sahip olmak.",
+   "context": "",
+   "hook": "Tetiği tanı, bedeni dinle, karşındakini oku.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  },
+  {
+   "id": "ek-er04-31",
+   "topic": "duygu",
+   "title": "Dikkatlilik ne zaman başarısız olur",
+   "front": "Alışkanlık hâline gelmiş dikkatlilik hangi durumlarda çalışmaz?",
+   "back": "Duygu çok yoğunsa, tanımadığımız bir senaryoyu taşıyorsak, duyguya uygun bir ruh hâlindeysek, az uyuduysak ya da sürekli fiziksel acı çekiyorsak. Hata yapacağız; ama hatalardan öğrenip tekrarlama olasılığını azaltabiliriz.",
+   "context": "",
+   "hook": "Uykusuzluk, ruh hâli, eski senaryo: farkındalığı söndürür.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  },
+  {
+   "id": "ek-er04-32",
+   "topic": "duygu",
+   "title": "Dikkatliyken iki teknik",
+   "front": "Duygusal olduğumuzu fark ettiğimizde hangi iki şeyi yapabiliriz?",
+   "back": "Yeniden değerlendirmek: başarırsak duygusal davranış kısa sürede durur, daha uygun başka bir duygu gelir ya da ilk tepki uygunsa doğrulanır; sorun refrakter dönemin buna direnmesidir, dönem bitince çok daha kolaydır. Yeniden değerlendiremesek ve kendimizi haklı bulsak bile birkaç saniye içinde eylemi kesmeyi, konuşmayı durdurmayı ya da en azından duyguya tam yol vermemeyi seçebiliriz: yüz ve sesteki sinyalleri azaltmaya, eylem dürtülerine direnmeye, söylediğimizi sansürlemeye çalışmak. Konuşmayı ve eylemi durdurmak, yüzden ya da sesten her izi silmekten daha mümkündür.",
+   "context": "",
+   "hook": "Ya yeniden yorumla ya da en azından ağzını tut.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  },
+  {
+   "id": "ek-er04-33",
+   "topic": "duygu",
+   "title": "Ekman ve aramayan eşi",
+   "front": "Ekman’ın kendi hayatından örneği nedir?",
+   "back": "Eşi Mary Ann Washington’da bir konferanstaydı ve pazar sabahı arayacaktı. Saat dokuzda aramayınca endişelendi, onda öfkelendi; bir gece önce utanacağı bir şey mi yaptı diye düşündü (bu düşünceden hoşlanmaması öfkesini artırdı), sonra hasta ya da kaza geçirmiş olabileceğinden korktu, sonra müzeleri gezerken unuttuğunu düşünüp yine öfkelendi. Her öfke, korku ya da kıskançlık anında refrakter dönemdeydi; durumu yatıştıracak bilgiye ulaşamıyordu. Önceden hazırlansaydı: bir kadın tarafından terk edilmek onun sıcak tetikleyicisiydi (annesi o on dört yaşındayken ölmüştü); eşinin telefon, özellikle ankesörlü telefon kullanmaktan nefret ettiğini ve otele dönmeden aramayacağını, yirmi yıllık evlilikte güvenilir olduğunu hatırlayabilirdi. Eşi saat birde aradığında öfkesini telefonda dile getirmemeye karar verdi; sesinde bir iz duyuldu ama suçlamadı. Konuşma tatsızdı; kapattıktan sonra refrakter dönem bitti, kendini biraz gülünç hissetti ve iki dakika sonra yeniden arayıp hoş bir konuşma yaptı. Eşi öfkesini fark etmiş ama o açmadığı için açmamıştı.",
+   "context": "",
+   "hook": "Önceden hazırlansa: “telefondan nefret eder, güvenilirdir”.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  },
+  {
+   "id": "ek-er04-34",
+   "topic": "duygu",
+   "title": "Pişmanlık bölümlerinden ders",
+   "front": "Ekman’ın deneyiminden çıkan dersler nelerdir?",
+   "back": "Kırılgan noktalarını bilip ne olabileceğini önceden kestirmek; böylece tetikleyici zayıflatılır ve eski senaryo taşınmaz. Analizin iki parçası: kendinde neyin pişman olunacak tepkiye yol açtığını bulmak (Ekman’da annesinin ölümüyle “terk edilme” öfkesi) ve karşıdakini daha geniş anlamak (eşinin ankesörlü telefon sevmemesi, terk etmekle ilgisi yok). Bölüm bittikten sonra, kendini haklı çıkarma ihtiyacı geçtiğinde analiz etmek. Pişman olunan bölümleri ve başarılı olanları bir duygu günlüğüne yazmak. Refrakter dönemdeyken duyguyu beslememek ve karşıdakinin seni daha da kızdıracak tepki vermesine yol açacak davranışları engellemek (suçlasaydı eşi savunmaya geçip öfkelenebilir, bu onu daha çok öfkelendirebilirdi). Ekman duygusal davranışını kontrol etmeyi neredeyse keyif aldığı bir meydan okuma olarak görür; başarınca derin bir ustalık duygusu yaşar. Her zaman işe yaramaz: duygu çok güçlüyse, ilgili ruh hâli varsa, olay evrimsel bir temaya ya da erken öğrenilmiş bir tetikleyiciye çok yakınsa ya da duygusal stilin hızlı ve yoğunsa.",
+   "context": "",
+   "hook": "Önce kendini, sonra onu anla; günlük tut; ateşi körükleme.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er04-q01",
+   "topic": "duygu",
+   "q": "Othello’nun hatası neydi?",
+   "opts": [
+    "Desdemona’nın korkusunu görmemek",
+    "Duygunun tek bir kaynağı olduğunu varsaymak",
+    "Cassio’ya inanmak",
+    "Kıskanmamak"
+   ],
+   "a": 1,
+   "why": "Korkuyu doğru gördü; kaynağını yanlış yorumladı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-q02",
+   "topic": "duygu",
+   "q": "Hangisi Emotions Revealed’daki yedi evrensel ifadeden biri değildir?",
+   "opts": [
+    "Aşağılama",
+    "Utanç",
+    "Şaşkınlık",
+    "İğrenme"
+   ],
+   "a": 1,
+   "why": "Utanç muhtemelen evrenseldir ama açık bir evrensel ifadesi yoktur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-q03",
+   "topic": "duygu",
+   "q": "Kitaba göre mutlu duyguların birincil sinyal sistemi nedir?",
+   "opts": [
+    "Yüz",
+    "Ses",
+    "Eller",
+    "Duruş"
+   ],
+   "a": 1,
+   "why": "Mutlu duygular aynı gülümsemeyi paylaşır; asıl ayrım sestedir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-q04",
+   "topic": "duygu",
+   "q": "Ses ile yüzün farkı hangisidir?",
+   "opts": [
+    "Ses hep açıktır",
+    "Ses kapatılabilir ama nadiren sahte mesaj verir; yüz kapatılamaz ama daha sık sahte mesaj verir",
+    "İkisi aynıdır",
+    "Yüz kapatılabilir"
+   ],
+   "a": 1,
+   "why": "Bu karşıtlık kitabın temel noktalarından biridir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-q05",
+   "topic": "duygu",
+   "q": "Öfkede kan nereye gider?",
+   "opts": [
+    "Bacaklara",
+    "Ellere",
+    "Yüze değil",
+    "Mideye"
+   ],
+   "a": 1,
+   "why": "Öfkede eller ısınır; korkuda bacaklar kanlanır, eller soğur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-q06",
+   "topic": "duygu",
+   "q": "Hangisi korkunun eylem dürtüsüdür?",
+   "opts": [
+    "Yaklaşmak",
+    "Donmak ya da zararın yolundan çekilmek",
+    "Yukarıdan bakmak",
+    "Kas tonusunu kaybetmek"
+   ],
+   "a": 1,
+   "why": "Fark edilmemek işe yarayacaksa donma, yoksa kaçma.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Eylem dürtüleri ve beden"
+  },
+  {
+   "id": "ek-er04-q07",
+   "topic": "duygu",
+   "q": "Ekman’a göre yüz ifadesi başladıktan sonra ne kadar süre durdurulamaz?",
+   "opts": [
+    "10 dakika",
+    "Bir saniyeden az",
+    "Bir saat",
+    "Hiç durdurulamaz"
+   ],
+   "a": 1,
+   "why": "Ses için saniyeler-dakikalar, fizyoloji için 10-15 saniye.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Duygu programları"
+  },
+  {
+   "id": "ek-er04-q08",
+   "topic": "duygu",
+   "q": "Dikkatli farkındalıkla duyguyu fark ettiğimizde yeniden değerlendiremesek de ne yapabiliriz?",
+   "opts": [
+    "Hiçbir şey",
+    "Konuşmayı ve eylemi durdurmak, sinyalleri azaltmak",
+    "Yüzdeki her izi tamamen silmek",
+    "Duyguyu hemen kapatmak"
+   ],
+   "a": 1,
+   "why": "Eylemi ve sözü durdurmak, yüzden izi silmekten daha mümkündür.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er04-s01",
+   "topic": "duygu",
+   "scene": "Bir sorgulamada şüpheli korkmuş görünüyor; dedektif bunu suçluluğun kanıtı sayıyor.",
+   "q": "Ekman’a göre dedektifin hatası nedir?",
+   "opts": [
+    "Hiçbir hata yok",
+    "Othello hatası: masumun inanılmama korkusu, suçlunun yakalanma korkusuna benzer",
+    "Korkuyu yanlış tanımak",
+    "Şüpheliyi dinlememek"
+   ],
+   "a": 1,
+   "why": "Duygu sinyali kaynağını söylemez; alternatif açıklamalar düşünülmelidir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Sinyaller"
+  },
+  {
+   "id": "ek-er04-s02",
+   "topic": "duygu",
+   "scene": "Partnerin söz verdiği saatte aramadı; içinde terk edilme korkusu ve öfke büyüyor. Sonunda arıyor.",
+   "q": "Ekman’ın deneyiminden yola çıkarak en iyi hamle nedir?",
+   "opts": [
+    "Hemen suçlamak",
+    "Refrakter dönemde suçlamamak, konuşmayı kısa tutmak; dönem geçince yeniden değerlendirip konuşmak",
+    "Telefonu açmamak",
+    "Öfkeyi saklamak için yalan söylemek"
+   ],
+   "a": 1,
+   "why": "Ekman telefonda suçlamadı, sonra yeniden aradı; önceden hazırlanmak ise daha da iyiydi.",
+   "src": "Ekman · Emotions Revealed, Bölüm 4 — Duygusal davranmak / Dikkatli farkındalık"
+  }
+ ]
+}

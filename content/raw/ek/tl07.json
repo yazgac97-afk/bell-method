@@ -1,0 +1,308 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl07-01",
+   "topic": "yalan",
+   "title": "İki uç vaka",
+   "front": "Bölümün başındaki iki vaka poligraf tartışmasını nasıl özetler?",
+   "back": "Salinas polis poligrafçısı: başka bir şehirden başvuran, ideal görünen eski bir polis ön görüşmede hiçbir şey kabul etmedi; poligraf yalan gösterince görevdeyken bir düzineden fazla hırsızlık yaptığını, uyuşturucuyu masumların üstüne koyduğunu ve başka ağır suçlar işlediğini itiraf etti. Buzz Fay (Toledo, 1978): ölmeden önce maskeli soyguncunun Fay’e benzediğini söyleyen tanıdığının cinayetiyle suçlandı; savcı poligrafı geçerse suçlamayı düşürmeyi, kalırsa sonucun mahkemede kullanılmasını teklif etti; iki ayrı testte kaldı, ağırlaştırılmış cinayetten ömür boyu hapse mahkûm oldu; iki yıldan fazla sonra gerçek katiller yakalanıp itiraf etti ve Fay serbest bırakıldı. Lykken poligrafa “sözde bilimsel” der.",
+   "context": "",
+   "hook": "Bir vakada itiraf, diğerinde masuma ömür boyu hapis.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Tartışma ve kullanım"
+  },
+  {
+   "id": "ek-tl07-02",
+   "topic": "yalan",
+   "title": "Az bilim, çok tartışma",
+   "front": "Poligrafın doğruluğu hakkında ne kadar bilimsel kanıt vardı?",
+   "back": "Ekman’ın aktardığı OTA (ABD Kongresi Teknoloji Değerlendirme Ofisi, 1983) incelemesine göre binlerce yayından yalnızca yaklaşık onda biri araştırmaydı ve bunlardan yalnızca otuz-kırk kadarı asgari bilimsel standartları karşılıyordu. Savunucular çoğunlukla emniyet, istihbarat ve hırsızlık-zimmetle uğraşan şirketlerden; eleştirmenler sivil özgürlükçüler, bazı hukukçular ve bazı bilim insanlarındandı. Ekman bölümde politika önermez, tartışmayı anlaşılır kılmaya çalışır. Yeni kavramlar: doğruluk ile fayda farkı, “zemin gerçeği” arayışı, yalanın taban oranı ve caydırıcılık.",
+   "context": "Bu bölümdeki rakamlar ve yasal durum kitabın yazıldığı 1980’lere aittir; bugünkü durum farklı olabilir.",
+   "hook": "Kanıt az, tutku çok.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Tartışma ve kullanım"
+  },
+  {
+   "id": "ek-tl07-03",
+   "topic": "yalan",
+   "title": "Kim kullanır",
+   "front": "Kitapta poligrafın kullanım alanları nasıl anlatılır?",
+   "back": "En iyi tahmine göre ABD’de yılda bir milyondan fazla test; çoğu özel işverenlerce (işe alım taraması, iç suç kontrolü, terfi): eczane ve market zincirleri, bankalar, perakendeciler; o dönem McDonald’s şubelerinin yaklaşık yarısı işe alımda kullanıyordu; bazı eyaletlerde yasak olsa da işverenler yollar buluyordu. İkincisi suç soruşturmaları (bazen şüphesi olunan tanık ya da mağdurlarda da); Adalet Bakanlığı, FBI ve çoğu polis yalnızca soruşturma şüphelileri daralttıktan sonra kullanır; çoğu eyalette sonuçlar mahkemede kullanılamaz, bazılarında iki taraf önceden anlaşırsa kullanılabilir (Fay vakasında olduğu gibi). Üçüncüsü federal hükümet (1982’de 22.597 test); NSA ve CIA istihbarat, karşı istihbarat ve güvenlik izni için. 1983’te Reagan yönetimi gizli bilgi sızıntılarında kullanımı genişletmek istedi; Kongre OTA’dan rapor istedi.",
+   "context": "",
+   "hook": "En büyük kullanıcı: özel işverenler.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Tartışma ve kullanım"
+  },
+  {
+   "id": "ek-tl07-04",
+   "topic": "yalan",
+   "title": "Poligraf yalanı değil uyarılmayı ölçer",
+   "front": "Poligraf nasıl çalışır?",
+   "back": "Birkaç farklı nabzı aynı anda kaydeden alet; hareketli kâğıtta kalemlerin sapmaları. Tipik olarak dört sensör: göğüs ve karın çevresinde nefesin derinliği ve hızını ölçen tüpler, pazudaki tansiyon manşonu (kalp etkinliği) ve parmaklardaki elektrotlarla terlemedeki küçük değişimler. Görülebilenden küçük değişimleri ve kalp hızı gibi hiç görünmeyenleri kaydeder. Herkes kabul eder: yalanın kendine özgü bir işareti yoktur; poligraf yalnızca duygusal uyarılmanın otonom işaretlerini ölçer (Raskin ve Lykken’e göre yoğunlaşma, bilgi arama gibi bilgi işleme de bunları üretir). Davranış ipuçları da böyledir; ama poligraf hangi duygu olduğunu daha az kesin söyler: mikro ifade öfke, korku ya da suçluluğu gösterebilir; poligraf yalnızca bir duygunun uyandığını. Kritik soruya (“750 doları sen mi çaldın?”) verilen tepki başka sorulara verilenle karşılaştırılır.",
+   "context": "",
+   "hook": "Poligraf: bir duygu var; hangisi ve neden, bilmez.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Poligraf nasıl çalışır"
+  },
+  {
+   "id": "ek-tl07-05",
+   "topic": "yalan",
+   "title": "Poligraf da Othello hatasına açıktır",
+   "front": "Poligraf neden masumları da “yalancı” gösterebilir?",
+   "back": "Masumlar da şüphelenildiğini bildiğinde uyarılır: suç şüphesi, güvenlik iznini riske atan bir soru ya da basına gizli belge sızdırma şüphesi; poligrafa girmek istenmesi bile bazılarında korku uyandırır, özellikle operatörün ve polisin önyargılı olduğunu düşünüyorsa. Yalancının korkusu, suçluluğu ya da keyfi bazı masumlarda da olabilir; hangi duyguların olacağı şüphelinin kişiliğine, yalan yakalayıcıyla geçmiş ilişkisine ve beklentilerine bağlıdır.",
+   "context": "",
+   "hook": "Masum da kalp çarpıntısı yaşar.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Poligraf nasıl çalışır"
+  },
+  {
+   "id": "ek-tl07-06",
+   "topic": "yalan",
+   "title": "Kontrol sorusu tekniği",
+   "front": "Kontrol sorusu tekniği nasıl işler?",
+   "back": "En çok suç şüphelilerinde kullanılır. İlgili soruya ek olarak kontrol sorusu sorulur. Destekçisi David Raskin’e göre operatör şüpheliyi savunmaya geçirip utandırarak “18 yaşına kadar sana ait olmayan bir şey aldın mı?” sorusuna “Hayır” dedirtir: hırsızlık yapacak tipte biri olup olmadığını anlamak için gerektiğini söyler. Herkesin gençken bir şey aldığı varsayılır; masum burada yalan söyler ve bundan rahatsız olur; ilgili soruya (“750 doları çaldın mı?”) dürüstçe hayır der, daha az uyarılır. Suçlu ise ilgili soruda kontrol sorusundakinden çok daha fazla uyarılır. Kural: kontrol sorusuna daha çok tepki = masum; ilgili soruya daha çok tepki = suçlu.",
+   "context": "",
+   "hook": "Masum eski küçük yalanında, suçlu bugünkü büyük yalanında titrer.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Soru teknikleri"
+  },
+  {
+   "id": "ek-tl07-07",
+   "topic": "yalan",
+   "title": "Lykken’in iki yanlış önermesi",
+   "front": "Kontrol sorusu tekniğinin işlemesi için şüpheli neye inanmalıdır?",
+   "back": "Lykken’e göre her şüpheli iki yanlış önermeye inandırılmalı: testin neredeyse yanılmaz olduğuna (doğru değil; en hevesli savunucu bile yanılmaz demez) ve kontrol sorusuna güçlü tepki vermenin onu tehlikeye atacağına (tersi doğru: kontrol sorusuna daha çok tepki masum sayılmasını sağlar). Testin yanılabileceğini bilen masum baştan sona korkabilir, iki soruya fark göstermez ve karar verilemez; ya da ilgili soruda daha çok korkup suçlu çıkar. Bütün poligrafçıların bütün şüphelileri bu ikisine ikna edebileceği inandırıcı değildir. (Raskin ön testte kasten hata yapılan iki çalışmada tespitin düşmediğini belirtir; çalışmaların yeterliliği tartışmalıdır.)",
+   "context": "",
+   "hook": "Test, yanılmaz olduğuna inanılırsa işler.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Soru teknikleri"
+  },
+  {
+   "id": "ek-tl07-08",
+   "topic": "yalan",
+   "title": "Masum neden ilgili soruda daha çok uyarılır",
+   "front": "Hangi nedenler masumu “yalancı” gösterebilir?",
+   "back": "Önce iki sorunun farklı olduğunu fark etmesi gerekir (ilgili soru daha yeni, daha özgül, cezalandırılabilir; kontrol soruları geçmişte ve artık cezasız). Sonra: 1) Polis yanılabilir: onu şüpheli sayarak zaten hata yaptılar, testleri de yanılabilir. 2) Polis haksızdır: kolluğa güvenmeyen ya da onu küçümseyen bir azınlık veya alt kültürden biri yanlış yargılanmayı bekler ve korkar. 3) Makineler yanılabilir: teknolojiye genel güvensizlik ya da poligrafı eleştiren haberler. 4) Şüpheli genelde korkak, suçluluk yüklü ya da (özellikle otoriteye) düşmanca biridir. 5) Masum olsa da suçla ilgili olaylara duygusal tepkisi vardır: öldürülen iş arkadaşını kıskanmıştı, şimdi pişmanlık, “kazanmanın” sevinci ve bu sevince suçluluk duyuyor; ya da kanlı cesedi bulduğunda çok sarsıldı ama itiraf edemeyecek kadar maço; poligraf yalanı yakalar ama gizlenen cinayet değil bu duygulardır. Savunucular bunların nadir olduğunu, en sert eleştirmenler masumların %50’sinin ilgili soruya daha çok tepki verdiğini söyler.",
+   "context": "",
+   "hook": "Masumun kıskançlığı da poligrafa yalan gibi yansır.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Soru teknikleri"
+  },
+  {
+   "id": "ek-tl07-09",
+   "topic": "yalan",
+   "title": "Suçlu bilgi testi poligrafla",
+   "front": "Suçlu bilgi testi poligrafla nasıl uygulanır ve sınırları nelerdir?",
+   "back": "Yalnızca işverenin, hırsızın ve operatörün bildiği ayrıntılar sorulur: “Paranın miktarı 150, 350, 550, 750, 950 dolar mıydı?”, “Banknotlar 5, 10, 20, 50, 100 dolarlık mıydı?” Masumun tek soruda doğru seçeneğe en güçlü tepkiyi şans eseri vermesi beşte bir, iki soruda yirmi beşte bir, on soruda on milyonda birdir. Suçlunun zihninde masumda olmayan imgeler vardır: tanıdığı ayrıntılar onu uyarır. Sınırlar: ayrıntılar basında ya da sorgu sırasında yayılmışsa kullanılamaz; nefsi müdafaa iddiası gibi bazı suçlara uymaz; masum da olay yerinde bulunmuş olabilir. Raskin: suçlu ayrıntılara dikkat etmemiş, görme fırsatı bulmamış ya da sarhoşsa yalana inanma hatası artar. Otonom tepkisi az olan kişilerde her iki teknik de sonuçsuz kalır; ilaçlar da otonom etkinliği bastırabilir. OTA’ya göre suçlu bilgi testi daha çok yalana inanma, kontrol sorusu tekniği daha çok doğruya inanmama hatası yapar.",
+   "context": "",
+   "hook": "On soruda şansla tutturma on milyonda bir.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Soru teknikleri"
+  },
+  {
+   "id": "ek-tl07-10",
+   "topic": "yalan",
+   "title": "Zemin gerçeği sorunu",
+   "front": "Poligrafın doğruluğunu araştırmak neden zordur?",
+   "back": "Kimin yalan söylediğini poligraftan bağımsız ve kesin bilmeden doğruluk ölçülemez. Saha çalışmaları gerçek vakalardır: şüpheliler gerçekten önemser, güçlü duygular vardır, doğru insanlar incelenir; ama zemin gerçeği belirsizdir: davalar kanıt yetersizliğinden düşebilir, beraat masumiyet anlamına gelmeyebilir, suç kabulleri çoğu zaman daha hafif suçlar içindir; uzman panelleri her zaman anlaşamaz ve anlaştıklarında yanıldıkları bilinmez; bazı masumlar itiraf eder ve itiraflar küçük ve olağandışı bir kesimi kapsar. Benzetim (analog) çalışmalarında zemin gerçeği kesindir (kimin “suç” işleyeceğini araştırmacı belirler) ama risk azdır, aynı duygular uyanmaz ve denekler genelde poligrafa giren insanlara benzemez.",
+   "context": "",
+   "hook": "Kim yalan söyledi, kesin bilmeden doğruluk ölçülmez.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Doğruluğu araştırmak"
+  },
+  {
+   "id": "ek-tl07-11",
+   "topic": "yalan",
+   "title": "Sahte suç neden doğruluğu abartır",
+   "front": "Raskin’in yüzük çalma benzetimi neden yanıltıcı olabilir?",
+   "back": "Deneklerin yarısı yüzük çalındığını ve doğru çıkarsa ikramiye alacaklarını duyar; diğer yarısı sekreteri odadan çıkarıp masasındaki kasadan yüzüğü alır ve doğru çıkarsa ödül alacağı söylenir. Ekman’ın analizi: yakalanma korkusu: ödüller küçük, ceza yok; ne yalancı ne dürüst gerçek suçtaki korkuyu hisseder. Aldatma suçluluğu: yalan söylemeleri istenmiş ve bilime yardım ediyorlar; yetkili yalan, suçluluk az. Kandırma keyfi: makineyi kandırmak bir meydan okumadır ve başka duygular onu seyreltmediği için güçlü olabilir; ama yalnız yalancı hisseder. Sonuç: sahte suçlarda yalnızca yalancı uyarılır; tespit gerçek suçlardan kolaydır; bu çalışmalar poligrafın doğruluğunu abartır. (Raskin de yalancıyı ele verenin korku ya da keyiften çok meydan okumaya tepki olduğunu düşündüğünü söylemiş.)",
+   "context": "",
+   "hook": "Sahte suçta yalnız yalancı heyecanlanır.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Doğruluğu araştırmak"
+  },
+  {
+   "id": "ek-tl07-12",
+   "topic": "yalan",
+   "title": "İsrail polisi karma çalışması",
+   "front": "Karma (hibrit) çalışma nedir ve ne buldu?",
+   "back": "Gerçek bir yalanın kesin zemin gerçeğiyle olduğu çalışma. İsrail Polisi Bilimsel Sorgu Birimi’nden Netzer Daie: 21 polis gerekli yetenek testi sanılan testleri kendileri puanladı (kopya fırsatı); kâğıtlar kimyasal işlenmişti; 7’si cevaplarını değiştirdi. Kopyadan şüphelenildikleri, poligrafa girebilecekleri ve kariyerlerinin buna bağlı olabileceği söylendi. Kopya çekenlerden 3’ü itiraf etti; 1 kopyacı ve 2 masum testi reddetti, 1 kopyacı gelmedi. Teste giren 15 kişiden (2 kopyacı, 13 masum) kontrol sorusu tekniğiyle iki kopyacı doğru yakalandı; 13 masumdan 2’si yanlışlıkla yalancı çıktı. Kişi sayısı sonuç çıkarmaya yetmez; insanları kopyaya teşvik etmenin etik sorunları vardır ama gerçekçidir (FBI’da da sınav kopyası skandalı yaşanmıştı).",
+   "context": "Bu rakamlar testin tehdidinin suçlulardan itiraf getirdiğini; testi reddetmenin de suçluluk garantisi olmadığını gösterir.",
+   "hook": "15 kişide 2 yanlış alarm.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Doğruluğu araştırmak"
+  },
+  {
+   "id": "ek-tl07-13",
+   "topic": "yalan",
+   "title": "Araştırma bulguları",
+   "front": "Ekman’ın özetlediği çalışmalar poligraf hakkında ne gösteriyor?",
+   "back": "On saha, on dört kontrol sorusu benzetimi ve altı suçlu bilgi benzetimi asgari standartları karşıladı. Poligraf işe yarar: yalancıları çoğu zaman yakalar ama hata yapar. 1) Doğruluk sahada benzetimlerden yüksektir (daha çok uyarılma, daha az eğitimli şüpheliler ama daha belirsiz zemin gerçeği ve seçilmiş vakalar). 2) Doğruya inanmama hatası suçlu bilgi benzetimi dışında yüksektir. 3) Yalana inanma hatası yüksektir, en yükseği suçlu bilgi testinde. Raskin rakamları düşük, Lykken yüksek bulsa da bu üç bulguya ikisi de itiraz etmez. Psikopatların ve karşı önlemlerin (dil ısırma, ilaç, hipnoz, biyolojik geri bildirim) testi atlatıp atlatamayacağı çelişkilidir; Ekman aylarca eğitilmiş ajanların başarabileceğini varsaymayı ihtiyatlı bulur (Doğu Bloku’nda poligrafı yenme okulu söylentisi).",
+   "context": "Sonuç aralıkları çok geniştir: örneğin sahada dürüstlerin yanlış yalancı sayılması %0 ile %75 arasında değişti.",
+   "hook": "İşe yarar ama iki yönde de hata yapar.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Doğruluğu araştırmak"
+  },
+  {
+   "id": "ek-tl07-14",
+   "topic": "yalan",
+   "title": "Doğru çıkmaya daha çok ağırlık",
+   "front": "Ekman poligraf sonuçlarının nasıl kullanılmasını uygun bulur?",
+   "back": "OTA: tipik suç soruşturmalarında yardımcı araç olarak geçerliliğine dair bazı kanıtlar var. Ekman biraz ileri gider: testin “doğru söylüyor” sonucu “yalan söylüyor” sonucundan daha ağır basmalı; başka kanıt güçlü değilse doğru çıkan şüpheliye karşı suçlama düşürülebilir (Raskin bunu özellikle az yalana inanma hatası yapan kontrol sorusu testi için önerir; Lykken yalnızca suçlu bilgi testini değerli bulur). Yalan sonucu mahkûmiyet, hatta kovuşturma için yeterli dayanak değildir: yalnızca soruşturmayı sürdürme nedenidir (Lykken bunu yalnızca suçlu bilgi testi için kabul eder).",
+   "context": "",
+   "hook": "“Yalan” sonucu karar değil, araştırmaya devam sinyali.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Doğruluğu araştırmak"
+  },
+  {
+   "id": "ek-tl07-15",
+   "topic": "yalan",
+   "title": "İşe alım taraması: doğruluk değil fayda",
+   "front": "İşe alımda poligraf neden tartışmalıdır?",
+   "back": "OTA, Raskin ve Lykken üçü de karşıdır; işverenler, profesyonel poligrafçılar ve bazı yetkililer (özellikle istihbarat) taraftardır. En yaygın kullanım olsa da işe alımda doğruluğunu ölçen bilimsel çalışma yoktu (yalnızca iki çelişkili benzetim). Suç vakalarından tahmin edilemez: insanlar, operatörler ve teknikler farklıdır; aday işi almak için teste girmek zorundadır (Raskin’e göre zorlayıcıdır ve içerleme doğruluğu bozar); yakalanmanın cezası azdır, yalancının korkusu azalır; işi en çok isteyen masum ise yanlış yargılanmaktan korkar. Taraftarların argümanı faydadır: birçok aday testten sonra zarar verici şeyler itiraf eder. Lykken: itiraf sayıları abartılabilir, bazıları baskı altında sahte itiraftır ve işe alınmaması gerekenlerin hepsi korkup itiraf etmez.",
+   "context": "",
+   "hook": "İtiraf getirmesi doğru olduğu anlamına gelmez.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / İşe alım, casus ve sızıntı"
+  },
+  {
+   "id": "ek-tl07-16",
+   "topic": "yalan",
+   "title": "Taban oranı: %90 doğru bir test bile",
+   "front": "Taban oranı nedir ve neden bu kadar önemlidir?",
+   "back": "Bir grupta yalan söyleyenlerin oranı. Suç şüphelilerinde yüksektir (belki %50); Barland’ın Utah çalışmasına göre iş adaylarında yaklaşık %20. Raskin’in hesabı (testin %90 doğru olduğu iyimser varsayımıyla): 1000 adayda 200 yalancıdan 180’i yakalanır, 20’si kaçar; 800 dürüstten 720’si doğru, 80’i yanlışlıkla yalancı sayılır; “yalancı” denen 260 kişiden 80’i, yani yaklaşık %31’i aslında dürüsttür. İşteki çalışanların periyodik testinde taban oranı belki %5: 45 yalancı yakalanır, 5’i kaçar; 95 dürüst yanlışlıkla suçlanır, 855’i doğru ayrılır. %20’de her yanlış suçlanan dürüste karşı iki yalancı yakalanır; %5’te tersine döner: yakalanan her yalancıya karşı iki dürüst yanlış yargılanır.",
+   "context": "Barland’ın çalışmasında “yalancı” çıkıp inkâr eden 78 kişinin %66’sı yine işe alındı; ama ne kadar iyi işlere alındıkları bilinmiyor.",
+   "hook": "Yalancı azsa, alarmların çoğu masuma çalar.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / İşe alım, casus ve sızıntı"
+  },
+  {
+   "id": "ek-tl07-17",
+   "topic": "yalan",
+   "title": "Polis adayları ve casuslar",
+   "front": "Polis adayları ve güvenlik izni taramalarında hangi veriler vardı?",
+   "back": "Poligrafçı Richard Arther’in 32 emniyet birimi anketi: 1970’te 6.524 adaydan 2.119’undan (yaklaşık %32) ilk kez ciddi olumsuz bilgi öğrenildi; çoğu geçmiş araştırmasını geçmişti. Ekman: bunlar fayda verisidir, doğruluk değil: yalancı çıkıp inkâr edenlere ne oldu, kaçı aslında dürüsttü, kaçı testi kandırdı? NSA verisi (2.902 güvenlik izni adayı): %43 dürüst çıktı ama sonra 17’sinin olumsuz bilgi gizlediği anlaşıldı (bilinen yalana inanma <%1); %21 testte kalıp büyük, %24 küçük itiraflarda bulundu; Ekman’ın hesabına göre yaklaşık %8 (245 kişi) testte kalıp hiçbir şey kabul etmedi: olası yanlış alarmlar. NSA poligrafı tek karar aracı değil, açıklanamayan başarısızlığı olanları almadığını söyler. Ama en çok yakalanması istenenler en motive ve en iyi eğitimli olabilir. Willard: bazı nitelikli adayları haksız yere elemek güvenlik riski almaktan iyidir; Lykken: en vicdanlı memurlar kaybedilir ve poligrafa güvenip pahalı ama etkili güvenlik yöntemleri ihmal edilirse onu yenmek için eğitilmiş ajanlar sızar.",
+   "context": "",
+   "hook": "Fayda verisi doğruluk verisi değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / İşe alım, casus ve sızıntı"
+  },
+  {
+   "id": "ek-tl07-18",
+   "topic": "yalan",
+   "title": "Sızıntılar ve caydırıcılık",
+   "front": "Gizli bilgi sızıntılarında poligraf ve caydırıcılık neden sorunludur?",
+   "back": "1983 önerisine göre sızıntılar idari mesele sayılabilecek ve kurum başkanları poligraf isteyebilecekti. FBI dört yılda 26 vakada başarılı kullandığını bildirdi ama yalnızca önceden daraltılmış şüphelilerde (taban oranı yüksek); FBI kuralları çok sayıda kişiyi “trol ağı” gibi taramayı yasaklar; yeni kurallar buna izin verebilirdi: taban oranı düşer, hatalar artar. İçerleme yüksek olur; özellikle amaç ulusal güvenlikten çok hükümete zarar veren bilgiyi bastırmak gibi görünürse. Willard testin caydırıcı olacağını savundu. Ekman: poligraf, girenlerin çoğu işe yarayacağına inanırsa işler; masumlar da suçlular kadar korkar ve öfkelenirse caydırıcılık başarısız olabilir; başarısız olanlar cezalandırılmazsa test pek işlemez ve caydırmaz. Yıllardır çalışan biri sürekli testte kalıp aleyhine hiçbir kanıt yoksa: kovmak çok zor ve masumsa öfkesi onu sırları sızdırmaya bile itebilir; ama “Son bir yılda yabancı bir ülkeye bilgi verdin mi?” sorusuna her seferinde tepki gösteriyorsa hiçbir şey yapmamak da zordur.",
+   "context": "",
+   "hook": "Herkese uygulanan test, en çok masumu yakalar.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / İşe alım, casus ve sızıntı"
+  },
+  {
+   "id": "ek-tl07-19",
+   "topic": "yalan",
+   "title": "Poligraf mı, davranış mı",
+   "front": "Poligraf ile davranış ipuçları karşılaştırılınca ne bulundu?",
+   "back": "Poligrafçılar yalnız grafiğe bakmaz: ön görüşme, yüz, ses, jest ve konuşma tarzından izlenim edinir; bazıları davranışı da hesaba katar; ama gördüğü eğitim materyalleri Ekman’a göre çok eski, bir kısmı yanlıştır. Dört karşılaştırma çalışmasının ilk üçü kusurluydu; Raskin ve Kircher’in henüz yayımlanmamış çalışmasında davranışa dayalı yargılar şanstan pek iyi değildi, yalnız grafiğe dayalı yargılar çok daha iyiydi. Ama insanlar davranış ipuçlarını kaçırır ya da yanlış yorumlar: hemşireler yalan söylerken sesleri tizleşti, açıklayıcıları azaldı, omuz silkme sürçmeleri arttı; en güçlü yüz ölçümü mutlu görünen gülümsemelere gömülü iğrenme ya da aşağılama izleriydi. Eğitimli gözlemciler ve kesin ölçümle davranış ipuçları poligrafa hangi duygunun uyandığını ekleyebilir; belki otonom örüntülerden de duygu okunabilir: iki tür hatayı da azaltabilir.",
+   "context": "",
+   "hook": "Davranış “hangi duygu” der, poligraf “ne kadar”.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Poligraf ve davranış ipuçları"
+  },
+  {
+   "id": "ek-tl07-20",
+   "topic": "yalan",
+   "title": "Poligrafın kullanılamadığı yerler",
+   "front": "Poligraf neden çoğu yalan durumunda seçenek değildir?",
+   "back": "Poligraf ancak işbirliği yapan, rıza veren şüpheliyle kullanılır; davranış ipuçları izinsiz, habersiz, şüphelinin şüphelenildiğini bilmeden okunabilir; poligraf yasaklanabilir ama davranış ipuçlarını okumak asla yasaklanamaz. Eş, diplomasi ya da pazarlık gibi durumlarda yönlendirilmiş sorgu bile mümkün değildir; eşler, dostlar, ebeveyn ve çocuk arasında sorgu ilişkiyi tehlikeye atar; çocuğun ilk masumiyet iddiasını kabul etmemek ilişkiyi kalıcı olarak zedeleyebilir. Bazıları insanlara söylediklerine göre inanmayı, yanılma riskini kabul edip haksız suçlamaktan kaçınmayı seçer; bazen en iyisi budur: Jerry için yanlış suçlamanın zararı, kanıt ezici olana kadar aldatmanın sürmesinin zararından büyük olabilir. Bazıları da o kadar kuşkucudur ki kandırılmaktansa haksız suçlamayı göze alır. Her zaman geçerli tek öneri: yalnızca poligrafa ya da davranış ipuçlarına dayanarak kesin sonuca varma; ipuçları yalnızca daha fazla araştırıp araştırmama kararına temel olur.",
+   "context": "",
+   "hook": "Sevdiğin insana sorgu yapamazsın; ama yüzünü okuyabilirsin.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Poligraf ve davranış ipuçları"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl07-q01",
+   "topic": "yalan",
+   "q": "Poligraf neyi ölçer?",
+   "opts": [
+    "Yalanı",
+    "Otonom sinir sisteminin uyarılma işaretlerini",
+    "Beyin dalgalarını",
+    "Yüz ifadelerini"
+   ],
+   "a": 1,
+   "why": "Nefes, kalp, terleme.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Poligraf nasıl çalışır"
+  },
+  {
+   "id": "ek-tl07-q02",
+   "topic": "yalan",
+   "q": "Kontrol sorusu tekniğinde masum hangi soruya daha çok tepki vermelidir?",
+   "opts": [
+    "İlgili soruya",
+    "Kontrol sorusuna",
+    "İkisine eşit",
+    "Hiçbirine"
+   ],
+   "a": 1,
+   "why": "Kontrol sorusunda küçük bir yalan söyletilir.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Soru teknikleri"
+  },
+  {
+   "id": "ek-tl07-q03",
+   "topic": "yalan",
+   "q": "OTA’ya göre suçlu bilgi testi hangi hatayı daha çok yapar?",
+   "opts": [
+    "Doğruya inanmama",
+    "Yalana inanma",
+    "İkisini eşit",
+    "Hiç hata yapmaz"
+   ],
+   "a": 1,
+   "why": "Kontrol sorusu tekniği ise daha çok doğruya inanmama hatası yapar.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Soru teknikleri"
+  },
+  {
+   "id": "ek-tl07-q04",
+   "topic": "yalan",
+   "q": "Sahte suç çalışmaları neden poligrafın doğruluğunu abartır?",
+   "opts": [
+    "Denekler zekidir",
+    "Yalnızca yalancı uyarılır; masumun korkusu yoktur",
+    "Makineler yenidir",
+    "Sorular kolaydır"
+   ],
+   "a": 1,
+   "why": "Az risk, az korku; yalnız yalancının meydan okuma heyecanı.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Doğruluğu araştırmak"
+  },
+  {
+   "id": "ek-tl07-q05",
+   "topic": "yalan",
+   "q": "%90 doğru bir test, yalancıların %20 olduğu 1000 adayda “yalancı” dediklerinin yaklaşık yüzde kaçında yanılır?",
+   "opts": [
+    "%3",
+    "%10",
+    "%31",
+    "%50"
+   ],
+   "a": 2,
+   "why": "260 “yalancı”dan 80’i dürüst.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / İşe alım, casus ve sızıntı"
+  },
+  {
+   "id": "ek-tl07-q06",
+   "topic": "yalan",
+   "q": "Ekman’a göre poligraf yalan sonucu ne için kullanılmalıdır?",
+   "opts": [
+    "Mahkûmiyet",
+    "Kovuşturma",
+    "Soruşturmayı sürdürme nedeni",
+    "İşten çıkarma"
+   ],
+   "a": 2,
+   "why": "Yalan sonucu karar değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / Poligraf ve davranış ipuçları"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl07-s01",
+   "topic": "yalan",
+   "scene": "Bir şirket 500 çalışanının tamamını “sızıntı” şüphesiyle poligrafa sokmak istiyor; sızıntıyı muhtemelen bir ya da iki kişi yaptı.",
+   "q": "Ekman’ın analizine göre ne olur?",
+   "opts": [
+    "Sızdıran kesin bulunur",
+    "Taban oranı çok düşük olduğu için “yalancı” çıkanların çoğu masum olur; önce klasik soruşturmayla şüpheliler daraltılmalı",
+    "Hiç kimse yalancı çıkmaz",
+    "Herkes itiraf eder"
+   ],
+   "a": 1,
+   "why": "FBI kuralları da trol ağı taramasını yasaklar.",
+   "src": "Ekman · Telling Lies, Bölüm 7 — Poligraf / İşe alım, casus ve sızıntı"
+  }
+ ]
+}

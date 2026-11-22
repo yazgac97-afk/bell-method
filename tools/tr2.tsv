@@ -1,0 +1,406 @@
+K|Optional extras · +{n} XP each|Opsiyonel ekstralar · her biri +{n} XP
+K|{n}/{n} done — do any, all, or none|{n}/{n} tamam — istersen biri, hepsi ya da hiçbiri
+K|{n}/{n} done|{n}/{n} tamam
+191|— istersen biri, hepsi ya da hiçbiri
+192|Yapılmayanları karıştır
+193|Yeni ekstralar dağıtıldı — bitenler korundu
+K|+{n} XP · {s}|+{n} XP · {s}
+196|Benim
+197|Ne fark ettin? (opsiyonel)
+199|Bugünün sayfasında aç
+200|Listeyi kapat
+201|Tümüne göz at ({n})
+202|+ Kendi alışkanlığım
+203|örn. Otobüste {n} yabancının ayakkabısını tarif et
+204|Nasıl (opsiyonel)
+205|Ekstralarına kaydedildi
+206|Kaydet ve bugüne ekle
+207|Tümü
+209|Bugüne eklendi
+210|Ekle
+211|Sil
+212|Burada henüz bir şey yok.
+K|today|bugün
+K|optional|opsiyonel
+K|required|zorunlu
+K|{n} min|{n} dk
+K|Rank · {n} XP|Rütbe · {n} XP
+213|Rütbe ·
+K|{n} XP to {s}|{2} rütbesine {1} XP kaldı
+216|En yüksek rütbeye ulaşıldı
+217|Rütbe merdiveni
+218|English
+223|Fransızca
+224|İspanyolca
+225|İtalyanca
+226|Türkçe
+232|Çeviri
+233|Sözlük
+234|Dilbilgisi
+235|Çekim
+237|Hızlı
+239|En iyi
+253|Kopyalandı
+254|Dinle
+255|Kopyala
+256|Eş anlamlılar:
+257|Düzeltilmiş
+258|Hata bulunamadı.
+259|Yardımcı fiil:
+260|· Ortaç:
+K|Type {s} text to translate into {s}…|{s} çevrilecek metni yaz → {s}…
+K|A {s} word or expression…|Bir {s} kelime ya da ifade…
+K|Write in {s} — I'll correct it…|{s} yaz — ben düzelteyim…
+264|Bir fiil (örn. aller, tener, andare, gitmek, to go)…
+265|API anahtarın reddedildi. Anahtar ayarlarından kontrol et.
+266|İstek limitine ulaşıldı — biraz bekleyip tekrar dene.
+K|Claude API error: {s}|Claude API hatası: {s}
+268|Claude API'ye bağlantı yok. İnternetini kontrol edip tekrar dene.
+269|Çeviriciyi aç
+271|Yapay zekâ dil masası
+272|Lexicon
+273|Geçmiş
+274|Ayarlar
+275|Kapat
+276|Claude API anahtarı
+278|•••• kayıtlı — değiştirmek için yapıştır
+280|API anahtarı kaydedildi
+281|Kaydet
+282|Anahtar silindi
+283|Anahtarı sil
+284|Model
+286|Açıklama dili
+288|Değiştir
+K|Correct my|Düzeltilecek dil:
+K|Conjugate in|Çekim dili:
+289|Düzeltilecek dil:
+290|Çekim dili:
+292|Temizle
+293|Düşünüyor…
+294|Ara
+295|Düzelt
+296|Başlamak için Claude API anahtarını bir kez ekle (⚙).
+297|Anahtar ekle
+298|Son aramalar
+299|Henüz bir şey yok.
+300|Geçmişi temizle
+K|{n}% · pinch or double-tap|%{n} · iki parmakla ya da çift dokunarak yakınlaştır
+304|Tablo yükleniyor…
+305|Tablo yüklenemedi
+306|Bağlantını kontrol et, sonra tekrar denemek için dokun.
+307|Yakınlaştır
+308|Kamu malı · Wikimedia Commons
+310|Bugünün görevi
+K|Workout: {s}|Antrenman: {s}
+313|Bugün her şey bitti — istatistiklerine bak
+K|Theme: {s}|Tema: {s}
+K|Next up: {s}|Sıradaki: {s}
+K|dark|koyu
+K|light|açık
+K|system|sistem
+316|Bugün
+317|Program — haftalar ve günler
+318|Spor salonu — gözlem oyunları
+319|Kayıtlar
+320|İstatistik
+321|Rehber — neden işe yarıyor
+K|Open today: Day {n} · {s}|Bugünü aç: Gün {n} · {s}
+K|Start: {s}|Başla: {s}
+324|Çözülecek açık okumalar
+325|Bugünün spor salonu antrenmanını başlat ({n} oyun)
+326|Kupalar — rozetler, görevler, yıldızlar
+327|Oyun sesleri aç / kapat
+328|Sesler kapalı
+329|Sesler açık
+330|Bugünün opsiyonel ekstraları
+331|Bugünün opsiyonel ekstralarını karıştır
+332|Yeni ekstralar dağıtıldı
+333|Rastgele oyun
+K|Gym: {s}|Salon: {s}
+K|Extra: {s}|Ekstra: {s}
+337|Lexicon — çeviri / sözlük / dilbilgisi / çekim
+338|Temayı değiştir (koyu / açık / sistem)
+339|Yedekle ve geri yükle
+340|Klavye kısayolları
+341|Bir komut yaz…
+347|Eşleşen komut yok.
+348|Ctrl + K ya da /
+349|Komut paleti
+350|Sıradaki (ilk bitmemiş görev)
+351|Bugün · Program · Salon · Kayıtlar · İstatistik
+352|Rehber / Ayarlar
+353|Lexicon (çevirmen, sözlük…)
+354|Temayı değiştir
+355|Bugünün salon antrenmanı
+356|Kupalar (rozetler, görevler, yıldızlar)
+357|N-back / Git-Dur içinde: cevapla
+358|Salon: tekrar oyna (sonuç ekranında)
+359|Boşluk
+360|Zamanlayıcıyı başlat / duraklat
+361|Zamanlayıcı için odak modu
+363|Ekrandaki ana düğme (kaydet, ileri…)
+365|Paneli kapat / geri dön
+366|Bu liste
+368|Kısayollar bir kutuya yazmıyorken çalışır. Telefonda Bugün ekranındaki ⚡ düğmesini kullan.
+379|Geri
+382|Duraklat
+383|Başla
+384|Odaktan çık
+385|Boşluk = başlat/duraklat · F ya da dokun = çık
+387|Başlat / duraklat (Boşluk)
+388|Odak modu
+389|Odak modu (F)
+390|Sıfırla
+391|Sade bir gerçek ekle…
+393|Kaldır
+394|Hipotez, örn. finansta çalışıyor
+395|Hipotez ekle
+396|Doğru
+397|Yanlış
+398|Gözler
+399|İnsanlar
+400|Hafıza
+401|Mekânlar
+402|Akıl yürütme
+403|Eller ve beden
+404|Ses ve sözler
+406|Beş çift ayakkabı
+407|Beş yabancının sadece ayakkabılarına bak. Her biri için yıpranmayı, temizliği ve günleri hakkında bir tahmini not et. Tahmini gördüğünden ayrı tut.
+409|Üç çift el
+410|Üç kişinin ellerini incele: nasırlar, tırnaklar, yüzükler, mürekkep, bronz izleri, yara izleri. Her çiftin iş ya da alışkanlıklar hakkında ne düşündürdüğünü yaz.
+412|{n} saniyede oda
+413|İyi bilmediğin bir odaya gir, {n} sn bak, çık ve hatırladığın her şeyi listele. Geri dön ve neyi kaçırdığını kontrol et.
+414|Çıkışlar ve köşeler
+415|Bugün her yeni yerde tüm çıkışları ve tüm odayı görmek için nereye oturacağını bul. {n} sn içinde kendine söyle.
+416|Üç plaka, bir saat
+417|Yanından geçtiğin üç plakayı ezberle. Bir saat sonra bakmadan yaz.
+418|Kafe hikâyesi
+419|Bir kafede ya da toplu taşımada bir masa seç. Beş dakika izle ve birbirlerine kim olduklarını ve neden öyle düşündüğünü yaz. Kullandığın her ipucunu işaretle.
+420|Mont renkleri
+421|Yanından geçen sonraki {n} kişinin mont rengini onları gördüğün an aklından söyle. Önce hız, sonra doğruluk.
+422|Bir arkadaşın baz çizgisi
+423|Rahat bir sohbette bir kişinin normalini not et: ne hızda konuşuyor, ellerini ne kadar oynatıyor, nereye bakıyor. Sadece baz çizgisi — okuma yok.
+424|Ne değişti?
+425|Kalabalık bir sokağın ya da rafın fotoğrafını çek. Bir saat sonra dön ve fotoğrafla karşılaştırmadan önce neyin farklı olduğunu bul.
+426|Ses haritası
+427|Kalabalık bir yerde iki dakika gözlerini kapat. Her sesi ve nereden geldiğini listele. Bir kişiyi sadece sesinden tanımaya çalış.
+428|Telefon tutuşu
+429|Beş kişinin telefonunu nasıl tuttuğuna dikkat et: tek el mi iki el mi, başparmak mı parmak mı, kılıflı mı kılıfsız mı, ekran çatlağı. Her biri onlar hakkında ne söyleyebilir?
+430|Yürüyüş okuma
+431|Üç kişinin yürüyüşünü izle. Hızı, adımı, kol sallamayı, gözlerinin nereye gittiğini not et. Tahmin et: acelesi mi var, yorgun mu, rahat mı? Sonra doğrulayan ipuçları ara.
+432|Bir masayı oku
+433|Bir masaya, araba içine ya da çantaya bak (seninki ya da izinle). Sahibini sadece gördüklerinle tarif et. Üç gerçek ve iki çıkarım yaz.
+434|İsim + özellik
+435|Bugün tanıştığın her yeni kişinin adını belirgin bir özelliğine bağla. Bu gece tüm isimleri hatırla.
+436|Tek bakış listesi
+437|Bir menüye, tabelaya ya da fişe {n} saniye bak. Başını çevir ve olabildiğince çok ürünü ve fiyatı hatırla.
+438|Karşı tarafı savun
+439|Bugün yaptığın bir çıkarımı al. Aynı ipuçları için en iyi alternatif açıklamayı ve ikisini neyin ayıracağını yaz.
+441|Üç küçük tahmin
+442|Yüzdeyle üç küçük tahmin yap (Otobüs gecikecek mi? Kahve mi sipariş edecek?). Gün içinde kontrol et.
+443|Nereli?
+444|Bir yabancının aksanını ve kelime seçimini dinle. Bölge ya da geçmiş tahmin et ve tahminin arkasındaki ipuçlarını yaz. Sadece doğal olarak açılırsa kontrol et.
+445|Yıpranma desenleri
+446|Kıyafetlerde yıpranma bul: parlamış dirsekler, solmuş dizler, esnemiş cepler, bir tarafı aşınmış kol. Hangi tekrarlanan hareket bunu yaptı?
+447|Renk sayımı
+448|Bir dakikada görüş alanındaki her kırmızı nesneyi say. Sonra maviye geç. Bakmaya başlamadan önce ne kadar kaçırdığını fark et.
+449|Rotanı çiz
+450|Bu gece bugün yürüdüğün bir rotayı hatırladığın dükkânlar, tabelalar ve işaretlerle çiz. Bir dahaki sefere kontrol et.
+451|Ayaklara bak
+452|Bir sohbette karşındakinin ayaklarının nereye dönük olduğuna dikkat et. Sana mı, kapıya mı, başka birine mi? Konu değişince değişiyor mu?
+453|Değişimi dinle
+454|Bir sohbette birinin hızının, ses tonunun ya da ayrıntı düzeyinin ne zaman değiştiğine dikkat et. Hangi konunun tetiklediğini kendine sor — yalan demek olduğu sonucuna varma.
+455|Sessiz video
+456|Bir talk show ya da röportajın {n} dakikasını sessiz izle. Her kişinin ne hissettiğini düşündüğünü yaz, sonra sesli tekrar izle.
+457|Bir arabayı oku
+458|Park etmiş bir arabaya bak: çıkartmalar, göçükler, çocuk koltuğu, düzen, park izni, çamur. {n} satırlık bir sahip profili yaz.
+459|Gerçek mi hikâye mi denetimi
+460|Bugünkü notlarını tekrar oku ve gerçek değil çıkarım olan her cümlenin altını çiz. Say. Gerçekleri önde tutmayı hedefle.
+461|Bir nesne, on gerçek
+462|Gündelik bir nesne seç (bir kupa, bir anahtar). Üç dakikada hakkında gözlemlenebilir on gerçek yaz. Tahmin yok.
+463|Kuyruğu oku
+464|Sırada beklerken insanları sadece beden ipuçlarıyla sabırsızlıklarına göre sırala. İpuçları neydi?
+465|Dünün yabancıları
+466|Not olmadan dün gördüğün üç yabancıyı tarif et: kıyafet, yaş, ne taşıdıkları. Ne kadarı kalmış?
+467|Diğer duyular
+468|Bir yere gir ve başka bir şeye bakmadan önce kokuyu, sıcaklığı ve ışığı söyle.
+469|Hangi bilek?
+470|İnsanların saati hangi bilekte taktığına ve telefonu ya da kalemi hangi elle kullandığına dikkat et. Solaklar çoğu zaman böyle ortaya çıkar.
+471|Çantada ne var?
+472|Çanta taşıyan üç kişi seç. Şeklinden, yıpranmasından ve tutuşundan her birinin içindeki bir şeyi tahmin et. Her tahminin ipucunu not et.
+473|Gözlükler ve ekranlar
+474|Kimin gözlerini kıstığına, kimin telefonu uzakta tuttuğuna, kimin burnunda gözlük izi olduğuna dikkat et. Her biri görme ya da işi hakkında ne düşündürüyor?
+475|Kim geç kalıyor?
+476|Bir istasyonda ya da geçitte en acelesi olan üç kişiyi seç. İpuçlarını listele: hız, saate bakma, telefon, güzergâh seçimi.
+477|Bir ikiliyi oku
+478|Konuşan iki kişiyi izle. Sohbeti kim yönetiyor? Kim kimi taklit ediyor? İş arkadaşı mı, arkadaş mı, aile mi, çift mi? İpuçlarını yaz.
+479|El yazısına bakış
+480|El yazısı bir nota ya da tabelaya bak. Baskı, eğim, düzen, kalem türü. Neyi çıkarabilirsin, ne sadece tahmin?
+481|Bir mutfağı oku
+482|Bir mutfakta (seninki ya da bir arkadaşınınki) sahibinin gerçekte nasıl beslendiğine dair üç ipucu bul — ne söyleyeceğine değil.
+483|Dükkân dedektifi
+484|Bir dükkânda raflardaki boşluklardan, aşınmış zemin izlerinden ve göz hizasına konanlardan hangi ürünlerin en çok sattığını tahmin et.
+485|Dolgu kelimelerini say
+486|Bir sohbette "ıı", "yani", "şey" deme sayısını say. Ne zaman arttılar? Konu neydi?
+487|Sadece açık sorular
+488|Bir sohbette beş dakika sadece açık sorular sor (nasıl, ne, anlatsana). Ne kadar fazla öğrendiğini fark et.
+489|Geriye doğru çalış
+490|Sıradan bir sahne seç (kırık bir fincan, taşmış bir çöp kutusu). Onu ortaya çıkarmış olabilecek üç farklı hikâye yaz.
+491|Ona bir sayı koy
+492|Bugün bir yabancı hakkında bir çıkarım yap ve ona bir yüzde ver. O yüzdeyi neyin artırıp azaltacağını yaz.
+493|İlk izlenimi yakala
+494|Bugün biri hakkında varsaydığın ilk şeyi fark et. Yaz, sonra ona uymayan üç gerçek listele.
+495|Duruş kopyası
+496|Samimi bir sohbette karşındakinin senin duruşunu mu, senin onunkini mi kopyaladığına dikkat et. Kim başlattı?
+497|Gerçek mi nezaket mi gülümsemesi
+498|Bugün gülümsemeleri izle. Gözler kırışıyor mu, yoksa sadece ağız mı oynuyor? Hangisinin ne zaman olduğunu not et.
+499|Sohbette eller
+500|Biri kolay bir şeyden ve zor bir şeyden bahsederken ellerinin nereye gittiğini izle. Cepler, yüz, nesneler?
+502|Cep Kim oyunu
+503|Ceplerini ya da çantanı bir masaya boşalt, {n} saniye bak, üstünü ört ve her şeyi listele. Sonra kontrol et.
+504|Pencere hafızası
+505|{n} saniye pencereden dışarı bak. Arkanı dön ve tarif et: arabalar, insanlar, tabelalar, hava. Geri dön ve kendine puan ver.
+507|Bu gece üç yüz
+508|Bugün üç yabancı seç ve her birinin yüzünü ayrıntılı ezberle. Bu gece her yüzü bir eskiz sanatçısına anlatır gibi tarif et.
+510|Ton avı
+511|Bir renk seç ve iki dakikada çevrende onun beş farklı tonunu bul. Her tonu tam olarak adlandır.
+512|En küçük ayrıntı
+513|Herhangi bir odada bulabildiğin en küçük ayrıntıyı bul: bir çentik, bir saç teli, bir yazım hatası, bir çizik. Sonra daha küçüğünü bul.
+514|Deseni boz
+515|Çevrende bir deseni bozan üç şey bul: hizadan çıkmış bir fayans, ters duran bir kitap, farklı bir düğme.
+516|Kör harita
+517|Bugün gittiğin bir yerin kat planını hafızadan çiz: kapılar, pencereler, mobilyalar. Bir sonraki ziyarette kontrol et.
+518|Kalabalık sayımı
+519|Kalabalık bir yerde insan sayısını, {n} yaş altı oranını ve telefona bakanların oranını tahmin et. Sonra sayarak kontrol et.
+520|Sabahı yeniden kur
+521|Öğleden sonra bir arkadaşının ya da iş arkadaşının masasına ya da arabasına bak. İpuçlarından sabahını yeniden kur. Sonra uyup uymadığını sor.
+523|Hikâye ayrıntı kontrolü
+524|Biri sana bir hikâye anlattığında nerede zengin ayrıntı olduğuna ve nerede belirsizleştiğine dikkat et. Belirsiz kısım hakkında nazik bir soru sor.
+525|Sözler mi ton mu
+526|Birinin sözleriyle tonunun uyuşmadığı bir anı fark et ("İyiyim"). Ton ne söyledi?
+527|Doğa izcisi
+528|Bir parkta artık orada olmayan hayvanların ya da insanların izlerini bul: ayak izleri, ezilmiş otlar, kırıntılar, aşınmış yollar.
+530|Tam bir çıkarım
+531|Bir yabancı hakkında eksiksiz bir zincir yaz: Gerçek → Gerçek → Gerçek → Sonuç (yüzdeyle). En zayıf halkayı işaretle.
+532|Bir okumayı açıkla
+533|Bugün yaptığın bir çıkarımı birine anlat (ya da yaz), gerçeklerden sonuca adım adım. En zayıf halka nerede?
+534|Acemi
+535|Polis memuru
+537|Komiser yardımcısı
+539|Komiser
+541|Başkomiser
+542|Dedektif
+544|Danışman Dedektif
+546|Günlük çekirdek görevler
+547|Özel görevler
+548|Opsiyonel ekstralar
+549|Salon oyunları
+550|{n} + ★ başına {n}
+551|Görevler ve sandıklar
+552|Rozetler
+553|Çözülen okumalar
+554|Yakalanan müze ayrıntıları
+556|{n} salon oyunu oyna
+558|Herhangi bir oyunda ★★★ kazan
+560|Bugün {n} yıldız topla
+562|{n} farklı beceriden oyun oyna
+564|{n} opsiyonel ekstra yap
+565|{n} opsiyonel ekstra yap ve not yaz
+567|{n} çekirdek tatbikatın hepsini bitir
+569|{n} vaka dosyası çöz
+571|{n} hafıza oyunu oyna
+573|{n} insanlar ve sahneler oyunu oyna
+574|Herhangi bir oyunu Zor'da oyna
+575|Kişisel rekorlarından birini geç
+576|Bugünün {n} oyunluk antrenmanını bitir
+577|İlk atış
+578|Herhangi bir salon oyunu oyna
+579|Düzenli
+580|Salon faresi
+581|Makine
+582|Kâşif
+583|Her oyunu en az bir kez dene
+584|Yükselen yıldız
+585|{n} yıldız topla
+586|Takımyıldız
+587|Galaksi
+589|Pişkin
+590|Herhangi bir oyunda Zor'da ★★★ al
+591|Vaka çözücü
+592|Kapanan dosyalar
+593|Elementer
+594|Tek turda hiç kaçırmadan {n}+ vaka çöz
+596|Hafıza sarayı
+597|{n} kareli bir diziyi hatırla
+599|Üç adım geri
+600|{n}-back'te (Zor) %{n}+ puan al
+601|Demir frenler
+602|Git / Dur'da (Zor) DUR'a hiç dokunmadan bitir
+603|Yüz okuyucu
+604|Duygu flaşında Zor'da %{n}+
+605|Yıldız tanık
+606|Tanık %{n}
+607|Görev avcısı
+608|Bir günlük görevi tamamla
+609|Hazine
+610|Bir günde {n} günlük görevin hepsini tamamla
+612|Altın hafta
+613|Günlük sandığı {n} gün aç
+615|Saha çalışması
+616|İlk opsiyonel ekstranı yap
+617|Saha ajanı
+618|Saha mareşali
+619|Ev kuralları
+620|Kendi alışkanlığını oluştur
+622|Üst üste üç
+623|Çekirdek tatbikatlarda {n} günlük seri
+624|Tam hafta
+626|Galeri gözü
+627|{n} tablo kaydet
+629|Kalibre
+630|{n} tahmin ya da hipotezi sonuçlandır
+631|Gece kuşu
+632|{n}:{n}'den sonra bir oyun oyna
+633|Erkenci kuş
+634|{n}:{n}'den önce bir oyun oyna
+K|Quest done: {s} · +{n} XP|Görev tamam: {s} · +{n} XP
+636|🧰 Günlük sandık açıldı · +{n} XP
+K|{s} Badge: {s} · +{n} XP|{s} Rozet: {s} · +{n} XP
+638|Program
+639|Salon
+641|…ve {n} tane daha — Kupalar'a bak
+K|🎖️ Promoted: {s}!|🎖️ Terfi: {s}!
+643|Hızlı işlemler
+644|Hızlı işlemler (Ctrl+K)
+645|Ayarlar (S)
+646|Eller
+647|Kıyafet
+648|Duruş
+649|Konuşma
+650|Yüz
+651|Diğer
+652|Tablo tatbikatı
+653|İnsan kaydı
+654|Tahminler
+655|Akşam değerlendirmesi
+656|Temeller
+657|Önce gerçekler, sonra hikâyeler
+662|Çiçeği vazoya mı koyuyor, yoksa çıkarıyor mu? Nasıl anlıyorsun?
+663|Baz çizgisi
+664|Leighton'ın Mrs. James Guthrie tablosunda tablo tatbikatını yap. Sonra {n} dakikalık ön testi yap: bir yabancının herhangi bir sokak fotoğrafını seç ve {n} dakikada yazabildiğin her gözlemi yaz. O sayı senin baz çizgin.
+669|El odağı: sahnedeki her elin ne yaptığını listele.
+670|Her kişinin {2} gerçeğinden en az {1} tanesi ellerle ilgili olmalı: yüzükler, tırnaklar, nasırlar, mürekkep, yara izleri, saat, şeyleri nasıl tuttukları.
+675|Kıyafet odağı: her giysiyi ve durumunu listele — yıpranmış, yeni, düzeltilmiş, yersiz.
+676|Kıyafet ve ayakkabı
+677|Yıpranma desenlerini, oturuşu, neyin yeni neyin eski olduğunu, kaliteye karşı bakımı oku. Her kişi için günlük rutini hakkında bir hipotez kur.
+682|Duruş odağı: önce her kişinin duruşunu tarif et, sonra kimin kime tepki verdiğine karar ver.
+683|Baz çizgileri
+684|Sık gördüğün bir kişi seç. Normalde nasıl oturduğunu, konuştuğunu, hızını ve tepkilerini kaydet. Bundan sonra bir okuma ancak o baz çizgisinden bir değişimse sayılır.
+689|Her göz çiftini takip et. Kim kime bakıyor, kim başka yere bakıyor?
+690|Kelime dağarcığını, aksanı, jargonu ve insanların ne sorduğunu not et. Her kişinin mesleği ya da memleketi hakkında bir hipotez kur, sonra doğal bir şekilde sorarak kontrol et.
+694|İnsanlar hakkında bir şey söylemeden önce odadaki her nesneyi listele.
+695|Mekânlar
+696|Normal erişimin olan bir odayı, masayı, arabayı ya da çantayı incele. {n} gerçek listele, sonra sahibi hakkında olasılıklarıyla {n} çıkarım yap. Kontrol edebildiğini kontrol et.
+701|Beş kişi seç. Her biri kiminle seyahat ediyor ve bunu ne söylüyor?
+702|Son test ve puan
+703|{1} dakikalık testi yeni bir fotoğrafla tekrarla ve Gün {2} ile karşılaştır. Brier skorunu ve isabet oranını gözden geçir, sonra Hafta {4} için {3} ders yaz.

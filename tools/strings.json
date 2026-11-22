@@ -1,0 +1,5274 @@
+[
+ {
+  "k": "The commuter",
+  "f": "cases.js"
+ },
+ {
+  "k": "A man in a suit sits on the {n}:{n} train. His left trouser cuff is wet up to the ankle, the right is dry. His umbrella is folded and dry. Outside it stopped raining an hour ago.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What most likely happened?",
+  "f": "cases.js"
+ },
+ {
+  "k": "He stepped into a puddle with his left foot",
+  "f": "cases.js"
+ },
+ {
+  "k": "He walked in heavy rain",
+  "f": "cases.js"
+ },
+ {
+  "k": "He spilled a drink",
+  "f": "cases.js"
+ },
+ {
+  "k": "He came from a swimming pool",
+  "f": "cases.js"
+ },
+ {
+  "k": "Only one cuff is wet and the umbrella is dry, so it was not rain falling on him. A single wet ankle points to one foot going into standing water.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The pen marks",
+  "f": "cases.js"
+ },
+ {
+  "k": "A colleague has a smear of blue ink on the outer edge of her left hand, from the little finger down to the wrist. She is holding a fountain pen.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What does the smear suggest?",
+  "f": "cases.js"
+ },
+ {
+  "k": "She writes with her left hand",
+  "f": "cases.js"
+ },
+ {
+  "k": "She just refilled the pen",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is right-handed and tired",
+  "f": "cases.js"
+ },
+ {
+  "k": "She writes on a whiteboard",
+  "f": "cases.js"
+ },
+ {
+  "k": "A left-handed writer drags the side of the hand over fresh ink as it moves left to right. The smear sits exactly where the hand trails over the page.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The tan line",
+  "f": "cases.js"
+ },
+ {
+  "k": "A man's left wrist has a pale band of skin about {n} cm wide. He is not wearing a watch. The rest of his forearm is tanned.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Best conclusion?",
+  "f": "cases.js"
+ },
+ {
+  "k": "He usually wears a watch on that wrist and took it off recently",
+  "f": "cases.js"
+ },
+ {
+  "k": "He has a skin condition",
+  "f": "cases.js"
+ },
+ {
+  "k": "He never wears jewellery",
+  "f": "cases.js"
+ },
+ {
+  "k": "He works night shifts",
+  "f": "cases.js"
+ },
+ {
+  "k": "A sharp pale band the width of a strap means something covered the skin for a long time in the sun. Its absence now means it was removed recently.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Two coffees",
+  "f": "cases.js"
+ },
+ {
+  "k": "A woman sits alone at a café. In front of her: one empty cup with lipstick on the rim, one half-full cup with no marks, a folded newspaper on the other chair. She checks the door twice.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Most likely situation?",
+  "f": "cases.js"
+ },
+ {
+  "k": "Someone was with her and has stepped away",
+  "f": "cases.js"
+ },
+ {
+  "k": "She ordered two coffees for herself",
+  "f": "cases.js"
+ },
+ {
+  "k": "The waiter forgot to clear a table",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is waiting for her first date",
+  "f": "cases.js"
+ },
+ {
+  "k": "A second half-finished drink and an item placed on the other chair to hold it say someone else is coming back. Checking the door fits waiting for their return.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The keys",
+  "f": "cases.js"
+ },
+ {
+  "k": "A visitor puts his keys on the table: a car key with a Volvo logo, a small padlock key, and a large old-fashioned iron key. His fingertips are slightly stained green-brown, and there is soil under two nails.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Which hobby fits best?",
+  "f": "cases.js"
+ },
+ {
+  "k": "Gardening at an allotment or shed",
+  "f": "cases.js"
+ },
+ {
+  "k": "Car mechanics",
+  "f": "cases.js"
+ },
+ {
+  "k": "Painting",
+  "f": "cases.js,Painting.jsx"
+ },
+ {
+  "k": "Playing guitar",
+  "f": "cases.js"
+ },
+ {
+  "k": "Soil under the nails and plant-coloured staining point to handling plants. A padlock key and an old iron key fit a shed or allotment gate rather than a house.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The sleeve",
+  "f": "cases.js"
+ },
+ {
+  "k": "A man's jacket is worn shiny on the right sleeve from the wrist to the elbow, but not on the left. The right cuff is slightly frayed. He is right-handed.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What does the wear suggest?",
+  "f": "cases.js"
+ },
+ {
+  "k": "He spends long hours with his right forearm resting on a desk",
+  "f": "cases.js"
+ },
+ {
+  "k": "He carries a heavy bag on his right shoulder",
+  "f": "cases.js"
+ },
+ {
+  "k": "He rides a bicycle",
+  "f": "cases.js"
+ },
+ {
+  "k": "He bought the jacket second-hand",
+  "f": "cases.js"
+ },
+ {
+  "k": "Shine and fraying along the underside of the forearm come from rubbing on a hard surface. On the writing or mouse side, that means desk work.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The stranger's shoes",
+  "f": "cases.js"
+ },
+ {
+  "k": "A man in an expensive suit wears good leather shoes. The heels are worn down heavily on the outer edges, and there is fine pale dust in the welt. It has not rained in weeks.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Which conclusion is best supported?",
+  "f": "cases.js"
+ },
+ {
+  "k": "He walks a lot, and recently on a dusty or unpaved site",
+  "f": "cases.js"
+ },
+ {
+  "k": "He bought the shoes yesterday",
+  "f": "cases.js"
+ },
+ {
+  "k": "He drives everywhere",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is wearing borrowed shoes",
+  "f": "cases.js"
+ },
+ {
+  "k": "Heavy heel wear means many miles of walking in them. Pale dust packed into the welt in dry weather fits a construction site, gravel path or similar ground.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The interview",
+  "f": "cases.js"
+ },
+ {
+  "k": "A job candidate answers easy questions with long, relaxed answers and steady eye contact. When asked why he left his last job, he answers in one short sentence, touches his collar, and changes the subject to his skills.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What is the most defensible reading?",
+  "f": "cases.js"
+ },
+ {
+  "k": "That topic is uncomfortable for him — worth a gentle follow-up question",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is lying about his last job",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is nervous about the whole interview",
+  "f": "cases.js"
+ },
+ {
+  "k": "He was fired for misconduct",
+  "f": "cases.js"
+ },
+ {
+  "k": "The change from his own baseline marks a hot spot, but discomfort has many causes. The honest move is to ask more, not to conclude he is lying.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The ring",
+  "f": "cases.js"
+ },
+ {
+  "k": "A woman twists a ring on her right hand while talking. On her left ring finger there is a slight indentation and paler skin, but no ring.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Best supported conclusion?",
+  "f": "cases.js"
+ },
+ {
+  "k": "She wore a ring on that finger for a long time and recently stopped",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is engaged",
+  "f": "cases.js"
+ },
+ {
+  "k": "She has never been married",
+  "f": "cases.js"
+ },
+ {
+  "k": "She lost weight",
+  "f": "cases.js"
+ },
+ {
+  "k": "An indentation and pale skin need years of wear. Its absence now means a recent change; the reason (divorce, repair, work rule) is not something the clues decide.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The muddy dog",
+  "f": "cases.js"
+ },
+ {
+  "k": "A neighbour arrives with a lead in her hand but no dog. Her trainers are muddy to the laces, there are grass seeds on her leggings and she is out of breath.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Most likely?",
+  "f": "cases.js"
+ },
+ {
+  "k": "Her dog ran off in a field and she is looking for it",
+  "f": "cases.js"
+ },
+ {
+  "k": "She has just come back from a gym",
+  "f": "cases.js"
+ },
+ {
+  "k": "She sold her dog",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is going to buy a dog",
+  "f": "cases.js"
+ },
+ {
+  "k": "An empty lead, fresh field mud and seeds, and breathlessness together fit chasing a loose dog through grass. Each clue alone would be weak; together they converge.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The receipt",
+  "f": "cases.js"
+ },
+ {
+  "k": "A receipt on the floor of a car: two large coffees, one hot chocolate, three croissants, {n}:{n}, at a motorway service station {n} km from the city.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What does it most suggest?",
+  "f": "cases.js"
+ },
+ {
+  "k": "An early long drive, probably two adults and a child",
+  "f": "cases.js"
+ },
+ {
+  "k": "A business lunch",
+  "f": "cases.js"
+ },
+ {
+  "k": "Someone living near the motorway",
+  "f": "cases.js"
+ },
+ {
+  "k": "A late-night snack",
+  "f": "cases.js"
+ },
+ {
+  "k": "Morning time and a service station far away mean a long early drive. Two coffees plus a hot chocolate and three croissants suggest three people, one likely a child.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The handshake",
+  "f": "cases.js"
+ },
+ {
+  "k": "A man has hard calluses at the base of the fingers on both palms, short nails, and a faint smell of chalk. His forearms are thick but his shirt is tidy and expensive.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Which activity fits best?",
+  "f": "cases.js"
+ },
+ {
+  "k": "Climbing or weightlifting as a regular hobby",
+  "f": "cases.js"
+ },
+ {
+  "k": "Manual labour as his main job",
+  "f": "cases.js"
+ },
+ {
+  "k": "Playing piano",
+  "f": "cases.js"
+ },
+ {
+  "k": "Long-distance running",
+  "f": "cases.js"
+ },
+ {
+  "k": "Calluses at the finger base and chalk point to gripping a bar or holds. The expensive tidy clothes make a hobby more likely than a manual job — but keep both open.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The flat",
+  "f": "cases.js"
+ },
+ {
+  "k": "In a rented flat: one toothbrush, a man's razor, a women's cardigan on the chair, two wine glasses in the sink, one plate. The bed is made only on one side.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What is the most careful conclusion?",
+  "f": "cases.js"
+ },
+ {
+  "k": "One man lives here; a woman visited recently",
+  "f": "cases.js"
+ },
+ {
+  "k": "A couple lives here",
+  "f": "cases.js"
+ },
+ {
+  "k": "A woman lives here alone",
+  "f": "cases.js"
+ },
+ {
+  "k": "Nobody lives here",
+  "f": "cases.js"
+ },
+ {
+  "k": "One toothbrush and one plate say one resident; the razor says male. The cardigan and second glass show a guest. A resident partner would leave more traces than one item.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The phone",
+  "f": "cases.js"
+ },
+ {
+  "k": "A man's phone screen has a spider crack in the bottom left corner. The case is new and still has the plastic film on the back.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Most likely sequence?",
+  "f": "cases.js"
+ },
+ {
+  "k": "He dropped and cracked it, then bought a case",
+  "f": "cases.js"
+ },
+ {
+  "k": "He bought it second-hand already cracked",
+  "f": "cases.js"
+ },
+ {
+  "k": "The case cracked the screen",
+  "f": "cases.js"
+ },
+ {
+  "k": "He never uses a case",
+  "f": "cases.js"
+ },
+ {
+  "k": "A brand-new case on an already-damaged phone is the classic order: damage first, protection after. Second-hand is possible but less likely with fresh film.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The traveller",
+  "f": "cases.js"
+ },
+ {
+  "k": "At the airport a woman wears a down jacket though it is {n} °C. Her luggage tag shows a flight from Oslo. Her lips are chapped and her face is red only on the cheeks and nose.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What do the clues add up to?",
+  "f": "cases.js"
+ },
+ {
+  "k": "She just arrived from somewhere cold, likely with snow or skiing",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is ill with a fever",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is going to Oslo",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is sunburnt from a beach",
+  "f": "cases.js"
+ },
+ {
+  "k": "The jacket and the Oslo tag fit a cold origin. Redness only on exposed high points plus chapped lips fit wind and snow glare more than a beach tan.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The empty desk",
+  "f": "cases.js"
+ },
+ {
+  "k": "A coworker's desk: photos removed (clean rectangles on the dusty shelf), drawer empty, plant still there and watered. Chair pushed in. Calendar shows meetings next week.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Best reading?",
+  "f": "cases.js"
+ },
+ {
+  "k": "Something is changing but not finished — e.g. moving desks soon, not already gone",
+  "f": "cases.js"
+ },
+ {
+  "k": "He quit yesterday",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is on holiday",
+  "f": "cases.js"
+ },
+ {
+  "k": "He was fired today",
+  "f": "cases.js"
+ },
+ {
+  "k": "Personal items cleared shows a planned move, but a watered plant and future meetings mean he is still active. Jumping to \"quit\" ignores the evidence against it.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The tea",
+  "f": "cases.js"
+ },
+ {
+  "k": "You visit a friend. Her tea mug is full, cold and has a skin on top. The TV remote is in her hand and the TV is off. Her eyes are slightly red.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What is the gentlest, best-supported read?",
+  "f": "cases.js"
+ },
+ {
+  "k": "She has been sitting lost in thought for a while; worth asking how she is",
+  "f": "cases.js"
+ },
+ {
+  "k": "She does not like tea",
+  "f": "cases.js"
+ },
+ {
+  "k": "She has an eye infection",
+  "f": "cases.js"
+ },
+ {
+  "k": "She just woke up",
+  "f": "cases.js"
+ },
+ {
+  "k": "A cold, untouched drink means time passed without her noticing. With red eyes, that fits being upset or absorbed — a reason to ask, not to diagnose.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The bicycle",
+  "f": "cases.js"
+ },
+ {
+  "k": "A man in office clothes has a light grease mark on the inside of his right trouser leg above the ankle, and his right trouser hem is slightly rolled.",
+  "f": "cases.js"
+ },
+ {
+  "k": "He cycled to work",
+  "f": "cases.js"
+ },
+ {
+  "k": "He fixed a car",
+  "f": "cases.js"
+ },
+ {
+  "k": "He works in a kitchen",
+  "f": "cases.js"
+ },
+ {
+  "k": "He tripped on the stairs",
+  "f": "cases.js"
+ },
+ {
+  "k": "A chain sits on the right side of most bicycles. A grease mark on the inner right calf and a rolled hem are the classic cyclist pair.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The note",
+  "f": "cases.js"
+ },
+ {
+  "k": "An anonymous typed note says: \"I seen what you done last summer.\" The paper is expensive watermarked stationery and the typing is perfectly aligned with no errors elsewhere.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What is worth suspecting?",
+  "f": "cases.js"
+ },
+ {
+  "k": "The bad grammar may be deliberate — the writer may be educated and disguising it",
+  "f": "cases.js"
+ },
+ {
+  "k": "The writer is certainly uneducated",
+  "f": "cases.js"
+ },
+ {
+  "k": "It was written by a child",
+  "f": "cases.js"
+ },
+ {
+  "k": "The note is a joke",
+  "f": "cases.js"
+ },
+ {
+  "k": "Expensive paper and clean typing clash with the dialect errors. When clues conflict, one of them may be planted — keep that hypothesis and test it.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The dinner guest",
+  "f": "cases.js"
+ },
+ {
+  "k": "At dinner a guest leaves the meat untouched but eats the vegetables, refuses the gravy, and asks whether the soup was made with stock. He eats the fish course happily.",
+  "f": "cases.js"
+ },
+ {
+  "k": "He avoids meat but eats fish (pescatarian)",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is vegan",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is not hungry",
+  "f": "cases.js"
+ },
+ {
+  "k": "He dislikes the host's cooking",
+  "f": "cases.js"
+ },
+ {
+  "k": "Refusing meat, gravy and meat stock while eating fish fits a pescatarian. A vegan would refuse the fish too.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The parking ticket",
+  "f": "cases.js"
+ },
+ {
+  "k": "A car has three parking tickets under the wiper with dates on three consecutive days. Its windscreen is covered in a layer of yellow pollen except where the wipers swept.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The car has not been moved for days; the owner is away",
+  "f": "cases.js"
+ },
+ {
+  "k": "The owner parks there every day on purpose",
+  "f": "cases.js"
+ },
+ {
+  "k": "The car was just stolen",
+  "f": "cases.js"
+ },
+ {
+  "k": "The car belongs to a traffic warden",
+  "f": "cases.js"
+ },
+ {
+  "k": "Tickets on consecutive days plus an undisturbed pollen layer mean nobody has used the car. The swept arc comes from the last time it was driven in rain or wiped.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The meeting",
+  "f": "cases.js"
+ },
+ {
+  "k": "In a meeting the boss says \"Any objections?\" Three people say nothing. One of them, whose baseline is chatty and animated, has his arms crossed, lips pressed, and his feet pointed at the door.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What is the most useful conclusion?",
+  "f": "cases.js"
+ },
+ {
+  "k": "He likely disagrees or wants out — ask him privately",
+  "f": "cases.js"
+ },
+ {
+  "k": "He agrees with the plan",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is cold",
+  "f": "cases.js"
+ },
+ {
+  "k": "He is planning to resign",
+  "f": "cases.js"
+ },
+ {
+  "k": "Silence from someone who is normally talkative, plus compressed lips and an exit-oriented stance, is a cluster of change. It justifies a question, not a verdict.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The bookshelf",
+  "f": "cases.js"
+ },
+ {
+  "k": "A study's shelves are dusty everywhere except one row of thick law textbooks, which are dust-free and have coloured tabs. A coffee ring sits on the newest one.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What does this tell you?",
+  "f": "cases.js"
+ },
+ {
+  "k": "Someone is actively studying law right now",
+  "f": "cases.js"
+ },
+ {
+  "k": "The owner is a retired lawyer",
+  "f": "cases.js"
+ },
+ {
+  "k": "The shelves were just cleaned",
+  "f": "cases.js"
+ },
+ {
+  "k": "The books are decorative",
+  "f": "cases.js"
+ },
+ {
+  "k": "Only the used books stay dust-free. Fresh tabs and a coffee ring on the newest edition point to current study, not a past career.",
+  "f": "cases.js"
+ },
+ {
+  "k": "The voicemail",
+  "f": "cases.js"
+ },
+ {
+  "k": "A voicemail: a woman says she is \"at home, all evening\". In the background you hear a train announcement and the beep of closing doors.",
+  "f": "cases.js"
+ },
+ {
+  "k": "What should you conclude?",
+  "f": "cases.js"
+ },
+ {
+  "k": "Her words and the background conflict — she was likely not at home when recording",
+  "f": "cases.js"
+ },
+ {
+  "k": "She lives inside a station",
+  "f": "cases.js"
+ },
+ {
+  "k": "The phone added noise",
+  "f": "cases.js"
+ },
+ {
+  "k": "She is definitely lying about everything",
+  "f": "cases.js"
+ },
+ {
+  "k": "A train announcement and door beeps contradict \"at home\". That is one clear inconsistency to ask about — it does not prove everything else she said is false.",
+  "f": "cases.js"
+ },
+ {
+  "k": "Optional extras · +",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "XP each",
+  "f": "Extras.jsx,Trophies.jsx"
+ },
+ {
+  "k": "— do any, all, or none",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Shuffle the ones not done",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "New extras dealt — finished ones kept",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "ex-row {n}",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "+{n} XP · {n}",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Mine",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "What did you notice? (optional)",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "/day/{n}/{n}",
+  "f": "Extras.jsx,Palette.jsx,Home.jsx,Week.jsx"
+ },
+ {
+  "k": "Open in today's page",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Close list",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Browse all {n}",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "+ My own habit",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "e.g. Describe {n} strangers' shoes on the bus",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "How (optional)",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Saved to your extras",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Save and add to today",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "All",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "chip {n}",
+  "f": "Extras.jsx,ui.jsx"
+ },
+ {
+  "k": "Added to today",
+  "f": "Extras.jsx,Palette.jsx"
+ },
+ {
+  "k": "Add",
+  "f": "Extras.jsx,ui.jsx"
+ },
+ {
+  "k": "Delete",
+  "f": "Extras.jsx,Logs.jsx"
+ },
+ {
+  "k": "Nothing here yet.",
+  "f": "Extras.jsx,Logs.jsx"
+ },
+ {
+  "k": "Rank ·",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "XP",
+  "f": "Extras.jsx,Gym.jsx"
+ },
+ {
+  "k": "{n} XP to {n}",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Top rank reached",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "Ladder",
+  "f": "Extras.jsx"
+ },
+ {
+  "k": "English",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Français",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Español",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Italiano",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Türkçe",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "French",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Spanish",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Italian",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Turkish",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "EN",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "FR",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "ES",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "IT",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "TR",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Translate",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Dictionary",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Grammar",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Conjugate",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "claude-haiku-{n}-{n}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Fast",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "claude-sonnet-{n}-{n}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Best",
+  "f": "Lexicon.jsx,Stats.jsx"
+ },
+ {
+  "k": "You are a precise multilingual language assistant (English, French, Spanish, Italian, Turkish). Reply with ONE JSON object only — no markdown fences, no text outside the JSON. Write all explanations and notes in {n}.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "{n} Translate the user's text from {n} into {n}. Keep meaning, tone and register; sound natural to a native speaker. JSON shape: {\"translation\": string, \"alternatives\": [{\"label\": string (e.g. \"more formal\", \"casual\"), \"text\": string}] ({n}-{n} items), \"notes\": [string] ({n}-{n} short notes on idioms, register or false friends)}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "{n} The user gives a word or short expression in {n}. Give its dictionary entry with meanings in {n}. JSON shape: {\"headword\": string, \"pos\": string, \"gender\": string or null (for nouns in French/Spanish/Italian: \"m\"/\"f\"), \"pronunciation\": string (IPA if known), \"senses\": [{\"meaning\": string (in {n}), \"examples\": [{\"src\": string (sentence in {n}), \"tgt\": string (its {n} translation)}]}] ({n}-{n} senses, {n}-{n} examples each), \"synonyms\": [string] (in {n}), \"notes\": [string]}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "{n} The user wrote a text in {n}. Correct spelling, grammar, agreement, accents, verb tenses and word choice; keep their meaning and style. If it is already correct, return it unchanged with an empty changes list. JSON shape: {\"corrected\": string, \"changes\": [{\"from\": string, \"to\": string, \"why\": string (short rule, in {n})}], \"verdict\": string (one short sentence in {n})}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "{n} The user gives a verb (in any language). Conjugate the corresponding {n} verb. If the input is not {n}, pick the most common {n} equivalent. Include the main tenses a learner needs for {n} (French: présent, passé composé, imparfait, futur simple, conditionnel présent, subjonctif présent, impératif; Spanish: presente, pretérito indefinido, pretérito imperfecto, futuro, condicional, presente de subjuntivo, imperativo; Italian: presente, passato prossimo, imperfetto, futuro semplice, condizionale presente, congiuntivo presente, imperativo; English: present simple, past simple, present perfect, future, conditional; Turkish: şimdiki zaman, geniş zaman, görülen geçmiş zaman, gelecek zaman, dilek-şart, emir). JSON shape: {\"infinitive\": string, \"translation\": string (meaning in {n}), \"auxiliary\": string or null, \"participle\": string or null, \"tenses\": [{\"name\": string, \"forms\": [{\"person\": string, \"form\": string}]}], \"notes\": [string] (irregularities, in {n})}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "POST",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "HTTP {n}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "en-GB",
+  "f": "Lexicon.jsx,store.js"
+ },
+ {
+  "k": "fr-FR",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "es-ES",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "it-IT",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "tr-TR",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "speechSynthesis",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Copied",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Listen",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Copy",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Synonyms:",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Corrected",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "No mistakes found.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Auxiliary:",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "· Participle:",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Type {n} text to translate into {n}…",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "A {n} word or expression…",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Write in {n} — I'll correct it…",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "A verb (e.g. aller, tener, andare, gitmek, to go)…",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Your API key was rejected. Check it in the key settings.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Rate limit reached — wait a moment and try again.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Claude API error: {n}",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "No connection to the Claude API. Check your internet and try again.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Open translator",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Aa",
+  "f": "Lexicon.jsx,Gym.jsx"
+ },
+ {
+  "k": "AI language desk",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Lexicon",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "History",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Settings",
+  "f": "Lexicon.jsx,Palette.jsx,main.jsx,More.jsx"
+ },
+ {
+  "k": "Close",
+  "f": "Lexicon.jsx,PaintingView.jsx"
+ },
+ {
+  "k": "Claude API key",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Stored only on this device and never included in backups. Create one in the Claude Console (platform.claude.com) → API keys.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "•••• saved — paste to replace",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "sk-ant-…",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "API key saved",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Save",
+  "f": "Lexicon.jsx,Day.jsx"
+ },
+ {
+  "k": "Key removed",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Remove key",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Model",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "seg {n}",
+  "f": "Lexicon.jsx,ui.jsx,Gym.jsx,More.jsx,Predict.jsx"
+ },
+ {
+  "k": "Explanations in",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "tab {n}",
+  "f": "Lexicon.jsx,Logs.jsx"
+ },
+ {
+  "k": "Swap",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Correct my",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Conjugate in",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Enter",
+  "f": "Lexicon.jsx,Palette.jsx,ui.jsx,Gym.jsx,GymMore.jsx,GymPlus.jsx"
+ },
+ {
+  "k": "Clear",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Thinking…",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Look up",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Correct",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Add your Claude API key once (⚙) to start.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Add key",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Recent",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Nothing yet.",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "Clear history",
+  "f": "Lexicon.jsx"
+ },
+ {
+  "k": "?width={n}",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "% · pinch or double-tap",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "pv {n} {n}",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "Loading painting…",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "Couldn't load the painting",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "Check your connection, then tap to retry.",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "Zoom",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "Public domain · Wikimedia Commons",
+  "f": "PaintingView.jsx"
+ },
+ {
+  "k": "/drill/{n}/{n}/{n}",
+  "f": "Palette.jsx,Day.jsx,Home.jsx"
+ },
+ {
+  "k": "Today's assignment",
+  "f": "Palette.jsx,Day.jsx"
+ },
+ {
+  "k": "Workout: {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "/gym/{n}/w",
+  "f": "Palette.jsx,Gym.jsx,Home.jsx"
+ },
+ {
+  "k": "All done today — review your stats",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Theme: {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Next up: {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Today",
+  "f": "Palette.jsx,main.jsx"
+ },
+ {
+  "k": "Program — weeks & days",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Gym — observation games",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Logs",
+  "f": "Palette.jsx,main.jsx,Logs.jsx"
+ },
+ {
+  "k": "Stats",
+  "f": "Palette.jsx,main.jsx,Stats.jsx"
+ },
+ {
+  "k": "Guide — why it works",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Open today: Day {n} · {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Start: {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Open reads to resolve",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Start today's gym workout ({n} games)",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Trophies — badges, quests, stars",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Game sounds on / off",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Sounds off",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Sounds on",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Today's optional extras",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Shuffle today's optional extras",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "New extras dealt",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Random gym game",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "/gym/{n}",
+  "f": "Palette.jsx,Gym.jsx,Stats.jsx,Trophies.jsx"
+ },
+ {
+  "k": "Gym: {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Extra: {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Lexicon — translate / dictionary / grammar / conjugate",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Switch theme (dark / light / system)",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Backup & restore",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Keyboard shortcuts",
+  "f": "Palette.jsx,More.jsx"
+ },
+ {
+  "k": "Type a command…",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "ArrowDown",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "ArrowUp",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Escape",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "pal-item {n}",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "{n}px",
+  "f": "Palette.jsx,Gym.jsx,GymMore.jsx,GymPlus.jsx,More.jsx"
+ },
+ {
+  "k": "No matching command.",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Ctrl + K or /",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Command palette",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Next up (first unfinished task)",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Today · Program · Gym · Logs · Stats",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Guide / Settings",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Lexicon (translator, dictionary…)",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Switch theme",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Today's gym workout",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Trophies (badges, quests, stars)",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "In N-back / Go-No-go: answer",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Gym: play again (on a result screen)",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Space",
+  "f": "Palette.jsx,index.js,week1.js"
+ },
+ {
+  "k": "Start / pause the timer",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Focus mode for the timer",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Ctrl + Enter",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Main button on the screen (save, next…)",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Esc",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Close panel / go back",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "This list",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "{n}px {n}px {n}px",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "Shortcuts work when you are not typing in a box. On the phone, use the ⚡ button on the Today screen.",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "INPUT",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "TEXTAREA",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "SELECT",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "[data-primary], .btn.primary",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": ".lx-sheet, .viewer, .focus-timer",
+  "f": "Palette.jsx"
+ },
+ {
+  "k": "(prefers-reduced-motion: reduce)",
+  "f": "fx.js"
+ },
+ {
+  "k": "#f{n}cf{n}e",
+  "f": "fx.js"
+ },
+ {
+  "k": "#{n}cc{n}b{n}",
+  "f": "fx.js,Gym.jsx"
+ },
+ {
+  "k": "#{n}fcf{n}f",
+  "f": "fx.js,Gym.jsx"
+ },
+ {
+  "k": "currentColor",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Back",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "card {n} {n}",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "stroke-dasharray .{n}s ease",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Pause",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Start",
+  "f": "ui.jsx,Gym.jsx"
+ },
+ {
+  "k": "Exit focus",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Space = start/pause · F or tap = exit",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "timer {n} {n}",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Start / pause (Space)",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Focus mode",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Focus mode (F)",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Reset",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Add a plain fact…",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "count {n}",
+  "f": "ui.jsx,Day.jsx,Painting.jsx"
+ },
+ {
+  "k": "Remove",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Hypothesis, e.g. works in finance",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Add hypothesis",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Right",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Wrong",
+  "f": "ui.jsx"
+ },
+ {
+  "k": "Eyes",
+  "f": "extras.js"
+ },
+ {
+  "k": "People",
+  "f": "extras.js,Logs.jsx"
+ },
+ {
+  "k": "Memory",
+  "f": "extras.js"
+ },
+ {
+  "k": "Places",
+  "f": "extras.js"
+ },
+ {
+  "k": "Reasoning",
+  "f": "extras.js"
+ },
+ {
+  "k": "Hands & body",
+  "f": "extras.js"
+ },
+ {
+  "k": "Voice & words",
+  "f": "extras.js"
+ },
+ {
+  "k": "shoes{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Five pairs of shoes",
+  "f": "extras.js"
+ },
+ {
+  "k": "Look only at the shoes of five strangers. For each, note wear, cleanliness and one guess about their day. Keep the guess separate from what you saw.",
+  "f": "extras.js"
+ },
+ {
+  "k": "hands{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Three pairs of hands",
+  "f": "extras.js"
+ },
+ {
+  "k": "Study three people's hands: calluses, nails, rings, ink, tan lines, scars. Write what each pair suggests about work or habits.",
+  "f": "extras.js"
+ },
+ {
+  "k": "room{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Room in {n} seconds",
+  "f": "extras.js"
+ },
+ {
+  "k": "Enter a room you don't know well, look for {n} s, leave, and list everything you remember. Go back and check what you missed.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Exits and corners",
+  "f": "extras.js"
+ },
+ {
+  "k": "In every new place today, find every exit and where you'd sit to see the whole room. Say them to yourself within {n} s.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Three plates, one hour",
+  "f": "extras.js"
+ },
+ {
+  "k": "Memorise three licence plates you pass. One hour later, write them down without looking.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Café story",
+  "f": "extras.js"
+ },
+ {
+  "k": "Pick one table at a café or on transit. Watch for five minutes and write who they are to each other and why. Mark each clue you used.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Coat colours",
+  "f": "extras.js"
+ },
+ {
+  "k": "For the next {n} people you pass, name the coat colour in your head the moment you see them. Speed first, then accuracy.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Baseline a friend",
+  "f": "extras.js"
+ },
+ {
+  "k": "During a relaxed chat, note one person's normal: how fast they speak, how much they move their hands, where they look. Only baseline — no reading.",
+  "f": "extras.js"
+ },
+ {
+  "k": "What changed?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Photograph a busy street or shelf. Come back in an hour and spot what is different before comparing with the photo.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Sound map",
+  "f": "extras.js"
+ },
+ {
+  "k": "Close your eyes for two minutes somewhere public. List every sound and where it came from. Try to identify one person only by voice.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Phone grip",
+  "f": "extras.js"
+ },
+ {
+  "k": "Notice how five people hold their phones: one hand or two, thumb or finger, case or no case, screen cracks. What could each say about them?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Gait reading",
+  "f": "extras.js"
+ },
+ {
+  "k": "Watch three people walk. Note speed, stride, arm swing, where their eyes go. Guess: in a hurry, tired, at ease? Then look for confirming clues.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Read a desk",
+  "f": "extras.js"
+ },
+ {
+  "k": "Look at a desk, car interior or bag (yours or with permission). Describe its owner using only what you see. Write three facts and two inferences.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Name + feature",
+  "f": "extras.js"
+ },
+ {
+  "k": "For each new person you meet today, link their name to one distinctive feature. Recall all names tonight.",
+  "f": "extras.js"
+ },
+ {
+  "k": "One-glance list",
+  "f": "extras.js"
+ },
+ {
+  "k": "Glance at a menu, sign or receipt for {n} seconds. Look away and recall as many items and prices as you can.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Argue the other side",
+  "f": "extras.js"
+ },
+ {
+  "k": "Take one inference you made today. Write the best alternative explanation for the same clues and what would tell them apart.",
+  "f": "extras.js"
+ },
+ {
+  "k": "predict{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Three tiny predictions",
+  "f": "extras.js"
+ },
+ {
+  "k": "Make three small predictions with a % (Will the bus be late? Will she order coffee?). Check them later today.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Where are they from?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Listen to one stranger's accent and word choice. Guess region or background, and the cues behind the guess. Only check if it comes up naturally.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Wear patterns",
+  "f": "extras.js"
+ },
+ {
+  "k": "Find wear on clothing: shiny elbows, faded knees, stretched pockets, a sleeve worn on one side. What repeated action made it?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Colour count",
+  "f": "extras.js"
+ },
+ {
+  "k": "In one minute, count every red object in view. Then switch to blue. Notice how much you missed before you were looking.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Draw your route",
+  "f": "extras.js"
+ },
+ {
+  "k": "Tonight, sketch a route you walked today with the shops, signs and landmarks you remember. Check it next time.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Watch the feet",
+  "f": "extras.js"
+ },
+ {
+  "k": "In a conversation, notice where the other person's feet point. Toward you, the door, someone else? Does it change when the topic does?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Listen for the change",
+  "f": "extras.js"
+ },
+ {
+  "k": "In one conversation, notice when someone's speed, pitch or detail level changes. Ask yourself what topic triggered it — don't conclude it means lying.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Silent video",
+  "f": "extras.js"
+ },
+ {
+  "k": "Watch {n} minutes of a talk show or interview with the sound off. Write what you think each person feels, then rewatch with sound.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Read a car",
+  "f": "extras.js"
+ },
+ {
+  "k": "Look at a parked car: stickers, dents, child seat, tidiness, parking permit, mud. Write a {n}-line owner profile.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Fact vs story audit",
+  "f": "extras.js"
+ },
+ {
+  "k": "Re-read today's notes and underline every sentence that is an inference, not a fact. Count them. Aim to keep facts first.",
+  "f": "extras.js"
+ },
+ {
+  "k": "One object, ten facts",
+  "f": "extras.js"
+ },
+ {
+  "k": "Pick an everyday object (a mug, a key). Write ten observable facts about it in three minutes. No guesses.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Read the queue",
+  "f": "extras.js"
+ },
+ {
+  "k": "While waiting in line, rank the people by how impatient they are, using only body cues. What were the cues?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Yesterday's strangers",
+  "f": "extras.js"
+ },
+ {
+  "k": "Without notes, describe three strangers you saw yesterday: clothing, age, what they carried. How much is left?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Other senses",
+  "f": "extras.js"
+ },
+ {
+  "k": "Walk into a place and name what you smell, the temperature and the light before you look at anything else.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Which wrist?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Note which wrist people wear watches on and which hand they use for their phone or pen. Left-handers are often revealed this way.",
+  "f": "extras.js"
+ },
+ {
+  "k": "What's in the bag?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Pick three people carrying bags. From shape, wear and how they hold it, guess one thing inside each. Note the clue for every guess.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Glasses and screens",
+  "f": "extras.js"
+ },
+ {
+  "k": "Notice who squints, who holds their phone far away, who has marks on the nose from glasses. What does each suggest about their eyesight or work?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Who is late?",
+  "f": "extras.js"
+ },
+ {
+  "k": "At a station or crossing, pick the three people most in a hurry. List the cues: pace, checking time, phone, route choice.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Read a pair",
+  "f": "extras.js"
+ },
+ {
+  "k": "Watch two people talking. Who leads the conversation? Who mirrors whom? Are they colleagues, friends, family, a couple? Write the clues.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Handwriting look",
+  "f": "extras.js"
+ },
+ {
+  "k": "Look at a handwritten note or sign. Pressure, slant, neatness, pen type. What can you infer and what is only a guess?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Read a kitchen",
+  "f": "extras.js"
+ },
+ {
+  "k": "In a kitchen (yours or a friend's), find three clues about how the owner really eats — not what they would say.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Shop detective",
+  "f": "extras.js"
+ },
+ {
+  "k": "In a shop, guess which items sell best from gaps on the shelves, worn floor paths and what is placed at eye level.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Count the fillers",
+  "f": "extras.js"
+ },
+ {
+  "k": "In one conversation, count the \"um\", \"like\", \"you know\". When did they increase? What topic was it?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Open questions only",
+  "f": "extras.js"
+ },
+ {
+  "k": "In one chat, ask only open questions (how, what, tell me about) for five minutes. Notice how much more you learn.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Work backwards",
+  "f": "extras.js"
+ },
+ {
+  "k": "Pick an ordinary scene (a broken cup, a crowded bin). Write three different stories that could have produced it.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Put a number on it",
+  "f": "extras.js"
+ },
+ {
+  "k": "Make one inference about a stranger today and give it a %. Write down what would raise or lower that %.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Catch a first impression",
+  "f": "extras.js"
+ },
+ {
+  "k": "Notice the first thing you assumed about someone today. Write it, then list three facts that do not fit it.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Posture copy",
+  "f": "extras.js"
+ },
+ {
+  "k": "In a friendly chat, notice whether the other person copies your posture or you copy theirs. Who started it?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Real or polite smile",
+  "f": "extras.js"
+ },
+ {
+  "k": "Watch smiles today. Do the eyes crinkle, or only the mouth moves? Note when each kind happens.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Hands in conversation",
+  "f": "extras.js"
+ },
+ {
+  "k": "Watch where someone's hands go when they talk about something easy vs. something difficult. Pockets, face, objects?",
+  "f": "extras.js"
+ },
+ {
+  "k": "kim{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Pocket Kim's game",
+  "f": "extras.js"
+ },
+ {
+  "k": "Empty your pockets or bag onto a table, look for {n} seconds, cover it and list everything. Then check.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Window memory",
+  "f": "extras.js"
+ },
+ {
+  "k": "Look out of a window for {n} seconds. Turn away and describe it: cars, people, signs, weather. Turn back and score yourself.",
+  "f": "extras.js"
+ },
+ {
+  "k": "faces{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Three faces tonight",
+  "f": "extras.js"
+ },
+ {
+  "k": "Pick three strangers today and memorise one face each in detail. Tonight, describe each face as if for a sketch artist.",
+  "f": "extras.js"
+ },
+ {
+  "k": "colours{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Shade hunt",
+  "f": "extras.js"
+ },
+ {
+  "k": "Pick one colour and find five different shades of it around you in two minutes. Name each shade precisely.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Smallest detail",
+  "f": "extras.js"
+ },
+ {
+  "k": "In any room, find the smallest detail you can: a chip, a hair, a typo, a scratch. Then find a smaller one.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Break the pattern",
+  "f": "extras.js"
+ },
+ {
+  "k": "Find three things around you that break a pattern: one tile out of line, one book upside down, one odd button.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Blind map",
+  "f": "extras.js"
+ },
+ {
+  "k": "Draw the floor plan of a place you visited today from memory: doors, windows, furniture. Check it next visit.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Crowd census",
+  "f": "extras.js"
+ },
+ {
+  "k": "In a busy place, estimate the number of people, the share under {n}, and the share on phones. Then count to check.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Reconstruct the morning",
+  "f": "extras.js"
+ },
+ {
+  "k": "Look at a friend's or colleague's desk or car in the afternoon. Reconstruct their morning from the clues. Ask later if it fits.",
+  "f": "extras.js"
+ },
+ {
+  "k": "detail{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "Story detail check",
+  "f": "extras.js"
+ },
+ {
+  "k": "When someone tells you a story, notice where it has rich detail and where it goes vague. Ask one gentle question about the vague part.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Words vs. tone",
+  "f": "extras.js"
+ },
+ {
+  "k": "Notice one moment when someone's words and tone did not match (\"I'm fine\"). What did the tone say?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Nature tracker",
+  "f": "extras.js"
+ },
+ {
+  "k": "In a park, find signs of animals or people who are no longer there: footprints, trampled grass, crumbs, worn paths.",
+  "f": "extras.js"
+ },
+ {
+  "k": "deduce{n}",
+  "f": "extras.js"
+ },
+ {
+  "k": "One full deduction",
+  "f": "extras.js"
+ },
+ {
+  "k": "Write one complete chain about a stranger: Fact → Fact → Fact → Conclusion (with %). Mark the weakest link.",
+  "f": "extras.js"
+ },
+ {
+  "k": "Explain one read",
+  "f": "extras.js"
+ },
+ {
+  "k": "Tell someone (or write) one deduction you made today, step by step from facts to conclusion. Where is the weakest link?",
+  "f": "extras.js"
+ },
+ {
+  "k": "Recruit",
+  "f": "extras.js"
+ },
+ {
+  "k": "Constable",
+  "f": "extras.js"
+ },
+ {
+  "k": "II",
+  "f": "extras.js"
+ },
+ {
+  "k": "Sergeant",
+  "f": "extras.js"
+ },
+ {
+  "k": "III",
+  "f": "extras.js"
+ },
+ {
+  "k": "Inspector",
+  "f": "extras.js"
+ },
+ {
+  "k": "IV",
+  "f": "extras.js"
+ },
+ {
+  "k": "Chief Inspector",
+  "f": "extras.js"
+ },
+ {
+  "k": "Detective",
+  "f": "extras.js"
+ },
+ {
+  "k": "VI",
+  "f": "extras.js"
+ },
+ {
+  "k": "Consulting Detective",
+  "f": "extras.js"
+ },
+ {
+  "k": "VII",
+  "f": "extras.js"
+ },
+ {
+  "k": "Daily core tasks",
+  "f": "extras.js"
+ },
+ {
+  "k": "Special tasks",
+  "f": "extras.js"
+ },
+ {
+  "k": "Optional extras",
+  "f": "extras.js,Day.jsx"
+ },
+ {
+  "k": "Gym games",
+  "f": "extras.js"
+ },
+ {
+  "k": "{n} + {n} per ★",
+  "f": "extras.js"
+ },
+ {
+  "k": "Quests & chests",
+  "f": "extras.js"
+ },
+ {
+  "k": "Badges",
+  "f": "extras.js"
+ },
+ {
+  "k": "Resolved reads",
+  "f": "extras.js"
+ },
+ {
+  "k": "Museum details caught",
+  "f": "extras.js"
+ },
+ {
+  "k": "play{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Play {n} gym games",
+  "f": "game.js"
+ },
+ {
+  "k": "star{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Earn ★★★ in any game",
+  "f": "game.js"
+ },
+ {
+  "k": "stars{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Collect {n} stars today",
+  "f": "game.js"
+ },
+ {
+  "k": "cats{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Play games from {n} different skills",
+  "f": "game.js"
+ },
+ {
+  "k": "extras{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Do {n} optional extras",
+  "f": "game.js"
+ },
+ {
+  "k": "Do {n} optional extra and write a note",
+  "f": "game.js"
+ },
+ {
+  "k": "core{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Finish all {n} core drills",
+  "f": "game.js"
+ },
+ {
+  "k": "cases{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Solve {n} case files",
+  "f": "game.js"
+ },
+ {
+  "k": "memory{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Play {n} memory games",
+  "f": "game.js"
+ },
+ {
+  "k": "people{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Play {n} people & scenes games",
+  "f": "game.js"
+ },
+ {
+  "k": "Play any game on Hard",
+  "f": "game.js"
+ },
+ {
+  "k": "Beat one of your personal bests",
+  "f": "game.js"
+ },
+ {
+  "k": "Finish today's {n}-game workout",
+  "f": "game.js"
+ },
+ {
+  "k": "First shot",
+  "f": "game.js"
+ },
+ {
+  "k": "Play any gym game",
+  "f": "game.js"
+ },
+ {
+  "k": "Regular",
+  "f": "game.js"
+ },
+ {
+  "k": "Gym rat",
+  "f": "game.js"
+ },
+ {
+  "k": "Machine",
+  "f": "game.js"
+ },
+ {
+  "k": "Explorer",
+  "f": "game.js"
+ },
+ {
+  "k": "Try every game at least once",
+  "f": "game.js"
+ },
+ {
+  "k": "Rising star",
+  "f": "game.js"
+ },
+ {
+  "k": "Collect {n} stars",
+  "f": "game.js"
+ },
+ {
+  "k": "Constellation",
+  "f": "game.js"
+ },
+ {
+  "k": "Galaxy",
+  "f": "game.js"
+ },
+ {
+  "k": "hard{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Hard boiled",
+  "f": "game.js"
+ },
+ {
+  "k": "Get ★★★ on Hard in any game",
+  "f": "game.js"
+ },
+ {
+  "k": "Case solver",
+  "f": "game.js"
+ },
+ {
+  "k": "Closed files",
+  "f": "game.js"
+ },
+ {
+  "k": "Elementary",
+  "f": "game.js"
+ },
+ {
+  "k": "Solve {n}+ cases in one run without a miss",
+  "f": "game.js"
+ },
+ {
+  "k": "corsi{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Memory palace",
+  "f": "game.js"
+ },
+ {
+  "k": "Remember a {n}-square sequence",
+  "f": "game.js"
+ },
+ {
+  "k": "nb{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Three steps back",
+  "f": "game.js"
+ },
+ {
+  "k": "Score {n}%+ on {n}-back (Hard)",
+  "f": "game.js"
+ },
+ {
+  "k": "Iron brakes",
+  "f": "game.js"
+ },
+ {
+  "k": "Go / No-go with zero taps on STOP (Hard)",
+  "f": "game.js"
+ },
+ {
+  "k": "Face reader",
+  "f": "game.js"
+ },
+ {
+  "k": "Emotion flash {n}%+ on Hard",
+  "f": "game.js"
+ },
+ {
+  "k": "Star witness",
+  "f": "game.js"
+ },
+ {
+  "k": "Witness {n}%",
+  "f": "game.js"
+ },
+ {
+  "k": "Quest taker",
+  "f": "game.js"
+ },
+ {
+  "k": "Complete a daily quest",
+  "f": "game.js"
+ },
+ {
+  "k": "Treasure",
+  "f": "game.js"
+ },
+ {
+  "k": "Complete all {n} daily quests in a day",
+  "f": "game.js"
+ },
+ {
+  "k": "chest{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Week of gold",
+  "f": "game.js"
+ },
+ {
+  "k": "Open the daily chest on {n} days",
+  "f": "game.js"
+ },
+ {
+  "k": "ex{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Field work",
+  "f": "game.js"
+ },
+ {
+  "k": "Do your first optional extra",
+  "f": "game.js"
+ },
+ {
+  "k": "Field agent",
+  "f": "game.js"
+ },
+ {
+  "k": "Field marshal",
+  "f": "game.js"
+ },
+ {
+  "k": "House rules",
+  "f": "game.js"
+ },
+ {
+  "k": "Create your own habit",
+  "f": "game.js"
+ },
+ {
+  "k": "st{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Three in a row",
+  "f": "game.js"
+ },
+ {
+  "k": "{n}-day streak of core drills",
+  "f": "game.js"
+ },
+ {
+  "k": "Full week",
+  "f": "game.js"
+ },
+ {
+  "k": "paint{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Gallery eye",
+  "f": "game.js"
+ },
+ {
+  "k": "Log {n} paintings",
+  "f": "game.js"
+ },
+ {
+  "k": "reads{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Calibrated",
+  "f": "game.js"
+ },
+ {
+  "k": "Resolve {n} predictions or hypotheses",
+  "f": "game.js"
+ },
+ {
+  "k": "Night owl",
+  "f": "game.js"
+ },
+ {
+  "k": "Play a game after {n}:{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Early bird",
+  "f": "game.js"
+ },
+ {
+  "k": "Play a game before {n}:{n}",
+  "f": "game.js"
+ },
+ {
+  "k": "Quest done: {n} · +{n} XP",
+  "f": "game.js"
+ },
+ {
+  "k": "🧰 Daily chest opened · +{n} XP",
+  "f": "game.js"
+ },
+ {
+  "k": "{n} Badge: {n} · +{n} XP",
+  "f": "game.js"
+ },
+ {
+  "k": "Program",
+  "f": "main.jsx"
+ },
+ {
+  "k": "Gym",
+  "f": "main.jsx,Gym.jsx"
+ },
+ {
+  "k": "(prefers-color-scheme: light)",
+  "f": "main.jsx"
+ },
+ {
+  "k": "…and {n} more — see Trophies",
+  "f": "main.jsx"
+ },
+ {
+  "k": "🎖️ Promoted: {n}!",
+  "f": "main.jsx"
+ },
+ {
+  "k": "Quick actions",
+  "f": "main.jsx,Home.jsx"
+ },
+ {
+  "k": "Quick actions (Ctrl+K)",
+  "f": "main.jsx"
+ },
+ {
+  "k": "Settings (S)",
+  "f": "main.jsx"
+ },
+ {
+  "k": "Hands",
+  "f": "index.js,week1.js"
+ },
+ {
+  "k": "Clothes",
+  "f": "index.js,week1.js"
+ },
+ {
+  "k": "Posture",
+  "f": "index.js,week1.js"
+ },
+ {
+  "k": "Speech",
+  "f": "index.js,week1.js"
+ },
+ {
+  "k": "Face",
+  "f": "index.js,GymPlus.jsx"
+ },
+ {
+  "k": "Other",
+  "f": "index.js,week1.js,Day.jsx"
+ },
+ {
+  "k": "Painting drill",
+  "f": "index.js,Painting.jsx"
+ },
+ {
+  "k": "People log",
+  "f": "index.js,People.jsx"
+ },
+ {
+  "k": "Predictions",
+  "f": "index.js,Logs.jsx,Predict.jsx"
+ },
+ {
+  "k": "Evening review",
+  "f": "index.js,Review.jsx"
+ },
+ {
+  "k": "Foundations",
+  "f": "week1.js"
+ },
+ {
+  "k": "Facts before stories",
+  "f": "week1.js"
+ },
+ {
+  "k": "Frederic Leighton",
+  "f": "week1.js"
+ },
+ {
+  "k": "Mrs. James Guthrie",
+  "f": "week1.js"
+ },
+ {
+  "k": "Yale Center for British Art, New Haven",
+  "f": "week1.js"
+ },
+ {
+  "k": "Frederic_Leighton_-_Mrs._James_Guthrie_-_Google_Art_Project.jpg",
+  "f": "week1.js"
+ },
+ {
+  "k": "Is she putting the flower in the vase or taking it out? How can you tell?",
+  "f": "week1.js"
+ },
+ {
+  "k": "Baseline",
+  "f": "week1.js"
+ },
+ {
+  "k": "Run the painting drill on Leighton’s Mrs. James Guthrie. Then take the {n}-minute pre-test: pick any street photo of a stranger and write every observation you can in {n} minutes. That count is your baseline.",
+  "f": "week1.js"
+ },
+ {
+  "k": "Joseph Wright of Derby",
+  "f": "week1.js"
+ },
+ {
+  "k": "An Experiment on a Bird in the Air Pump",
+  "f": "week1.js"
+ },
+ {
+  "k": "National Gallery, London",
+  "f": "week1.js,week1_notes.js"
+ },
+ {
+  "k": "Joseph_Wright_of_Derby_-_Experiment_with_the_Air_Pump_-_WGA{n}.jpg",
+  "f": "week1.js"
+ },
+ {
+  "k": "Hands focus: list what every hand in the scene is doing.",
+  "f": "week1.js"
+ },
+ {
+  "k": "At least {n} of each person’s {n} facts must be about hands: rings, nails, calluses, ink, scars, watch, how they hold things.",
+  "f": "week1.js"
+ },
+ {
+  "k": "focusRule",
+  "f": "week1.js,Day.jsx"
+ },
+ {
+  "k": "William Hogarth",
+  "f": "week1.js"
+ },
+ {
+  "k": "Marriage A-la-Mode: {n}, The Tête à Tête",
+  "f": "week1.js"
+ },
+ {
+  "k": "Marriage_A-la-Mode_{n},_The_Tête_à_Tête_-_William_Hogarth.jpg",
+  "f": "week1.js"
+ },
+ {
+  "k": "Clothes focus: list every garment and its state — worn, new, straightened, out of place.",
+  "f": "week1.js"
+ },
+ {
+  "k": "Clothes & shoes",
+  "f": "week1.js"
+ },
+ {
+  "k": "Read wear patterns, fit, what is new and what is old, quality versus care. Make one hypothesis per person about their daily routine.",
+  "f": "week1.js"
+ },
+ {
+  "k": "Caravaggio",
+  "f": "week1.js"
+ },
+ {
+  "k": "The Calling of Saint Matthew",
+  "f": "week1.js"
+ },
+ {
+  "k": "San Luigi dei Francesi, Rome",
+  "f": "week1.js"
+ },
+ {
+  "k": "The_Calling_of_Saint_Matthew_by_Carvaggio.jpg",
+  "f": "week1.js"
+ },
+ {
+  "k": "Posture focus: describe each person's posture first, then decide who is reacting to whom.",
+  "f": "week1.js"
+ },
+ {
+  "k": "Baselines",
+  "f": "week1.js"
+ },
+ {
+  "k": "Pick one person you see often. Record how they normally sit, talk, pace and react. From now on a read only counts as a change from that baseline.",
+  "f": "week1.js"
+ },
+ {
+  "k": "Georges de La Tour",
+  "f": "week1.js"
+ },
+ {
+  "k": "The Cheat with the Ace of Diamonds",
+  "f": "week1.js"
+ },
+ {
+  "k": "Louvre, Paris",
+  "f": "week1.js"
+ },
+ {
+  "k": "Georges_de_La_Tour_-_Cheater_with_the_Ace_of_Diamonds_-_WGA{n}.jpg",
+  "f": "week1.js"
+ },
+ {
+  "k": "Follow every pair of eyes. Who is looking at whom, and who is looking away?",
+  "f": "week1.js"
+ },
+ {
+  "k": "Note vocabulary, accent, jargon and what people ask about. Make one hypothesis about each person’s job or hometown, then check it by asking naturally.",
+  "f": "week1.js"
+ },
+ {
+  "k": "Jan van Eyck",
+  "f": "week1.js"
+ },
+ {
+  "k": "The Arnolfini Portrait",
+  "f": "week1.js"
+ },
+ {
+  "k": "Van_Eyck_-_Arnolfini_Portrait.jpg",
+  "f": "week1.js"
+ },
+ {
+  "k": "List every object in the room before you say anything about the people.",
+  "f": "week1.js"
+ },
+ {
+  "k": "Spaces",
+  "f": "week1.js"
+ },
+ {
+  "k": "Study one room, desk, car or bag you have normal access to. List {n} facts, then make {n} inferences about the owner with probabilities. Check what you can.",
+  "f": "week1.js"
+ },
+ {
+  "k": "William Powell Frith",
+  "f": "week1.js"
+ },
+ {
+  "k": "The Railway Station",
+  "f": "week1.js"
+ },
+ {
+  "k": "Royal Holloway, University of London",
+  "f": "week1.js"
+ },
+ {
+  "k": "William_Powell_Frith_({n}-{n})_-_The_Railway_Station_-_THC{n}_-_Royal_Holloway,_University_of_London.jpg",
+  "f": "week1.js"
+ },
+ {
+  "k": "Pick five people. For each, who are they travelling with, and what tells you?",
+  "f": "week1.js"
+ },
+ {
+  "k": "Post-test & score",
+  "f": "week1.js"
+ },
+ {
+  "k": "Repeat the {n}-minute test on a new photo and compare with Day {n}. Review your Brier score and hit rate, then write {n} lessons for Week {n}.",
+  "f": "week1.js"
+ },
+ {
+  "k": "The sitter is Ellinor Guthrie ({n}–{n}), born in Perth, Australia, daughter of James Stirling, first governor of Western Australia.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "In {n} she married James Alexander Guthrie, a wealthy Scottish merchant banker.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Her father died in April {n} and she went into mourning — the museum suggests this explains the dress: black and sombre, yet luxurious.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Leighton was selective about portraits; the museum notes he was sympathetic to her.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "There may be a monogram signature at lower right, on top of the chair leg.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Yale’s own teaching question has no printed answer: decide for yourself whether the flower is going into the vase or coming out, and why.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Yale Center for British Art — collection record",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "YCBA gallery label (Google Arts & Culture)",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "It is night: one candle, hidden behind a glass bowl holding a skull, lights the whole room; the moon shows through the window behind a cloud.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "A travelling lecturer looks straight out at us, one hand on the air valve — the bird’s fate seems left to the viewer.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "A white cockatoo struggles inside the glass as the air is pumped out; the painting never tells you whether it lives.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "A gentleman times the experiment on a pocket watch while the youth beside him leans in.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The little girl watches closely; her older sister hides her eyes and their father puts an arm round her.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The boy at the window holds a rope, ready to lower the bird’s cage if it survives.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The young couple look only at each other — friends of the artist, Thomas Coltman and Mary Barlow.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "An old man on the right stares at the skull, lost in thought.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Colours change with distance from the candle: the lecturer’s red robe darkens towards magenta, the girls’ dresses go from lilac to purple to black.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "It is a few months after the wedding; the wall clock reads just after noon.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The husband slumps in his chair, hands in his pockets, after a night out; the dog is pulling a woman’s cap from his pocket.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "His sword lies broken (still in its scabbard), and the black spot on his neck signals syphilis.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The wife stretches after a night of cards: a copy of Hoyle on whist lies at her feet, cards are scattered, a chair is knocked over and two fiddle cases lie stacked.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "She holds a small pocket mirror, and a man’s head is carved on the chimneypiece next to her — hints of a third person in this “tête à tête”.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The curtained picture in the far room shows only a bare foot; X-rays show it was first painted as a religious Adoration.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The steward leaves rolling his eyes, holding unpaid bills; the one paper on his spike is dated {n}. A servant in hair curlers wanders in the back room.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The clock is absurd on purpose: fish, a cat and a Buddha tangled in metal foliage.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "National Gallery catalogue (Egerton)",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Christ stands on the right, almost hidden behind Saint Peter — you see only his head (with a very faint halo) and his outstretched right arm.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Peter points too, but less forcefully than Christ.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Matthew sits among tax collectors and points to himself, while his other hand is still reaching for the money.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The others are absorbed in the coins: one examines them at the upper left, another counts with his right hand at the near left.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Light falls diagonally from an unseen source above Christ’s head down onto Matthew.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Everyone at the table wears the clothes of Caravaggio’s own time, not biblical dress.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Smarthistory (Harris & Zucker)",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Three card players and a serving woman; the Louvre says the scene reads from left to right, like a line of text.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The glances and gestures give away a planned deception aimed at one young victim.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The victim is the richly dressed youth on the right — the museum reads his over-rich clothes as a sign of vanity.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The cheat on the left is seen from behind at an angle, with his face turned towards us. Find the ace of diamonds of the title.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The game is probably “prime” (primiera), an Italian ancestor of poker.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Some faces are shown frontally, others in profile, arranged in two parallel planes.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The painting attacks three vices at once: gambling, wine and luxury.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Hidden detail: analysis shows the servant’s bodice was first painted red, then changed to dark blue-green.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Musée du Louvre — collection record",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Louvre — Georges de La Tour",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The couple are probably Giovanni di Nicolao Arnolfini, an Italian merchant working in Bruges, and his wife.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "This is a reception room, not a bedroom: the bed, the most expensive piece of furniture in the house, was shown off there.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Through the open shutters you can see a cherry tree in a garden. Find the oranges too, a costly luxury in northern Europe at the time.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "His wooden overshoes lie discarded at the left, splashed with mud.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "A small dog stands between them, staring out at us.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The convex mirror reflects two more figures in the doorway, one in red and one in blue.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Above the mirror is written “Johannes de eyck fuit hic {n}” — Jan van Eyck was here. Prayer beads hang beside it.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The room is convincing but not literal: the museum notes that van Eyck altered things to suit the picture.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "National Gallery catalogue (Campbell)",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The scene is Paddington Station in London, terminus of the Great Western Railway.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Frith packed it with small scenes of everyday life — from schoolboys leaving London for a new term to a bridal party seeing off the newlyweds.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Somewhere in the crowd, a man with handcuffs is a detective about to arrest a fugitive.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "The theme is meetings and partings; the original catalogue called the platform the place where life’s comedy and tragedy are best seen.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Frith used photographs while painting it, and the original took a year to finish.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "It was shown in a private gallery rather than the Royal Academy; {n} people paid a shilling each to see it.",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "UK Government Art Collection",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Royal Collection Trust",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Wikimedia Commons (detective detail)",
+  "f": "week1_notes.js"
+ },
+ {
+  "k": "Not found",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Week {n} · Day {n} · {n}",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "/drill/painting/{n}/{n}",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Today's painting:",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Focus tag:",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Daily core ·",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "The four drills",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "check-row {n}",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "On your own time",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Optional · Gym",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Today's {n}-game workout (~{n} min)",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Mark assignment done",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "btn {n} block",
+  "f": "Day.jsx,More.jsx"
+ },
+ {
+  "k": "Marked not done",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Assignment done",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Done — tap to undo",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Test saved",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Pre-test",
+  "f": "Day.jsx,Logs.jsx"
+ },
+ {
+  "k": "Post-test",
+  "f": "Day.jsx,Logs.jsx"
+ },
+ {
+  "k": "Pick a photo of a stranger in a street scene (",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "a new one, not Day {n}’s",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "any news or street photo",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "). Start the timer and write every observation on paper or in the notes box. Then enter your count.",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Observation window",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Observations written",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Notes (optional)",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Your observations or what you noticed about your process",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Week report",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "How you did",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Observations (pre → post)",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Brier (",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "reads; {n} = coin flip)",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Hit rate",
+  "f": "Day.jsx,Home.jsx,Stats.jsx"
+ },
+ {
+  "k": "Painting facts, first → last",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Three lessons for next week",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Lesson {n}",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Lessons saved",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Save lessons",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Focus rule ·",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "In today's people log, tag at least",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "facts per person as",
+  "f": "Day.jsx"
+ },
+ {
+  "k": ". The People log pre-selects this tag for you today.",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "No people logged today yet.",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "/drill/people/{n}/{n}",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Open people log",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Who (a descriptor, not a full name)",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "e.g. colleague at the desk",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "How they normally sit and stand",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "posture, where hands rest, leg position",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "How they normally talk",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "speed, volume, eye contact, filler words",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Pace and energy",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "walk, typing, how fast they reply",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Typical reactions",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "to good news, bad news, being interrupted",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Anything else habitual",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "habits, tics, routines",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Baseline profile",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Baseline saved",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Save baseline",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Space study",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Which space?",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "e.g. a friend's car, a meeting room",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Facts (aim for",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Inferences about the owner (",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Facts before stories: list {n} more fact{n} to unlock inferences.",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Inference, e.g. owner has young kids",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Space saved",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Save space study",
+  "f": "Day.jsx"
+ },
+ {
+  "k": "Attention & search",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Speed of seeing",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Memory for detail",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "People & scenes",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Judgment",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Schulte table",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Find the numbers in order as fast as you can. Trains wide, steady visual search.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Odd one out",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A grid of identical characters hides one look-alike (E/F, b/d, {n}/{n}…). Find it fast.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Find every T",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Rotated Ts hide among rotated Ls. Tap every T without false taps.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Ink, not word",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Colour words printed in the wrong ink. Tap the ink colour. Trains overriding your first reading.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Flash count",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Dots appear for a split second. How many were there? Trains fast, accurate first impressions.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Corner of the eye",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Keep your eyes on the centre; a shape flashes at the edge. Which was it? Trains peripheral awareness.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Plate recall",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A licence plate flashes past. Type it back. Trains grabbing exact details in a glance.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Kim's Game",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Study a tray of objects, then pick out exactly what was there. Trains deliberate memory for detail.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "What's missing?",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Study a tray; it is shuffled and one object vanishes. Which one?",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Position memory",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Squares light up in order; repeat the sequence. It grows until you miss twice.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Sequence order",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Objects appear one at a time. Put them back in the right order.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Witness",
+  "f": "Gym.jsx,GymMore.jsx"
+ },
+ {
+  "k": "Study a person for a few seconds, then answer questions about clothes, hands and what they carry.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Spot the change",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Two versions of a scene flicker. One thing is different — find it. Trains noticing what changed.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Mirror or turn?",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Is the second shape the same one rotated, or its mirror image? Trains mental rotation.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Go / No-go",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Tap fast on every circle — but never on a square. Trains impulse control.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Shadow match",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A silhouette appears. Which object casts it? Trains recognising things from outline alone.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Clock glance",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "An analogue clock flashes. What time was it? Trains reading a detail in one glance.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Quick count",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A busy scene flashes. How many of one object were there? Trains fast, exact counting.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "N-back",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A square lights up each step. Tap Match when it is in the same place as N steps ago. Trains working memory.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Faces & names",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Meet a group of people, learn their names, then name each face. Trains remembering who is who.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Emotion flash",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A face flashes with an expression. Which emotion? Trains reading expressions quickly.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Case files",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Short mysteries in the Bell style. Pick the conclusion the clues support best, then read why.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Estimation range",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Glimpse a crowd of dots and give a range you are {n}% sure contains the count. Trains calibrated judgment.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Observation gym · {n} games",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "🎲 Random game",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "🏆 Trophies",
+  "f": "Gym.jsx,Home.jsx"
+ },
+ {
+  "k": "Today's workout · ~{n} min",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "wo-chip {n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Start workout",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Continue ({n}/{n})",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Workout done — play again",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "{n}px {n} {n}",
+  "f": "Gym.jsx,Trophies.jsx"
+ },
+ {
+  "k": "games played today.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "gym-ic {n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "stars on Easy / Medium / Hard",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "· last",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Easy",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Medium",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Hard",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Level",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Rounds",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Workout: game",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "of {n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Best so far:",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "· played",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Result ·",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "New personal best",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "New star record",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Personal best:",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Again",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Next:",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Workout done ✓",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "All drills",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Play again",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Next star: {n} {n} or faster.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Next star: within ±{n} of {n}%.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Next star: {n}{n} or more.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Read the scene, then pick the conclusion the clues support best. After each answer you see the reasoning. Easy = simple cases, Hard = all cases. Cases you have not seen come first.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Learn the names of a group, then each face appears alone — pick the right name. More people on harder levels.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Look at the + ; a face flashes with an expression and is hidden. Pick the emotion. Flashes get shorter on harder levels.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Left is the original. Is the right one the same shape turned around, or a mirror image? Answer fast.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Pick the object that matches the black silhouette. On Medium and Hard the shadow disappears quickly.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Read the clock before it is hidden, then pick the time. Easy uses half hours, Medium {n} minutes, Hard exact minutes.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Count only the object shown in the top bar before the scene disappears, then type the number.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Every {n} s a square lights. Press Match (or M) when it is in the same place as {n} step ago (Easy), {n} steps (Medium) or {n} steps (Hard).",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "{n} signals. Tap the pad (or Space) for every round dot as fast as you can. Do NOT tap for squares (on Hard they are rounded with a red rim — look closely). Faster on harder levels.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Each round shows a grid of one character with a single look-alike hidden in it. Tap it. Score = average seconds (wrong taps +{n} s).",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Tap every T — they can be rotated. Ls are distractors. Tap \"I found them all\" when done. Score = targets found minus false taps.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "{n} seconds. Ignore what the word says; tap the button matching the colour of the ink. Score = correct − wrong.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Stare at the + in the middle. A shape flashes somewhere near the edge and is masked. Pick the shape you saw.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A licence plate flashes for a moment. Type it exactly (spaces do not matter). Score = share of characters correct.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Memorise the tray. It comes back shuffled with one object gone. Choose the missing one from four options.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Watch the squares light up, then tap the same squares in the same order. Each success adds one square; two misses in a row end the game. Score = longest sequence.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Objects appear one at a time. Then tap them in the order they appeared. Score = share of positions right.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "A person appears for a few seconds. Study clothes, colours, hands, what they carry. Then answer {n} questions. Left and right are from your point of view.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Keep your eyes on the centre of the grid and let your peripheral vision find the next number. Tap {n}, {n}, {n}… in order. Wrong taps add {n} second.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Dots flash once; type how many you saw. Score = share of rounds within ±{n}% (exact counts on Easy).",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Study the tray until the timer ends (or tap Done), then select every object you saw from the larger set. Wrong picks cost points.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "The scene flickers between two versions; tap the shape that changes. Score = average seconds to find it (misses add {n} s).",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Dots flash briefly; enter a low and high number you are {n}% sure brackets the true count. A well-calibrated score is close to {n}%.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "{n}×{n} in {n} s with {n} wrong tap{n}.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Find",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "repeat({n}, {n}fr)",
+  "f": "Gym.jsx,GymMore.jsx"
+ },
+ {
+  "k": "sc-cell {n} {n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "{n}/{n} on target · average miss {n} dots.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Round",
+  "f": "Gym.jsx,GymMore.jsx"
+ },
+ {
+  "k": "How many?",
+  "f": "Gym.jsx,GymPlus.jsx"
+ },
+ {
+  "k": "Watch…",
+  "f": "Gym.jsx,GymMore.jsx"
+ },
+ {
+  "k": "OK",
+  "f": "Gym.jsx,GymMore.jsx,GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} recalled · {n} false pick{n}. Missed: {n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Study the tray",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Done studying",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Tray covered…",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Pick what was on the tray",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "kim-item {n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Check",
+  "f": "Gym.jsx,Painting.jsx"
+ },
+ {
+  "k": "#{n}f{n}cf{n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Found in {n} s — it was the {n}.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Missed — it was the {n}. (+{n} s)",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Average {n} s per change over {n} rounds.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Give up this round",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Enter a low and a high number",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Your ranges were too narrow — you are overconfident. Widen them.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Your ranges were very safe — you can afford to tighten them.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Well calibrated — close to the {n}% target.",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "{n}/{n} ranges contained the truth (target {n}). Average range width {n}% of the count. {n}",
+  "f": "Gym.jsx"
+ },
+ {
+  "k": "Correct.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "It was {n}.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n}/{n} missing items spotted.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n}s · memorise",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "One item vanished",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Ready",
+  "f": "GymMore.jsx,GymPlus.jsx"
+ },
+ {
+  "k": "Which one is missing?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Longest sequence remembered: {n} squares.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "The {n}-square sequence did not stick this time — watch the order, not the squares.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Wrong — same length again",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Span",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "· best",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Watch the order…",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Tap them in order",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "corsi-cell {n} {n}",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Yes",
+  "f": "GymMore.jsx,GymPlus.jsx"
+ },
+ {
+  "k": "It was {n}",
+  "f": "GymMore.jsx,GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} caught in the corner of your eye ({n} ms flashes).",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Keep your eyes on the +",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Average {n} s to find the odd one ({n}×{n} grid; wrong taps +{n} s).",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Found {n}% of targets on average, {n} s per field.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Field",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Tap every T (any rotation) · {n} found · {n} ✕",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "I found them all",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "RED",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "BLUE",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "#{n}b{n}ef{n}",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "GREEN",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "#{n}fb{n}",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "YELLOW",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n} correct, {n} wrong in {n} s (score = correct − wrong).",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Tap the",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "ink colour",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": ", not the word",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "ABCDEFGHJKLMNPRSTUVYZ",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Perfect",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Was {n}",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n}/{n} plates exactly right · {n}% of characters correct.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Plate",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Type the plate",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n}% of positions correct over {n} sequences of {n}.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Sequence",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Remember the order",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Tap in order · {n}/{n}",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "kim-item opt {n}",
+  "f": "GymMore.jsx,GymPlus.jsx"
+ },
+ {
+  "k": "#f{n}ede{n}",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "shoulder bag",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "coffee cup",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Colour of the {n}?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Wearing glasses?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Beard?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "What kind of hat?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "What were they carrying (bag)?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Watch on which wrist (their side as you face them)?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "your right side",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "your left side",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "no watch",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "What was in their hand?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Badge number?",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "no badge",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n}/{n} details right across {n} witnesses.",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n}s · study them",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Question {n}/{n}",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "Score so far:",
+  "f": "GymMore.jsx"
+ },
+ {
+  "k": "{n}/{n} cases solved. The best answer is the one the clues support — not the most dramatic one.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "No cases at this level yet.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Case",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n} · solved {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Case file ·",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "btn ghost case-opt {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Well reasoned.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Not quite.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Close the files",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Next case →",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "#e{n}ac{n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Alice",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Bruno",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Clara",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Daniel",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Elif",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Farid",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Greta",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Hugo",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Ines",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Jonas",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Kemal",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Lena",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Marco",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Nadia",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Oscar",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Pia",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Rafael",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Selin",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Tomas",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Una",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Victor",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Wanda",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Yusuf",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Zoe",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} names matched to faces.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Group",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}s · learn the names",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Face {n}/{n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "btn ghost {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Happy",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Sad",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Angry",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Surprised",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Afraid",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Disgusted",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} expressions read correctly ({n} ms flashes).",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "What did the face show?",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "✗ it was mirrored",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "✗ it was the same",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} right · {n} s per shape.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Shape",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Same shape turned — or a mirror image?",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Same (rotated)",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Mirror image",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} shadows matched.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Shadow",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Glimpse the shadow…",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Which object casts this shadow?",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "shadow {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "✗ it was {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} clocks read in {n} ms.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Clock",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "What time was it?",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} matches caught · {n} false alarms · {n}% of decisions right ({n}-back).",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Step",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Same place as {n} step{n} ago? Tap Match",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "nb-cell {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "btn block nb-btn {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Match",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}% right · {n} taps on STOP · {n} missed · {n} ms average reaction.",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Signal",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "gng-pad {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "gng stop {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "✓ exact",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "✗ there were {n}",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "{n}/{n} exact counts (each off-by-one costs {n}%).",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Scene",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Count every",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Look…",
+  "f": "GymPlus.jsx"
+ },
+ {
+  "k": "Week {n} · {n}",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "The Bell Method",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Your program starts",
+  "f": "Home.jsx"
+ },
+ {
+  "k": ". You can preview Day {n} now.",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "You've finished every module installed. Next week's module arrives with the next update.",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Day",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Open today",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Next up",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "tile {n}",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Brier",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Streak",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "open reads",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Resolve them as you learn the answers.",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Gym · today's workout",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Next: {n}",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Workout done ✓ — {n} games in the gym",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "“The vast importance of little distinctions, the endless significance of trifles.”",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "— Dr Joseph Bell, {n} interview",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Guide",
+  "f": "Home.jsx,More.jsx"
+ },
+ {
+  "k": "⌨ Shortcuts",
+  "f": "Home.jsx"
+ },
+ {
+  "k": "Open",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Paintings",
+  "f": "Logs.jsx,More.jsx"
+ },
+ {
+  "k": "Reviews",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Tests & more",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Deleted",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Undo",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "CSV copied",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Copy failed",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "BellMethod-{n}.csv",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "{n}.csv saved",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Search your logs…",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Export CSV",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "No open reads. Nice.",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Hypotheses & inferences",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "No predictions yet.",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "No people logged yet.",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "· caught {n}/{n} museum details",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Untitled",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Missed:",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "No paintings yet.",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "No reviews yet.",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Baseline ·",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Space ·",
+  "f": "Logs.jsx"
+ },
+ {
+  "k": "Linda Hall Library — Joseph Bell",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Yale Medicine — How looking at paintings became a required course",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Yale / EurekAlert — Artwork can sharpen medical diagnostic skills",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Chang, Chen, Mellers & Tetlock ({n}) — training and forecasting accuracy",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Kahneman & Klein ({n}) — Conditions for intuitive expertise",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Bond & DePaulo ({n}) — Accuracy of deception judgments",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Painting images — Wikimedia Commons (public-domain works)",
+  "f": "More.jsx"
+ },
+ {
+  "k": "The model is real",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Holmes was patterned on Joseph Bell, an Edinburgh surgeon who would pick a stranger and deduce his occupation and recent activities. Conan Doyle wrote to him: “It is most certainly to you that I owe Sherlock Holmes.”",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Seeing is trainable",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Yale's observation workshop gives each student {n} minutes alone with a painting. Trained first-year medical students improved observational skills by {n}%.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Inferring is trainable",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Under one hour of probability training improved forecasting accuracy (Brier scores) by {n} to {n}%. Tracking your record boosts it further.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Feedback is the engine",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Real intuition needs a predictable environment and the chance to learn it through practice with feedback. That is why every read gets a probability and a check.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Know the ceiling",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Across {n} studies, people spot lies {n}% of the time against {n}% by chance. This program trains reads you can verify, not mind-reading.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Ground rules",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Facts before stories.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "No hypothesis until you have {n} facts. The app enforces this.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Observe, don't pry.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Check reads only through normal conversation. No following, no photographing strangers, no looking people up.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "One cue proves nothing.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Log reads about interest or honesty as probabilities, never verdicts.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Keep deductions to yourself.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Saying a read out loud makes people guarded and spoils your feedback.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Sources",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Appearance",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Dark",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Light",
+  "f": "More.jsx"
+ },
+ {
+  "k": "System",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Game sounds",
+  "f": "More.jsx"
+ },
+ {
+  "k": "On",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Off",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Trophies",
+  "f": "More.jsx,Trophies.jsx"
+ },
+ {
+  "k": "Program start date (Week {n}, Day {n})",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Day numbers follow this date. Your logs are kept if you change it.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Backup",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Everything lives on this phone. Before reinstalling, copy a backup and paste it into Notes or WhatsApp to yourself.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Everything lives on this computer. Save a backup file before big changes; updates keep your logs either way.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "BellMethod-backup-{n}.json",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Backup file saved to Downloads",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Save backup file",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Load backup file",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Backup restored",
+  "f": "More.jsx"
+ },
+ {
+  "k": "That doesn't look like a Bell Method backup",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Backup copied",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Select the text below and copy it",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Copy backup",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Copy backup as text",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Restore from backup",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Paste a backup here",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Restore",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Paintings download the first time you open them and stay cached. On Wi-Fi, download the whole week now so the drills work offline.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "All {n} paintings saved",
+  "f": "More.jsx"
+ },
+ {
+  "k": "{n} of {n} saved — try again on a better connection",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Downloading… {n}",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Download all paintings",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Modules installed",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Week",
+  "f": "More.jsx,Week.jsx"
+ },
+ {
+  "k": "App version {n} · new weekly modules arrive as app updates and keep all your logs.",
+  "f": "More.jsx"
+ },
+ {
+  "k": "btn block {n}",
+  "f": "More.jsx"
+ },
+ {
+  "k": "All data erased",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Tap again to erase everything",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Erase all data",
+  "f": "More.jsx"
+ },
+ {
+  "k": "Painting drill saved",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Day {n} · {n} min",
+  "f": "Painting.jsx,Review.jsx"
+ },
+ {
+  "k": "Artist — title",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Yale collection",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Facts",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Story",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "phase {n} {n}",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Phase {n} · facts only · {n} min",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "One line each. “Left glove is off” is a fact; “she is nervous” is not.",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Facts window",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Time — move to the story",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Next: the story",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Phase {n} · the story · {n} min",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "What is happening? Every claim must point to at least two facts by number, e.g. “She is leaving ({n}, {n}).”",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Story window",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Your reading of the scene…",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Your",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Next: check",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Phase {n} · check",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "The museum notes. Tick every detail you had already caught in your facts or story.",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "note-row {n}",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "museum details caught",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Notes paraphrased from:",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "What did you miss? (one line)",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Read the title and the museum's note. What did you miss?",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "One thing I missed…",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "facts listed",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Save drill",
+  "f": "Painting.jsx"
+ },
+ {
+  "k": "Add a short descriptor first",
+  "f": "People.jsx"
+ },
+ {
+  "k": "People log complete for today",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Saved — one more person today",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Day {n} · person {n}",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Descriptor",
+  "f": "People.jsx"
+ },
+ {
+  "k": "e.g. taxi driver, ~{n}",
+  "f": "People.jsx"
+ },
+ {
+  "k": "{n} plain facts",
+  "f": "People.jsx"
+ },
+ {
+  "k": "{n} hypotheses with probabilities",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Facts before stories: {n} more fact{n} to unlock hypotheses.",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Cancel",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Save person",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Day {n} · {n} people · {n} min",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Choose people whose answers can come up in normal conversation: a taxi driver, a waiter, a new contact at a meeting.",
+  "f": "People.jsx"
+ },
+ {
+  "k": "facts ·",
+  "f": "People.jsx"
+ },
+ {
+  "k": "Log a person",
+  "f": "People.jsx"
+ },
+ {
+  "k": "· score {n}",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Happened",
+  "f": "Predict.jsx,Stats.jsx"
+ },
+ {
+  "k": "Didn't",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Write the prediction first",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Three predictions — done for today",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "{n}/{n} predictions",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Day {n} · {n} predictions · {n} min",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Prediction about a person in your week",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "e.g. Counterparty replies by Tuesday",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "How likely?",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Resolves by",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Add prediction (",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Made today",
+  "f": "Predict.jsx"
+ },
+ {
+  "k": "Resolve what you can",
+  "f": "Review.jsx"
+ },
+ {
+  "k": "Nothing waiting to resolve.",
+  "f": "Review.jsx"
+ },
+ {
+  "k": "One line",
+  "f": "Review.jsx"
+ },
+ {
+  "k": "What did I miss today?",
+  "f": "Review.jsx"
+ },
+ {
+  "k": "The detail I walked past…",
+  "f": "Review.jsx"
+ },
+ {
+  "k": "Review saved",
+  "f": "Review.jsx"
+ },
+ {
+  "k": "Close the day",
+  "f": "Review.jsx"
+ },
+ {
+  "k": "Two or more painting drills draw your trend line.",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Brier score · all resolved reads",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "{n} perfect",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "{n} coin flip",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "resolved (",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "predictions,",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "hypotheses). Below {n} means your reads carry real information.",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "{n}-min test, pre → post",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Gym · personal bests · optional extras done:",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Game",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Last",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Played",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Trend",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Painting drill · facts listed",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Museum details caught:",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Calibration · what you said vs what happened",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Resolve {n} or more reads to see calibration.",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Dashed line = perfectly calibrated. Circles above it: you were too cautious; below it: overconfident.",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "You said",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Reads",
+  "f": "Stats.jsx"
+ },
+ {
+  "k": "Daily quests ·",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "chest {n}",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "All {n} = +{n} XP",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "quest {n}",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "New quests every day. Finish all three to open the chest.",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "Badges ·",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "badge {n}",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "Stars ·",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "{n}px {n} {n}px",
+  "f": "Trophies.jsx"
+ },
+ {
+  "k": "Weeks & days",
+  "f": "Week.jsx"
+ },
+ {
+  "k": "day-row {n}",
+  "f": "Week.jsx"
+ },
+ {
+  "k": "day-num {n}",
+  "f": "Week.jsx"
+ },
+ {
+  "k": "· today",
+  "f": "Week.jsx"
+ },
+ {
+  "k": "New modules are added weekly. Each update keeps all your logs.",
+  "f": "Week.jsx"
+ },
+ {
+  "k": "bell-method-v{n}",
+  "f": "store.js"
+ }
+]

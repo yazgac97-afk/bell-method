@@ -1,0 +1,477 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf02-01",
+   "topic": "temel",
+   "title": "Trafik işaretleri benzetmesi",
+   "front": "Ekman yüzü neden trafik işaretlerine benzetir?",
+   "back": "Trafik işaretleri üç tür sinyal (şekil, renk, yazı) ile üç tür mesaj (kural, uyarı, bilgi) verir; belirli bir mesajı istiyorsan belirli sinyale bakarsın (mavi-yeşil levha bilgi verir). Yüzde de duyguyu öğrenmek istiyorsan hızlı, geçici değişimlere bakmalısın; yaşı anlamak için ise kalıcı özelliklere (kas tonusu, kalıcı kırışıklıklar).",
+   "context": "",
+   "hook": "Duygu = “hızlı” levhalar; yaş = eskimiş tabelalar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-02",
+   "topic": "yuz",
+   "title": "Üç tür yüz sinyali",
+   "front": "Yüzün üç sinyal türü nedir?",
+   "back": "Durağan (statik): ten rengi, yüz şekli, kemik yapısı, kıkırdak, yağ dokusu, kaşların, gözlerin, burnun, ağzın boyutu, şekli ve yeri. Yavaş: zamanla oluşan kalıcı kırışıklıklar, kas tonusu, cilt dokusu ve rengindeki değişimler. Hızlı: yüz kaslarının hareketiyle oluşan, saniyeler ya da saniyenin kesirleri boyunca görülen geçici değişimler (kaş kaldırma gibi).",
+   "context": "",
+   "hook": "Taş (durağan), mevsim (yavaş), şimşek (hızlı).",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-03",
+   "topic": "yuz",
+   "title": "Sinyalleri değiştirmek",
+   "front": "Üç sinyal türü nasıl değiştirilebilir ya da gizlenebilir?",
+   "back": "Durağan ve yavaş sinyaller daha zor değişir: saç modeli (kâkül alnı küçültür, kırışıkları saklar), makyaj, güneş gözlüğü gibi süsler ve en uçta estetik ameliyat. Hızlı sinyaller kas hareketini bastırarak, bir ifadeyi başka ifadeyle maskeleyerek ya da yüzü sakal veya güneş gözlüğüyle saklayarak değiştirilir.",
+   "context": "",
+   "hook": "Kâkül, makyaj, gözlük, maske.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-04",
+   "topic": "yuz",
+   "title": "Yüzün verdiği mesajlar",
+   "front": "Yüz hangi tür mesajları yayınlar ve kitap hangisine odaklanır?",
+   "back": "Duygu, ruh hâli, tutum, karakter, zekâ, çekicilik, yaş, cinsiyet, ırk ve muhtemelen başka şeyler. Kitap esas olarak tek bir mesaja ve tek bir sinyale odaklanır: hızlı sinyallerle iletilen duygu mesajları.",
+   "context": "",
+   "hook": "Bir yüz, birçok kanal: biz yalnızca “duygu” kanalını dinliyoruz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-05",
+   "topic": "yuz",
+   "title": "Duygu = geçici his",
+   "front": "Kitapta “duygu” neyi ifade eder?",
+   "back": "Korku, öfke, şaşkınlık gibi geçici hisleri. Bu hisler oluşunca yüz kasları kasılır; kırışıklıklar belirir ve kaybolur, kaşların, gözlerin, göz kapaklarının, burun deliklerinin, dudakların, yanakların ve çenenin yeri ya da şekli geçici olarak değişir. Araştırma hızlı sinyallerden doğru duygu yargısı yapılabildiğini ve her birincil duyguyu ayıran haritaları ortaya koymuştur.",
+   "context": "",
+   "hook": "Duygu kasları geçici olarak oynatır; kalıcı iz bırakmaz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-06",
+   "topic": "yuz",
+   "title": "Durağan sinyal duygu söylemez",
+   "front": "Zayıf ya da şişman, kırışık ya da pürüzsüz, genç ya da yaşlı bir yüz duygu hakkında ne söyler?",
+   "back": "Hiçbir şey. Duygu mesajı yavaş ya da durağan sinyallerle iletilmez. Ancak bunlar izlenimi etkileyebilir: hızlı sinyaller öfkeyi gösterdiğinde, kişinin neden öfkeli olduğu ve ne yapacağı hakkındaki yorumun kısmen yaş, cinsiyet, ırk ve kişilik izlenimine bağlı olabilir. Kitap bu yorumlara girmez; asıl soru şudur: duygu yüzden nasıl anlaşılır ve ifade gerçek mi sahte mi?",
+   "context": "",
+   "hook": "“Somurtkan yüz” somurtmak demek değildir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-07",
+   "topic": "duygu",
+   "title": "Duygu ile ruh hâli farkı",
+   "front": "Duygu ile ruh hâli (mood) arasındaki fark nedir?",
+   "back": "Ruh hâli daha uzun sürer. Birkaç dakika, hatta bir saat süren öfke duygudur; kişi bütün gün öfkeliyse, gün içinde onlarca kez öfkelenirse ya da günlerce öfkeliyse bu bir ruh hâlidir (“huysuz”).",
+   "context": "",
+   "hook": "Dakikalar = duygu; gün boyu = ruh hâli.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-08",
+   "topic": "yuz",
+   "title": "Ruh hâli yüzde nasıl görünür",
+   "front": "Huysuz (öfkeli) bir ruh hâli yüzde nasıl görünebilir?",
+   "back": "Tam öfke ifadesinin saatlerce kalması mümkün ama olası değildir. Daha sık olarak öfke ifadesinin bir izi uzun süre kalır: sıkılmış çene, gerilmiş alt göz kapağı, birbirine bastırılmış dudaklar ya da aşağı ve birbirine çekilmiş kaşlar. Ya da tam ifade belirli bir sürede sık sık yanıp söner (öğleden sonra defalarca öfkelenmek).",
+   "context": "",
+   "hook": "Kalıcı iz ya da sık yanıp sönme.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-09",
+   "topic": "yuz",
+   "title": "Diğer ruh hâlleri",
+   "front": "Depresyon, kaygı ve coşku yüzde neyle görünür?",
+   "back": "Depresyon: üzüntü, korku ya da ikisinin karışımı. Kaygı: korku belirtileri. Coşku (öfori): mutluluk ve heyecan belirtileri.",
+   "context": "",
+   "hook": "Depresyon = üzüntü+korku, kaygı = korku, coşku = mutluluk.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-10",
+   "topic": "yuz",
+   "title": "Yüz amblemleri",
+   "front": "Yüz amblemi nedir? Örnek ver.",
+   "back": "Anlamı çok belirli olan, bir kelimenin ya da ifadenin sözsüz karşılığı olan sinyal: “tamam”, “kesin” ya da flört amaçlı göz kırpma; el sallama ya da “evet” için baş sallama gibi. Kültürdeki herkes anlamını bilir. Kaşları kaldırıp tutmak, yüzün geri kalanı boş kalırsa şaşkınlık değil soru sorma amblemidir.",
+   "context": "",
+   "hook": "Göz kırpma = sözsüz “tamam”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-11",
+   "topic": "yuz",
+   "title": "Duygu amblemleri",
+   "front": "Duygu amblemi nedir? İğrenme örneği nedir?",
+   "back": "Duygu ifadesine benzeyen ama yapanın o anda o duyguyu hissetmediğini, yalnızca duygudan söz ettiğini gösteren sinyal. Örneğin burnu kırıştırmak iğrenme ifadesinin bir parçasıdır; amblem olarak tek başına, üst dudak pek kalkmadan, hızla yanıp söner. Mesajı: “iğrenme (şu an böyle hissetmiyorum)”.",
+   "context": "",
+   "hook": "Hızlı burun kırıştırma = “iğrenç” demek, iğrenmek değil.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-12",
+   "topic": "yuz",
+   "title": "Yüz noktalama işaretleri",
+   "front": "Konuşmada yüzün “noktalama işareti” olarak kullanılması ne demektir?",
+   "back": "Bazı insanların elleriyle bir kelimeyi vurgulaması gibi, hızlı yüz sinyalleri de söylenenleri vurgulamak, virgül ve nokta koymak için kullanılabilir. Bunlar ilerideki bölümlerde gösterilir.",
+   "context": "",
+   "hook": "Kaş = vurgu işareti.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-13",
+   "topic": "yuz",
+   "title": "Kitabın dışında kalanlar",
+   "front": "Kitap hangi yüz hareketlerini ve mesajlarını ele almaz, neden?",
+   "back": "Yüz buruşturma, mimik ve pandomim, konuşmanın gerektirdiği hareketler, dudak ısırma ya da silme: duygu ifadeleriyle ilgili değildir ve onlarla karıştırılmaz. Tutum, kişilik, ahlak ve zekâ yargıları: insanların bunlarda anlaşıp anlaşmadığı, doğru olup olmadıkları ve hangi sinyallere dayandıkları bilinmez. Cinsiyet, yaş ve ırk için bile kesin haritalar bilinmez; ama duygular için hangi bölgede hangi sinyalin hangi duyguyu taşıdığı biliniyor.",
+   "context": "",
+   "hook": "Yüzden karakter okunmaz; duygu okunur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-14",
+   "topic": "gozler",
+   "title": "Mikro ifadeler",
+   "front": "Mikro ifade nedir ve neden kaçırılır?",
+   "back": "Saniyenin kesri kadar süren çok hızlı yüz ifadeleri. Çoğu insan onları ya görmez ya önemini fark etmez. 11. bölümde gizlenmeye çalışılan duyguları nasıl ele verdikleri anlatılır.",
+   "context": "",
+   "hook": "Göz açıp kapayıncaya kadar: saniyenin bir parçası.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-15",
+   "topic": "yuz",
+   "title": "İfadeler kaç saniye sürer",
+   "front": "Olağan (makro) ifadeler ne kadar sürer? Çok uzun süren ifade neye işarettir?",
+   "back": "Makro ifadeler çoğunlukla birkaç saniye (2-3 saniye) sürer; 5-10 saniye süren duygu ifadesi nadirdir. Böyle uzun sürüyorsa duygu çok yoğundur ve muhtemelen aynı anda seste (ağlama, kahkaha, kükreme) ya da sözde de görünür. Daha sık olarak çok uzun ifadeler gerçek değil, “alaycı/oyun” ifadelerdir.",
+   "context": "",
+   "hook": "5-10 saniyelik ifade: ya çok yoğun ya da oyun.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-16",
+   "topic": "yuz",
+   "title": "Oyun (mock) ifade",
+   "front": "Mock (oyun) ifade nedir? Kitaptaki örnek nedir?",
+   "back": "Kişinin bir duyguyu abartılı biçimde oynadığı, oynadığı açıkça belli olan ifade. Bazen duyguyu sorumluluğunu almadan göstermenin yoludur: riskli görünmeye başlayan bir maceraya katılmışken “oyun” korku ifadesi yaparsın; arkadaşın da çekincesini söyleyebilir, umursamazsa seninle alay edemez çünkü “sadece oyundu”.",
+   "context": "",
+   "hook": "Abartılı korku yüzü = “korkuyorum ama şakaymış gibi”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-17",
+   "topic": "gozler",
+   "title": "Yüze bakmayız",
+   "front": "Konuşurken karşımızdakinin yüzüne ne kadar bakarız?",
+   "back": "Yüz dikkat çekicidir (duyuların ve konuşmanın merkezi, kimliğimizin parçası, en kolay tanındığımız yer) ama konuşurken yüze sürekli bakmayız; muhtemelen bakmadığımız süre daha uzundur. Sandalyeleri de genellikle karşı karşıya değil yan yana ya da açılı koyarız; başımız gövdeyle hizalıyken ikimiz de boşluğa bakarız, yüzü görmek için başı çevirmek gerekir.",
+   "context": "",
+   "hook": "Sandalyeler açılı: göz göze değil, omuz omuza.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-18",
+   "topic": "gozler",
+   "title": "Konuşurken ne zaman bakarız",
+   "front": "Konuşan ve dinleyen kişi ne zaman karşısındakine bakar?",
+   "back": "Konuşan: dinleyen katılıyor mu, eğleniyor mu, öfkeli mi, ilgili mi, sıkılmış mı diye; araya girmek istiyor mu diye; bir süre “hı-hı, evet” gibi tepki vermediyse kontrol için; sözü ona bırakmak için. Sözü bırakmak istemiyorsan duraklarken bakmamalısın. Dinleyen: konuşan bir kelimeyi vurguladığında ya da cümle sonunda sesi yükselip tepki davet ettiğinde.",
+   "context": "",
+   "hook": "Duraklarken bakarsan söz ondan çıkar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-19",
+   "topic": "gozler",
+   "title": "Sürekli bakmaya izin olan durumlar",
+   "front": "Hangi durumlarda yüze sürekli bakmak olağandır?",
+   "back": "Seyirci sanatçının yüzüne sürekli bakabilir (rol izni). Sorgulayan kişi sorguladığına sürekli bakabilir (işi budur). Bir tarafın açık otoritesi olan resmî konuşmalar. Tam tersi uçta: kur yapan aşıklar birbirlerinin yüzlerine utanmadan uzun uzun bakar.",
+   "context": "",
+   "hook": "Sahne, sorgu odası, aşıklar masası.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-20",
+   "topic": "gozler",
+   "title": "Neden yüze bakmayız (1): nezaket",
+   "front": "İnsanlar neden duygusal bir ifade beklenen anda bile yüzden bakışını kaçırır? İlk neden nedir?",
+   "back": "Nezaket: (en azından ABD ve bazı kültürlerde) dik dik bakmamak öğretilir. Karşının vermek istediği açık olmayan bilgiyi almak kaba ve müdahaleci olur, onu ve kendini utandırmak istemezsin. Yüzü izlemek mahrem bir şeydir; ancak kişi sahnedeyse, rolün izin veriyorsa (sorgulayıcı, işveren, jüri, ebeveyn) ya da açıkça yakınlık arıyorsan bu izni alırsın.",
+   "context": "",
+   "hook": "Yüzü izlemek = mahremiyete girmek.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-21",
+   "topic": "gozler",
+   "title": "Neden yüze bakmayız (2): sorumluluk",
+   "front": "Yüze bakmamanın ikinci, daha gizli nedeni nedir?",
+   "back": "Bilmenin yükünü taşımamak. Yüzü görmezsen bilmezsin ya da bilmiyormuş gibi yapabilirsin; söze dökülmedikçe karşının duygusuna yanıt vermek zorunda değilsin. Öfkeyi görürsen nedeninin sen olup olmadığını, üzüntü ya da korkuyu görürsen teselli ya da yardım etmen gerekebilir. Birçok etkileşimde iki taraf da bunu istemez.",
+   "context": "",
+   "hook": "Görmezsem sorumlu değilim.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-22",
+   "topic": "gozler",
+   "title": "Çocuklukta öğrenilmiş kaçınma",
+   "front": "Bazı insanlar belirli ifadelere neden hiç bakmaz?",
+   "back": "Çocuklukta babanın öfkeli yüzüne ya da herhangi bir öfkeli yüze bakmanın tehlikeli olduğunu öğrenmiş olabilirler. Bu öğrenme o kadar erken olur ki yetişkin, farkında olmadan belirli duyguları ya da belirli kişilerin duygularını görmekten kaçınır. Gelişmek için ne zaman karşının hissini bilmek istediğini yeniden düşünmen ve bu alışkanlıklara karşı koyman gerekir.",
+   "context": "",
+   "hook": "Babanın öfkeli yüzü: yetişkinlikte de bakılmayan yer.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-23",
+   "topic": "dil",
+   "title": "Yedi bilgi kaynağı",
+   "front": "Konuşma sırasında hangi kanallardan, kaç kaynaktan bilgi alırız?",
+   "back": "İşitsel kanal (3): kelimeler, ses tonu, konuşma hızı/duraklamalar/“ıı, ımm” gibi kesintiler. Görsel kanal (4): yüz, başın eğimi, genel beden duruşu, kol, el, bacak ve ayakların iskelet kası hareketleri. Hepsi duygu hakkında bir şey söyleyebilir. Batılı sanayi toplumlarında konuşmada dokunma azdır, kokular da gizlenir.",
+   "context": "",
+   "hook": "2 kanal, 7 kaynak: 3 ses + 4 görüntü.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / İletişim bombardımanı"
+  },
+  {
+   "id": "ek-uf02-24",
+   "topic": "dil",
+   "title": "İşitsel ve görsel kanalın farkı",
+   "front": "İşitsel ve görsel kanalın gönderen ve alan için avantajları nelerdir?",
+   "back": "İşitsel kanal gönderen tarafından tamamen kapatılabilir (susmak); görsel kanal ise hep açıktır, bir duruş, el konumu, yüz ifadesi hep bir izlenim verir. İşitsel mesaj ilgili dinleyiciye mutlaka ulaşır; görsel mesaj ise o an bakmazsa kaçar. Gönderen bunu bir seyirciye gizlice görsel mesaj “sıkıştırmak” için kullanabilir (sıkıcı bir sohbetten kurtarılmak için işaret vermek). Dinlemek taklit edilebilir (arada baş sallayıp “hı-hı” demek), bakmak ise taklit edildiğinde odaksız bakış ya da başkasını takip eden gözlerle ele verir.",
+   "context": "",
+   "hook": "Kulak taklit edilir, göz edilmez.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / İletişim bombardımanı"
+  },
+  {
+   "id": "ek-uf02-25",
+   "topic": "dil",
+   "title": "Kanalların iş bölümü",
+   "front": "Hangi mesajlar için kelimeler, hangileri için yüz daha iyidir?",
+   "back": "Kelimeler olgusal mesajlar için en iyisidir (müze nerede, yemek ne kadar). Ses tonu ve görsel kanal kelimelere nüans, vurgu ve “bunu ne kadar ciddiye al” talimatı ekler. Duyguları anlatmak için kelimeler de kullanılır ama avantaj görsel kanaldadır; hızlı yüz sinyalleri duygunun birincil ifade sistemidir. Kelimeler duyguyu her zaman anlatamaz ve duygu konusunda yüzlere kelimelerden daha çok güveniriz.",
+   "context": "",
+   "hook": "Adres için kelime, his için yüz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / İletişim bombardımanı"
+  },
+  {
+   "id": "ek-uf02-26",
+   "topic": "yalan",
+   "title": "Söz ile yüz çelişirse",
+   "front": "Biri öfkeli olduğunu söyler ama yüzü göstermezse, ya da yüzü öfkeli ama sözü bunu söylemezse ne düşünürüz?",
+   "back": "Söyler ve yüzü de gösterirse sorun yoktur. Söyler ama yüzünde hiçbir belirti yoksa kuşkulanırız. Tersi olursa, yüzü öfkeli ama sözü söylemiyorsa, sözden şüphe ederiz, öfkeden değil; neden kabul etmediğini merak ederiz.",
+   "context": "",
+   "hook": "Duyguda yüz sözü yener.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / İletişim bombardımanı"
+  },
+  {
+   "id": "ek-uf02-27",
+   "topic": "dil",
+   "title": "Diğer kaynaklar daha az kesin",
+   "front": "Ses, duruş, kol ve bacak hareketleri duygu hakkında ne kadar kesin bilgi verir?",
+   "back": "Bu kaynaklar da duygu taşıyabilir ama yüz kadar kesin olup olmadıkları belli değildir; belki yalnızca kişinin “sarsılmış” olduğunu söylerler, bunun öfke mi, korku mu, iğrenme mi, üzüntü mü olduğunu değil. Yüzün belirli duygular için birincil, açık ve kesin bir sinyal sistemi olduğu bilinir.",
+   "context": "",
+   "hook": "Beden “bir şey var” der, yüz “ne olduğunu”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / İletişim bombardımanı"
+  },
+  {
+   "id": "ek-uf02-28",
+   "topic": "dil",
+   "title": "İletişim bombardımanı",
+   "front": "Konuşmayı neden “bombardıman” olarak tanımlar ve yüz neden kaçırılır?",
+   "back": "İki kanal yedi kaynaktan bilgi taşır; konuşan bunların hepsini en iyi şekilde kullanmaz, dinleyen de hepsine dikkat edemez. Görselde yüze bedenden daha çok bakarız; ama dikkatin en çoğunu kelimeler alır, çünkü duygu dışındaki her konuda en zengin bilgi oradadır ve kelimeler bakmadan da bize ulaşır. Yüz, duyguda kelimelerden önemli olsa da dikkat yarışında dezavantajlıdır.",
+   "context": "",
+   "hook": "Kelimeler yüksek sesle bağırır, yüz fısıldar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / İletişim bombardımanı"
+  },
+  {
+   "id": "ek-uf02-29",
+   "topic": "yalan",
+   "title": "İstemsiz ifade",
+   "front": "Gerçek bir korku ifadesi nasıl ortaya çıkar?",
+   "back": "Otomatik olarak: kişi korkmuş görünmek için kaslarını nasıl oynatacağını düşünmez; ifade istemsizdir. Ama köklü alışkanlık ya da o anki bilinçli seçimle ifadeye müdahale edilebilir.",
+   "context": "",
+   "hook": "Gerçek ifade “düşünülmeden” gelir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  },
+  {
+   "id": "ek-uf02-30",
+   "topic": "yalan",
+   "title": "Dört müdahale türü",
+   "front": "Bir duygu ifadesine nasıl müdahale edilebilir? Korku örnekleriyle say.",
+   "back": "Niteleme (qualify): korku ifadesine biraz gülümseme eklemek, “dişini sıkıp katlanıyorum” demek. Düzenleme (modulate): yoğunluğu değiştirmek, güçlü korku varken hafif endişe göstermek. Kesme (interrupt): ifadenin yalnızca bir izinin görünmesi. Tamamen bastırma (inhibit): yüzde hiçbir şey ya da yalnızca bir kaskatılık görünmesi.",
+   "context": "",
+   "hook": "Ekle (gülümse), kıs (sesini azalt), kes (iz kalsın), kapat (boş yüz).",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  },
+  {
+   "id": "ek-uf02-31",
+   "topic": "yalan",
+   "title": "Sahte ifade (simülasyon)",
+   "front": "Simülasyon nedir?",
+   "back": "Hiç hissedilmeyen bir duyguyu hissediyormuş izlenimi vermek: hiçbir şey hissetmezken ya da üzüntü gibi başka bir duygu hissederken korku gibi görünen bir ifade takınmak.",
+   "context": "",
+   "hook": "Hissetmediğin duyguyu “oynamak”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  },
+  {
+   "id": "ek-uf02-32",
+   "topic": "yalan",
+   "title": "Gösterim kuralları",
+   "front": "Gösterim kuralları (display rules) nedir? Kültürel ve kişisel örnekleri ver.",
+   "back": "Yüzde neyin gösterilebileceğine dair sosyal kurallar. Kültürel örnek: ABD’de birçok küçük erkek çocuğun öğrendiği “küçük erkekler ağlamaz, korkmuş görünmez”. Kişisel (ailevi) örnek: babaya asla öfkeyle bakmamak ya da hayal kırıklığında üzüntü göstermemek. Bu kurallar o kadar erken ve iyi öğrenilir ki kontrol farkında olmadan, otomatik yapılır.",
+   "context": "",
+   "hook": "“Erkekler ağlamaz” = kültürel kural; “babaya kızgın bakılmaz” = aile kuralı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  },
+  {
+   "id": "ek-uf02-33",
+   "topic": "yalan",
+   "title": "Meslek ve çıkar için kontrol",
+   "front": "Gösterim kuralları dışında ifadeler neden kontrol edilir?",
+   "back": "Mesleki gereklilik: oyuncu ve satış elemanı inandırıcı sahte ifade yapabilmeli; diplomat gerçek duygusunu hiç belli etmemelidir. Anlık çıkar: sınavda kopya çeken öğrenci gözetmen yanından geçerken kaygısını gizler.",
+   "context": "",
+   "hook": "Oyuncu takar, diplomat saklar, kopyacı gizler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  },
+  {
+   "id": "ek-uf02-34",
+   "topic": "yalan",
+   "title": "Doğru ve yanlış mesajlar",
+   "front": "Kitap yüzdeki doğru ve yanlış mesajları nasıl sınıflar ve ayırt etmek için nereden başlar?",
+   "back": "Kontrolsüz, istemsiz, doğru ifadeler ile nitelenmiş, düzenlenmiş ya da sahte ifadeler vardır. Bastırma “eksiltmeyle yalan”, simülasyon “eklemeyle yalan”dır. İlk adım gerçekten hissedilen duyguların yüzde nasıl göründüğünü öğrenmektir (4-9. bölümler); bu bilgi olmadan kontrol ipuçları yakalanamaz. İpuçları ifadenin şeklinde, zamanlamasında, konuşmadaki yerinde ve kişinin yaptığı diğer her şeyle ilişkisindedir (11. bölüm).",
+   "context": "",
+   "hook": "Önce gerçeği ezberle, sonra sahteyi yakala.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf02-q01",
+   "topic": "temel",
+   "q": "Bir kişinin yaşını anlamak için yüzün hangi sinyallerine bakılır?",
+   "opts": [
+    "Hızlı sinyaller",
+    "Yavaş ve durağan sinyaller",
+    "Yalnızca kaşlar",
+    "Mikro ifadeler"
+   ],
+   "a": 1,
+   "why": "Yaş kas tonusu ve kalıcı kırışıklık gibi daha kalıcı özelliklerde görülür; duygu ise hızlı sinyallerde.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-q02",
+   "topic": "temel",
+   "q": "Kaşlar kalkıp tutuluyor, yüzün geri kalanı boş. Bu ne olabilir?",
+   "opts": [
+    "Şaşkınlık ifadesi",
+    "Soru sorma amblemi",
+    "Korku",
+    "Mikro ifade"
+   ],
+   "a": 1,
+   "why": "Göz kapakları ve alt yüz katılmadan yalnız kaş kalkarsa bu bir soru amblemidir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-q03",
+   "topic": "temel",
+   "q": "Bütün gün süren ya da gün içinde defalarca tekrarlanan öfke nedir?",
+   "opts": [
+    "Mikro ifade",
+    "Ruh hâli",
+    "Amblem",
+    "Simülasyon"
+   ],
+   "a": 1,
+   "why": "Uzun süren ya da sık tekrarlanan his ruh hâlidir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Çok sinyalli, çok mesajlı sistem"
+  },
+  {
+   "id": "ek-uf02-q04",
+   "topic": "temel",
+   "q": "Yüzde 8-10 saniye süren bir ifade en çok neye işarettir?",
+   "opts": [
+    "Mikro ifade",
+    "Ya çok yoğun duygu ya da oyun (mock) ifade",
+    "Bastırılmış duygu",
+    "Amblem"
+   ],
+   "a": 1,
+   "why": "Gerçek ifade nadiren bu kadar sürer; sürüyorsa çok yoğundur ya da oyundur.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  },
+  {
+   "id": "ek-uf02-q05",
+   "topic": "temel",
+   "q": "Biri öfkeli göründüğü hâlde öfkesinden hiç söz etmiyorsa kitaba göre neye kuşkuyla bakarız?",
+   "opts": [
+    "Öfkesine",
+    "Sözlerine",
+    "İkisine de",
+    "Hiçbirine"
+   ],
+   "a": 1,
+   "why": "Duyguda yüze sözden çok güveniriz; kuşku sözlere yönelir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / İletişim bombardımanı"
+  },
+  {
+   "id": "ek-uf02-q06",
+   "topic": "temel",
+   "q": "Güçlü korku hissederken yalnızca hafif endişe göstermek hangi müdahaledir?",
+   "opts": [
+    "Niteleme",
+    "Düzenleme (modulation)",
+    "Simülasyon",
+    "Bastırma"
+   ],
+   "a": 1,
+   "why": "Görünen yoğunluğu değiştirmek düzenlemedir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  },
+  {
+   "id": "ek-uf02-q07",
+   "topic": "temel",
+   "q": "“Küçük erkekler ağlamaz” hangi tür kurala örnektir?",
+   "opts": [
+    "Kişisel gösterim kuralı",
+    "Kültürel gösterim kuralı",
+    "Mesleki kural",
+    "Amblem"
+   ],
+   "a": 1,
+   "why": "Bir kültürde çoğu kişinin öğrendiği gösterim kuralıdır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf02-s01",
+   "topic": "temel",
+   "scene": "Bir hasta ameliyattan bahsederken hafifçe gülümsüyor ama kaşları ve alnı korku gösteriyor.",
+   "q": "Bu hangi müdahale türüne örnektir?",
+   "opts": [
+    "Simülasyon",
+    "Niteleme: korkuya gülümseme eklemek",
+    "Mikro ifade",
+    "Ruh hâli"
+   ],
+   "a": 1,
+   "why": "Kitap korku ifadesine biraz gülümseme eklemeyi “niteleme” olarak örnekler: dişini sıkıp katlanmak.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzü kontrol etmek"
+  },
+  {
+   "id": "ek-uf02-s02",
+   "topic": "temel",
+   "scene": "Sıkıcı bir sohbetin ortasında arkadaşın, konuştuğu kişi görmezken sana göz ucuyla “kurtar beni” işareti yapıyor.",
+   "q": "Bu durum hangi kanal özelliğini gösterir?",
+   "opts": [
+    "Görsel kanalda mesaj “sıkıştırmak”: gönderen yalnızca bakan kişiye işaret verebilir",
+    "İşitsel kanalın kapatılması",
+    "Amblem değil mikro ifade",
+    "Gösterim kuralı"
+   ],
+   "a": 0,
+   "why": "Görsel mesaj yalnızca bakana ulaştığı için gönderen bunu bir seyirciye gizli mesaj için kullanabilir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 2 — Yüz ifadelerini anlamada neden hata yapılır / Yüzlere bakmamak"
+  }
+ ]
+}

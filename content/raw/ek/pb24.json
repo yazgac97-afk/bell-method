@@ -1,0 +1,184 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c24-01",
+   "topic": "flort",
+   "title": "Eski yol: kıskanç, biriktiren korku",
+   "front": "Yazar bir ilişkiyi “korumaya” çalışan erkeğin hatasını nasıl anlatır?",
+   "back": "Yazara göre çoğu erkek bir kadını “tutmayı” topu kaptırmamaya çalışan bir oyuncu gibi ele alır: bu kıskanç, biriktiren, korkulu zihniyet onu en iyi hâlinden uzaklaştırır. Altındaki inanç: “benden yeterince hoşlanmıyor” ve “zamanını ve ilgisini kazanmak benim işim.” Sürekli şüphe edip kovalamak karşı tarafı uzaklaştırır, bu da daha çok kovalamaya yol açar: kendi kendini sabote eden bir döngü.",
+   "context": "Kıskançlık ve kontrol ilişkiyi zehirler: bu tespit doğru. Ama yazarın çözümü olan “o senin için çalışsın” da bir güç oyunudur; sağlıklı olanı iki yönlü emek ve güvendir.",
+   "hook": "Kıskançlık değil güven.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Tek hedef"
+  },
+  {
+   "id": "pb-c24-02",
+   "topic": "flort",
+   "title": "Düşüncenin yönü (niyet)",
+   "front": "Yazar “düşüncenin içeriği” ile “yönü” arasındaki farkı nasıl örnekler?",
+   "back": "Sokaktaki birine para verirken ne kadar vereceğini düşünmek içeriktir; neden verdiğin (bencil görünmekten korktuğun için mi, gerçekten yardım etmek istediğin için mi) yöndür, yani niyettir. Niyet düşünceleri, düşünceler davranışı yönlendirir ve bu tavrına ve başkalarının seni algılayışına yansır. Eksiklik hissettiğinde kovalarsın; bu yüzden yazar sonuç beklemeden önce yaşam tarzını gözden geçirmeyi önerir.",
+   "context": "",
+   "hook": "Ne yaptığın değil neden yaptığın.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Tek hedef"
+  },
+  {
+   "id": "pb-c24-03",
+   "topic": "flort",
+   "title": "Özsaygı: kendine iyi bir koç gibi konuş",
+   "front": "Yazar özsaygıyı geliştirmek için ne önerir?",
+   "back": "Kendine iyi davranmadan başkalarının sana iyi davranmasını beklemek neredeyse imkânsızdır. Önce düşün: kadınlar, kariyer, arkadaşlıklar, hobiler konusunda gerçekten ne istiyorsun? Önümüzdeki bir-iki yılın hedeflerini netleştir. Sonra iç sesini değiştir: çoğu insan kendine zorba ya da bahane üreten biri gibi konuşur. İyi bir koç ya da öğretmen gibi konuş: sorunu şekerlemeden söyler ama kızmaz, ilk birkaç adımı gösterir ve bunu yapabilecek kapasitede olduğunu hatırlatır. Sabırlı, güven veren, gerçekçi ol.",
+   "context": "Kitabın en evrensel ve sağlıklı tavsiyelerinden biri; flörtle sınırlı değil.",
+   "hook": "Zorba değil koç.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Tek hedef"
+  },
+  {
+   "id": "pb-c24-04",
+   "topic": "flort",
+   "title": "Hedefe ilk adım tekniği",
+   "front": "Yazarın (eğitmen Matt’ten aktardığı) hedef tekniği nedir?",
+   "back": "Tüm hedeflerini listele; farklı kategorilerden (ilişkiler, kariyer, hobiler/boş zaman) en önemli üçünü seç. Başarının garanti olduğunu, mesele yalnızca başlamak olduğunu hayal et. Sonra sor: ilk adımın ne olurdu? Bu adımı nasıl daha basit ve kolay hâle getirebilirsin? Şu anda yapabileceğin bir şey var mı? Hemen atacağın adımdan sonra yarın sabah ya da ilk fırsatta hangi adımı atacaksın?",
+   "context": "",
+   "hook": "İlk adım → daha basit → şimdi → yarın.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Tek hedef"
+  },
+  {
+   "id": "pb-c24-05",
+   "topic": "flort",
+   "title": "Biz çerçevesi: rakip değil takım arkadaşı",
+   "front": "Yazar “biz çerçevesi”ni nasıl tanımlar?",
+   "back": "Bir kadını rakip ya da fetih olarak görmekten çıkıp onu bir partner, dost, hayat oyununda bir takım arkadaşı olarak görmek. Bu zihniyet paralanguage’ının (ton, ritim, duruş) ve kararlarının en küçük ayrıntısında görünür; karşı taraf bunu hisseder ve korumasını indirir. Yazara göre flörtte kadınların en büyük korkusu yakınlık için kullanılıp terk edilmektir: biz çerçevesi onu terk etmeyeceğini, hayatında istediğini gösterir. Bu evlilik ya da “ciddi ilişki” unvanı demek değildir; özen, saygı ve ortak deneyime dayalı gerçek bir bağdır.",
+   "context": "Bu tanım sağlıklı ve değerli. Bu çerçeveyi “sanki” kullanmak (gerçekte terk etme niyetiyle) tam da o korkuyu sömürmek olur.",
+   "hook": "Rakip değil takım.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / İlkeler"
+  },
+  {
+   "id": "pb-c24-06",
+   "topic": "flort",
+   "title": "Riskleri anlamak = şefkat",
+   "front": "Yazar kadınların seçici davranmasını neye bağlar?",
+   "back": "Yazara göre yakınlık kadınlar için erkeklerin taşımadığı riskler taşır (gebelik, enfeksiyon riski, tarih boyunca doğumda ölüm riski); bu yüzden kadınlar terk edilmemek için güçlü bir eleme süreci geliştirmiştir. Yazar bunu anlamanın ve kadınlara şefkat ve anlayışla yaklaşmanın sevgi ve derin anlayıştan gelen bir güç olduğunu söyler.",
+   "context": "Evrimsel açıklama yazarın yorumudur; ama sonuç (karşındakinin risklerini ve korkularını ciddiye almak) doğrudur ve rızanın neden önemli olduğunu da açıklar.",
+   "hook": "Onun riskini ciddiye al.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / İlkeler"
+  },
+  {
+   "id": "pb-c24-07",
+   "topic": "flort",
+   "title": "Vizyon: yolunu bilen rehber",
+   "front": "Yazarın “vizyon” metaforu nedir, ne önerir?",
+   "back": "Ormanda bir rehberle yürüyorsun; hava kararırken bir yol ayrımında rehber “hangi yöne gitsek, sen ne dersin?” diyor: nasıl hissedersin? Yazara göre kadınlar, partnerlerinin bir yere gitmediğini ya da yanlış nedenlerle gittiğini fark ettiklerinde böyle hisseder. Pandora’s Box için konuştukları kadınlar tekrar tekrar aynı cevabı vermiş: bir şeye tutkuyla bağlı ve onunla bir yere giden bir erkek. Bunun için ne istediğini ve nasıl elde edeceğini düşünmeye ciddi zaman ayır; yönünü paylaş ve onu da vizyonunda, gerçek bir dostun yolculuğunu destekleyeceği gibi bir yerde tut.",
+   "context": "Vizyon gerçek olmalı; “vizyonu varmış gibi” yapmak kısa vadede bile fark edilir.",
+   "hook": "Yönünü bil, paylaş.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Vizyon"
+  },
+  {
+   "id": "pb-c24-08",
+   "topic": "flort",
+   "title": "Eleştirel: “pot committed” ve bilişsel uyumsuzluk",
+   "front": "Yazar “uyum” (compliance) kavramıyla ne önerir, neden sorunludur?",
+   "back": "Yazar pokerdeki “pota bağlanma” durumunu (çok yatırım yapınca çekilmenin zorlaşması) örnek verir ve bilişsel uyumsuzluğu kullanarak kadının sana duygusal, cinsel ve pratik “yatırımlar” yapmasını sağlamayı önerir: duygusal (kırılganlığını paylaşması: yazar bunun büyük bir şey olduğunu ve saygıyı hak ettiğini söyler), cinsel (sınırlarını zorlaması), pratik (zaman, emek, bir şey alması). Tiplere göre bunu nasıl artıracağını anlatır.",
+   "context": "SORUNLU: birinin batık maliyet duygusunu bilerek büyütüp ilişkide tutmak, kontrolcü ilişkilerin tarif edilen mekanizmalarından biridir. Kitabın tiplere göre önerileri arasında yakınlıkta sınırları “hemen zorlamak”, ev işi yaptırmak, “bağlılığını kanıtlayarak benimkini kazanıyorsun” demek ve yakınlığı ödül olarak kullanmak var: bunlar derlemeye alınmadı. Tanı: partnerin sürekli “daha çok kanıtla” baskısı hissediyorsa bu bir uyarı işaretidir.",
+   "hook": "Batık maliyeti büyütmek = manipülasyon.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Uyum (eleştirel)"
+  },
+  {
+   "id": "pb-c24-09",
+   "topic": "flort",
+   "title": "Tiplere göre biz çerçevesi ve vizyon (sağlıklı kısım)",
+   "front": "Yazarın tiplere göre biz çerçevesi ve vizyon önerilerinin sağlıklı kısmı nedir?",
+   "back": "Test eden-inkâr eden: bağınız birlikte eğlenmek: güldürün, birlikte saçmalayın. Test eden-gerekçelendiren: yakınlıktan önce bile arkadaşlığın gelişmesine izin ver; çocukluk hikâyeleri, korku filmi, “biz” dili ve oyunlu roller (sinemaya gizlice atıştırmalık sokup “casus” oynamak). Yatırım yapan-inkâr eden: geleceği konuş; neyde iyi olduğunu ve kişiliğinin tuhaf yanlarını fark et, kim olduğu için hayatında değerli olduğunu söyle; yazar onun kırılgan olduğunu, ona iyi davranmayı ve işler yürümese de ömür boyu dost kalabileceğini söyler. Gerçekçi: birlikte bir şeyler yapın, yeteneklerini takdir et, vizyonun hakkında fikrini sor. İdealist-test eden: anda kalın, küçük ve kendiliğinden deneyimler, ücretsiz etkinlikler. İdealist-yatırım yapan: gelecek hayalleri (kendi büyük hedeflerin, katkı vermek, bir kitap yazmak).",
+   "context": "Kitabın aynı bölümdeki “onu sürekli meşgul tut, temizlik yaptır”, “parkta omzuna at” ve yakınlıkta sınır zorlama önerileri alınmadı: biri ev işini partner rolüne indirger, diğeri rızasız fiziksel temastır.",
+   "hook": "Birlikte eğlen, takdir et, vizyonu paylaş.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Biz çerçevesi"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c24-q01",
+   "topic": "flort",
+   "q": "Yazara göre “eski yol”un altındaki inanç nedir?",
+   "opts": [
+    "Ona yeterince iyi davranmıyorum",
+    "O benden yeterince hoşlanmıyor ve ilgisini kazanmak benim işim",
+    "Çok zenginim",
+    "Hiçbiri"
+   ],
+   "a": 1,
+   "why": "Bu inanç kovalama döngüsünü besler.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Tek hedef"
+  },
+  {
+   "id": "pb-c24-q02",
+   "topic": "flort",
+   "q": "İç sesin nasıl olmalı?",
+   "opts": [
+    "Zorba gibi",
+    "Bahane üreten",
+    "İyi bir koç gibi: sorunu söyler, ilk adımı gösterir, kapasiteni hatırlatır",
+    "Sessiz"
+   ],
+   "a": 2,
+   "why": "Sabırlı, güven veren, gerçekçi.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Tek hedef"
+  },
+  {
+   "id": "pb-c24-q03",
+   "topic": "flort",
+   "q": "Yazara göre flörtte kadınların en büyük korkusu nedir?",
+   "opts": [
+    "Sıkılmak",
+    "Yakınlık için kullanılıp terk edilmek",
+    "Pahalı mekânlar",
+    "Kalabalık"
+   ],
+   "a": 1,
+   "why": "Biz çerçevesi bunu yanıtlar.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / İlkeler"
+  },
+  {
+   "id": "pb-c24-q04",
+   "topic": "flort",
+   "q": "Bir partnerin “batık maliyet” duygusunu bilerek büyütmek nedir?",
+   "opts": [
+    "Romantizm",
+    "Kontrolcü ilişkilerin bir manipülasyon mekanizması",
+    "Takım çalışması",
+    "Empati"
+   ],
+   "a": 1,
+   "why": "“Daha çok kanıtla” baskısı bir uyarı işaretidir.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Uyum (eleştirel)"
+  },
+  {
+   "id": "pb-c24-q05",
+   "topic": "flort",
+   "q": "Ormandaki rehber metaforu neyi anlatır?",
+   "opts": [
+    "Doğa sevgisi",
+    "Yönü olmayan bir partnerin güvensizlik yaratması; vizyonun önemi",
+    "Kamp yapmayı",
+    "Harita okumayı"
+   ],
+   "a": 1,
+   "why": "Tutkuyla bir yere giden biri.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Vizyon"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "pb-c24-s01",
+   "topic": "flort",
+   "scene": "Bir arkadaşın anlatıyor: sevgilisi her hafta “beni gerçekten seviyorsan bunu da yaparsın” diyerek yeni bir şey istiyor; her seferinde “bu kadar emek verdim, şimdi bırakamam” diye düşünüyor.",
+   "q": "Bu tablo kitabın hangi kavramına benziyor ve nasıl okunmalı?",
+   "opts": [
+    "Biz çerçevesi; sağlıklı",
+    "“Uyum”/batık maliyet manipülasyonu; bir uyarı işareti, konuşulmalı",
+    "Vizyon; normal",
+    "Cold read"
+   ],
+   "a": 1,
+   "why": "Sürekli “kanıtla” baskısı kontrol işaretidir.",
+   "src": "DiCarlo, Bölüm 24 — Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel) / Uyum (eleştirel)"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf01-01",
+   "topic": "temel",
+   "title": "Kitabın iki odağı",
+   "front": "Unmasking the Face hangi iki şeye odaklanır?",
+   "back": "Birincisi yüzdeki duyguların görünüşü: şaşkınlık, korku, öfke, iğrenme, üzüntü ve mutluluğun alın, kaşlar, göz kapakları, yanaklar, burun, dudaklar ve çenede nasıl göründüğü (“yüz haritaları”). İkincisi duyguların kendisi: her duygunun bedende nasıl yaşandığı, neyin tetiklediği, insanların onu nasıl farklı deneyimlediği.",
+   "context": "",
+   "hook": "İki mercek: biri yüze (harita), biri içeriye (deneyim) bakar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-02",
+   "topic": "temel",
+   "title": "Sık karışan ifadeler",
+   "front": "Kitap özellikle hangi duygu çiftlerinin karıştırılmasını netleştirir?",
+   "back": "Şaşkınlık ile korku, öfke ile iğrenme, üzüntü ile korku. Bu çiftlerin farkını vurgulayan fotoğraflar verilir.",
+   "context": "",
+   "hook": "Üç karışık çift: şaşkınlık-korku, öfke-iğrenme, üzüntü-korku.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-03",
+   "topic": "temel",
+   "title": "İfade aileleri",
+   "front": "“Her duygunun bir ifade ailesi vardır” ne demektir? Şaşkınlık örneği nedir?",
+   "back": "Bir duygunun tek bir yüz ifadesi yoktur, birçok çeşidi vardır. Şaşkınlık büyük bir ailedir: soru soran şaşkınlık, apışmış şaşkınlık, sersemlemiş şaşkınlık; hafif, orta ve aşırı şaşkınlık.",
+   "context": "",
+   "hook": "Şaşkınlık ailesinin üyeleri: soran, apışmış, sersemlemiş; hafif, orta, aşırı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-04",
+   "topic": "temel",
+   "title": "Karışık ifadeler (blend)",
+   "front": "Karışık ifade nedir?",
+   "back": "İki farklı duygunun tek bir yüz ifadesinde birleşmesidir: üzgün-öfkeli, öfkeli-korkmuş, şaşkın-korkmuş gibi.",
+   "context": "",
+   "hook": "Yüzün bir bölgesi bir duyguyu, başka bölgesi diğerini taşır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-05",
+   "topic": "temel",
+   "title": "Kendi yüz stilin",
+   "front": "Kitap kendi yüz ifadelerindeki hangi stillere örnek verir?",
+   "back": "Hiçbir şey göstermeyen “yüz saklayıcı” (withholder), bir duyguyu gösterdiğini bilmeyen “farkında olmadan ifade eden” (unwitting expressor) ve öfkeli göründüğünü sanıp aslında üzgün görünen “yerine ifade eden” (substitute expressor). Bu stiller 12. bölümde ele alınır.",
+   "context": "",
+   "hook": "Üç stil: kilitli kasa, habersiz vitrin, yanlış etiket.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-06",
+   "topic": "duygu",
+   "title": "Duyguyu tanımanın soruları",
+   "front": "Kitap kendi duygu deneyimini tanımak için ne tür sorular sorar (korku örneği)?",
+   "back": "Korku bedende nasıl hissedilir, hangi durumlar korkutur, korkuyu önceden sezebilir misin, aynı anda hem korkmuş hem öfkeli olabilir misin, korkunca saldırgan mı, içine kapanık mı, düşünceli mi olursun, korkuyu gülüp geçer misin, korkudan hoşlandığın olur mu (korku filmi), başkaları da aynı tepkiyi verir mi?",
+   "context": "",
+   "hook": "Korkunun haritasını çıkarmak: beden, durum, tepki, keyif, başkaları.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-07",
+   "topic": "duygu",
+   "title": "Paylaşılmayan duygu",
+   "front": "Kitaba göre insanların çoğunda paylaşılmayan bir duygu neden vardır, ilişkide ne doğurabilir?",
+   "back": "Çoğu insanın açıkça paylaşmadığı en az bir duygusu vardır: yaşamaktan korktuğu, kontrol edemediği, hiç düşünmediği ya da tamamen içinde yaşadığı bir duygu. Kur dönemi bitince eşler öfkeyi farklı hissedip ifade ettiklerini fark edebilir: patlayan, içine atanı; fitili uzun olan, kısa olanı kaldıramayabilir.",
+   "context": "",
+   "hook": "Uzun fitil ve kısa fitil aynı evde.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-08",
+   "topic": "temel",
+   "title": "Kimler için yazıldı",
+   "front": "Kitap hangi meslekler için özellikle yararlı görülür ve neden?",
+   "back": "Psikoterapist, din görevlisi, hekim ve hemşire, ceza avukatı, personel yöneticisi, satış elemanı, öğretmen, oyuncu. Hepsi sözlere tam güvenemez: hasta duygusunu anlatamayabilir, tanık doğruyu söylemeyebilir, aday özgüvenle gerginliğini örtebilir, alıcının satın alma duygusu söze dökülmeyebilir, öğrencinin anlayıp anlamadığı (ilgi, yoğunlaşma, şaşkınlık) yüzde görünür, oyuncu duyguyu herkesin anlayacağı biçimde göstermelidir.",
+   "context": "",
+   "hook": "Söze güvenemeyen herkes yüze bakmayı öğrenmeli.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kim için"
+  },
+  {
+   "id": "ek-uf01-09",
+   "topic": "temel",
+   "title": "İş başvurusu, kredi, seçmen, jüri",
+   "front": "Kitap “karşı taraftakiler” için hangi örnekleri verir?",
+   "back": "İş ya da kredi başvurusu yapan kişi kendi yüzünün nasıl izlendiğini bilmeli ve yöneticinin tepkisini okumalıdır. Müşteri satıcının dürüstlüğünü, seçmen politikacının güvenilirliğini, jüri üyesi tanığın gerçekte ne hissettiğini anlamak ister; jüri, suçun ardındaki duygusal durumu da kavramalıdır.",
+   "context": "",
+   "hook": "Sınavdaki iki taraf: izlenen de izlemeyi öğrenmeli.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kim için"
+  },
+  {
+   "id": "ek-uf01-10",
+   "topic": "duygu",
+   "title": "Yakın ilişkiler",
+   "front": "Kitaba göre duygularla ilgili bilgi yakın ilişkilerde neden önemlidir?",
+   "back": "Yakınlıkta yüzler birbirine yaklaşır ve daha çok birbirine bakılır; önemli bir duygusal olayı anlatırken karşının yüzünü görmek istersin. Ancak sevdiğin insanların bir duyguyu senden farklı yaşadığını kabul etmek zordur (“Buna öfkelenemezsin!”, “Korktuysan neden söylemedin?”). Farkları anlamamak yanlış okumaya ve düşüncesizlik izlenimine yol açar. Kitap her derde deva değildir ama yardımcı olabilir.",
+   "context": "",
+   "hook": "Yakınlık = yüzlerin yaklaşması.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kim için"
+  },
+  {
+   "id": "ek-uf01-11",
+   "topic": "duygu",
+   "title": "Kendin için",
+   "front": "Kitap neden “yalnızca senin için” de yazılmıştır?",
+   "back": "Duygular hayatın üzerinde büyük güce sahiptir: işi, cinselliği, açlığı, hatta ölümü belirleyebilir; olağanüstü başarıların da intiharın ya da cinayetin de motoru olabilir. Ama duygularımız hakkında dişlerimizden ya da arabamızdan daha az şey biliriz. Yüz haritalarını öğrenmek kendi yüz kaslarının sana ne söylediğinin farkına varmayı da öğretir.",
+   "context": "",
+   "hook": "Dişlerimizi duygularımızdan iyi tanıyoruz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kim için"
+  },
+  {
+   "id": "ek-uf01-12",
+   "topic": "temel",
+   "title": "Okumak mı, çalışmak mı",
+   "front": "Kitaptan bilgi almakla beceri kazanmak arasındaki fark nedir?",
+   "back": "Kitap birkaç saatte okunabilir ve duygular hakkında çok şey öğretir; ama yüzde duygu tanımada çok gelişmezsin. Hafif ifadeleri, karışımları, kontrol işaretlerini ve sızıntıyı yakalamak için haritaları düşünmeden kullanacak kadar öğrenmek gerekir; bu bir beceridir ve daha uzun sürer. 4-9. bölümlerde alıştırmalar ve ifadeleri kendi yüzünde yapma talimatları, 10. bölümde yeni yüzlerle ileri alıştırma vardır.",
+   "context": "",
+   "hook": "Bilgi bir akşam, beceri aylarca: araba kullanmak gibi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Nasıl çalışılır"
+  },
+  {
+   "id": "ek-uf01-13",
+   "topic": "yalan",
+   "title": "Yüz duyguyu, beden başa çıkmayı gösterir",
+   "front": "Ekman’a göre yüz ile beden duygu hakkında neyi farklı gösterir?",
+   "back": "Duygular öncelikle yüzde görünür; beden ise kişinin o duyguyla nasıl başa çıktığını gösterir. Öfkeye ya da korkuya özgü bir beden hareketi kalıbı yoktur ama her duygunun kendine özgü yüz kalıbı vardır. Öfkeli kişinin bedeni gergin ve kaskatı, geri çekilmiş, sözlü saldırıya (sözle birlikte belirli el hareketleri) ya da fiziksel saldırıya hazır görünebilir; ama bu hareketlerin hepsi korkuda da görülebilir.",
+   "context": "Bu ilke Pease ve Hughes’un beden dili kartlarıyla birlikte okunmalı: beden “ne kadar zorlandığını”, yüz “hangi duyguyu” söyler.",
+   "hook": "Yüz = “ne hissediyor?”, beden = “nasıl başa çıkıyor?”",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Beden kitaplarıyla farkı"
+  },
+  {
+   "id": "ek-uf01-14",
+   "topic": "temel",
+   "title": "Popüler beden dili kitapları",
+   "front": "Ekman popüler beden dili kitapları hakkında ne der?",
+   "back": "O kitaplar yüz hakkında neredeyse hiçbir şey söylememiştir çünkü yüzle ilgili bilgi daha önce mevcut değildi. Bedenle ilgili bazı şeyleri anlatmışlar, bir kısmını maalesef kötü ya da yanlış anlatmışlar, çoğunu hiç tartışmamışlardır. Ekman’ın önceki iki kitabı (Emotion in the Human Face, Darwin and Facial Expression) araştırmacılara yöneliktir; evrensel ifadelerin nasıl göründüğünü öğretmeye ilk kez bu kitap girişir.",
+   "context": "",
+   "hook": "“Beden kitapları yüzü atladı.”",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Beden kitaplarıyla farkı"
+  },
+  {
+   "id": "ek-uf01-15",
+   "topic": "temel",
+   "title": "Yüz okumayı kimse öğretmedi",
+   "front": "Yüz ifadelerini okuma bilgimizi nereden ediniriz ve sorun nedir?",
+   "back": "Doğuştan bilmeyiz; öğreniriz. İlk yüzler ailemizinkidir: çok ifadeli ya da çok kapalı olabilirler, bazı duyguları hiç göstermemiş olabilirler ya da biri tuhaf bir iğrenme ya da korku ifadesi kullanmış olabilir. Bazı çocuklara belirli ifadelere (örneğin ağlayan birine) bakmamaları söylenir. Okuma kuralları otomatikleşir: araba kullanmak gibi, ama hiç ders alınmamış, kontrol edecek el kitabı ya da yanlışı gösteren trafik polisi olmayan bir sürüş.",
+   "context": "",
+   "hook": "Dersi olmayan ehliyet: aile yüzlerinden kapılan alışkanlıklar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Neden gerekli"
+  },
+  {
+   "id": "ek-uf01-16",
+   "topic": "temel",
+   "title": "Yüzü anlatacak kelime yok",
+   "front": "Yüz ifadelerini başkalarıyla karşılaştırmak neden zordur?",
+   "back": "Yüzden aldığımız mesajlar için çok kelime vardır (korkmuş, dehşete düşmüş, endişeli…), ama mesajın kaynağını, yani yüzün kendisini anlatacak kelime azdır (gülümseme, sırıtma, kaş çatma…). Örnek: “Kaşlarının iç uçları yukarı ve birbirine çekildiği için korkmuş sandın; ama alnındaki omega kırışıklığını ve dış uçların aşağıda olduğunu görseydin üzgün olduğunu bilirdin.” Bu yüzden fotoğraf gerekir.",
+   "context": "Omega kırışıklığı ve iç uçları kalkık kaşlar ileride üzüntü bölümünde ayrıntılı gelecek.",
+   "hook": "Kaşın iç ucu kalkık + dış ucu aşağı + omega kırışığı = üzüntü (korku değil).",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Neden gerekli"
+  },
+  {
+   "id": "ek-uf01-17",
+   "topic": "temel",
+   "title": "Kitabın altı hedefi",
+   "front": "Kitap hangi altı şeyi hedefler?",
+   "back": "Farkında olmadan yaptığına dikkat çekmek; tamamen kaçırdığını göstermek; yanlış yorumladığını düzeltmek; incelikleri (ifade aileleri) ve karmaşıklıkları (iki duygunun karışımı) göstermek; yüz kontrolü işaretlerine (niteleyici, düzenleme, sahteleme) karşı uyarmak; kendi yüzünde duyguyu alışılmadık biçimde gösterip göstermediğini anlamaya teknik sağlamak.",
+   "context": "",
+   "hook": "Dikkat, kaçırılan, düzeltme, incelik, kontrol, kendin.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Neden gerekli"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf01-q01",
+   "topic": "temel",
+   "q": "Kitap hangi altı temel duygunun yüz haritalarını verir?",
+   "opts": [
+    "Şaşkınlık, korku, öfke, iğrenme, üzüntü, mutluluk",
+    "Öfke, kıskançlık, utanç, gurur, korku, sevgi",
+    "Şaşkınlık, ilgi, merak, korku, öfke, sevinç",
+    "Üzüntü, suçluluk, utanç, korku, öfke, iğrenme"
+   ],
+   "a": 0,
+   "why": "Giriş bölümünde altı birincil duygu sayılır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  },
+  {
+   "id": "ek-uf01-q02",
+   "topic": "temel",
+   "q": "Ekman’a göre öfkeli kişinin gergin, geri çekilmiş bedeni hangi duyguyu kesin gösterir?",
+   "opts": [
+    "Öfkeyi",
+    "Korkuyu",
+    "Hiçbirini kesin göstermez; bu hareketler korkuda da görülür",
+    "Üzüntüyü"
+   ],
+   "a": 2,
+   "why": "Beden duygunun kendisini değil, kişinin onunla nasıl başa çıktığını gösterir; aynı hareketler korkuda da olabilir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Beden kitaplarıyla farkı"
+  },
+  {
+   "id": "ek-uf01-q03",
+   "topic": "temel",
+   "q": "Kaşların iç uçları yukarıda ve birbirine yakın, dış uçları aşağıda, alında omega kırışıklığı var. Kitabın örneğine göre bu hangisidir?",
+   "opts": [
+    "Korku",
+    "Üzüntü",
+    "Şaşkınlık",
+    "Öfke"
+   ],
+   "a": 1,
+   "why": "Girişteki örnekte bu ipuçlarını gören kişinin üzüntüyü fark edeceği söylenir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Neden gerekli"
+  },
+  {
+   "id": "ek-uf01-q04",
+   "topic": "temel",
+   "q": "Kendi yüzünde öfke gösterdiğini sanıp aslında üzgün görünen kişi hangi stile örnektir?",
+   "opts": [
+    "Yüz saklayıcı",
+    "Farkında olmadan ifade eden",
+    "Yerine ifade eden (substitute expressor)",
+    "Sahte ifade eden"
+   ],
+   "a": 2,
+   "why": "Girişte “substitute expressor” bu örnekle tanıtılır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 1 — Giriş / Kitabın konusu"
+  }
+ ],
+ "scenarios": []
+}

@@ -1,0 +1,353 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf09-01",
+   "topic": "duygu",
+   "title": "Sessiz acı: kayıp",
+   "front": "Üzüntü nasıl bir acıdır ve en çok neyle tetiklenir?",
+   "back": "Üzüntüde acı kısıktır: yüksek sesle ağlamazsın, sıkıntına sessizce katlanırsın. Her şey üzebilir ama çoğunlukla kayıplar: sevilen birinin ölümü ya da reddi; kendi hatan, koşullar ya da başkasının umursamazlığı yüzünden bir fırsatın ya da ödülün kaybı; hastalık ya da kazayla sağlığın ya da bedenin bir parçasının kaybı.",
+   "context": "",
+   "hook": "Üzüntünün adı “kayıp”.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-02",
+   "topic": "duygu",
+   "title": "Uzun ve pasif",
+   "front": "Üzüntünün süresi ve hareketliliği nasıldır? Darwin’in tarifi nedir?",
+   "back": "Nadiren kısa sürer: en az dakikalar, çoğu zaman saatler, hatta günler. Etkin değil edilgen bir histir. Darwin’e göre üzgün kişi harekete geçmek istemez, kıpırtısız ve edilgen kalır ya da kendini ileri geri sallar; dolaşım yavaşlar, yüz solar, kaslar gevşer, göz kapakları düşer, baş göğsüne düşer; dudaklar, yanaklar ve çene kendi ağırlıklarıyla aşağı iner.",
+   "context": "",
+   "hook": "Her şey yerçekimine teslim: kapak, baş, dudak, çene.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-03",
+   "topic": "duygu",
+   "title": "Üzüntünün acısı",
+   "front": "Üzüntünün acısı korkunun acısıyla nasıl karşılaştırılır?",
+   "back": "Fiziksel acı değil; kayıp, hayal kırıklığı ya da umutsuzluk acısıdır. Aşırı olabilir ama aşırılığında bile korkunun acısından daha katlanılabilirdir: üzüntüye daha uzun süre katlanıp hayatta kalabilirsin.",
+   "context": "",
+   "hook": "Üzüntü uzun bir yürüyüş, dehşet bir koşu: biri dayanılır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-04",
+   "topic": "duygu",
+   "title": "Sıkıntı (distress) ve üzüntü",
+   "front": "Sıkıntı (distress) ile üzüntü arasındaki fark nedir?",
+   "back": "Üzüntü, en genel olumsuz duygu olan sıkıntının bir türüdür. Sıkıntıyı en kolay fiziksel acı, ayrıca kayıp tetikler. Sıkıntıda acı yüksek seslidir, ağlama duyulur; edilgenlik değil etkinlik vardır: sıkıntının kaynağıyla başa çıkmaya çalışırsın (topuğundaki raptiyeyi çıkarmak) ya da yapacak bir şey yokken amaçsız görünen davranışlar (sevilen birinin ölümünde feryat). Sıkıntı uzarsa ya da kaynağı giderilemezse üzüntüye döner: ağlama kısılır, hareket azalır. Bir anı ya da bir davranış sıkıntıyı yeniden tetikleyebilir ve döngü tekrarlar. Sıkıntıda kayba itiraz, üzüntüde kayba boyun eğme vardır.",
+   "context": "",
+   "hook": "Sıkıntı bağırır ve itiraz eder; üzüntü susar ve kabullenir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-05",
+   "topic": "duygu",
+   "title": "Yas döngüsü",
+   "front": "Bir yakının ölümünde ya da bir ayrılıkta duygular hangi sırayla gelir?",
+   "back": "Çocuğu araba çarpmış birinin ilk tepkisi üzüntü değil sıkıntı, belki şok ya da sıkıntıyla karışık öfkedir. Üzüntü saatler hatta günler sonra, ağlama bir süre durduğunda gelir. Yasta tipik dizi: sıkıntı, ardından inanamama ya da üzüntü; ölen kişiye dair yeni bir anı ya da hatırlatıcı gelince yeniden sıkıntı; bu döngü tekrar eder; zamanla geriye aylar ya da yıllar süren üzüntü dönemleri kalır. Aşk kaybında da benzer: önce ağlama, itiraz, belki şok ve öfke; sonra üzüntü, belki reddedilmeye inanamama ve döngü.",
+   "context": "",
+   "hook": "Sıkıntı → inanamama/üzüntü → hatırlatıcı → yeniden sıkıntı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-06",
+   "topic": "duygu",
+   "title": "Sıkıntı göstermeyen sevgili",
+   "front": "Terk edilen kişi hiç sıkıntı göstermezse ne düşünülebilir?",
+   "back": "Ya çok kontrollü biri, ya kaybettiği sevgiliyi o kadar önemsemiyor, ya da Amerikan erkeklik kalıbına uyuyor: erkeklerin cenazede bile toplum önünde sıkıntı göstermesi uygun sayılmaz, yalnızca üzüntüye izin vardır; ağlama, telaşlı hareketler ve itiraz bastırılır ya da öfke olarak gösterilir.",
+   "context": "",
+   "hook": "Hiç ağlamayan terk edilen: ya çok kontrollü ya da pek umursamıyor.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-07",
+   "topic": "duygu",
+   "title": "Öfke ile sıkıntıyı maskelemek: cinsiyet kuralları",
+   "front": "Öfke ve sıkıntı ifadesinde kadınlara ve erkeklere farklı hangi kurallar öğretilir?",
+   "back": "Öfke çoğu zaman sıkıntı ya da üzüntüyle birlikte yaşanır ama sıkıntıyı örtmek için de kullanılır. Erkeklere sıkıntı göstermek yasaklanıp yerine öfke göstermeye izin verilir; kadınlara tersi: Amerikan “kadınlık” kalıbına uyan kadın başkalarına açıkça öfke göstermez, öfkeyi kendine çevirir ya da sıkıntı, öfkeli gözyaşı ya da surat asma olarak gösterir.",
+   "context": "",
+   "hook": "Erkek ağlayacağına bağırır; kadın bağıracağına ağlar (kalıp).",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-08",
+   "topic": "duygu",
+   "title": "Kontrol edilen sıkıntının üzüntüsü",
+   "front": "Sıkıntıyı bastırınca ortaya çıkan üzüntü, sıkıntı sonrası üzüntüden nasıl farklıdır?",
+   "back": "Görünüşü muhtemelen aynıdır ama deneyim farklıdır: davranışı kontrol etme zorunluluğu farkındalığı, duyumları, imgeleri, anıları ve kaygıları değiştirir. Ne ağlarken yaşanan sıkıntıya ne de ağladıktan sonraki üzüntüye benzer.",
+   "context": "",
+   "hook": "Aynı yüz, farklı iç dünya.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-09",
+   "topic": "duygu",
+   "title": "Üzüntünün yoğunluğu",
+   "front": "Üzüntü sıkıntıdan daha mı hafiftir?",
+   "back": "Hayır. Hafif hüzünden, kasvetten yastaki aşırı üzüntüye uzanır; sıkıntı da üzüntü de yoğunlukta değişir. Üzüntü daha sessiz, daha az çalkantılı, daha az itirazcı olduğu için yanında olmak başkalarına daha kolay gelir; ama kişi kaybına ve acısına boyun eğip anlamı üzerine düşünebildiği için üzüntüde sıkıntıdan daha kötü hissedebilir.",
+   "context": "",
+   "hook": "Sessiz üzüntü, gürültülü sıkıntıdan daha ağır olabilir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-10",
+   "topic": "duygu",
+   "title": "Üzüntü karışımları",
+   "front": "Üzüntü en çok hangi duygularla karışır?",
+   "back": "En çok öfke ve korkuyla. Sevilen birinin ölümü ölüme yol açanlara, ölüp gittiği için sevilene ya da bu kadar savunmasız olduğu için kendine öfke uyandırabilir; öfke üzüntüyü gizlemek için abartılabilir de. Bacağının kesilmesi gerektiğini öğrenen kişi tehlike ve acıdan korku, kayıptan sıkıntı ya da üzüntü duyar. İğrenmeyle hayal kırıklığına uğramış iğrenme ya da küçümseme; mutlulukla acı-tatlı bir his ya da geçmişteki hüzünlü bir döneme duygusal özlem.",
+   "context": "",
+   "hook": "Acı-tatlı: üzüntü + mutluluk.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-11",
+   "topic": "duygu",
+   "title": "Üzüntüden keyif almak",
+   "front": "Üzüntüden keyif alanlar ve ona dayanamayanlar nasıldır?",
+   "back": "Bazıları hız trenindeki sahte korku gibi dolaylı üzüntüyü arar: kendini bilerek üzer, ağlatan filmlere gider ya da romanlar okur. Bazıları ise hiç sıkıntı gösteremez ve dolaylı üzüntüyü bile zehirli bulur; başkalarının acısından ya da ölümünden etkilenmeyecek kadar umursamaz, soğuk, empatisiz biri olarak görülürler.",
+   "context": "",
+   "hook": "Ağlatan filmi seven ve ondan kaçan.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-12",
+   "topic": "yuz",
+   "title": "Neden üzüntü, sıkıntı değil",
+   "front": "Ekman yüz bölümünde neden sıkıntıya değil üzüntüye odaklanır? En uç üzüntü yüzde nasıl görünür?",
+   "back": "Sıkıntı genelde sesli ağlamayla birlikte görüldüğü için açıktır ve kolay anlaşılır; üzüntü öyle değildir. En uç biçiminde üzüntünün yüzdeki tek ipucu kas tonusunun kaybı olabilir; bu fotoğrafla gösterilemez. Daha hafif üzüntüde ve sıkıntıdan üzüntüye geçişte belirgin ipuçları vardır; aynı ifadeler hafif ya da yeni başlayan sıkıntıda da görülebilir.",
+   "context": "",
+   "hook": "En derin üzüntü: boş, gevşek bir yüz.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-13",
+   "topic": "yuz",
+   "title": "Üzüntünün üç bölgesi",
+   "front": "Üzüntü yüzün üç bölgesinde nasıl görünür?",
+   "back": "Kaşların iç uçları kalkar ve birbirine çekilebilir; üst göz kapağının iç köşesi yukarı çekilir, alt kapak kalkık görünebilir; dudak köşeleri aşağı çekilir ya da dudaklar titrer.",
+   "context": "",
+   "hook": "İç kaş yukarı, iç kapak yukarı, köşeler aşağı.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-14",
+   "topic": "yuz",
+   "title": "Üzüntü kaşı",
+   "front": "Üzüntü kaşı korku kaşından nasıl ayrılır?",
+   "back": "Üzüntüde kaşların yalnızca iç uçları kalkar (ve birbirine çekilebilir); korkuda bütün kaş kalkar ve birbirine çekilir. Bazı yüzlerde fark zor görünür; ipucu kaşın altındaki derinin üçgen biçimidir: iç ucun yukarı çekilmesiyle oluşan, korku kaşında olmayan üçgen. Kompozit fotoğrafta yalnız alın değiştiği hâlde biri hafif üzgün, diğeri hafif endişeli görünür. Bu kas hareketi üst kapağın iç köşesini de yukarı çeker; bu yüzden üzüntü kaşı üst kapaktan ayrı gösterilemez.",
+   "context": "",
+   "hook": "İç uçta yukarı bakan üçgen = üzüntü.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-15",
+   "topic": "yuz",
+   "title": "Yalnız üzüntü kaşı",
+   "front": "Üzüntü kaşı ve üst kapağı yüzün geri kalanı nötrken görülürse ne anlama gelir?",
+   "back": "Kişi biraz üzgündür ya da daha yoğun bir üzüntünün ifadesini kontrol etmektedir. Konuşmada yanıp sönerse bir ifadeyi noktalayan ya da sesle birlikte bir kelimeyi vurgulayan noktalama işaretidir; kalkık şaşkınlık kaşının ya da inik öfke kaşının alternatifi.",
+   "context": "",
+   "hook": "Konuşurken bir an yukarı kalkan iç kaş: hüzünlü vurgu.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-16",
+   "topic": "yuz",
+   "title": "Alt kapak ve aşağı bakış",
+   "front": "Üzüntüde alt göz kapağı ve bakış yönü neyi değiştirir?",
+   "back": "Alt kapağın kalkması verilen üzüntüyü artırır: yalnızca alt kapakta farklı iki fotoğraftan alt kapağı kalkık olan daha üzgün görünür. Üzüntüde bakış çoğu zaman ileri değil aşağıdır, özellikle üzüntüye utanç ya da suçluluk karışmışsa. Ağız nötr kaldıkça hâlâ bir kontrol öğesi vardır.",
+   "context": "",
+   "hook": "Aşağı bakan göz: üzüntüye utanç ya da suçluluk karışmış olabilir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-17",
+   "topic": "yuz",
+   "title": "Üzüntü ağzı",
+   "front": "Üzüntünün iki ağzı nedir? Yalnız ağızda üzüntü neden belirsizdir?",
+   "back": "Dudak köşeleri aşağıda; ya da titreyen, ağlamak üzere olan ya da ağlamayı tutmaya çalışan kişinin gevşek dudakları. En çok karıştırılan ağız iğrenme-aşağılama ağzıdır. Üzüntü yalnızca ağızda görünürse ifade belirsizdir (mutluluk, şaşkınlık, korku ve iğrenme yalnız ağızda bile açıkken): aşağı köşeler surat asma olabilir ama kesin değil; gevşek dudaklar hafif sıkıntı, meydan okuma ya da herhangi bir şey olabilir.",
+   "context": "",
+   "hook": "Aşağı dönük köşeler tek başına: surat asma mı, üzüntü mü? Belli değil.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-18",
+   "topic": "yuz",
+   "title": "Üzüntünün yoğunluğu",
+   "front": "Üzüntünün yoğunluğu yüzde nasıl derecelenir?",
+   "back": "Daha hafif üzüntü daha az bölgenin katılmasıyla gösterilir: en hafifi yalnız kaş ve üst kapak, sonra alt kapak da eklenir, sonra üç bölge birden (orta yoğunluk). Daha yoğun üzüntüde gözlerde yaşarma ve dudaklarda titreme gibi fotoğrafta gösterilemeyen hareketler ya da belirgin kas tonusu kaybından gelen boş bir görünüm olur.",
+   "context": "",
+   "hook": "Kaş → +alt kapak → +ağız → gözyaşı ve titreme.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-19",
+   "topic": "yuz",
+   "title": "Üzüntü-korku karışımı",
+   "front": "Üzüntü ile korku karışımı nasıl görünür ve ne zaman görülür?",
+   "back": "Kaş ve kapaklarda üzüntü, ağızda korku. Doğal afette evini kaybetmiş biri yeni bir tehlike nedeniyle bölgenin boşaltılacağını öğrenirse. Ya da gerçek ya da yaklaşan fiziksel acı karşısında ağlamasız sıkıntıda; ardından ağlama ya da çığlık gelebilir.",
+   "context": "",
+   "hook": "Hüzünlü kaş + gerilmiş dudak: “bir de bu mu?”",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-20",
+   "topic": "yuz",
+   "title": "Üzüntü-öfke karışımı",
+   "front": "Üzüntü ile öfke karışımları nasıl görünür?",
+   "back": "Ağızda üzüntü, kaş ve gözde öfke: köpeğini ezen dikkatsiz sürücüye yaklaşan kişi hem hayvanının ölümüne üzülür hem sürücüye öfkelenir; ya da annesinden azar işiten kişi sevgi kaybına üzülüp anneye öfkelenir: küskün öfke, surat asma. Kaş ve gözde üzüntü, ağızda öfke: büyük olasılıkla üzüntüyü öfke ağzıyla maskelemek ya da en azından kontrol etmek; ya da üzgün ama kararlı bir ifade. Bu maskeleme pek inandırıcı değildir: kelimenin tam anlamıyla “dudağını sıkmak”.",
+   "context": "",
+   "hook": "Hüzünlü göz + sıkılmış dudak = güçlü görünmeye çalışan üzüntü.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-21",
+   "topic": "yuz",
+   "title": "Üzüntü-iğrenme karışımı",
+   "front": "Üzüntü ile iğrenme karışımı nasıl görünür?",
+   "back": "Kaş, alın ve üst kapaklarda üzüntü; ağız ve alt kapaklarda iğrenme. Örnek: bir savaş alanına bakan kişi can kaybına üzülür ve böyle bir katliam için insanlıktan iğrenir.",
+   "context": "",
+   "hook": "Savaş alanına bakan yüz: hüzün ve tiksinti.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-22",
+   "topic": "yuz",
+   "title": "Üzüntü-mutluluk karışımı",
+   "front": "Üzüntü ile mutluluk karışımı nasıl görünür ve ne zaman görülür?",
+   "back": "Kaş ve alında üzüntü, ağızda mutluluk; göz kapakları üzgün ya da üst kapak üzgün alt kapak mutlu olabilir. Nostaljik, acı-tatlı deneyimlerde; ya da mutluluk maske olarak kullanıldığında: dışarıdan gülüp içeriden ağlamak; ya da biri “hadi neşelen, o kadar da kötü değil, bir gülümse bakalım” dediğinde.",
+   "context": "",
+   "hook": "Hüzünlü kaş + gülen ağız: acı-tatlı ya da zoraki gülümseme.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-23",
+   "topic": "yuz",
+   "title": "Üzüntü özeti",
+   "front": "Tam üzüntü ifadesinin ipuçlarını say.",
+   "back": "Kaşların iç uçları yukarı çekik; kaş altındaki deri iç ucu yukarıda bir üçgen oluşturur; üst kapağın iç köşesi kalkık; dudak köşeleri aşağıda ya da dudak titriyor.",
+   "context": "Hughes kartlarındaki “üzüntü kaşı taklit edilmesi zor bir hareket” bilgisiyle karşılaştır (Emotions Revealed’da “güvenilir kaslar” olarak gelecek).",
+   "hook": "Üçgen kaş, kalkık iç kapak, düşen köşeler.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf09-q01",
+   "topic": "duygu",
+   "q": "Sıkıntıyı (distress) üzüntüden ayıran nedir?",
+   "opts": [
+    "Sıkıntı sessiz ve edilgendir",
+    "Sıkıntı sesli ve etkindir, kayba itiraz eder; üzüntü sessiz ve kabullenicidir",
+    "İkisi aynıdır",
+    "Üzüntü daha kısa sürer"
+   ],
+   "a": 1,
+   "why": "Sıkıntıda feryat ve başa çıkma çabası, üzüntüde boyun eğme vardır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-q02",
+   "topic": "duygu",
+   "q": "Çocuğunu kaybeden birinin ilk tepkisi kitaba göre nedir?",
+   "opts": [
+    "Üzüntü",
+    "Sıkıntı (belki şok ya da öfkeyle)",
+    "Mutluluk",
+    "Aşağılama"
+   ],
+   "a": 1,
+   "why": "Üzüntü saatler ya da günler sonra, ağlama durduğunda gelir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün deneyimi"
+  },
+  {
+   "id": "ek-uf09-q03",
+   "topic": "duygu",
+   "q": "Üzüntü kaşını korku kaşından ayıran ipucu hangisidir?",
+   "opts": [
+    "Bütün kaş iner",
+    "Yalnız iç uçlar kalkar; kaş altındaki deri üçgen oluşturur",
+    "Kaşlar arasında dikey çizgi",
+    "Hiçbir fark yok"
+   ],
+   "a": 1,
+   "why": "Korkuda bütün kaş kalkar; üzüntüde iç uçlar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-q04",
+   "topic": "duygu",
+   "q": "Yalnız ağızda görülen üzüntü neden belirsizdir?",
+   "opts": [
+    "Ağız hiç değişmez",
+    "Aşağı köşeler surat asma, gevşek dudak sıkıntı ya da meydan okuma olabilir",
+    "Çünkü hep maskelenir",
+    "Çünkü korkuyla aynıdır"
+   ],
+   "a": 1,
+   "why": "Üzüntü diğer duygulardan farklı olarak yalnız ağızda açık değildir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-q05",
+   "topic": "duygu",
+   "q": "Üzüntüde bakışın aşağı yönelmesi özellikle neyi düşündürür?",
+   "opts": [
+    "Öfke",
+    "Üzüntüye utanç ya da suçluluk karışmış olabileceğini",
+    "Şaşkınlık",
+    "Mutluluk"
+   ],
+   "a": 1,
+   "why": "Kitap aşağı bakışı utanç ya da suçlulukla ilişkilendirir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-q06",
+   "topic": "duygu",
+   "q": "Kaş ve göz üzgün, dudaklar sıkıca bastırılmış. En olası yorum?",
+   "opts": [
+    "Gerçek öfke",
+    "Üzüntüyü öfke ağzıyla maskelemeye ya da kontrol etmeye çalışmak",
+    "Korku",
+    "Mutluluk"
+   ],
+   "a": 1,
+   "why": "Kitap bunu inandırıcı olmayan bir maskeleme ya da üzgün ama kararlı ifade olarak verir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-uf09-s01",
+   "topic": "duygu",
+   "scene": "Eski bir fotoğraf albümüne bakan annenin kaşlarının iç uçları kalkıyor ama ağzı gülümsüyor.",
+   "q": "Bu ifade en çok neyi anlatır?",
+   "opts": [
+    "Öfke",
+    "Acı-tatlı nostalji: üzüntü-mutluluk karışımı",
+    "Korku",
+    "İğrenme"
+   ],
+   "a": 1,
+   "why": "Kitap üzüntü-mutluluk karışımını nostaljik, acı-tatlı deneyimlerle ilişkilendirir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  },
+  {
+   "id": "ek-uf09-s02",
+   "topic": "duygu",
+   "scene": "Bir çalışan terfi alamadığını öğrenince “sorun değil” diyor; konuşurken kaşlarının iç uçları bir an kalkıp iniyor, ağzı nötr.",
+   "q": "Kitaba göre bu nedir?",
+   "opts": [
+    "Gerçek mutluluk",
+    "Hafif üzüntü ya da daha yoğun üzüntünün kontrolü",
+    "Öfke",
+    "Şaşkınlık"
+   ],
+   "a": 1,
+   "why": "Yalnız üzüntü kaşı biraz üzgün olmayı ya da daha yoğun üzüntüyü kontrol etmeyi gösterir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 9 — Üzüntü / Üzüntünün görünüşü"
+  }
+ ]
+}

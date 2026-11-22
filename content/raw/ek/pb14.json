@@ -1,0 +1,154 @@
+{
+ "book": "pb",
+ "cards": [
+  {
+   "id": "pb-c14-01",
+   "topic": "flort",
+   "title": "Cinderella (NJI): klas, dikkat çekici, çoğu zaman yalnız",
+   "front": "Cinderella kimdir ve hangi ironi onu tanımlar?",
+   "back": "Yatırım yapan + gerekçelendiren + idealist. Yazara göre genelde çok çekicidir; seksi ama her zaman klas ve olgun giyinir, ne yaptığını bilir; amacı iyi bir partner bulmaktır. İroni: çoğu zaman yalnızdır, çünkü erkeklerin çoğu böyle bir kadının zaten sevgilisi olduğunu varsayar. Kalbini açık taşır, umutlar ve ideallerle yaşar; tekrar tekrar kalbi kırılabilir. Tutkusu bazen uzun vadeli doğru kişiyi seçme ihtiyacını gölgeler; tatlı sözlere açıktır.",
+   "context": "“Zaten sevgilisi vardır” varsayımı bir algı hatasıdır: sormadan bilemezsin.",
+   "hook": "Herkes bakar, kimse konuşmaz.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Profil"
+  },
+  {
+   "id": "pb-c14-02",
+   "topic": "flort",
+   "title": "Uzun vadeli potansiyel + dürüstlük",
+   "front": "Cinderella’da neyle başarılı, neyle başarısız olunur?",
+   "back": "Uzun vadeli potansiyel gösterir ve onu önce bir insan olarak sevdiğini dürüstçe hissettirirsen iyi gidersin. Ona göre fiziksel yakınlık ancak gitmeyeceğinden emin olduğu biriyle doğaldır. Onu bir “fetih” gibi görüp diğerine geçecek biriyle bağ kurmaz. Onu önce insan olarak sevdiğin konusunda dürüst görünmezsen kayıplarını hızla keser. Yazara göre Cinderella’nın ihtiyacı: tutku ve gelecek umudu.",
+   "context": "Yazar bir yerde “ilişki ciddileşebilirmiş algısını sürekli yarat” der: niyetin yoksa bu algıyı yaratmak aldatmadır. Gerçek niyetini açık söyle.",
+   "hook": "Önce insan, sonra gerisi.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Profil"
+  },
+  {
+   "id": "pb-c14-03",
+   "topic": "flort",
+   "title": "Güç + hassasiyet: sessiz güçlü tip",
+   "front": "Cinderella bir erkekte ne arar?",
+   "back": "Güç ile hassasiyetin birleşimini: heyecanlı hayat tarzı ya da sosyal baskınlık daha az önemlidir; “sessiz güçlü tip”e çok güçlü tepki verir. Umutlarını, korkularını, hayallerini ve güvensizliklerini açtığında bunu hafife almaz; ama ondan daha duygusal ya da güvensiz olma: kırılganlığının altında daha derin bir güç hissetmek ister. Eski usul cinsiyet rolleri vardır: başta hesabı erkeğin ödemesini bekler; statü ve başarıdan çok duygusal destek ve sevgiyle katkıda bulunan, besleyici biridir.",
+   "context": "",
+   "hook": "Kırılganlık göster, altında güç olsun.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Arzuları"
+  },
+  {
+   "id": "pb-c14-04",
+   "topic": "flort",
+   "title": "Bal kavanozu ve ayıklama",
+   "front": "Cinderella istediğini nasıl elde eder?",
+   "back": "Stratejisi ayın dönemine ve hayatındaki duruma göre değişir: ya cumartesi akşamı evdedir ya da kulüpte herkesin baktığı ama kimsenin konuşmaya cesaret edemediği kadındır. Proaktif modundayken şık ve dikkat çekici giyinip çok sayıda ilgi toplar, sonra aralarından “sevgili potansiyeli” en yüksek olanı ayıklar. Aradığı: kimya ve kim olduğuna dair gerçek bir ilgi.",
+   "context": "Okuma ipucu: onu çok kişinin izlediği ama kimsenin yaklaşmadığı bir anda görürsen, saygılı ve doğrudan bir merhaba nadir bir şeydir.",
+   "hook": "Çok bakan var; konuşan az.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Arzuları"
+  },
+  {
+   "id": "pb-c14-05",
+   "topic": "flort",
+   "title": "Ateşleme: dürüst, doğrudan, hatta kendini hafife alan",
+   "front": "Cinderella’ya nasıl yaklaşılır?",
+   "back": "Doğrudan, dürüst, hatta kendini biraz hafife alan bir açılış: yazar ona “o kadar tatlısın ki sana bakınca düzgün düşünemiyorum” gibi bir şey söylemenin işe yaradığını anlatır; ölçü, dürüst ve doğrudan olup kendini beğenmiş ya da saldırgan olmamaktır. İçten bir iltifat işe yarar ama jenerik bir “çok seksisin” fazla jeneriktir ve “çapkın” hissi verir: onu kalabalıktan özellikle seçtiğini hissettir.",
+   "context": "Doğrudanlık bir teklif, baskı değil: ilgisizse nazikçe çekil.",
+   "hook": "Onu seçtiğini hissettir; klişe yok.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c14-06",
+   "topic": "flort",
+   "title": "İvme: onu ne harekete geçiriyor?",
+   "front": "Cinderella ile konuşma nasıl sürdürülür?",
+   "back": "Buzu kırdıktan hemen sonra hayatına dair sorular sor ve kendi deneyimlerinle ilişkilendir; alıp vermeyi dengede tut ve odağı konu hakkındaki fikir ve duygularında tut. Mantıksal gerçeklere takılma: idealist tarafı sıkılır. Onu neyin harekete geçirdiğine odaklan ve seni neyin harekete geçirdiğini göster: bu, onu uzun vadede tanımak isteyen erkek arayışına (yatırım yapan) uyar. Örnek soru kalıbı: “Seni ne heyecanlandırır? Neye tutkuyla bağlısın?”",
+   "context": "",
+   "hook": "Gerçekler değil, tutkular.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c14-07",
+   "topic": "flort",
+   "title": "Bağ: tutku ve ima (sınırlarla)",
+   "front": "Yazar Cinderella ile bağ kurmayı nasıl anlatır?",
+   "back": "Yazara göre bu tip, fiziksel olmadan önce zihinsel olarak heyecanlanmayı sever ve tutkusuna denk biriyle bağ kurar; bu yüzden sohbete erkenden bir miktar ima ve tutku katmayı önerir.",
+   "context": "Kitap burada birkaç dakika içinde mahrem sorulara geçmeyi önerir: tanımadığın birine erken ve kişisel cinsel sorular çoğu kişiye rahatsız edici ve baskıcı gelir. Tutkuyu “neye tutkuyla bağlısın?” düzeyinde tut; mahremiyete o davet ederse ilerle.",
+   "hook": "Tutku evet; davetsiz mahremiyet hayır.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c14-08",
+   "topic": "flort",
+   "title": "Beden dili: önce alan, sonra baloncuk",
+   "front": "Cinderella ile beden dili nasıl olmalı?",
+   "back": "Güçlü göz teması önemlidir ama başta kişisel alanına girme. İlgilendiğini hissettiğinde mesafeyi kapat ve odağınla ikiniz etrafında bir “baloncuk” oluştur. Yazar konuşurken bakışını boyun ve omuz hattında gezdirip her zaman gözlerine geri dönmeyi önerir.",
+   "context": "Başkasının bedenine uzun bakış kolayca rahatsız edici olur: gözlerine dön, karşındakinin tepkisini (geri çekilme, kollarını kavuşturma, bakışı kaçırma) oku; rahatsızlık görürsen geri adım at.",
+   "hook": "Önce alan; ilgi görünce baloncuk.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Fiziksellik"
+  },
+  {
+   "id": "pb-c14-09",
+   "topic": "flort",
+   "title": "Dokunuş: hafif ve yavaş",
+   "front": "Yazar Cinderella ile dokunuşu nasıl tarif eder?",
+   "back": "Başta kola ya da bel boşluğuna hafif dokunuş; etkileşim ilerledikçe daha duygusal: elleri nazikçe tutup yüz yüze gözlerine bakmak. Dans ediyorsanız yarım hızda, yavaş hareket et: başkalarından ayrı bir dünyada olduğunuzu hissettir.",
+   "context": "Her dokunuşta tepkisini oku: karşılık veriyor, yaklaşıyorsa sürdür; kasılıyor, uzaklaşıyorsa dur. Kitabın “seks” bölümü bu derlemeye alınmadı; yakınlık her adımda karşılıklı rızayla ilerler.",
+   "hook": "Yarım hız; rızayla ilerle.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Fiziksellik"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pb-c14-q01",
+   "topic": "flort",
+   "q": "Cinderella’nın üç harfi nedir?",
+   "opts": [
+    "NJI",
+    "NDI",
+    "TJI",
+    "NJR"
+   ],
+   "a": 0,
+   "why": "Yatırım yapan, gerekçelendiren, idealist.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Profil"
+  },
+  {
+   "id": "pb-c14-q02",
+   "topic": "flort",
+   "q": "Cinderella neden çoğu zaman yalnızdır (yazara göre)?",
+   "opts": [
+    "Seçici olmadığı için",
+    "Erkekler zaten sevgilisi olduğunu varsaydığı için",
+    "Utangaç olduğu için",
+    "Kariyer odaklı olduğu için"
+   ],
+   "a": 1,
+   "why": "Herkes bakar, kimse yaklaşmaz.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Profil"
+  },
+  {
+   "id": "pb-c14-q03",
+   "topic": "flort",
+   "q": "Cinderella’ya en uygun açılış hangisi?",
+   "opts": [
+    "Jenerik “çok seksisin”",
+    "Dürüst, doğrudan, kendini biraz hafife alan bir iltifat",
+    "Alay",
+    "Çevre hakkında yorum"
+   ],
+   "a": 1,
+   "why": "Onu özellikle seçtiğini hissettirmek.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Konuşma"
+  },
+  {
+   "id": "pb-c14-q04",
+   "topic": "flort",
+   "q": "Cinderella hangi erkek tipine güçlü tepki verir?",
+   "opts": [
+    "Parti çocuğu",
+    "Sessiz güçlü tip",
+    "Statü avcısı",
+    "Aşırı duygusal tip"
+   ],
+   "a": 1,
+   "why": "Güç + hassasiyet.",
+   "src": "DiCarlo, Bölüm 14 — Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist) / Arzuları"
+  }
+ ],
+ "scenarios": []
+}

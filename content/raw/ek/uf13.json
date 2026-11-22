@@ -1,0 +1,116 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-uf13-01",
+   "topic": "yuz",
+   "title": "Sesi kapalı televizyon",
+   "front": "Ekman kitabın sonunda yüz okumayı geliştirmek için hangi ek alıştırmayı önerir?",
+   "back": "İnsanları sözlerini duymadan izlemek: televizyonun sesini kapatıp izlemek, kabalık etmeden bunu yapmanın yoludur. Birkaç saatlik böyle bir pratik yüz ifadelerine dikkati keskinleştirir.",
+   "context": "Uygulamadaki videolar zaten sessiz: bu alıştırmanın hazır hâli.",
+   "hook": "Sesi kapat, yüzü dinle.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Sonuç"
+  },
+  {
+   "id": "ek-uf13-02",
+   "topic": "duygu",
+   "title": "Kendi duygu dinamiğini sorgula",
+   "front": "Kitap okura kendi duyguları hakkında hangi soruları sormayı önerir?",
+   "back": "Mutluluğa giden dört yolun hepsini kullanıyor musun? Öfkeyi tetikleyenlerden hangisi senin için en tipik? Hangi duygudan en çok korkuyorsun? Olumsuz duygulardan hangisinden keyif alıyorsun?",
+   "context": "",
+   "hook": "Dört yol, tipik tetik, en korkulan duygu, sevilen olumsuz duygu.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Sonuç"
+  },
+  {
+   "id": "ek-uf13-03",
+   "topic": "yalan",
+   "title": "Bilmek ne yapacağını söylemez",
+   "front": "Birinin ne hissettiğini bilmek ne yapman gerektiğini söyler mi?",
+   "back": "Hayır. Bilmekten her zaman memnun olmayabilirsin, özellikle karşı taraf bilmeni istemediyse. Öfkesini kontrol eden birine öfkesini fark ettiğini söylersen patlayabilir; bu duruma göre istemediğin ya da tam istediğin şey olabilir. “Her şeyi dökmek” her duyguda yararlı da zararlı da olabilir: sana, karşındakine, duruma, ilişkiye ve duyguları paylaşmaya ikinizin de ilgisine bağlıdır. Öfkeyi kabul etmek, patlamadan önce neyin rahatsız ettiğini söyleme fırsatı da verebilir. Bilgiyi neye kullanacağına sen karar verirsin.",
+   "context": "Okuduğun duyguyu yüzüne söylemek ayrı bir karardır: 6MX’teki “sorgulama değil sohbet” ilkesiyle birlikte düşün.",
+   "hook": "Gördüğünü söylemek ayrı bir seçimdir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Sonuç"
+  },
+  {
+   "id": "ek-uf13-04",
+   "topic": "yuz",
+   "title": "Aynı kişi, tüm duygular",
+   "front": "Kitaptaki fotoğraflar için en önemli şart neydi ve neden?",
+   "back": "Aynı kişinin bütün duyguları göstermesi. Ancak böylece iki kişi arasında farklı olan durağan ve yavaş sinyaller sabit tutulur, hızlı sinyallerdeki ince farklar aynı kişinin fotoğrafları karşılaştırılarak gösterilebilir ve her bölgenin katkısını gösteren kompozit fotoğraflar yapılabilir. Ayrıca ışık hep aynı, yüz hep tam karşıdan ve modeller yüzlerinin yayımlanmasından utanmayacak kişiler olmalıydı.",
+   "context": "Uygulamada bu yüzden her figüranın hem nötr hem duygu klipleri var: aynı yüzde karşılaştırma.",
+   "hook": "Aynı yüzde karşılaştır: fark yalnız kaslarda kalsın.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Ek I: Fotoğraflar nasıl yapıldı"
+  },
+  {
+   "id": "ek-uf13-05",
+   "topic": "yuz",
+   "title": "Kamerayla çizmek",
+   "front": "Modeller fotoğraflarda duygu mu hissetti?",
+   "back": "Hayır. Modellere duygu hissetmeleri değil, Atlas’a dayanan ayrıntılı talimatlar verildi: “kaşını şöyle indir”, “üst dudağının dış köşesini kaldır”, “alt göz kapağını ger”. Gerçek duygu yaşayan insanlarda görülen yüzleri yeniden oluşturdular: bir bakıma kamerayla çizim; ressamın hayal gücüne ya da modelin oyunculuğuna değil Atlas’taki kas hareketlerinin izine dayanır.",
+   "context": "Figüran kliplerimizin promptları da aynı mantıkla kas kas yazılır.",
+   "hook": "Duyguyu oynamak değil, kası tarif etmek.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Ek I: Fotoğraflar nasıl yapıldı"
+  },
+  {
+   "id": "ek-uf13-06",
+   "topic": "yuz",
+   "title": "Dışarıda bırakılanlar",
+   "front": "Fotoğraflarda hangi yüz hareketleri bilinçli olarak gösterilmedi?",
+   "back": "Anatomik olarak imkânsız ifadeler; duyguyla ilgisi olmayan hareketler (çocukların komik suratları, göz kırpma, dil çıkarma); bir duygu sırasında görülse de tek bir duyguya özgü olmayanlar: örneğin alt dudağı ısırmak korkuda, öfkede ya da üzüntüde olabileceği için ayırt etmeyi öğretmez. Ayrıca en uç, en kontrolsüz “ilkel” biçimler (iğrenme, üzüntü ve mutluluğun) dışarıda bırakıldı: genelde yalnızca bebeklerde, küçük çocuklarda ya da aşırı baskı altındaki yetişkinlerde görülür, anlamları açıktır ve çoğu zaman eşzamanlı bir sesle tekrarlanır. Şaşkınlık, korku ve öfkenin ilkel biçimleri bazı ayrımları göstermek için gerekti.",
+   "context": "",
+   "hook": "Dudak ısırmak: üç duyguda da olur, bu yüzden ipucu değildir.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Ek I: Fotoğraflar nasıl yapıldı"
+  },
+  {
+   "id": "ek-uf13-07",
+   "topic": "yuz",
+   "title": "Büyük ve küçük varyantlar",
+   "front": "Her duygunun ifade ailesinde neden bazı varyantlar gösterilmedi? Öfkenin küçük varyantları nelerdir?",
+   "back": "Her duygu bir ifade ailesidir (korku: endişe, kontrol edilen korku, hafif korku, dehşet, şok/irkilme, tedirginlik ve karışımlar). Varyasyonların çoğu menteşeli çene ve dudak yapısı nedeniyle alt yüzdedir. Görünüşü ve anlamı en farklı büyük varyantlar gösterildi (öfkede açık kare ağız ve kapalı bastırılmış dudak); farkı küçük ve anlam kanıtı zayıf olan küçük varyantlar çıkarıldı. Örneğin bastırılmış dudağın iki küçük varyantı: biri kontrol edilen öfkeye ek olarak muhtemelen hayal kırıklığı ya da teslimiyet, öne doğru büzülmüş olanı muhtemelen daha “öğretmen hanım” tarzı bir öfke anlatır.",
+   "context": "",
+   "hook": "Büzülmüş bastırılmış dudak: “öğretmen hanım” öfkesi.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Ek I: Fotoğraflar nasıl yapıldı"
+  },
+  {
+   "id": "ek-uf13-08",
+   "topic": "yuz",
+   "title": "Patricia ve John",
+   "front": "Kitaptaki iki model neden seçildi?",
+   "back": "Duyguların cinsiyetten bağımsız göründüğünü göstermek için bir kadın ve bir erkek; kalıcı kırışıklıkları (John on bir yaş büyük) ve yüz özellikleri (göz büyüklüğü ve biçimi) farklı iki kişi. İkisi de yüz kaslarını komutla oynatabiliyordu: John doktora eğitimi sırasında yıllarca aynayla çalışmıştı; ressam olan Patricia (yazarlardan birinin eşi) hiç çalışmadan bunu yapabiliyordu.",
+   "context": "Uygulamamızda 25 figüranla aynı ilke: farklı yaş, cinsiyet ve yüz yapısında aynı harita.",
+   "hook": "İki yüz, iki farklı yapı, aynı haritalar.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Ek I: Fotoğraflar nasıl yapıldı"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-uf13-q01",
+   "topic": "yuz",
+   "q": "Ekman kitabın sonunda hangi ek pratiği önerir?",
+   "opts": [
+    "Ayna karşısında konuşmak",
+    "Televizyonu sesi kapalı izlemek",
+    "Fotoğraf albümüne bakmak",
+    "Günlük tutmak"
+   ],
+   "a": 1,
+   "why": "Sözleri duymadan izlemek yüz ifadelerine dikkati artırır.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Sonuç"
+  },
+  {
+   "id": "ek-uf13-q02",
+   "topic": "yuz",
+   "q": "Alt dudağı ısırmak neden kitapta ayırt edici ifade olarak gösterilmedi?",
+   "opts": [
+    "Anatomik olarak imkânsız olduğu için",
+    "Korku, öfke ve üzüntüde görülebildiği, tek duyguya özgü olmadığı için",
+    "Çok nadir olduğu için",
+    "Çocuklara özgü olduğu için"
+   ],
+   "a": 1,
+   "why": "Birden fazla duyguda görülen hareketler ayırt etmeyi öğretmez.",
+   "src": "Ekman · Unmasking the Face, Bölüm 13 — Sonuç ve fotoğrafların yapımı / Ek I: Fotoğraflar nasıl yapıldı"
+  }
+ ],
+ "scenarios": []
+}

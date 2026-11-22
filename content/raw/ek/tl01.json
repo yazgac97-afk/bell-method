@@ -1,0 +1,140 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl01-01",
+   "topic": "yalan",
+   "title": "Epigraflar: Goffman ve Montaigne",
+   "front": "Kitabın başındaki Goffman ve Montaigne alıntılarının ana fikri nedir?",
+   "back": "Goffman: bir durum tam göründüğü gibiyse en olası alternatif tamamen sahte olmasıdır; sahtelik apaçık görünüyorsa en olası ihtimal sahte bir şey olmamasıdır. Steiner: gizleme, yanlış bilgilendirme, belirsiz bırakma ve icat etme kapasitesi bir ahlak değil hayatta kalma meselesidir. Montaigne: yalanın tek yüzü olsaydı söylenenin tersini doğru sayardık; ama doğrunun tersinin yüz binlerce biçimi vardır.",
+   "context": "",
+   "hook": "Yalanın yüz bin yüzü var.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-02",
+   "topic": "yalan",
+   "title": "Hitler ve Chamberlain",
+   "front": "Hitler’in 1938’de Chamberlain’i kandırması neden başarılı oldu?",
+   "back": "Hitler Çekoslovakya’ya saldırmak için orduyu gizlice seferber etmişti ama ordu Eylül sonuna kadar hazır olmayacaktı; zaman kazanmak için savaş planlarını gizledi, Çekler isteklerini karşılarsa barışın korunacağına söz verdi. Chamberlain kandırıldı: kız kardeşine yüzünde sertlik ve acımasızlık gördüğünü sandığı hâlde verdiği sözü tutacak biri izlenimi aldığını yazdı; Parlamento’da kişisel temasına dayanarak Hitler’in söylediğini kastettiğini savundu. Ekman’a göre Hitler doğal bir oyuncuydu ve yalana çok daha alışkındı; Chamberlain kandırılmak isteyen bir kurbandı: aksi hâlde yatıştırma politikasının başarısız olduğunu kabul etmek zorunda kalacaktı. Gizlenecek güçlü duygu yoktu; Hitler aşağılayıcı bir yenilgi dayatmış ülkenin temsilcisine yalan söylerken suçluluk duymazdı, kurbanıyla değer paylaşmıyor, ona saygı duymuyordu.",
+   "context": "",
+   "hook": "İsteyen kurban + duygusuz yalan = başarılı yalan.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-03",
+   "topic": "yalan",
+   "title": "Mary’nin yalanı ve ilk mikro ifade",
+   "front": "Ekman’ın yalan araştırması nasıl başladı ve Mary vakası ne gösterdi?",
+   "back": "Ekman’ın yüz ifadelerinin evrensel, jestlerin kültüre özgü olduğunu öğrettiği terapistler bu davranışların hastanın yalanını ele verip veremeyeceğini sordu: intihar girişimi nedeniyle yatırılan hastaların “çok daha iyiyim” demesi her doktorun korkusudur. Mary, 42 yaşında, üç intihar girişimi olan bir ev hanımıydı; üç haftada toparlanmış görünüp hafta sonu izni istedi; izni almadan önce yalan söylediğini, hâlâ ölmek istediğini itiraf etti. Film genç ve deneyimli psikiyatristlerin çoğunu kandırdı. Yüzlerce saat ağır çekimle incelendiğinde doktorun gelecek planlarını sorduğu andan önceki kısa duraksamada çok hızlı bir umutsuzluk ifadesi göründü: ilk birkaç izlemede kaçırılmıştı; çoğu bir anda bir gülümsemeyle örtülen başka mikro ifadeler de bulundu. Mikro jest: sorunlarıyla iyi baş ettiğini anlatırken omuz silkmenin bir parçası (tek el hafifçe döner ya da bir omuz bir an kalkar).",
+   "context": "Bu, kitabın bilgi amaçlı vaka anlatısıdır; intihar düşüncesi olan biri için profesyonel yardım önemlidir.",
+   "hook": "Gülümsemeyle örtülen bir an umutsuzluk.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-04",
+   "topic": "yalan",
+   "title": "Masum davranış yalan bilinince şüpheli görünür",
+   "front": "Neden nesnel ölçüm ve çok kişiyle deney gerekiyordu?",
+   "back": "Birinin yalan söylediğini bilirsen tamamen masum davranış bile şüpheli görünür; bulguların keşif mi hayal mi olduğunu ancak yalan ya da doğru bilgisinden etkilenmeyen nesnel ölçüm gösterir. Ayrıca işaretlerin kişiye özgü (idiyosenkratik) olmadığından emin olmak için çok sayıda kişi incelenmeliydi. Deney Mary’nin yalanına göre tasarlandı: denekler kanlı ameliyat sahneleri izlerken sıkıntı, acı ve tiksintilerini gizleyip filmi göremeyen bir görüşmeciyi güzel çiçekler izlediklerine ikna etmeliydi.",
+   "context": "",
+   "hook": "Yalanı bildiğinde her şey şüpheli görünür.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-05",
+   "topic": "yalan",
+   "title": "Ekman’ın kaygısı ve “uzmanlar”",
+   "front": "Ekman bulgularının kullanılmasından neden memnun değildi?",
+   "back": "Casus avcıları, bakan korumaları, FBI, zirve müzakerecileri ve yabancı ülkelerin sorgu kurumları başvurdu; bulguların kötüye kullanılmasından, eleştirisiz ya da hevesle kullanılmasından korktu. Sezgisi: sözsüz yalan işaretleri çoğu suç, siyaset ya da diplomasi yalanında sık görülmeyecekti. Her yalan başarısız olmaz; bazıları kusursuz oynanır: fazla uzun tutulan bir ifade, eksik bir jest, seste bir anlık dönüş olmak zorunda değildir. Jüri seçiminde ve iş görüşmelerinde kendini “uzman” diye sunanlar vardı; polise ve poligrafçılara verilen eğitim materyallerinin yaklaşık yarısı yanlıştı. Kamuoyu ve bilim camiası denetiminden geçmeyen uzmanlardan endişe eder.",
+   "context": "",
+   "hook": "Sinyal olabilir; olmak zorunda değil.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-06",
+   "topic": "yalan",
+   "title": "Yalancıyı ele veren duygular",
+   "front": "Ekman’a göre yalanlar çoğunlukla neden başarısız olur?",
+   "back": "Gizlenen bir duygunun işareti sızar. Yalana karışan duygular ne kadar güçlü ve ne kadar çeşitliyse davranışsal sızıntıyla ele verilme olasılığı o kadar artar. Suçluluk iki kat sorunludur: hem işaretleri sızabilir hem de işkencesi yalancıyı yakalanmak için hata yapmaya itebilir. Mary umutsuzluğunu bastırmak zorundaydı ve kendisine yardım etmek isteyen doktorlarını sevdiği için suçluluk hissetmek için her nedeni vardı. Bu yüzden intiharı düşünen bir hastada ya da yalan söyleyen eşte işaret bulmak bir diplomat ya da çift ajandan çok daha kolaydır.",
+   "context": "",
+   "hook": "Ne kadar çok ve güçlü duygu, o kadar çok sızıntı.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-07",
+   "topic": "yalan",
+   "title": "Göz yuman kurban",
+   "front": "Kurban yalanın sürmesine neden yardım eder?",
+   "back": "Birçok yalanda kurban yalancının hatalarını görmezden gelir, belirsiz davranışı en iyi şekilde yorumlar, yalanı ortaya çıkarmanın korkunç sonuçlarından kaçınmak için yalanı sürdürmeye yardım eder. Siyaset bilimci Roberta Wohlstetter (1936 İngiliz-Alman Deniz Anlaşması ihlalleri): aldatan da aldatılan da hatanın sürmesinde çıkar sahibidir; ikisi de anlaşmanın ihlal edilmediği yanılsamasını korumak ister. Eşinin ilişkilerinin işaretlerini görmezden gelen koca aşağılanmayı ve boşanmayı erteler; bir şey söylenmedikçe yanılmış olabileceği umudu sürer.",
+   "context": "",
+   "hook": "Bazen kurban yalanın ortağıdır.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-08",
+   "topic": "yalan",
+   "title": "Kazanç ve kayıp dengesi",
+   "front": "Yalan yakalayıcının kazanç ve kaybı yalanı nasıl etkiler?",
+   "back": "Bazı yalan yakalayıcılar yalnızca yalanı ortaya çıkararak kazanır ve hiçbir şey kaybetmez: polis sorgucusu ve kredi memuru yalnızca kandırılırsa kaybeder. Çoğu zaman kurbanın kandırılmakta da ortaya çıkarmakta da kazancı ve kaybı vardır ama denge eşit olmayabilir. Mary’nin doktorunun yalana inanmakta küçük çıkarı vardı (iyileşmeyi kendine mal etmek) ama kandırılırsa kaybı çok daha büyüktü; Chamberlain ise kariyerini kamuoyu önünde bu yargıya bağlamıştı.",
+   "context": "",
+   "hook": "Kandırılırsan ne kaybedersin, ortaya çıkarırsan ne?",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-09",
+   "topic": "yalan",
+   "title": "Yalan her ilişkide",
+   "front": "Ekman yalana ahlaki açıdan nasıl yaklaşır?",
+   "back": "Yalan neredeyse her ilişkide vardır ya da olasıdır: ebeveynler çocuklara cinsellik hakkında, ergenler ebeveynlere maceraları hakkında; arkadaşlar, öğretmen-öğrenci, doktor-hasta, karı-koca, tanık-jüri, avukat-müvekkil, satıcı-müşteri. Ekman yalanı kınanacak bir şey olarak görmez; hiçbir ilişkide hiç yalan söylenmemesi gerektiği ya da her yalanın açığa çıkarılması gerektiği fikrini fazla basit bulur. Ann Landers: gerçek bir sopa gibi zalimce kullanılabilir. Bazı yalanlar (yalancıların iddia ettiğinden çok daha azı) özgecildir; bazı ilişkiler koruduğu mitler sayesinde keyiflidir. Ama hiçbir yalancı kurbanın kandırılmak istediğini kolayca varsaymamalı; hiçbir yalan yakalayıcı her yalanı açığa çıkarma hakkını kolayca üstlenmemeli.",
+   "context": "",
+   "hook": "Her yalan zalim değil; her yalan açığa çıkarılmamalı.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl01-q01",
+   "topic": "yalan",
+   "q": "Mary vakasında saklanan duygu ilk nasıl görüldü?",
+   "opts": [
+    "Ses titremesinde",
+    "Ağır çekimde, duraksamada beliren çok kısa bir umutsuzluk ifadesinde",
+    "Göz temasından kaçmada",
+    "Terlemede"
+   ],
+   "a": 1,
+   "why": "İlk izlemelerde kaçırılan mikro ifade.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-q02",
+   "topic": "yalan",
+   "q": "Ekman’a göre Hitler’in yalanı neden kolay başarılı oldu?",
+   "opts": [
+    "Çok iyi hazırlanmıştı",
+    "Kurban kandırılmak istiyordu ve gizlenecek güçlü duygu yoktu",
+    "Tercüman yanlış çevirdi",
+    "Chamberlain yorgundu"
+   ],
+   "a": 1,
+   "why": "Hitler suçluluk da hissetmezdi.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  },
+  {
+   "id": "ek-tl01-q03",
+   "topic": "yalan",
+   "q": "Suçluluk yalancı için neden iki kat sorunludur?",
+   "opts": [
+    "Uykusuzluk yaptığı için",
+    "İşaretleri sızar ve yakalanmak için hata yapmaya itebilir",
+    "Sesini kalınlaştırdığı için",
+    "Kurban da suçluluk duyduğu için"
+   ],
+   "a": 1,
+   "why": "Ekman’ın giriş tezi.",
+   "src": "Ekman · Telling Lies, Bölüm 1 — Giriş / Giriş"
+  }
+ ],
+ "scenarios": []
+}

@@ -1,0 +1,433 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-er02-01",
+   "topic": "duygu",
+   "title": "Üç tür uygunsuz tepki",
+   "front": "Ekman’a göre duygular bizi hangi üç şekilde başımızı derde sokar?",
+   "back": "Doğru duygu ama yanlış yoğunluk (endişe haklıydı ama dehşete kapıldık); doğru duygu ama yanlış ifade biçimi (öfke haklıydı ama küsüp susmak çocukça ve ters tepti); en kötüsü ve değiştirmesi en zoru: tamamen yanlış duygu (sonradan anlarız ki hiç korkmamalıydık). İlk ikisi 4. bölümde, üçüncüsü 2. ve 3. bölümde ele alınır.",
+   "context": "",
+   "hook": "Yanlış doz, yanlış ambalaj, yanlış ilaç.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Uygunsuz duygusal tepkiler"
+  },
+  {
+   "id": "ek-er02-02",
+   "topic": "duygu",
+   "title": "Ortak ve kişisel tetikleyiciler",
+   "front": "Herkes aynı şeylere mi duygusallaşır?",
+   "back": "Hayır. Bazıları yükseklikten korkar, bazıları korkmaz; Prenses Diana’nın ölümüne bazıları yakın akrabası ölmüş gibi yas tuttu, bazıları hiç umursamadı. Ama bazı tetikleyiciler herkeste aynı duyguyu doğurur: kıl payı trafik kazası ya da altından birden çöken sandalye herkeste bir an korku uyandırır; uçmaktan ise bazıları korkar bazıları korkmaz. İfadeler gibi bazı tetikleyiciler de ortaktır; diğerleri kültüre, hatta kişiye özgüdür.",
+   "context": "",
+   "hook": "Çöken sandalye herkesi korkutur; uçak yalnız bazılarını.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Uygunsuz duygusal tepkiler"
+  },
+  {
+   "id": "ek-er02-03",
+   "topic": "duygu",
+   "title": "Neden kafamızın içini göremiyoruz",
+   "front": "Duyguların nasıl tetiklendiğini öğrenmek neden zordur?",
+   "back": "Kafanın içine bakamayız; insanlara sormak da her zaman cevap vermez. fMRI aktif beyin bölgelerini 2-3 saniyelik dilimlerle gösterir; duygular çoğu zaman bir saniyeden kısa sürede başladığı için bu çok yavaştır ve zaten etkinliğin ne olduğunu değil hangi yapının aktif olduğunu söyler. Bu yüzden cevaplar insanların ne zaman ve nasıl duygusallaştığının dikkatli gözlemine dayanan geçici tahminlerdir.",
+   "context": "",
+   "hook": "Beyin taraması duygunun başlangıcına yetişemez.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Uygunsuz duygusal tepkiler"
+  },
+  {
+   "id": "ek-er02-04",
+   "topic": "duygu",
+   "title": "Her an duygusal değiliz",
+   "front": "Sürekli bir duygu içinde miyiz?",
+   "back": "Hayır; duygular gelir gider. Bazı insanlar diğerlerinden çok daha duygusaldır ama en duygusal kişinin bile hiçbir duygu hissetmediği anlar vardır. Bazı bilim insanları hep fark edilemeyecek kadar hafif bir duygu olduğunu söyler; Ekman fark edilmiyor ve davranışı etkilemiyorsa duygu yok demenin daha doğru olduğunu düşünür.",
+   "context": "",
+   "hook": "Duygu bir dalga: gelir ve çekilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Uygunsuz duygusal tepkiler"
+  },
+  {
+   "id": "ek-er02-05",
+   "topic": "duygu",
+   "title": "Duygu nedir: refahımız için önemli olan",
+   "front": "Duyguların en yaygın başlama yolu nedir?",
+   "back": "Refahımızı iyi ya da kötü yönde ciddi biçimde etkileyen bir şeyin olduğunu ya da olmak üzere olduğunu (doğru ya da yanlış) sezmek. Duygular hayatımızdaki en hayati olaylarla düşünmeden hızlıca başa çıkmamız için evrimleşti.",
+   "context": "",
+   "hook": "Duygu = “bu benim için önemli” alarmı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Otomatik değerlendiriciler"
+  },
+  {
+   "id": "ek-er02-06",
+   "topic": "duygu",
+   "title": "Kıl payı kaza: düşünmeden hareket",
+   "front": "Kıl payı trafik kazası duyguların nasıl çalıştığını nasıl gösterir?",
+   "back": "Bilinçli zihin sohbete ya da radyoya odaklıyken, düşünmeye zaman olmadan tehlike sezilir ve korku başlar; ilk milisaniyelerde duygu bizi ele geçirip ne yapacağımızı, söyleyeceğimizi ve düşüneceğimizi yönlendirir. Bilinçli seçmeden direksiyonu çevirir, frene basarsın; aynı anda yüzünden korku ifadesi geçer (kaşlar kalkık ve birbirine çekik, gözler kocaman, dudaklar kulaklara doğru gerilmiş); kalp hızlanır, terlersin, kan bacak kaslarına hücum eder. Arabada kimse olmasa da o yüzü yapardın: evrim boyunca başkalarının tehlikeyi sezdiğimizi bilmesi ve kaçmaya hazır olmak yararlı olmuştur.",
+   "context": "",
+   "hook": "Önce direksiyon, sonra farkındalık.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Otomatik değerlendiriciler"
+  },
+  {
+   "id": "ek-er02-07",
+   "topic": "duygu",
+   "title": "10-15 saniyelik iç çalkantı",
+   "front": "Tehlike geçtikten sonra korku duyumları ne kadar sürer?",
+   "back": "On ila on beş saniye; bunu kısaltmak için yapabileceğin pek bir şey yoktur. Duygular beynin bizi harekete geçiren bölümlerinde ve kalp, nefes, terleme gibi şeyleri düzenleyen otonom sinir sisteminde değişiklik yapar ve yüz, ses ve duruşta sinyaller gönderir; bu değişiklikleri seçmeyiz.",
+   "context": "",
+   "hook": "Tehlike geçer, beden 10-15 saniye daha titrer.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Otomatik değerlendiriciler"
+  },
+  {
+   "id": "ek-er02-08",
+   "topic": "duygu",
+   "title": "Ani ve güçlü duygu hafızayı bulandırır",
+   "front": "Güçlü ve ani bir duygu bölümü bittikten sonra onu ne kadar doğru hatırlarız?",
+   "back": "Pek doğru hatırlamayız. Direksiyonu çevirip frene bastığını bilirsin ama yüzünden bir ifade geçtiğini muhtemelen fark etmezsin; bedendeki bazı duyumları hissedersin ama kelimelere dökmek zordur; dikkatin başka yerdeyken tehlikeyi nasıl sezdiğini anlatamazsın. Hayatını kurtaran süreçlere tanık olamaz, onları yönetemezsin.",
+   "context": "",
+   "hook": "Hayatını kurtaran süreci sen görmedin.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Otomatik değerlendiriciler"
+  },
+  {
+   "id": "ek-er02-09",
+   "topic": "duygu",
+   "title": "Otomatik değerlendiriciler (autoappraisers)",
+   "front": "Ekman “otomatik değerlendiriciler” derken neyi kasteder?",
+   "back": "Etrafımızı sürekli tarayıp refahımız, hayatta kalmamız için önemli bir şey olduğunda bunu fark eden, son derece hızlı ve farkındalık dışında çalışan değerlendirme mekanizmaları. Beyinde tek değil birçok mekanizma bulunacağını düşündüğü için çoğul kullanır. Muhtemelen bütün duyulardan (görme, işitme, dokunma, koku, tat) girdi alırlar; Ekman görmenin özellikle önemli olduğundan şüphelenir ama bunun kendi önyargısı olabileceğini söyler. Araştırmacıların çoğu duyguların refahımız için önemli görünen şeylere tepki olduğu ve çoğu zaman süreci fark edemeyeceğimiz kadar hızlı başladığı konusunda hemfikirdir.",
+   "context": "",
+   "hook": "Arka planda çalışan, hiç uyumayan radar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Otomatik değerlendiriciler"
+  },
+  {
+   "id": "ek-er02-10",
+   "topic": "duygu",
+   "title": "Pilotlar ve hava boşluğu",
+   "front": "Hava boşluğuna düşen uçakta korkuyu ortadan kaldırmak mümkün mü?",
+   "back": "Pilotlar korkmadıklarını söyler çünkü ekipmanları kötü havayı neredeyse her zaman önceden haber verir. Uyarı olmasa ne olacağını pilotlara söyletemedi; hostesler ise bir an korku hissettiklerini söyler. Soru şudur: bir tetikleyiciye duyarlılığı yalnızca azaltabilir miyiz, yoksa tamamen silebilir miyiz?",
+   "context": "",
+   "hook": "Haber verilen türbülans korkutmaz; habersizi korkutur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Otomatik değerlendiriciler"
+  },
+  {
+   "id": "ek-er02-11",
+   "topic": "duygu",
+   "title": "Anket bilgisi: sonradan akla uydurma",
+   "front": "İnsanlara ne zaman duygusallaştıklarını sormak neden sınırlı bilgi verir?",
+   "back": "Bilgilerin çoğu gözlemden değil, insanların hatırladıklarına dayanan anketlerden gelir; filozof Peter Goldie buna sonradan akla uydurma (post-rationalizing) der. Cevaplar farkında olunan ve hatırlanan şeylerin süzgecinden geçtiği için eksik ve kalıplaşmış olabilir; ayrıca insanlar başkalarına ne söylemeye razı olduklarını seçer. Yine de çok şey öğretir.",
+   "context": "",
+   "hook": "Hatırlanan duygu, yaşanan duygunun cilalanmış kopyası.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-12",
+   "topic": "duygu",
+   "title": "Kayıp: üzüntünün evrensel teması",
+   "front": "Malezya ve Avrupa’daki araştırmalar tetikleyiciler hakkında ne gösterdi?",
+   "back": "Jerry Boucher’ın (Malezya ve ABD) ve Klaus Scherer’in (sekiz Batı kültürü) çalışmaları hem evrensellik hem kültürel farklılık buldu: her kültürde önemli bir şeyin kaybı üzüntüyü tetikliyordu ama kaybın ne olduğu değişiyordu. Malezyalı bir asker dini bayram ezanını duyup köydeki karısı ve çocuklarıyla bayram yapamadığı için üzülüyordu; bir Avrupalı trafik kazasında ölen parlak bir okul arkadaşını hatırlıyordu. Tema aynı (kayıp), varyasyon farklı.",
+   "context": "",
+   "hook": "Ezan sesi ve okul arkadaşı: iki farklı kayıp, aynı üzüntü.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-13",
+   "topic": "duygu",
+   "title": "Fare ve yavaş garson",
+   "front": "Aynı kültür içinde bile tetikleyiciler nasıl farklılaşır?",
+   "back": "Bazı şeyler neredeyse herkeste aynı duyguyu uyandırır: karanlık sokakta birden sopayla beliren tehditkâr biri neredeyse her zaman korku yaratır. Ama Ekman’ın eşi farelerden korkar, Ekman korkmaz; Ekman lokantada servis yavaşsa kızar, eşi hiç umursamaz.",
+   "context": "",
+   "hook": "Eşi fareden korkar, Ekman yavaş servise kızar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-14",
+   "topic": "duygu",
+   "title": "Temalar ve varyasyonlar",
+   "front": "Otomatik değerlendiriciler hangi iki tür tetikleyiciyi tarar?",
+   "back": "Her insanın karşılaştığı, hayatta kalma için önemli olaylar: her duygu için beyinde depolanmış birkaç evrensel tema; ya soyut bir şema (korku için zarar tehdidi, üzüntü için önemli bir kayıp) ya da somut bir olay (korku için desteğin kaybı ya da bize çarpacak kadar hızla gelen bir şey; üzüntü için bağlı olunan birinin kaybı). Ve hayat boyunca öğrendiğimiz, bu temalara yakın ya da uzak benzeyen varyasyonlar. Fore’de yaban domuzu saldırısı, Amerikan şehrinde gaspçı: ikisi de zarar tehdidi teması. Richard Lazarus bunlara “temel ilişkisel temalar” der; duyguların esas olarak başkalarıyla nasıl başa çıktığımızla ilgili olduğu görüşünü Ekman paylaşır (gün batımı ya da deprem de duygu uyandırsa da).",
+   "context": "",
+   "hook": "Tema evrensel (tehdit), varyasyon kişisel (domuz ya da gaspçı).",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-15",
+   "topic": "duygu",
+   "title": "Temadan uzaklaştıkça düşünce devreye girer",
+   "front": "Bir olayın evrensel temaya uzaklığı değerlendirmeyi nasıl etkiler?",
+   "back": "Altından sandalyenin kayması gibi bir temayla karşılaşınca duygu çok az değerlendirmeyle tetiklenir. Öğrenilmiş varyasyonları değerlendirmek biraz daha uzun sürebilir; tema ne kadar uzaksa o kadar uzun, sonunda bilinçli (yansıtıcı) değerlendirmeye varılır. İşyerinde küçülme olacağını duyan kadın işini kaybedip kaybetmeyeceğini düşünür ve düşündükçe korkabilir: destek kaybı temasına bağlıdır ama otomatik değil yansıtıcı değerlendirme gerekecek kadar uzaktır.",
+   "context": "",
+   "hook": "Sandalye kayması: anında. İşten çıkarılma söylentisi: düşüne düşüne.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-16",
+   "topic": "duygu",
+   "title": "Temalar öğrenilmiş mi, evrimin ürünü mü",
+   "front": "Evrensel temaların kaynağı hakkında iki açıklama nedir ve Ekman hangisini savunur?",
+   "back": "Türe sabit öğrenme: herkes aynı deneyimleri (örneğin engellenme ve engeli tehditle kaldırma) yaşadığı için herkes aynı şeyi öğrenir; öyleyse unutulabilir de. Evrim: temalar atalarımızın geçmişinde seçilmiştir; yalnızca varyasyonlar öğrenilir. Ekman başta her şeyin öğrenildiğine inanıyordu; ama doğuştan körlerin ifadeleri, hangi kasların kullanıldığı (keyifte dudakların aşağı değil yukarı gitmesi, göz çevresi kasının kasılması) ve her duygunun farklı fizyolojisi türe sabit öğrenmeyle açıklanamaz. Karşıt başparmak gibi, engellemeye güçlü tepki verip niyetini açıkça gösterenlerin daha çok yavru bıraktığını ve öfke temasının böyle yayıldığını öne sürer.",
+   "context": "",
+   "hook": "Temalar doğuştan, varyasyonlar sonradan.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-17",
+   "topic": "duygu",
+   "title": "Öhman: yılan, örümcek ve silah",
+   "front": "Arne Öhman’ın deneyleri evrimsel temalar hakkında ne gösterdi?",
+   "back": "Elektrik şoku yılan ya da örümcek (korkuyla ilgili) veya mantar, çiçek, geometrik şekil (ilgisiz) ile eşleştirildi. Tek eşleşmeden sonra yılan ve örümcek şoksuz da korku uyandırdı ve korku kalıcı oldu; çiçek ve mantarda daha çok eşleşme gerekti ve korku zamanla söndü. Silah ve elektrik prizi gibi bugünün tehlikeli nesneleri ise çiçek kadar yavaş koşullandı: doğal seçilimin onları evrensel tetikleyiciye dönüştürmesine yetecek kadar uzun süredir yoklar.",
+   "context": "",
+   "hook": "Yılana bir şok yeter; prize defalarca.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-18",
+   "topic": "duygu",
+   "title": "Darwin ve engerek",
+   "front": "Darwin’in hayvanat bahçesindeki yılan deneyi neyi gösterir?",
+   "back": "Darwin kalın camın arkasındaki bir engereğe yüzünü yaklaştırıp yılan saldırsa bile geri çekilmemeye kararlıydı; yılan saldırınca kararlılığı hiçe döndü ve inanılmaz hızla bir iki metre geri sıçradı. İrade ve akıl hiç yaşanmamış bir tehlikenin düşüncesine karşı güçsüzdü. Doğuştan bir korku temasına karşı akıl korkuyu engelleyemez.",
+   "context": "",
+   "hook": "Cam var, akıl biliyor; beden yine de sıçrıyor.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-19",
+   "topic": "duygu",
+   "title": "Çağların bilgeliği",
+   "front": "Richard Lazarus’un “çağların bilgeliği” ifadesi duygular için ne anlatır?",
+   "back": "Duyguların tetikleyicileri yalnızca kişisel deneyimimizi değil atalarımızın geçmişini de yansıtır; otomatik değerlendiriciler hem kendi hayatımızda hem avcı-toplayıcı atalarımızın hayatında hayatta kalmak için önemli olanı tarar. Bazen artık önemli olmayan, hayatımızın erken dönemlerinde önemli olan şeylere de tepki veririz.",
+   "context": "",
+   "hook": "Bugünün şehrinde avcı-toplayıcı radarı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-20",
+   "topic": "duygu",
+   "title": "Erken öğrenilenler daha güçlüdür",
+   "front": "Çocuklukta öğrenilen tetikleyiciler neden sorun çıkarabilir?",
+   "back": "Varyasyonlar bebeklik ve çocuklukta öğrenilmeye başlar. Öğrenme mekanizmaları henüz gelişmediği için erken öğrenmede hata olasılığı daha yüksektir; ama erken öğrenilen daha güçlü ve unutmaya daha dirençli olabilir (birçok psikoterapinin varsayımı, bazı araştırmalarca desteklenir). Yetişkinlikte uygunsuz bulduğumuz şeylere, eskiden bizi öfkelendiren, korkutan ya da iğrendiren şeylere tepki verebiliriz.",
+   "context": "",
+   "hook": "Çocukken kurulan alarm, büyükken de çalar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-21",
+   "topic": "duygu",
+   "title": "Duygu uyarı veritabanı",
+   "front": "Ekman otomatik değerlendiricileri hangi bilgisayar benzetmesiyle anlatır?",
+   "back": "Etrafımızı “duygu uyarı veritabanımızda” depolananlara benzeyen her şey için tarayan mekanizmalar; veritabanı kısmen biyolojimizce (doğal seçilim; belki tetikleyicilerin kendisi değil bazı tetikleyicilerin hızla kurulmasını sağlayan hazırlıklar), kısmen kişisel deneyimimizce yazılmıştır. Veritabanı kapalı değil açıktır: hayat boyu yeni olaylar eklenir. Nico Frijda, varyasyonların yalnızca doğrudan deneyimden değil önemsediğimiz şeylerle (kaygılarımızla) ilgili görünen yeni uyaranlardan da geldiğini vurgular.",
+   "context": "",
+   "hook": "Açık uçlu bir arama motoru: biyoloji + hayat.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-22",
+   "topic": "duygu",
+   "title": "Otomatik pilotun bedeli: yanlış şerit",
+   "front": "Otomatik değerlendirmenin güçlü yanı ve tehlikesi nedir?",
+   "back": "Güçlü yanı: tetikleyicileri bilinçli izlemek zorunda olmadığımız için zihnimiz başka işlere serbest kalır (bilinçli zihnin duygusal olayların olasılığıyla sürekli meşgul olması bir ruhsal bozukluk işaretidir). Araba kullanmayı öğrendikten sonra sohbet ederken sola dönüp doğru şeride girersin. Tehlikesi: ters taraftan sürülen bir ülkede otomatik süreç seni öldürebilir; bilinçli olarak otomatik kararlara karşı koymalısın. Bazen duygusal olarak otomatik değerlendiricilerimizin ayarlı olduğu ortamdan başka bir “ülkede” yaşarız ve tepkilerimiz uygunsuz olur. Mekanizmalar bu kadar hızlı olmasa önce bilinçle araya girebilirdik; doğa bize bu seçeneği vermedi.",
+   "context": "",
+   "hook": "Ters şeritli ülkede otomatik pilot kaza yapar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-23",
+   "topic": "duygu",
+   "title": "Yol 2: yansıtıcı değerlendirme",
+   "front": "Yansıtıcı değerlendirmeyle duygu nasıl başlar ve bize hangi fırsatı verir?",
+   "back": "Ne olduğunu bilinçli olarak düşünürüz ama anlamından emin değilizdir; durum geliştikçe bir şey yerine oturur, veritabanındaki bir şeye uyar ve otomatik değerlendiriciler devralır. Örneğin hayatını anlatan birinin aslında işini tehdit ettiğini fark edip korkmak ya da öfkelenmek. Bedeli zamandır. Fırsatı: kendi sıcak tetikleyicilerini (her duygu için hayatında en baskın varyasyonları) tanırsan, yorumunu onların çarpıtmasına karşı bilinçli olarak koruyabilirsin. Örnek: değersizlik sırrının ortaya çıkıp terk edileceğinin en ufak ipucunda üzüntüye kapılan biri, zaman varsa yansıtıcı değerlendirmeyle “terk ediliyorum” yargısına karşı durmayı pratikle öğrenebilir.",
+   "context": "Ekman Dalai Lama’dan, uzun pratikle otomatik değerlendirmenin yerine yansıtıcı değerlendirmeyi koymanın mümkün göründüğü izlenimini aldığını yazar.",
+   "hook": "Önce düşün, sonra tık: kendi sıcak düğmeni bil.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-24",
+   "topic": "duygu",
+   "title": "Yol 3: anı",
+   "front": "Geçmiş bir duygusal sahneyi hatırlamak nasıl duygu başlatır?",
+   "back": "Bilerek ya da istemeden akla gelen bir anı, sahneyle birlikte duyguyu da getirebilir: aynı duyguyu yeniden yaşarız ya da farklı bir duygu (o sahnede korktuğu için şimdi kendinden iğrenmek). Ekman ve Levenson laboratuvarda kamera ve tellerle donatılmış insanlardan bile evrensel bir olayın kendi versiyonunu (bağlı oldukları birinin ölümü gibi) hatırlamalarını istediler; talimat bitmeden fizyolojileri, öznel hisleri ve bazılarında yüz ifadeleri değişti. Anıyla gelen değişiklikler duygunun başka yollarla başladığındaki değişikliklere benziyordu. Duyguyu hemen yeniden yaşatmayan anılar ise olayı yeniden yorumlamayı öğrenmek için fırsattır.",
+   "context": "",
+   "hook": "Hatırla, ve beden yeniden yaşar.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-25",
+   "topic": "duygu",
+   "title": "Yol 4-5: hayal ve anlatmak",
+   "front": "Hayal etmek ve geçmiş bir duyguyu anlatmak duygu üzerinde nasıl etki eder?",
+   "back": "Hayal: bizi duygusallaştıran sahneleri zihnimizde kurup başka yorumları prova ederek bir tetikleyiciyi soğutabiliriz. Anlatmak: o kişiye, bir arkadaşa ya da terapiste anlatırken duyguyu yeniden yaşayabiliriz; bu olayı başka bir sonla bitirme, destek ya da anlayış görme fırsatı verir; ama birkaç gün önceki bir yanlış anlamayı sakin konuşacağını sandığın eşinle konuşurken yeniden, hatta daha çok öfkelenebilirsin; yüzün de bunu gösterir ve eşin de öfkelenebilir.",
+   "context": "",
+   "hook": "Kavgayı anlatırken kavga yeniden başlayabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-26",
+   "topic": "duygu",
+   "title": "Yol 6: empati",
+   "front": "Başkasının duygusuna tanık olmak nasıl duygu başlatır?",
+   "back": "Veterinerin sevgili köpeğinin yaşamayacağını söylediğini anlatırken yeniden kederlenirsin; dinleyen arkadaşın da onun köpeği olmasa da çok üzgün görünmeye başlar. Önemsemediğimiz ya da bir şekilde özdeşleşmediğimiz birinde olmaz; bazen tamamen farklı bir duygu hissederiz (öfkesi ya da korkusu için aşağılamak, öfkesinden korkmak). Tanımadığımız biri, ekranda, filmde, gazetede ya da kitapta da olabilir. Ekman yazının imgelere (duyum, görüntü, ses, koku, tat) çevrildiğini ve otomatik değerlendiricilerin bunları her olay gibi işlediğini düşünür; bu imgeleri engelleyebilseydik dil tek başına duygu uyandırmazdı.",
+   "context": "",
+   "hook": "Arkadaşının köpeği, senin gözyaşın.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-27",
+   "topic": "duygu",
+   "title": "Yol 7: başkalarının öğretmesi",
+   "front": "Neyden korkacağımızı başkaları bize nasıl öğretir?",
+   "back": "Erken yaşta bakım verenler neyden korkacağımızı, neye kızacağımızı, neden keyif alacağımızı söyler; öğretilen duygu yüklüyse etkisi artar. Önemli kişilerin neye duygusallaştığını izleyip farkında olmadan onların varyasyonlarını benimseriz: kalabalıktan korkan annenin çocuğu da korkabilir.",
+   "context": "",
+   "hook": "Annenin korkusu çocuğun mirası.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-28",
+   "topic": "duygu",
+   "title": "Yol 8: norm ihlali",
+   "front": "Sosyal normların çiğnenmesi hangi duyguları uyandırabilir?",
+   "back": "Kendimiz ya da başkası önemli bir normu çiğnediğinde öfke, iğrenme, aşağılama, utanç, suçluluk, şaşkınlık, hatta eğlenme ve hoşnutluk; kimin hangi normu çiğnediğine bağlıdır. Normlar evrensel değildir, aynı ulusal grup içinde bile tam paylaşılmayabilir (kuşaklar arasında cinsel normlardaki farklar gibi).",
+   "context": "",
+   "hook": "Kuralı kim çiğnedi? Ona göre öfke ya da utanç.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-29",
+   "topic": "yuz",
+   "title": "Yol 9: yüzü takınınca duygu gelir",
+   "front": "Ekman ve Friesen yüz ifadelerini kendi yüzlerinde yaparken neyi keşfettiler?",
+   "back": "FACS’ı geliştirirken tek kastan altı kasın birleşimine kadar on bin kombinasyonu videoya çektiler. Ekman belirli ifadeleri yaparken güçlü duygusal duyumlarla dolduğunu fark etti; yalnızca evrensel olduğunu belirlediği ifadelerde. Friesen de aynı şeyi, çoğu zaman nahoş biçimde yaşadı. Bob Levenson’la on yıl içinde (Batılı olmayan Minangkabau kültürü dahil) dört deney yapıldı: kişiler talimatla doğru kasları oynattığında fizyolojileri değişti ve çoğu duyguyu hissettiğini bildirdi; ama yalnızca evrensel ifadelerin kas hareketleriyle. Richard Davidson’la: gülümsemek keyifteki beyin değişikliklerinin çoğunu üretti, ama yalnızca gerçek keyif gülümsemesi. Sesle de mümkün olabilir; sesi bilerek üretebilen bir kadında aynı sonuç alındı.",
+   "context": "Unmasking the Face’in 12. bölümündeki “pozla duygu uyandırma” tekniğinin bilimsel dayanağı.",
+   "hook": "Yüzü kur, duygu arkasından gelir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-30",
+   "topic": "duygu",
+   "title": "Poe’nun yöntemi",
+   "front": "Edgar Allan Poe bu yolu nasıl anlatır?",
+   "back": "Çalınan Mektup’taki bir karakter, birinin ne kadar akıllı, aptal, iyi ya da kötü olduğunu ya da o anda ne düşündüğünü anlamak için yüz ifadesini onunkine olabildiğince benzetip içinde hangi düşünce ve hislerin uyandığını beklediğini anlatır. Ekman bu yolun en yaygın yol olmasa da sandığımızdan sık olabileceğini söyler.",
+   "context": "Ayna nöron tartışmalarının edebi bir öncüsü; Hughes ve Pease’teki “aynalama” kartlarıyla karşılaştır.",
+   "hook": "Onun yüzünü takın, onun hissini dinle.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-31",
+   "topic": "duygu",
+   "title": "Dokuz yol özeti",
+   "front": "Ekman’ın duygunun başladığı dokuz yolu nelerdir?",
+   "back": "1) Otomatik değerlendiriciler (en yaygın), 2) otomatik değerlendiricileri tetikleyen yansıtıcı değerlendirme, 3) geçmiş bir duygusal deneyimin anısı, 4) hayal, 5) geçmiş bir duygusal olayı anlatmak, 6) empati, 7) başkalarının neye duygusallaşacağımızı öğretmesi, 8) sosyal normların ihlali, 9) duygunun görünüşünü isteyerek takınmak. En çok otomatik değerlendirmeyle başladığında başımız derde girer ve sonra davranışımıza pişman oluruz.",
+   "context": "",
+   "hook": "Radar, düşünce, anı, hayal, anlatı, empati, öğreti, norm, yüz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-er02-q01",
+   "topic": "duygu",
+   "q": "Ekman’a göre en kötü ve değiştirmesi en zor uygunsuz tepki hangisidir?",
+   "opts": [
+    "Yanlış yoğunluk",
+    "Yanlış ifade biçimi",
+    "Tamamen yanlış duygu",
+    "Geç tepki"
+   ],
+   "a": 2,
+   "why": "Sonradan anlarız ki hiç o duyguyu hissetmemeliydik.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Uygunsuz duygusal tepkiler"
+  },
+  {
+   "id": "ek-er02-q02",
+   "topic": "duygu",
+   "q": "Tehlike geçtikten sonra korku duyumları ne kadar sürer?",
+   "opts": [
+    "1-2 saniye",
+    "10-15 saniye",
+    "5 dakika",
+    "1 saat"
+   ],
+   "a": 1,
+   "why": "Bunu kısaltmak için yapabileceğimiz pek bir şey yoktur.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Otomatik değerlendiriciler"
+  },
+  {
+   "id": "ek-er02-q03",
+   "topic": "duygu",
+   "q": "Öhman’ın deneyinde silah ve prizle korku koşullaması neden yavaş oldu?",
+   "opts": [
+    "Tehlikeli değiller",
+    "Doğal seçilimin onları evrensel tetikleyici yapmasına yetecek kadar eski değiller",
+    "Kimse görmemiş",
+    "Elektrik şoku zayıftı"
+   ],
+   "a": 1,
+   "why": "Yılan ve örümcek evrimsel olarak hazırlıklı tetikleyicilerdir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-q04",
+   "topic": "duygu",
+   "q": "Ekman’a göre evrensel temalar nereden gelir?",
+   "opts": [
+    "Herkesin aynı şeyi öğrenmesinden",
+    "Evrimden; yalnızca varyasyonlar öğrenilir",
+    "Kültürden",
+    "Dilden"
+   ],
+   "a": 1,
+   "why": "Kör çocuklar, kas seçimi ve fizyoloji türe sabit öğrenmeyle açıklanamaz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Evrensel temalar ve varyasyonlar"
+  },
+  {
+   "id": "ek-er02-q05",
+   "topic": "duygu",
+   "q": "Hangisi Ekman’ın dokuz yolundan biri değildir?",
+   "opts": [
+    "Empati",
+    "Norm ihlali",
+    "Yüzü isteyerek takınmak",
+    "Rüya görmek"
+   ],
+   "a": 3,
+   "why": "Dokuz yol: otomatik, yansıtıcı, anı, hayal, anlatmak, empati, öğretilmek, norm, yüz.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-q06",
+   "topic": "duygu",
+   "q": "Yüz ifadesini takınmak hangi koşulda fizyolojiyi değiştirdi?",
+   "opts": [
+    "Her yüz hareketinde",
+    "Yalnızca evrensel duygu ifadelerinin kas hareketlerinde",
+    "Yalnızca gülerken",
+    "Hiçbir zaman"
+   ],
+   "a": 1,
+   "why": "Gülümsemede bile yalnızca gerçek keyif gülümsemesi beyin değişikliği üretti.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-er02-s01",
+   "topic": "duygu",
+   "scene": "Eşinle birkaç gün önceki tartışmayı sakin sakin konuşmak için oturdun; anlatırken sesin yükselmeye başlıyor.",
+   "q": "Ekman’a göre burada ne oluyor?",
+   "opts": [
+    "Yeni bir tetikleyici",
+    "Duyguyu anlatmak onu yeniden yaşatıyor (5. yol)",
+    "Empati",
+    "Norm ihlali"
+   ],
+   "a": 1,
+   "why": "Geçmiş bir olayı anlatmak duyguyu yeniden, hatta daha güçlü başlatabilir.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  },
+  {
+   "id": "ek-er02-s02",
+   "topic": "duygu",
+   "scene": "Bir arkadaşın sana hayatını anlatıyor; neden anlattığını çözemiyorsun. Birden işini elinden almak istediğini fark ediyorsun ve içini bir korku kaplıyor.",
+   "q": "Duygu hangi yolla başladı?",
+   "opts": [
+    "Otomatik değerlendirme",
+    "Yansıtıcı değerlendirme otomatik değerlendiricileri tetikledi",
+    "Hayal",
+    "Yüz takınmak"
+   ],
+   "a": 1,
+   "why": "Belirsiz durum düşünülürken bir şey yerine oturdu ve otomatik değerlendiriciler devraldı.",
+   "src": "Ekman · Emotions Revealed, Bölüm 2 — Ne zaman duygusallaşırız / Duygunun dokuz yolu"
+  }
+ ]
+}

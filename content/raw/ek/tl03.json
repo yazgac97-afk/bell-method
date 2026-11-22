@@ -1,0 +1,531 @@
+{
+ "book": "ekman",
+ "cards": [
+  {
+   "id": "ek-tl03-01",
+   "topic": "yalan",
+   "title": "Yalanlar neden başarısız olur",
+   "front": "Yalan sırasında yapılan hatalar nerelerde görülür ve iki temel neden nedir?",
+   "back": "Kurban kanıtı tesadüfen bulabilir (saklı belgeler, mendildeki ruj lekesi) ya da biri yalancıyı ele verebilir (kıskanç meslektaş, terk edilmiş eş, muhbir); Ekman’ı ilgilendiren yalancının kendi davranışıdır. İpuçları: yüz ifadesinde değişim, beden hareketi, ses tonunda bükülme, yutkunma, çok derin ya da sığ nefes, kelimeler arasında uzun duraklar, dil sürçmesi, mikro yüz ifadesi, jest sürçmesi. Bazı yalanlar kusursuz oynanır. Yalancılar bunları her zaman önleyemez; iki nedenden: biri düşünmeyle, biri hissetmeyle ilgili.",
+   "context": "",
+   "hook": "Düşünce hatası ya da duygu sızıntısı.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kötü replikler"
+  },
+  {
+   "id": "ek-tl03-02",
+   "topic": "yalan",
+   "title": "Hazırlıksız ya da tutarsız hikâye",
+   "front": "Hazırlık eksikliği hangi ipuçlarını doğurur?",
+   "back": "Yalancı her zaman yalan söyleyeceğini öngöremez (Ruth’un pazar okulu hikâyesi Jerry’nin duyduğuna uymadı). Önceden hazırlansa bile her soruyu öngöremeyebilir ya da koşullar değişebilir: Watergate’te Nixon’ın özel danışmanı Buzhardt kayıp bandı önce zamanlayıcı arızasıyla açıkladı; zamanlayıcıların çalıştığını gösterecek kanıt çıkabileceğini öğrenince iki bandın da yoğun bir günde dolduğunu söyledi. Bazıları da daha önce bağlandıkları hikâyeyi hatırlamakta zorlanır. Sonuç: söylenen ya kendi içinde tutarsız ya da kesin gerçeklerle çelişkilidir.",
+   "context": "",
+   "hook": "Değişen hikâye, en kolay ipucu.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kötü replikler"
+  },
+  {
+   "id": "ek-tl03-03",
+   "topic": "yalan",
+   "title": "Fazla pürüzsüz hikâye: Clifford Irving",
+   "front": "Tutarlılık neden her zaman güvenilir ipucu değildir?",
+   "back": "Fazla pürüzsüz bir hikâye iyi prova edilmiş bir dolandırıcının işareti olabilir; bazı dolandırıcılar bunu bildiği için kasten küçük hatalar yapar. Clifford Irving sahte Howard Hughes biyografisi için McGraw-Hill ve Life dergisinden para aldı. Gazeteci James Phelan’a göre sorgulamada hikâyesini her seferinde biraz farklı anlattı, yakalanan küçük çelişkileri rahatça kabul etti (“Bu beni kötü gösteriyor, değil mi? Ama öyle oldu”); dürüst biri uzun karmaşık bir hikâyede küçük hatalar yapar; Irving dürüst bir adamı mükemmel taklit etti. Böyle bir zekâya karşı koruma yoktur; ama çoğu yalancı bu kadar kurnaz değildir.",
+   "context": "",
+   "hook": "Ezber hikâye şüpheli; usta yalancı bunu da bilir.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kötü replikler"
+  },
+  {
+   "id": "ek-tl03-04",
+   "topic": "yalan",
+   "title": "Her kelimeyi tartmak",
+   "front": "Hikâyede çelişki yoksa hazırlıksızlık nasıl görülür?",
+   "back": "Her kelimeyi söylemeden önce düşünme ihtiyacı (seçenekleri tartma, kelime ya da fikir arama) konuşmadaki duraklarda ya da daha ince olarak alt kapakta veya kaşta gerilmede ve jestlerdeki bazı değişimlerde görülebilir. Dikkatle kelime seçmek her zaman yalan işareti değildir; ama bazı durumlarda öyledir: Jerry “kiminle konuşuyordun?” diye sorduğunda Ruth’un kelimelerini özenle seçtiğine dair işaretler yalan söylediğini düşündürür.",
+   "context": "",
+   "hook": "Basit soruya tartılmış cevap: dikkat.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kötü replikler"
+  },
+  {
+   "id": "ek-tl03-05",
+   "topic": "yalan",
+   "title": "Duygular istemsizdir",
+   "front": "Duygu içeren yalanlar neden özel sorunlar yaratır?",
+   "back": "Duygu uyandığında değişimler seçim ve düşünme olmadan, saniyenin bir anında başlar. Ruth “Evet, doğru!” kelimelerini tutabildi ama yakalanma paniği görünür ve duyulur işaretler üretti; paniği seçmedi, durduramazdı da: bir rahatla düğmesi yoktur. Duyguları çoğunlukla bize olan şeyler olarak yaşarız; ifade işaretlerinin başkalarına görünüp görünmeyeceği konusunda da seçimimiz azdır. Çok güçlü duyguda eylemleri denetlemek bile mümkün olmayabilir (“Bağırmak istemedim ama kendimi kaybettim”). Sözler seçilerek saklanabilir (dil sürçmesi hariç) ama yüz ifadesi, hızlı nefes ya da seste gerilme o kadar seçimli değildir.",
+   "context": "",
+   "hook": "Sözü tutarsın, paniği tutamazsın.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Duygular hakkında yalan"
+  },
+  {
+   "id": "ek-tl03-06",
+   "topic": "yalan",
+   "title": "Hafif duygu ve mücadelenin kendisi",
+   "front": "Duygunun yoğunluğu gizlemeyi nasıl etkiler?",
+   "back": "Duygu yavaş ve düşük düzeyde başlarsa (öfke değil rahatsızlık) değişimler küçüktür ve farkındaysan gizlemek görece kolaydır; ama çoğu insan farkında değildir: hafif kalan duygu kişinin kendisinden çok başkalarına fark edilebilir. Güçlü duyguyu denetlemek çok daha zordur; yüz, beden ve sesteki değişimleri gizlemek mücadele ister; gizleme başarılı olsa bile mücadelenin kendisi bir aldatma ipucu olabilir.",
+   "context": "",
+   "hook": "Gizleme başarılı olsa da mücadele görünür.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Duygular hakkında yalan"
+  },
+  {
+   "id": "ek-tl03-07",
+   "topic": "yalan",
+   "title": "Sahte duygu ve iç çatışma",
+   "front": "Hissedilmeyen bir duyguyu taklit etmek neden zordur, özellikle başka bir duygu varken?",
+   "back": "“Kızgınım” demek yetmez; kızgın görünmek ve duyulmak gerekir; doğru hareketleri ve ses değişimlerini bir araya getirmek zordur; sıkıntı, korku ve öfkeyi başarıyla taklit etmek için hayati bazı yüz hareketlerini çok az kişi istemli yapabilir. Sahteleme en çok gerektiği anda, başka bir duyguyu gizlerken, daha da zorlaşır: korku hissederken öfkeli görünmeye çalışan kişi ikiye bölünür; korkuda kaşlar istemsizce yukarı çekilir, öfkeyi taklit etmek için aşağı çekmek gerekir; bu iç mücadelenin işaretleri yalanı ele verebilir.",
+   "context": "",
+   "hook": "Korku kaşı kaldırır, sahte öfke indirmeye çalışır.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Duygular hakkında yalan"
+  },
+  {
+   "id": "ek-tl03-08",
+   "topic": "yalan",
+   "title": "Duygu olmayan yalanlara duygu karışır",
+   "front": "Zimmet, intihal ya da yaş yalanı gibi duygu dışı yalanlarda neden yine duygu olur?",
+   "back": "Kibirli orta yaşlı adam yaşını gizler ama kibrinden utanabilir: utancını da gizlemelidir. İntihalci kandırdıklarına aşağılama duyabilir: kaynağı ve yeteneği yanında aşağılamasını da gizlemelidir. Zimmetçi suçundan başkası suçlanınca şaşırabilir: şaşkınlığını ya da nedenini gizlemelidir. Yalanla en sık iç içe geçen üç duygu: yakalanma korkusu, yalan söylemekten suçluluk ve birini kandırmanın keyfi.",
+   "context": "",
+   "hook": "Yalanın konusu duygu olmasa da yalancının duyguları var.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Duygular hakkında yalan"
+  },
+  {
+   "id": "ek-tl03-09",
+   "topic": "yalan",
+   "title": "Yakalanma korkusu ve kurbanın ünü",
+   "front": "Yakalanma korkusunu neler belirler ve “gözlerinden anlarım” taktiği nasıl işler?",
+   "back": "Hafif yakalanma korkusu yalancıyı tetikte tutup hatadan korur; orta düzeyi usta bir yalan yakalayıcının görebileceği işaretler üretir; güçlüyse yalancının korktuğu şeyi üretir. İlk etken: hedefin ünü; kolay kandırılan biri az, zor kandırılan biri çok korku uyandırır. Ebeveynler çocuklarını “gözlerine bakınca yalan söylediğini anlarım” diye ikna eder: yalan söyleyen çocuk korkusuyla ele verir ya da başarı şansı az diye itiraf eder. “The Winslow Boy”da baba posta havalesini çalmakla suçlanan oğluna: doğruyu söylersen kızmayacağım, ama yalan söylersen anlarım, der; gözlerine bakıp sorusunu tekrarlar ve sonra gevşer, ona inanır.",
+   "context": "",
+   "hook": "Yakalanacağına inanan yalancı ya ele verir ya itiraf eder.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-10",
+   "topic": "yalan",
+   "title": "Masumun inanılmama korkusu",
+   "front": "Yalan yakalamanın en temel sorunlarından biri nedir?",
+   "back": "Masum çocuğun inanılmama korkusunu suçlu çocuğun yakalanma korkusundan ayırmak neredeyse imkânsızdır: korku işaretleri aynıdır. Daha önce doğruyu söylerken ona inanmamış, kuşkucu bir baba masum çocukta korku uyandırır. Yalan yakalayıcı kuşkucu bir üne sahipse ve daha önce doğruyu kabul etmemişse her seferinde bu ayrım daha da zorlaşır. Taktik yalnızca çocuk babaya güveniyorsa ve af teklifine inanıyorsa işe yarar; geçmişte babasını birçok kez kandırmış çocuk yine başarabileceğini düşünür.",
+   "context": "",
+   "hook": "Korku görmek suçluluk görmek değildir.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-11",
+   "topic": "yalan",
+   "title": "Pratik ve özgüven",
+   "front": "Yalan pratiği yakalanma korkusunu nasıl etkiler?",
+   "back": "Pratik ve paçayı kurtarmak korkuyu her zaman azaltır: on dördüncü ilişkisini yaşayan koca yakalanmaktan pek endişe etmez; neyi bekleyeceğini, nasıl örteceğini ve en önemlisi kurtulabileceğini bilir. Özgüven korkuyu söndürür; ama fazla uzarsa yalancı dikkatsiz hatalar yapabilir: biraz yakalanma korkusu muhtemelen yalancının işine yarar.",
+   "context": "",
+   "hook": "Biraz korku yalancıyı tetikte tutar.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-12",
+   "topic": "yalan",
+   "title": "Poligraf ve kart hilesi",
+   "front": "Poligraf yakalanma korkusuyla nasıl ilişkilidir?",
+   "back": "Poligraf yalanı değil duygu işaretlerini ölçer (terleme, solunum, kan basıncı); artışlar kendi başına yalan işareti değildir. Çoğu operatör önce şüpheliyi makinenin asla yanılmadığına ikna eder (“stim” testi): şüpheli bir kart seçer, her karta “hayır” der, makine seçileni bulur; bazıları işaretli deste kullanır: masumsa inanılmama korkusu göstermesin, suçluysa yakalanmaktan korksun diye. Winslow Boy’daki gibi şüpheli yalan yakalayıcının yeteneğine inanmalıdır. Sınavlar başarısız olur çünkü bazı masumlar yine korkar ve bazı suçlular makinenin büyüsüne inanmaz. Bazı operatörler itiraf almak için makinenin yalan gösterdiğini söyleyip baskı yapar; bu baskı altında bazı masumlar rahatlamak için itiraf eder.",
+   "context": "Bazı poligraf uzmanları şüphelinin makineye inancının pek önemli olmadığını düşünür; ayrıntı 7. bölümde.",
+   "hook": "Poligraf yalanı değil duyguyu ölçer.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-13",
+   "topic": "yalan",
+   "title": "Psikolojik af",
+   "front": "Sorgucular itirafı kolaylaştırmak için ne yapar?",
+   "back": "Tam af veremeseler de itiraf ederse cezanın hafifleyebileceğini ima ederler; ya da psikolojik af sunarlar: suçu anlaşılır bulduğunu, aynı durumda kendisinin de yapabileceğini söylemek; ya da yüz kurtaran bir motif sunmak. Masum çıkan bir cinayet şüphelisinin sorgusunda polis: bazen çevre, hastalık, bir öfke ya da tutku anı yüzünden insanlar yoldan çıkar, bazen elimizde değildir, normal insanlar yanlışı düzeltmek ister.",
+   "context": "",
+   "hook": "“Ben de yapabilirdim” itirafın kapısını açar.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-14",
+   "topic": "yalan",
+   "title": "Hemşirelerle yapılan deney",
+   "front": "Ekman’ın 1970’de başlattığı deney nasıldı?",
+   "back": "Mary’nin yalanını model aldı: güçlü olumsuz duygu ve onu gizlemek için güçlü motivasyon. İlk deneme başarısız oldu: insanlar laboratuvarda bilim insanları izlerken yalan söylemekten utanır ve az şey söz konusu olduğunda çabalamaz. Hemşirelik öğrencileri seçildi: kanlı sahnelerde olumsuz duyguları gizlemek meslekleri için önemliydi ve bu materyalle karşılaşmayı seçmişlerdi (etik sorun azalır). Talimat: acil serviste parçalanmış çocuğunu getiren anneyi sakinleştirmek ya da bağırsaklarını denetleyemeyen hastayı temizlerken iğrenmeyi gizlemek gibi. Önce okyanus filmi izleyip görüşmeciye gerçek duygularını anlattılar, sonra en kötü sahneleri izlerken Golden Gate Parkı’ndaki çiçekleri izlediklerini söylediler. Ağır yanık ve ampütasyon filmleri, yanık kurbanı ampütasyon da geçirmiş gibi birleştirildi.",
+   "context": "Deneyde duygularını en iyi denetleyenler sonraki üç yıllık eğitimlerinde de en başarılıydı.",
+   "hook": "Kan izlerken “çiçek izliyorum” demek.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-15",
+   "topic": "yalan",
+   "title": "Yalan söyleyemeyenler ve doğal yalancılar",
+   "front": "Deneyde kişiler arasında ne fark bulundu?",
+   "back": "Seçkin öğrenciler gizleme becerisinde çok farklıydı. Bazıları her zaman duyguları hakkında yalan söylemekte zorlanıyordu: yakalanma korkusuna özellikle açıktılar; herkesin yalanlarını anlayacağına emindiler ve bu kendini gerçekleştiren kehanete dönüşüyordu; kişilik testlerinde diğerlerinden farkları yoktu; aileleri ve arkadaşları fazla dürüst olmalarını bilip affediyordu. Doğal yalancılar çocukluktan beri ebeveyn, öğretmen ve arkadaşlarını kandırabildiğini bilir; yakalanma korkusu duymaz, kendine güvenir. Bu güven psikopatinin bir işaretidir ama psikopatlarla tek ortak noktaları buydu: muhakemeleri kötü değildi, deneyimden öğreniyorlardı; yüzeysel çekicilik, pişmanlık ve utanç eksikliği, antisosyal davranış, patolojik benmerkezcilik ve sevgi yetersizliği yoktu; yeteneklerini başkalarına zarar vermek için kullanmıyorlardı. Oyuncu, satıcı, dava avukatı, müzakereci, casus ya da diplomat olarak yeteneklerinden yararlanabilirler.",
+   "context": "Seri katil Ted Bundy ile çalışan Ann Rule tek bir işaret görmediğini söyledi: psikopatlar uzmanları da kandırır.",
+   "hook": "Doğal yalancı psikopat değildir; vicdanı vardır.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-16",
+   "topic": "yalan",
+   "title": "Büyük aldatıcıların özellikleri",
+   "front": "Askerî aldatma uzmanları büyük aldatıcıları nasıl tarif eder?",
+   "back": "Esnek, birleştirici bir zihin (fikirleri bileşenlerine ayırıp yeniden birleştiren, Scrabble gibi); bireyci ve rekabetçi, büyük örgütlere uymayan, tek çalışan, kendi görüşlerinin üstünlüğüne inanan; yalnız, eksantrik bohem sanatçıya benzeyen: Churchill, Hitler, Dayan ve T. E. Lawrence’ın ortak paydası. İki ayrı beceri gerekebilir: aldatıcı strateji planlamak ve yüz yüze rakibi yanıltmak; Hitler’de ikisi de vardı. Ekman başarılı askerî aldatıcıların büyük şirketlerde de başarılı olacağını tahmin eder. Yalan söylemiş siyasi düşmanları psikopat ilan etmek cazip gelir ama Ekman şüphecidir: değerlerimize hizmet edip etmemesine göre lider psikopat ya da kurnaz görünür; psikopatların bürokrasilerde ulusal liderliğe kadar dayanabildiğini sanmaz.",
+   "context": "",
+   "hook": "Rakibin yalancısı psikopat, bizimki kurnaz mı?",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-17",
+   "topic": "yalan",
+   "title": "Söz konusu olan ne",
+   "front": "Kazanç ve kayıp yakalanma korkusunu nasıl etkiler?",
+   "back": "Basit kural: risk ne kadar büyükse korku o kadar büyük; ama neyin söz konusu olduğunu bilmek kolay değildir. Satıcı büyük komisyonda daha çok korkmalı; ama asıl ödül meslektaşlarının hayranlığı olabilir; kuruşluk poker oyunu, kız arkadaşının gözünde rakibini ezmek isteyen biri için çok yüksek risktir; bazıları için kazanmak her şeydir; bazen söz konusu olan dışarıdan görülemeyecek kadar kişiseldir (çapkın, şehvetten çok “anneden bir şey saklama” zorlantısını tatmin ediyor olabilir).",
+   "context": "",
+   "hook": "Asıl ödül her zaman görünen değil.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-18",
+   "topic": "yalan",
+   "title": "Ödülden cezaya",
+   "front": "Ceza söz konusu olduğunda korku neden artar?",
+   "back": "Yalana başlarken genelde ödül düşünülür (zimmetçi önce keyfi düşünür); bir süre sonra ödüller tükenebilir ve şirket şüphelendiğinde yalan yalnızca cezadan kaçmak için sürdürülür. İki tür ceza vardır: yalan başarısız olursa gelecek ceza ve yalan söylemenin kendi cezası; ikisi birlikte varsa korku daha büyüktür. Yalan yakalayıcı sorgudan önce yalanın cezasının suçun cezasından ağır olacağını açıkça belirtirse yalana başlamayı caydırma şansı artar. Weems’in George Washington anlatısında baba: çocuklarını her küçük hata için döven ebeveynler onları yalana iter; hata yaparsan gel söyle, seni dövmek yerine daha çok seveceğim; kiraz ağacı hikâyesi George’un babasına güvendiğini gösterir.",
+   "context": "",
+   "hook": "Yalanın cezası suçtan ağırsa itiraf kolaylaşır.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-19",
+   "topic": "yalan",
+   "title": "Yalanın cazibesi ve itirafın hesabı",
+   "front": "Yalan, yakalanmanın daha pahalı olacağı bilinse bile neden caziptir?",
+   "back": "Doğruyu söylemek anında ve kesin kayıp getirir; yalan hiç kaybetmeme olasılığı vaat eder; bu cazibe yakalanma olasılığını ve bedelini küçümsetir; itirafın daha iyi olacağı çok geç anlaşılır. Bir koca ilişkiyi affedebileceğini ama yalanı affedemeyeceğini söyleyebilir; eşler aynı fikirde olmayabilir, tutumlar evlilik boyunca ve bir ilişki yaşandıktan sonra değişebilir. Çocuk istismarı, ensest, cinayet, ihanet ya da terör gibi suçlarda itiraf az takdir kazandırır, gizlemek cezaya az ekler; Nazi işgalindeki kimliğini gizleyen Yahudi ya da savaşta casus da itirafla bir şey kazanmaz. Yine de yalancı yalanı sürdürme yükünden, yüksek yakalanma korkusundan ya da suçluluktan kurtulmak için itiraf edebilir.",
+   "context": "",
+   "hook": "Anında kesin kayıp mı, belirsiz kayıp mı?",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-20",
+   "topic": "yalan",
+   "title": "Kurbanın kazancı ve özgecil yalan",
+   "front": "Hedefin kazancı ve kaybı neden önemlidir?",
+   "back": "Yalancının kazancı genelde hedefin kaybıdır ama eşit olmayabilir (satıcının komisyonu müşterinin kaybından çok küçük olabilir) ya da türce farklı olabilir (çapkın macera kazanır, aldatılan eş öz saygısını kaybeder). Yalancılar hedef için neyin söz konusu olduğu konusunda güvenilir kaynak değildir: hedefin de kazandığını düşünmek işlerine gelir. Ama özgecil yalanlar vardır: Yosemite’de düşen uçaktan günler sonra kurtarılan 11 yaşındaki çocuk anne ve babasını sordu; kurtarıcılar birkaç santim ötede ölü yatan anne ve üvey babasını söylemedi. Hedef yararlansa da risk büyükse yakalanma korkusu büyüktür: kurtarıcılar çocuğun bu şoku kaldırıp kaldıramayacağından endişe etmeliydi.",
+   "context": "",
+   "hook": "Kimin yararına olursa olsun, risk korkuyu büyütür.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-21",
+   "topic": "yalan",
+   "title": "Yakalanma korkusunun özeti",
+   "front": "Yakalanma korkusu ne zaman en büyüktür?",
+   "back": "Hedef zor kandırılır diye ünlüyse; hedef baştan şüpheliyse; yalancının az pratiği ve başarı geçmişi yoksa; yalancı yakalanma korkusuna özellikle açıksa; risk yüksekse; hem ödül hem ceza söz konusuysa ya da yalnızca biri varsa ceza ise; yalan söylemenin cezası büyükse ya da yalanın konusu o kadar ağırsa ki itiraf için teşvik yoksa; hedef yalandan hiçbir şekilde yararlanmıyorsa.",
+   "context": "",
+   "hook": "Zor hedef, acemi yalancı, yüksek risk, ceza.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-22",
+   "topic": "yalan",
+   "title": "Aldatma suçluluğu nedir",
+   "front": "Aldatma suçluluğu yalanın içeriğine duyulan suçluluktan nasıl ayrılır?",
+   "back": "Hukuki suçlu-masum meselesi değil, yalan söylemeye dair bir histir. Ronnie parayı çalsaydı hırsızlıktan suçluluk duyabilirdi; gizleseydi ayrıca yalandan suçluluk duyardı. İçeriğe suçluluk duymadan da yalana suçluluk duyulabilir: kendisini hileyle yenen bir çocuktan çalsa hırsızlığı intikam sayabilir ama babasından gizlemekten suçluluk duyabilir. Mary intihar planından değil, doktoruna yalan söylemekten suçluluk duyuyordu. Hafif olabilir ya da sızıntı ve ipucu üretecek kadar güçlü; aşırısında öz değeri sarsan bir işkencedir ve rahatlama ihtiyacı cezaya rağmen itirafa götürebilir; ceza tam da istenen şey olabilir.",
+   "context": "",
+   "hook": "Yalana duyulan suçluluk, suça duyulandan ayrı.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-23",
+   "topic": "yalan",
+   "title": "Suçluluğu küçümsemek",
+   "front": "Yalancılar aldatma suçluluğunu neden önceden doğru tahmin edemez?",
+   "back": "Kurbanlarının görünürdeki yardımları için kendilerine teşekkür etmesinin ya da suçlarından başkasının suçlanmasının etkisini öngörmezler (bazılarına ise bu sahneler kandırma keyfinin baharatıdır). Ayrıca zamanla tek yalanın yetmediğini, ilk yalanı korumak için genişleyen uydurmalarla tekrar tekrar yalan söylemek gerektiğini öğrenirler.",
+   "context": "",
+   "hook": "Teşekkür eden kurban suçluluğu büyütür.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-24",
+   "topic": "yalan",
+   "title": "Utanç ve suçluluk",
+   "front": "Utanç suçluluktan nasıl ayrılır ve neden önemlidir?",
+   "back": "Suçluluk için seyirci gerekmez: kişi kendi yargıcıdır. Utancın aşağılanması başkalarının onaylamaması ya da alayını gerektirir: kimse öğrenmezse utanç olmaz ama suçluluk olabilir. İkisi kişiyi zıt yönlere çekebilir: suçluluktan kurtulma isteği itirafa iter, utançtan kaçma isteği engeller. Winslow Boy’da af korkuyu azaltır ama itiraf için utancı da azaltmak gerekir; baba “anlayabilirim, aynı durumda ben de yapabilirdim, herkes hata yapar” diyerek utancı azaltabilirdi (düzgün bir İngiliz baba bunu dürüstçe söyleyemeyebilir ve sorgucu gibi itiraf için yalan söylemek istemeyebilir). Utanç için onaylamayana biraz saygı gerekir; yoksa onaylamama utanç değil öfke ya da aşağılama doğurur.",
+   "context": "",
+   "hook": "Suçluluk itirafa iter, utanç engeller.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-25",
+   "topic": "yalan",
+   "title": "Suçluluğa yatkın ve suçluluk duymayan",
+   "front": "Hangi insanlar aldatma suçluluğuna daha açıktır?",
+   "back": "Yalanın en korkunç günahlardan biri olduğuna inanarak çok sıkı yetiştirilenler ya da genel ve yaygın suçluluk duyguları aşılananlar; bazıları suçluluklarını artıracak ve utançla açığa çıkacakları deneyimler arıyor gibidir (az araştırılmıştır). Tersi: Jack Anderson’ın köşe yazısına göre FBI’ın Abscam tanığı Mel Weinberg, karısı 14 yıllık ilişkisini keşfedince omuz silkip “yakalandım işte, sana hep dünyanın en büyük yalancısı olduğumu söyledim” dedi, koltuğuna gömülüp Çin yemeği ısmarladı ve karısından manikür istedi. Hayatın çoğu alanında suçluluk ve utanç yokluğu psikopatinin işaretidir (gazete haberinden tanı konamaz); psikopatı ne suçluluk ne yakalanma korkusu hataya sürükler.",
+   "context": "",
+   "hook": "Suçluluk duymayan yalancıda suçluluk işareti aranmaz.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-26",
+   "topic": "yalan",
+   "title": "Paylaşılan değerler yoksa suçluluk yok",
+   "front": "Yalancı ve kurban değer paylaşmıyorsa ne olur?",
+   "back": "Yanlış yaptığını düşündüğümüz kişilere yalan söylerken daha az suçluluk duyarız: yatakta soğuk eşini aldatan, devlet ajanlarını kandıran devrimci ya da terörist, kurbanını yanıltan casus (eski bir CIA ajanı: casusun işi güveni ihanete uğratmaktır). Ekman üst düzey bir yetkiliye suikasti önlemeye çalışan güvenlik görevlilerine danışmanlık verirken aldatma suçluluğuna güvenemedi: suikastçiler profesyonel değilse yakalanmaktan korkabilir ama planlarından suçluluk duymaz. Profesyonel suçlu dışarıdakileri kandırmaktan, diplomat karşı tarafı yanıltmaktan suçluluk duymaz: kendi tarafı için iyilik yapıyordur.",
+   "context": "",
+   "hook": "Değer paylaşılmıyorsa suçluluk da yok.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-27",
+   "topic": "yalan",
+   "title": "Yetkilendirilmiş aldatma",
+   "front": "Aldatma ne zaman “yetkili” sayılır ve suçluluğu nasıl etkiler?",
+   "back": "Rakibi aldatmayı meşrulaştıran açık bir toplumsal norm olduğunda: yukarıdaki örneklerin çoğu. Rakip olmayanlara da yetki olabilir: hastasının iyiliği için plasebo veren doktor (Hipokrat yemini dürüstlük değil hastaya yardım ister); polis sorunca bir suçlunun günah çıkarmasını gizleyen rahip (yeminleri yetki verir, kendisi yararlanmaz); deneyde hemşireler (Ekman’ın örnekleri gizlemeyi meslekleri için yetkili kılmıştı). Poker, pazarlık, Wall Street ve emlak pazarlığı da öyledir: “Son teklifim bu” en ünlü yalandır; evini satacağından yüksek fiyata çıkaran ev sahibi suçluluk duymaz; bu durumlar önceden bildirim içerdiği için yalan tanımına uymaz.",
+   "context": "Plasebolar hastaların %30–40’ına rahatlama sağlar; bazıları kullanımının hekim-hasta güvenini zedelediğini savunur.",
+   "hook": "Yetkili yalan suçluluk doğurmaz.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-28",
+   "topic": "yalan",
+   "title": "Özgecil görünen yalanın gizli kazancı",
+   "front": "“Özgecil” yalanlarda yalancı da kazanır mı?",
+   "back": "Bir sigorta şirketi başkan yardımcısı: birine “sen asla başkan olamayacaksın” demek zordur. Adamın duyguları korunur ama başkan yardımcısınınkiler de: hayal kırıklığıyla, itirazla, sorumlu tutulmakla uğraşmaz. Adam da zarar görebilir: performansını geliştirmesine ya da başka iş aramasına yol açacak bilgiden yoksun kalır. Plasebo veren doktor da hastanın hayal kırıklığı ya da onu hastalık hastası saydığını öğrenince duyacağı öfkeyle uğraşmaz. Yine de tamamen özgecil yalanlar vardır (rahip, kurtarıcılar); yalancı kazanmadığını düşünüyorsa muhtemelen suçluluk duymaz.",
+   "context": "",
+   "hook": "“Onun iyiliği için” bazen “benim rahatım için”dir.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-29",
+   "topic": "yalan",
+   "title": "Güvenen ve tanıdık hedef",
+   "front": "Aldatma suçluluğu ne zaman en şiddetlidir?",
+   "back": "Yalan yetkili değilken ve dürüstlüğün beklendiği bir ilişkide, hedef güvenip yanıltılmayı beklemiyorken; fırsatçı aldatmada hedef en az yalancının kazandığı kadar kaybediyorsa; ama ortak değer yoksa yine pek olmaz: esrar içtiğini gizleyen ergen ebeveynlerinin aptal ya da (içki içip ona yasakladıkları için) ikiyüzlü olduğunu düşünürse suçluluk duymayabilir; ama onlara bağlıysa yakalanınca utanç duyabilir. Hedef kişisel değil ya da anonimse suçluluk azalır: kasada eksik ücretlendirildiğini gizleyen müşteri büyük bir zincirde, küçük bir aile dükkânında olduğundan daha az suçluluk duyar; anonim hedefte “zarar görmüyor, umursamaz, fark etmez” fantezisi kolaydır.",
+   "context": "",
+   "hook": "Tanıdığın ve sana güvenen birine yalan en çok suçluluk verir.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-30",
+   "topic": "yalan",
+   "title": "Suçluluk ile korku arasındaki ters ilişki",
+   "front": "Aldatma suçluluğu ile yakalanma korkusu nasıl ilişkilidir?",
+   "back": "Çoğu zaman ters orantılıdır: suçluluğu azaltan, korkuyu artırır. Yetkili aldatmada suçluluk azdır ama yetki genelde riski artırır: hemşireler mesleklerine uygun olduğu için çok korktular, az suçluluk duydular; zimmetçiyi yakalamak için şüphesini gizleyen işveren de öyle. Suçluluğu artıranlar korkuyu azaltabilir: güvenen hedefe yalan suçluluk verir ama sömürülmeyi beklemeyen birinden yakalanma korkusu azdır. Yine de ikisi birlikte çok yüksek ya da çok düşük olabilir: duruma, yalancıya ve yakalayıcıya bağlıdır.",
+   "context": "",
+   "hook": "Yetkili yalan: az suçluluk, çok korku.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-31",
+   "topic": "yalan",
+   "title": "Suçluluğu azaltan gerekçeler",
+   "front": "Yalancılar suçluluğu azaltmak için hangi gerekçeleri kullanır?",
+   "back": "Bazıları suçluluk içinde yüzer, hatta yalan söyleme nedenlerinden biri suçluluk duyma fırsatıdır; çoğu suçluluğu zehirli bulur ve azaltmanın yolunu arar: haksızlığa misilleme (“patron cimriydi, emeğimi ödemedi, ben de aldım”); kötü hedef dürüstlüğü hak etmez; kurban o kadar saftır ki suç onundur (“oturan ördek kendisi istedi”); soylu bir amaç ya da iş gereği (Nixon); hedefi korumak; hatta hedefin istekli olduğunu iddia etmek: hedef gerçeği bilip bilmezden geldiyse bir anlamda yalan yoktur. Gerçekten istekli hedef işaretleri görmezden gelerek yalanı sürdürmeye yardım eder; isteksiz hedef şüphelenirse ortaya çıkarmaya çalışır.",
+   "context": "",
+   "hook": "“Kendisi istedi” suçluluğu siler.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-32",
+   "topic": "yalan",
+   "title": "İstekli kurban: Leuci ve savcılar",
+   "front": "Leuci’nin hikâyesi istekli hedefe nasıl örnektir?",
+   "back": "Federal savcılar Leuci’ye kendi suçlarını sordu; üç suç kabul etti; mahkûm ettirdikleri sonradan daha fazlası olduğunu iddia etti. Avukat Alan Dershowitz’e Leuci savcının içten içe bildiğini, ama “bastırma” dediği için bastırmadığını söyledi ve üç parmağını kaldırıp geniş gülümsedi. Dershowitz sonra bunun da yalan olduğunu öğrendi: Leuci ilk görüşmede çok daha fazla suçu açıkça kabul etmişti; savcılar jüri üç suçlu polise inansın diye bunu gizlemeye ortak oldu; Leuci itirafının kaydını saklayarak savcıların sadakatini garantiledi. Gerçek ne olursa olsun, yalandan kazanan istekli bir hedef aldatmayı kolaylaştırır.",
+   "context": "",
+   "hook": "Yalandan kazanan hedef sorgulamaz.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-33",
+   "topic": "yalan",
+   "title": "Nezaket ve romantizm",
+   "front": "Nezaket ve romantizmdeki aldatmalar neden farklıdır?",
+   "back": "Nezakette hedef isteklidir: ev sahibesi misafirin erken ayrılma bahanesini incelemez; önemli olan kabalık olmamasıdır; hedef bir anlamda rıza verdiği için yalan tanımına uymaz. Romantizmde iki taraf birbirinin yalanını sürdürür: Shakespeare’in 138. sonesinde âşık sevgilisinin yalan söylediğini bilerek ona inanır, sevgili de onun yaşını bilir; aşkın en iyi alışkanlığı görünürdeki güvendir. Her romantik aldatma bu kadar masum değildir; aldatıcılar hedeflerinin istekli olduğu konusunda dürüst görüş veremez: istekli saymak suçluluğu azaltır. İsteksiz hedef keşfin bedelinden kaçınmak için zamanla istekli olabilir: sevgilisinin casus olduğundan şüphelenen yetkili, sahte adayı işe aldıktan sonra yanılgısını kabul etmeyen işe alımcı; Wohlstetter’e göre birçok ulusal lider rakiplerinin istekli kurbanı oldu: düşmanın iyi niyetine dair değer verilen inançlar ve rahatlatıcı varsayımlar.",
+   "context": "",
+   "hook": "Aşkta iki taraf da yalanı sürdürür.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-34",
+   "topic": "yalan",
+   "title": "Aldatma suçluluğunun özeti",
+   "front": "Aldatma suçluluğu ne zaman en büyüktür?",
+   "back": "Hedef isteksizse; aldatma tamamen bencilse ve hedef hiç yararlanmıyor, yalancının kazandığı kadar ya da daha fazla kaybediyorsa; aldatma yetkisizse ve dürüstlüğün beklendiği bir durumdaysa; yalancı uzun süredir bu aldatmayı sürdürmüyorsa; yalancı ve hedef toplumsal değerleri paylaşıyorsa; yalancı hedefi kişisel olarak tanıyorsa; hedef kolayca kötü ya da saf diye suçlanamıyorsa; hedefin yanıltılmayı beklemesi için neden yoksa, tersine yalancı güvenini kazanmak için çaba göstermişse.",
+   "context": "",
+   "hook": "İsteksiz, güvenen, tanıdık hedef + bencil yalan.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-35",
+   "topic": "yalan",
+   "title": "Kandırma keyfi",
+   "front": "Kandırma keyfi (duping delight) nedir?",
+   "back": "Yalan bir başarı olarak görülebilir: yalancı meydan okumayı beklerken ya da başarı henüz kesin değilken yalan anında heyecan, sonra rahatlamanın hazzı, başarının gururu ya da hedefe karşı kendini beğenmiş aşağılama hissedebilir. Bunların hepsi gizlenmezse yalanı ele verebilir. Masum örnek: saf bir arkadaşa şaka yapıp onu kandırmak; şakacı, performansını izleyip keyif alan diğerlerine rağmen keyfini gizlemek zorundadır. Bazıları keyfi paylaşmak için itiraf eder; suçlular zekâlarının takdir edilmesi için suçlarını arkadaşlara, yabancılara, hatta polise anlatmıştır.",
+   "context": "",
+   "hook": "Kandırmanın keyfi de sızar.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kandırma keyfi"
+  },
+  {
+   "id": "ek-tl03-36",
+   "topic": "yalan",
+   "title": "Bernard ve sanat kitapları",
+   "front": "Chicago Üniversitesi kitapçısı hikâyesi neyi gösterir?",
+   "back": "1950’lerin başında öğrenciler arasında üniversite kitapçısından kitap çalmak moda, neredeyse bir kabul ritüeliydi; kâr amaçlı işletildiği için “hak ediyor” sayılırdı (çevredeki özel kitapçılara dokunulmazdı): suçluluk düşük, güvenlik olmadığı için korku da düşüktü. Yakalanan tek kişi Bernard’ı kandırma keyfi ele verdi: gurur duymak, kitapçıya aşağılamasını göstermek ve hayranlık kazanmak için riski artırdı: saklanması zor büyük sanat kitapları, sonra üç dört tane birden, sonra kasanın yanında kitaplar kolunun altında oyalanıp görevlilere meydan okudu. Odasında yaklaşık 500 çalıntı kitap bulundu; sonra saygın bir işte milyoner oldu. Dağcılık ya da satranç gibi, yalan da biraz kaybetme riski varsa keyifli olabilir.",
+   "context": "",
+   "hook": "Fazla eğlenen yalancı kendini ele verir.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kandırma keyfi"
+  },
+  {
+   "id": "ek-tl03-37",
+   "topic": "yalan",
+   "title": "Seyirci ve keyif",
+   "front": "Kandırma keyfini ne artırır?",
+   "back": "Hedef zor kandırılır diye ünlüyse; yalan gizlenecek ya da uydurulacak şey yüzünden bir meydan okumaysa; başkaları izliyor ya da biliyor ve yalancının performansını takdir ediyorsa (seyirci orada olmak zorunda değil ama oradaysa keyif en büyük ve bastırması en zor olur: arkadaşları izlerken yalan söyleyen çocuğun keyfi patlar ve iş biter). Usta poker oyuncusu güçlü elde keyfini gizlemeli; olayı bilen seyircilerle göz temasından kaçınmak kolaylaştırır. Övünmeyi seven kişiler buna daha yatkın olabilir (henüz araştırılmamış).",
+   "context": "",
+   "hook": "Seyirci varsa yalancının gülümsemesi kaçar.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kandırma keyfi"
+  },
+  {
+   "id": "ek-tl03-38",
+   "topic": "yalan",
+   "title": "Üç duygu bir arada",
+   "front": "Bir yalancı üç duyguyu aynı anda yaşayabilir mi?",
+   "back": "Evet, birlikte ya da art arda. Blöfte pot büyüdükçe yakalanma korkusu, oyuncular birer birer çekildikçe kandırma keyfi; yanlış bilgi yetkili olduğu için (hile yapmadıkça) suçluluk yok. Zimmetçi üçünü de yaşayabilir: iş arkadaşlarını ve patronunu kandırmanın keyfi, şüphe anlarında korku ve yasayı çiğneyip güveni ihlal etmekten suçluluk. Suçluluk, korku ve keyif gizlenmeye çalışılsa da yüzde, seste ya da beden hareketinde görülebilir; sızıntı olmasa bile onu önleme mücadelesi bir aldatma ipucu üretebilir.",
+   "context": "",
+   "hook": "Korku, suçluluk, keyif: yalancının üç duygusu.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kandırma keyfi"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ek-tl03-q01",
+   "topic": "yalan",
+   "q": "Clifford Irving sorgulamada ne yaptı?",
+   "opts": [
+    "Hikâyesini kelimesi kelimesine tekrarladı",
+    "Küçük çelişkiler yapıp rahatça kabul ederek dürüst bir adamı taklit etti",
+    "Hiç konuşmadı",
+    "Avukat istedi"
+   ],
+   "a": 1,
+   "why": "Fazla pürüzsüz hikâye şüpheli olurdu.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kötü replikler"
+  },
+  {
+   "id": "ek-tl03-q02",
+   "topic": "yalan",
+   "q": "Korku hissederken öfkeli görünmeye çalışan kişide hangi çatışma olur?",
+   "opts": [
+    "Göz kırpma",
+    "Korku kaşları kaldırır, sahte öfke indirmeye çalışır",
+    "Ses kalınlaşır",
+    "Eller ısınır"
+   ],
+   "a": 1,
+   "why": "İç mücadele yalanı ele verebilir.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Duygular hakkında yalan"
+  },
+  {
+   "id": "ek-tl03-q03",
+   "topic": "yalan",
+   "q": "Masumun inanılmama korkusu ile suçlunun yakalanma korkusu nasıl ayrılır?",
+   "opts": [
+    "Yüzdeki korku işaretinden",
+    "Ayırmak neredeyse imkânsızdır; işaretler aynıdır",
+    "Ses tonundan",
+    "Terlemeden"
+   ],
+   "a": 1,
+   "why": "Kuşkucu yalan yakalayıcıda daha da zorlaşır.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-q04",
+   "topic": "yalan",
+   "q": "Poligraf neyi ölçer?",
+   "opts": [
+    "Yalanı",
+    "Duygusal uyarılmanın bedensel işaretlerini",
+    "Düşünceyi",
+    "Kelime seçimini"
+   ],
+   "a": 1,
+   "why": "Terleme, solunum, kan basıncı.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-q05",
+   "topic": "yalan",
+   "q": "Ekman’ın deneyindeki doğal yalancılar psikopatlarla neyi paylaşıyordu?",
+   "opts": [
+    "Pişmanlık eksikliğini",
+    "Yalan söylerken yakalanma korkusu duymamayı",
+    "Antisosyal davranışı",
+    "Kötü muhakemeyi"
+   ],
+   "a": 1,
+   "why": "Tek ortak nokta buydu.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-q06",
+   "topic": "yalan",
+   "q": "Utancı suçluluktan ayıran nedir?",
+   "opts": [
+    "Utanç daha hafiftir",
+    "Utanç başkalarının onaylamamasını ya da alayını gerektirir",
+    "Suçluluk için seyirci gerekir",
+    "Hiçbir fark yoktur"
+   ],
+   "a": 1,
+   "why": "Suçlulukta kişi kendi yargıcıdır.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-q07",
+   "topic": "yalan",
+   "q": "Suçluluk ile yakalanma korkusu çoğu zaman nasıl ilişkilidir?",
+   "opts": [
+    "Hep birlikte artar",
+    "Ters orantılı",
+    "İlişkisiz",
+    "Aynı şeydir"
+   ],
+   "a": 1,
+   "why": "Yetkili yalan: az suçluluk, çok korku.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Aldatma suçluluğu"
+  },
+  {
+   "id": "ek-tl03-q08",
+   "topic": "yalan",
+   "q": "Kandırma keyfini en çok ne artırır?",
+   "opts": [
+    "Yalnızlık",
+    "Performansı takdir eden seyirci",
+    "Düşük risk",
+    "Hedefin saflığı"
+   ],
+   "a": 1,
+   "why": "Seyirci varken bastırmak en zordur.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kandırma keyfi"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ek-tl03-s01",
+   "topic": "yalan",
+   "scene": "Kızın vazoyu kırdığından şüpheleniyorsun; geçmişte doğruyu söylediğinde ona inanmadığın birkaç olay oldu. Sorduğunda yüzünde açık korku var.",
+   "q": "Ekman’a göre bu korkuyu nasıl yorumlamalısın?",
+   "opts": [
+    "Kesin suçlu",
+    "Korku masumun inanılmama korkusu da olabilir; geçmiş güvensizlik bunu artırır, tek başına kanıt değildir",
+    "Kesin masum",
+    "Korku önemsizdir"
+   ],
+   "a": 1,
+   "why": "Yakalanma korkusu ile inanılmama korkusunun işaretleri aynıdır.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Yakalanma korkusu"
+  },
+  {
+   "id": "ek-tl03-s02",
+   "topic": "yalan",
+   "scene": "Bir arkadaşın, grubun önünde başka birine uydurma bir hikâye anlatırken sık sık seyircilere bakıp gülümsemesini zor bastırıyor.",
+   "q": "Bu ne olabilir?",
+   "opts": [
+    "Utanç",
+    "Kandırma keyfi: seyirci varken bastırması en zor duygu",
+    "Korku",
+    "Suçluluk"
+   ],
+   "a": 1,
+   "why": "Seyirci keyfi artırır.",
+   "src": "Ekman · Telling Lies, Bölüm 3 — Yalanlar neden başarısız olur / Kandırma keyfi"
+  }
+ ]
+}

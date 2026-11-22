@@ -14,10 +14,9 @@ Android refuses to update and the old app must be uninstalled (losing data).
 No Android SDK needed: dex, manifest, resources and v2 signature are generated in `android/`.
 
 ## Downloading updates on the phone
-New versions are published under **Releases** in this repository
-(https://github.com/yazgac97-afk/bell-method/releases).
-Open the latest release while signed in to GitHub, download `BellMethod-<version>.apk`
-and install it over the old app. The Windows build is attached as
-`SherlockGym-<version>-Windows.zip`.
+Every new build is committed to the [`apk/`](apk/) folder of this repository:
+`BellMethod-<version>.apk` (Android) and `SherlockGym-<version>-Windows.zip` (Windows).
+On the phone, open the file in the GitHub app or in the browser while signed in, tap
+**Download raw file**, then install it over the old app (same signing key, data is kept).
 
 The signing seed (`android/signing_seed.txt`) is deliberately not in this repository.

@@ -4,5 +4,8 @@ www/
 __pycache__/
 # Signing key seed: never commit. Keep a private backup.
 android/signing_seed.txt
+# build outputs are only committed under apk/
 *.apk
 *.zip
+!apk/*.apk
+!apk/*.zip

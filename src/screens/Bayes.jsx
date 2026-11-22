@@ -19,7 +19,7 @@ function OddsBar({ p, label = 'H' }) {
 }
 
 function Slider({ label, v, set, min = 0.01, max = 0.99, step = 0.01 }) {
-  return <div class="bx-row"><span class="small">{label}</span><input type="range" min={min} max={max} step={step} value={v} onInput={(e) => set(+e.currentTarget.value)} /><output>{pct(v)}</output></div>;
+  return <div class="bx-row"><span class="small">{label}</span><input type="range" aria-label={label} min={min} max={max} step={step} value={v} onInput={(e) => set(+e.currentTarget.value)} /><output>{pct(v)}</output></div>;
 }
 
 function FreqGrid({ f }) {
@@ -221,7 +221,7 @@ function Correlated() {
     <div>
       <p data-notr>{isTR() ? `${n} tanık şüphelinin istasyonda olduğunu söylüyor. Her ifadenin tek başına LR'si ${lr(pEH, pEnH)} (%80'e karşı %20). Ama ifade vermeden önce birbirleriyle konuştular mı?` : `${n} witnesses each say the suspect was at the station. Each statement alone has LR ${lr(pEH, pEnH)} (80% vs 20%). But did they speak to each other before giving statements?`}</p>
       <Slider label="Prior" v={prior} set={setPrior} />
-      <div class="bx-row"><span class="small">Witnesses</span><input type="range" min="1" max="6" step="1" value={n} onInput={(e) => setN(+e.currentTarget.value)} /><output>{n}</output></div>
+      <div class="bx-row"><span class="small">Witnesses</span><input type="range" aria-label="Witnesses" min="1" max="6" step="1" value={n} onInput={(e) => setN(+e.currentTarget.value)} /><output>{n}</output></div>
       <div class="dur-chips" style={{ margin: '8px 0' }}>
         <button class={`chip ${!dep ? 'on' : ''}`} onClick={() => setDep(false)}>Independent witnesses</button>
         <button class={`chip ${dep ? 'on' : ''}`} onClick={() => setDep(true)}>They agreed a story together</button>

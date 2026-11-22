@@ -191,7 +191,7 @@ export function Settings() {
         <div class="kicker brass">Appearance</div>
         <div class="seg-group wide" style={{ marginTop: '8px' }}>
           {TONES.map(([k, l]) => (
-            <button class={`seg ${(s.settings.tone || 'midnight') === k ? 'yes' : ''}`} onClick={() => update((st) => { st.settings.tone = k; st.settings.theme = themeOf(k); })}>
+            <button class={`seg ${({ midnight: 'dark', graphite: 'dark', sepia: 'light' }[s.settings.tone] || s.settings.tone || 'dark') === k ? 'yes' : ''}`} onClick={() => update((st) => { st.settings.tone = k; st.settings.theme = themeOf(k); })}>
               {l}
             </button>
           ))}
@@ -199,7 +199,7 @@ export function Settings() {
         <div class="kicker brass" style={{ marginTop: '14px' }} data-notr>Language · Dil</div>
         <div class="seg-group wide" style={{ marginTop: '8px' }} data-notr>
           {[['en', 'English'], ['tr', 'Türkçe']].map(([k, l]) => (
-            <button class={`seg ${(s.settings.lang || 'en') === k ? 'yes' : ''}`} onClick={() => { if ((s.settings.lang || 'en') === k) return; update((st) => { st.settings.lang = k; }); setTimeout(() => location.reload(), 60); }}>{l}</button>
+            <button class={`seg ${(s.settings.lang || 'en') === k ? 'yes' : ''}`} onClick={() => { if ((s.settings.lang || 'en') === k) return; update((st) => { st.settings.lang = k; }); }}>{l}</button>
           ))}
         </div>
         <div class="kicker brass" style={{ marginTop: '14px' }}>Game sounds</div>
@@ -229,6 +229,7 @@ export function Settings() {
         <label class="lbl">Program start date (Week 1, Day 1)</label>
         <input
           type="date"
+          aria-label="Program start date (Week 1, Day 1)"
           value={s.settings.startDate}
           onInput={(e) =>
             update((st) => {

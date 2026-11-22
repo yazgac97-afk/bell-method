@@ -7,6 +7,8 @@ import { currentPosition } from '../screens/Home.jsx';
 import { go, toast } from './ui.jsx';
 import { keyOf, keymapOf, actionFor, ACTIONS, pretty } from '../keymap.js';
 import { TONES, themeOf } from '../nav9.js';
+import { ALL_PAGES, navState, labelOf, DESTS } from '../nav10.js';
+import { tr } from '../i18n.js';
 
 export function nextUp() {
   const s = getState();
@@ -23,7 +25,7 @@ export function nextUp() {
 
 export function cycleTheme() {
   const order = TONES.map((t) => t[0]).filter((t) => t !== 'system');
-  const cur = getState().settings.tone || 'midnight';
+  const t0 = getState().settings.tone || 'dark'; const cur = t0 === 'sepia' ? 'light' : t0 === 'light' ? 'light' : 'dark';
   const nxt = order[(order.indexOf(cur) + 1) % order.length];
   update((s) => { s.settings.tone = nxt; s.settings.theme = themeOf(nxt); });
   toast(`Mode: ${TONES.find((t) => t[0] === nxt)[1]}`);
@@ -79,7 +81,7 @@ function actions() {
     { label: 'Open reads to resolve', run: () => go('/logs/open') },
     { k: 'w', label: "Start today's gym workout (3 games)", run: () => { const t = new Date().toISOString().slice(0, 10); const st = getState(); const wo = workoutFor(t); const nx = wo.find((id) => !((st.gym || {})[id] || []).some((e) => e.t.slice(0, 10) === t)) || wo[0]; go(`/gym/${nx}/w`); } },
     { k: 't', label: 'Trophies — badges, quests, stars', run: () => go('/trophies') },
-    { label: 'Language: English / Türkçe', run: () => { update((st) => { st.settings.lang = st.settings.lang === 'tr' ? 'en' : 'tr'; }); setTimeout(() => location.reload(), 60); } },
+    { label: 'Language: English / Türkçe', run: () => { update((st) => { st.settings.lang = st.settings.lang === 'tr' ? 'en' : 'tr'; }); } },
     { label: 'Game sounds on / off', run: () => { update((st) => { st.settings.sound = st.settings.sound === false; }); toast(getState().settings.sound === false ? 'Sounds off' : 'Sounds on'); } },
     { k: 'x', label: "Today's optional extras", run: () => go(`/day/${pos.week}/${pos.n}`) },
     { label: 'Shuffle today\'s optional extras', run: () => { shuffleExtras(pos.week, pos.n); toast('New extras dealt'); } },
@@ -87,29 +89,42 @@ function actions() {
     ...DRILLS.map((d) => ({ label: `Gym: ${d.name}`, run: () => go(`/gym/${d.id}`) })),
     ...EXTRAS.map((e) => ({ label: `Extra: ${e.title}`, run: () => { addToToday(pos.week, pos.n, e.id); go(`/day/${pos.week}/${pos.n}`); toast('Added to today'); } })),
     { k: 'l', label: 'Lexicon — translate / dictionary / grammar / conjugate', run: () => window.dispatchEvent(new Event('bm:lexicon')) },
-    { k: 'd', label: 'Switch visual mode (Midnight / Graphite / Light / Sepia)', run: cycleTheme },
+    { k: 'd', label: 'Switch visual mode (dark / light)', run: cycleTheme },
+    { label: 'Focus mode (hide navigation)', run: () => document.body.classList.toggle('focus-mode') },
+    ...ALL_PAGES.map((p) => ({ label: `${p.dest} › ${p.label}`, run: () => go('/' + p.path) })),
     { label: 'Backup & restore', run: () => go('/settings') },
     { k: '?', label: 'Keyboard shortcuts', run: () => window.dispatchEvent(new Event('bm:help')) },
   ];
   return a;
 }
 
+const fold = (x) => x.toLowerCase().replace(/[ıİ]/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 export function Palette({ onClose }) {
   const [q, setQ] = useState('');
   const [sel, setSel] = useState(0);
   const inp = useRef(null);
-  const list = actions().filter((a) => a.label.toLowerCase().includes(q.toLowerCase()));
+  const all = actions();
+  const ns = navState();
+  const pageItem = (p, tag) => ({ label: labelOf(p) || (DESTS.find((d) => d.path === p) || {}).label || p, run: () => go('/' + p), tag });
+  // matches on both the English source and the on-screen (translated) label
+  const words = fold(q).split(/\s+/).filter(Boolean);
+  const hit = (a) => { const h = fold(a.label + ' ' + tr(a.label)); return words.every((w) => h.includes(w)); };
+  const list = q
+    ? all.filter(hit)
+    : [...ns.fav.map((p) => pageItem(p, 'Favourite')), ...ns.recent.slice(0, 5).map((p) => pageItem(p, 'Recent')), ...all];
   useEffect(() => { setTimeout(() => inp.current && inp.current.focus(), 20); }, []);
   useEffect(() => setSel(0), [q]);
+  useEffect(() => { const el = document.querySelector('.pal-item.on'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'nearest' }); }, [sel]);
   const run = (a) => { onClose(); setTimeout(a.run, 10); };
   return (
     <div class="pal-bg" onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div class="pal">
+      <div class="pal" role="dialog" aria-label="Search">
         <input
           ref={inp}
           class="pal-in"
-          placeholder="Type a command…"
+          placeholder="Search pages, exercises, commands…"
           value={q}
+          aria-label="Search"
           onInput={(e) => setQ(e.currentTarget.value)}
           onKeyDown={(e) => {
             if (e.key === 'ArrowDown') { e.preventDefault(); setSel(Math.min(sel + 1, list.length - 1)); }
@@ -118,10 +133,11 @@ export function Palette({ onClose }) {
             else if (e.key === 'Escape') onClose();
           }}
         />
-        <div class="pal-list">
+        <div class="pal-list" role="listbox">
           {list.map((a, i) => (
-            <button class={`pal-item ${i === sel ? 'on' : ''}`} onMouseEnter={() => setSel(i)} onClick={() => run(a)}>
+            <button role="option" aria-selected={i === sel} class={`pal-item ${i === sel ? 'on' : ''}`} onMouseEnter={() => setSel(i)} onClick={() => run(a)}>
               <span>{a.label}</span>
+              {a.tag && <small class="pal-tag">{a.tag}</small>}
               {a.k && <kbd>{a.k}</kbd>}
             </button>
           ))}
@@ -171,6 +187,7 @@ export function handleKey(e, { openPalette, openHelp, closeAll, anyOpen }) {
   const t = e.target;
   const typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable);
   if (e.key === 'Escape') {
+    if (document.body.classList.contains('focus-mode') && !anyOpen()) { document.body.classList.remove('focus-mode'); return; }
     if (anyOpen() || document.querySelector('.lx-sheet, .viewer, .focus-timer, .qe-bg')) { closeAll(); window.dispatchEvent(new Event('bm:close')); return; }
     if (typing) { t.blur(); return; }
     if (location.hash && location.hash !== '#/') history.back();
@@ -200,7 +217,7 @@ export function handleKey(e, { openPalette, openHelp, closeAll, anyOpen }) {
     palette: openPalette, search: openPalette, newObs: () => quick('field'), newPred: () => go('/calib/new'), journal: () => quick('journal'),
     save: () => primary(), submit: () => primary(), next: () => go(nextUp().path), theme: cycleTheme,
     lexicon: () => window.dispatchEvent(new Event('bm:lexicon')), help: openHelp,
-    focus: () => window.dispatchEvent(new Event('bm:focus')),
+    focus: () => { if (document.querySelector('.timer')) window.dispatchEvent(new Event('bm:focus')); else document.body.classList.toggle('focus-mode'); },
     workout: () => { const td = new Date().toISOString().slice(0, 10); const st = getState(); const wo = workoutFor(td); const nx = wo.find((id) => !((st.gym || {})[id] || []).some((x) => x.t.slice(0, 10) === td)) || wo[0]; go(`/gym/${nx}/w`); },
   };
   e.preventDefault();

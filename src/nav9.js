@@ -20,23 +20,23 @@ export const SECTIONS = [
   { n: '18', id: 'settings', name: 'Settings & Asset Manager', path: '/settings', items: [['settings', 'Settings'], ['settings/keys', 'Keyboard shortcuts'], ['videos', 'Clip library'], ['photos', 'Photo album'], ['board', 'Photo board']] },
 ];
 
+// 10.0: two high-contrast themes. Legacy tone values still load: midnight/graphite -> dark, sepia -> light.
 export const TONES = [
-  ['midnight', 'Midnight'],
-  ['graphite', 'Graphite'],
-  ['light', 'Light'],
-  ['sepia', 'Sepia notebook'],
+  ['dark', 'Dark (high contrast)'],
+  ['light', 'Light (high contrast)'],
   ['system', 'System'],
 ];
 
 export function applyTone(tone) {
-  let t = tone || 'midnight';
-  if (t === 'system') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'midnight';
+  let t = tone || 'dark';
+  if (t === 'system') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
   const base = t === 'light' || t === 'sepia' ? 'light' : 'dark';
   const el = document.documentElement;
   el.setAttribute('data-theme', base);
-  if (t === 'graphite' || t === 'sepia') el.setAttribute('data-tone', t); else el.removeAttribute('data-tone');
+  el.setAttribute('data-ds', '10');
+  el.removeAttribute('data-tone');
   const m = document.querySelector('meta[name=theme-color]');
-  if (m) m.setAttribute('content', { light: '#f4f0e7', sepia: '#efe4cc', graphite: '#121417' }[t] || '#0a0b0e');
+  if (m) m.setAttribute('content', base === 'light' ? '#F6F8FB' : '#0B0F14');
 }
 
 // keep the legacy `theme` field (read by older screens) in step with the tone

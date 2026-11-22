@@ -36,7 +36,7 @@ export function confetti(n = 90) {
   const W = (c.width = innerWidth * devicePixelRatio), H = (c.height = innerHeight * devicePixelRatio);
   document.body.appendChild(c);
   const g = c.getContext('2d');
-  const cols = ['#d1a85e', '#f0cf8e', '#5cc2b4', '#6fcf8f', '#e27171', '#ffffff'];
+  const cols = ['#4a9eff', '#8cc2ff', '#43c59e', '#f0b45b', '#f27676', '#ffffff'];
   const ps = Array.from({ length: n }, () => ({
     x: W / 2 + (Math.random() - 0.5) * W * 0.3, y: H * 0.35, vx: (Math.random() - 0.5) * 22 * devicePixelRatio,
     vy: (-Math.random() * 20 - 8) * devicePixelRatio, r: (4 + Math.random() * 5) * devicePixelRatio, a: Math.random() * 6, va: (Math.random() - 0.5) * 0.4,

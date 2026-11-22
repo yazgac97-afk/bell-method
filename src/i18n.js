@@ -1,16 +1,20 @@
-// Runtime UI translation. The app is written in English; when the language is Turkish,
-// a MutationObserver translates every rendered text run, placeholder and title through
-// a dictionary. Numbers are matched as {n}; {s} in a key matches any text (translated too).
+// 10.0 i18n: render-time translation (no DOM observation).
+// Source strings are English and act as message keys into the TR dictionaries
+// (i18n_tr.js, i18n_tr9.js, i18n_tr10.js). Translation happens while Preact creates
+// virtual nodes, before anything reaches the DOM: text children of host elements and
+// the placeholder / title / aria-label / alt attributes are looked up per render.
+// Switching language just re-renders the tree, so component state (timers, inputs,
+// zoom, scroll, chat) is untouched. Numbers are matched as {n}; {s} matches any text.
+// Code that builds strings outside JSX (document.title, confirm()) calls tr() directly.
 import { TR as TR0 } from './i18n_tr.js';
 import { TR9 } from './i18n_tr9.js';
-const TR = { ...TR0, ...TR9 };
+import { TR10 } from './i18n_tr10.js';
+import { options } from 'preact';
+const TR = { ...TR0, ...TR9, ...TR10 };
 
 const NUM = /\d+(?:[.,]\d+)?/g;
 let dict = null;
 let patterns = [];
-let active = false;
-const orig = new WeakMap(); // text node -> { o: original, w: written }
-const attrOrig = new WeakMap(); // element -> { attr: { o, w } }
 const misses = new Set();
 
 function esc(s) { return s.replace(/[.*+?^$()|[\]\\]/g, '\\$&'); }
@@ -46,55 +50,109 @@ export function t(core, depth = 0) {
   }
   return null;
 }
-function translateRun(nodes) {
-  const os = nodes.map((n) => { const r = orig.get(n); if (r && n.data === r.w) return r.o; orig.set(n, { o: n.data, w: null }); return n.data; });
-  const full = os.join('');
-  const core = full.replace(/\s+/g, ' ').trim();
-  const out = t(core);
-  if (out == null) { if (core && /[A-Za-z]{2}/.test(core)) misses.add(core); return; }
-  const lead = /^\s/.test(full) ? ' ' : '', trail = /\s$/.test(full) && full.trim() ? ' ' : '';
-  nodes.forEach((n, i) => {
-    const w = i === 0 ? lead + out + trail : '';
-    if (n.data !== w) n.data = w;
-    orig.set(n, { o: os[i], w });
-  });
+
+// ---------------- render-time layer ----------------
+let lang = 'en';
+const cache = new Map();
+export function getLang() { return lang; }
+export const isTR = () => lang === 'tr';
+
+/** Translate one UI string (keeps surrounding whitespace). Returns the input when no entry exists. */
+export function tr(s) {
+  if (lang !== 'tr' || typeof s !== 'string') return s;
+  const out = core(s);
+  return out == null ? s : out;
 }
-const SKIP = new Set(['SCRIPT', 'STYLE', 'TEXTAREA', 'INPUT', 'SELECT', 'svg', 'SVG']);
-function walk(el) {
-  if (!el || el.nodeType !== 1 || SKIP.has(el.tagName) || el.closest('[data-notr]')) return;
+function core(s) {
+  const c = s.replace(/\s+/g, ' ').trim();
+  if (!c) return null;
+  let out = cache.get(c);
+  if (out === undefined) {
+    out = t(c);
+    cache.set(c, out);
+    if (out == null && /[A-Za-z]{2}/.test(c)) misses.add(c);
+  }
+  if (out == null) return null;
+  const lead = /^\s/.test(s) ? ' ' : '', trail = /\s$/.test(s) ? ' ' : '';
+  return lead + out + trail;
+}
+
+const prim = (x) => typeof x === 'string' || typeof x === 'number';
+// translate runs of adjacent primitives (e.g. ["Scored ", 3, " of ", 5]) as one message,
+// falling back to the individual strings.
+function trKids(ch) {
+  if (typeof ch === 'string') { const o = core(ch); return o == null ? ch : o; }
+  if (!Array.isArray(ch)) return ch;
+  const out = [];
   let run = [];
-  const flush = () => { if (run.length) translateRun(run); run = []; };
-  for (const c of el.childNodes) {
-    if (c.nodeType === 3) run.push(c);
-    else { flush(); if (c.nodeType === 1) walk(c); }
+  const flush = () => {
+    if (!run.length) return;
+    if (run.some((x) => typeof x === 'string')) {
+      const joined = run.join('');
+      const o = run.length > 1 ? core(joined) : null;
+      if (o != null) out.push(o);
+      else run.forEach((x) => { if (typeof x === 'string') { const y = core(x); out.push(y == null ? x : y); } else out.push(x); });
+    } else out.push(...run);
+    run = [];
+  };
+  for (const x of ch) {
+    if (prim(x)) run.push(x);
+    else { flush(); out.push(Array.isArray(x) ? trKids(x) : x); }
   }
   flush();
-  for (const a of ['placeholder', 'title', 'aria-label']) {
-    if (!el.hasAttribute(a)) continue;
-    const cur = el.getAttribute(a);
-    const m = attrOrig.get(el) || {};
-    const rec = m[a];
-    const o = rec && rec.w === cur ? rec.o : cur;
-    const out = t(o.replace(/\s+/g, ' ').trim());
-    if (out != null && out !== cur) { el.setAttribute(a, out); m[a] = { o, w: out }; attrOrig.set(el, m); }
-  }
+  return out;
 }
-let queued = new Set();
-function schedule(el) { if (el) queued.add(el); }
-function drain() { const q = queued; queued = new Set(); q.forEach((e) => e.isConnected && walk(e)); }
-export function startI18n(lang) {
-  document.documentElement.lang = lang === 'tr' ? 'tr' : 'en';
-  if (lang !== 'tr' || active) return;
-  active = true;
-  walk(document.body);
-  new MutationObserver((ms) => {
-    for (const m of ms) {
-      if (m.type === 'characterData') { const r = orig.get(m.target); if (r && m.target.data === r.w) continue; schedule(m.target.parentElement); }
-      else if (m.type === 'attributes') { const r = (attrOrig.get(m.target) || {})[m.attributeName]; if (r && m.target.getAttribute(m.attributeName) === r.w) continue; schedule(m.target); }
-      else schedule(m.target);
+
+const ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
+const SKIP = new Set(['script', 'style', 'textarea', 'code', 'pre']);
+let notr = 0; // >0 while diffing inside a [data-notr] subtree
+
+function restore(ch) {
+  if (Array.isArray(ch)) { ch.forEach(restore); return; }
+  if (!ch || typeof ch !== 'object' || !ch.props) return;
+  const o = ch.sgo;
+  if (o) { ch.props.children = o.c; for (const a in o.a) ch.props[a] = o.a[a]; ch.sgo = null; }
+  restore(ch.props.children);
+}
+
+const prevVnode = options.vnode, prevDiff = options.__b, prevDiffed = options.diffed;
+options.vnode = (v) => {
+  if (lang === 'tr' && typeof v.type === 'string' && v.props && typeof v.props === 'object') {
+    const p = v.props;
+    if (p['data-notr'] != null) restore(p.children);
+    else if (!notr && !SKIP.has(v.type)) {
+      let rec = null;
+      if (p.children != null && !p.dangerouslySetInnerHTML) {
+        const n = trKids(p.children);
+        if (n !== p.children) { rec = { c: p.children, a: {} }; p.children = n; }
+      }
+      for (const a of ATTRS) {
+        if (typeof p[a] !== 'string') continue;
+        const o = core(p[a]);
+        if (o != null && o !== p[a]) { rec = rec || { c: p.children, a: {} }; rec.a[a] = p[a]; p[a] = o; }
+      }
+      if (rec) v.sgo = rec;
     }
-    drain();
-  }).observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['placeholder', 'title', 'aria-label'] });
-  window.__i18nMisses = misses;
+  }
+  if (prevVnode) prevVnode(v);
+};
+options.__b = (v) => {
+  if (v && v.props && typeof v.type === 'string' && v.props['data-notr'] != null) notr++;
+  if (prevDiff) prevDiff(v);
+};
+options.diffed = (v) => {
+  if (v && v.props && typeof v.type === 'string' && v.props['data-notr'] != null && notr > 0) notr--;
+  if (prevDiffed) prevDiffed(v);
+};
+
+/** Set the UI language. Call before rendering; the next render uses it. Never reloads. */
+export function setLang(l) {
+  const n = l === 'tr' ? 'tr' : 'en';
+  document.documentElement.lang = n;
+  if (n === lang) return;
+  lang = n;
+  notr = 0;
 }
-export const isTR = () => document.documentElement.lang === 'tr';
+// kept for older call sites
+export function startI18n(l) { setLang(l); }
+if (typeof window !== 'undefined') window.__i18nMisses = misses;

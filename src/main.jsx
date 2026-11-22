@@ -2,6 +2,8 @@ import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import './fonts.css';
 import './style.css';
+import './ds10.css';
+import { setLang } from './i18n.js';
 import Home from './screens/Home.jsx';
 import Week from './screens/Week.jsx';
 import Day from './screens/Day.jsx';
@@ -36,7 +38,9 @@ import Analytics from './screens/Analytics.jsx';
 import Mentor from './screens/Mentor.jsx';
 import { Field, Journal, QuickSheet } from './screens/Field.jsx';
 import { KeySettings } from './screens/More.jsx';
-import { SECTIONS, applyTone } from './nav9.js';
+import { applyTone } from './nav9.js';
+import { SideNav, TopBar, SubNav, BottomNav, trackHistory } from './components/Shell10.jsx';
+import { pushRecent } from './nav10.js';
 import { currentPosition } from './screens/Home.jsx';
 import { syncProgress } from './game.js';
 import { sfx, confetti } from './components/fx.js';
@@ -98,22 +102,6 @@ function Route({ parts }) {
   return <Home />;
 }
 
-const NAV = [
-  ['', 'home', 'Center'],
-  ['train', 'calendar', 'Training'],
-  ['gym', 'gym', 'Gym'],
-  ['okuma', 'eye', 'People'],
-  ['bayes', 'target', 'Bayes'],
-  ['calib', 'list', 'Predict'],
-];
-
-const SIDE = [
-  ['Saha', [['bakis', 'Bakış: etkileniyor mu?'], ['lab/test', 'Canlı okuma'], ['lab/cases', 'Vaka dosyaları'], ['lab/review', 'Akıllı tekrar'], ['lab/tree', 'Yetenek ağacı'], ['lab/stats', 'Analitik']]],
-  ['Kitaplar', [['sor', 'AI’ye sor (tüm kitaplar)'], ['pease', 'Pease · Beden Dili'], ['etkili', 'Etkili Beden Dili'], ['6mx', 'Chase Hughes · 6MX'], ['ekman', 'Ekman · Yüz ve duygu'], ['pandora', "Pandora's Box"], ['nlp', 'NLP göz hareketleri']]],
-  ['Arşiv', [['videos', 'Klip arşivi'], ['scene', 'Sahne'], ['ai', 'AI okuma'], ['photos', 'Fotoğraf albümü'], ['board', 'Photo board']]],
-  ['Sistem', [['stats', 'Stats'], ['trophies', 'Trophies'], ['guide', 'Guide'], ['settings', 'Settings']]],
-];
-
 function applyTheme(pref) {
   let t = pref || 'dark';
   if (t === 'system') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
@@ -126,6 +114,8 @@ function App() {
   const [parts, setParts] = useState(parse());
   const msg = useToastHost();
   const st = useStore();
+  const lang = (st.settings || {}).lang === 'tr' ? 'tr' : 'en';
+  setLang(lang); // render-time i18n: must be set before children are created
   const [pal, setPal] = useState(false);
   const [help, setHelp] = useState(false);
   const rankI = rankOf(xpBreakdown(st).total).i;
@@ -143,7 +133,7 @@ function App() {
     if (prev != null && rankI > +prev) setTimeout(() => { toast(`🎖️ Promoted: ${rankOf(xpBreakdown(st).total).name}!`); confetti(160); sfx('fanfare'); }, 900);
     try { localStorage.setItem('bell-rank', String(rankI)); } catch (e) {}
   }, [rankI]);
-  const tone = st.settings.tone || (st.settings.theme === 'light' ? 'light' : st.settings.theme === 'system' ? 'system' : 'midnight');
+  const tone = st.settings.tone || (st.settings.theme === 'light' ? 'light' : st.settings.theme === 'system' ? 'system' : 'dark');
   useEffect(() => {
     applyTone(tone);
     if (tone !== 'system' || !window.matchMedia) return;
@@ -153,8 +143,6 @@ function App() {
     return () => mq.removeEventListener && mq.removeEventListener('change', on);
   }, [tone]);
   const [quick, setQuick] = useState(null);
-  const [openS, setOpenS] = useState(() => { try { return JSON.parse(localStorage.getItem('bell-side-open') || '[]'); } catch (e) { return []; } });
-  const toggleSec = (id) => { const n = openS.includes(id) ? openS.filter((x) => x !== id) : [...openS, id]; setOpenS(n); try { localStorage.setItem('bell-side-open', JSON.stringify(n)); } catch (e) {} };
   useEffect(() => { const on = (e) => setQuick(e.detail || 'field'); window.addEventListener('bm:quick', on); return () => window.removeEventListener('bm:quick', on); }, []);
   useEffect(() => {
     const onKey = (e) => handleKey(e, {
@@ -171,7 +159,10 @@ function App() {
   }, [pal, help, quick]);
   useEffect(() => {
     const on = () => {
-      setParts(parse());
+      trackHistory();
+      const p = parse();
+      pushRecent(p.join('/'));
+      setParts(p);
       window.scrollTo(0, 0);
     };
     window.addEventListener('hashchange', on);
@@ -204,35 +195,26 @@ function App() {
   }, []);
   const showNav = ['', 'today', 'train', 'week', 'logs', 'stats', 'guide', 'bayes', 'calib', 'field', 'journal'].includes(top) && !parts[1] || (top === 'lab' && !parts[1]) || (top === 'gym' && !parts[1]) || (top === 'okuma' && !parts[1]);
   useEffect(() => { document.body.classList.toggle('has-nav', showNav); }, [showNav]);
+  useEffect(() => {
+    document.body.classList.add('has-bottom');
+    try { if (localStorage.getItem('sg-side-collapsed') === '1') document.body.classList.add('side-collapsed'); } catch (e) {}
+    // folded phone: hide the bottom bar while the soft keyboard is up
+    const vv = window.visualViewport;
+    if (!vv) return;
+    const on = () => document.body.classList.toggle('kb-open', vv.height < window.innerHeight * 0.72);
+    vv.addEventListener('resize', on);
+    return () => vv.removeEventListener('resize', on);
+  }, []);
   return (
     <>
-      <main key={parts.join('/')}>
+      <SideNav parts={parts} />
+      <main key={parts.join('/')} id="main">
+        <TopBar parts={parts} lang={lang} />
+        <SubNav parts={parts} />
         <Route parts={parts} />
       </main>
-      <nav class={`tabbar ${showNav ? '' : 'nav-hide'}`}>
-        <div class="side-brand"><span class="sb-seal">SG</span><span><b>Sherlock Gym</b><small>Bell Method · saha defteri</small></span></div>
-        {NAV.map(([k, ic, l]) => (
-          <button class={top === k ? 'on' : ''} onClick={() => go('/' + k)}>
-            <Icon name={ic} size={21} />
-            <span>{l}</span>
-          </button>
-        ))}
-        <div class="side-more">
-          {SECTIONS.map((sec) => {
-            const here = sec.items.some(([k]) => parts.join('/') === k || (k && top === k.split('/')[0] && sec.items.length === 1));
-            const closed = !openS.includes(sec.id) && !here;
-            return (
-              <>
-                <div class={`side-h side-sec ${closed ? 'shut' : ''}`} onClick={() => (sec.items.length > 1 ? toggleSec(sec.id) : go(sec.path))}><span class="num">{sec.n}</span>{sec.name}</div>
-                {!closed && sec.items.length > 1 && sec.items.map(([k, l]) => (
-                  <button class={parts.join('/') === k ? 'on' : ''} onClick={() => go('/' + k)}><span>{l}</span></button>
-                ))}
-              </>
-            );
-          })}
-          <button onClick={() => window.dispatchEvent(new Event('bm:palette'))}><span>Quick actions</span><kbd>Ctrl K</kbd></button>
-        </div>
-      </nav>
+      <BottomNav parts={parts} />
+      <button class="btn sm ghost sg-focus-exit" onClick={() => document.body.classList.remove('focus-mode')}>Exit focus (Esc)</button>
       <Lexicon />
       {pal && <Palette onClose={() => setPal(false)} />}
       {help && <Help onClose={() => setHelp(false)} />}
@@ -242,7 +224,12 @@ function App() {
   );
 }
 
-import { startI18n } from './i18n.js';
 import { getState } from './store.js';
+setLang((getState().settings || {}).lang || 'en');
+// lifecycle: if Android killed the app in the background, reopen on the screen the user was on
+try {
+  const last = JSON.parse(localStorage.getItem('sg-last-route') || 'null');
+  if (last && (!location.hash || location.hash === '#/') && last.h && last.h !== '#/' && Date.now() - last.t < 6 * 3600e3) location.replace(last.h);
+} catch (e) {}
+window.addEventListener('hashchange', () => { try { localStorage.setItem('sg-last-route', JSON.stringify({ h: location.hash, t: Date.now() })); } catch (e) {} });
 render(<App />, document.getElementById('app'));
-startI18n((getState().settings || {}).lang || 'en');

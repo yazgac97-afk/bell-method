@@ -3,168 +3,276 @@
 // "caught" is the user's own judgement of which sourced museum points they noticed.
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { useStore, update, uid } from '../store.js';
-import { Header, go, toast } from '../components/ui.jsx';
+import { Header, Icon, go, toast } from '../components/ui.jsx';
+import ZoomPan from '../components/ZoomPan.jsx';
+import { tr } from '../i18n.js';
 import { MODULES } from '../modules/index.js';
 import { paintingUrl, paintingPage } from '../components/PaintingView.jsx';
 
 export const WORKS = MODULES.flatMap((m) => m.days.map((d, i) => ({ ...d, key: `w${m.week || 1}d${i + 1}` }))).filter((d) => d.painting && d.notes);
 
 const PHASES = ['Observe', 'Record', 'Reconstruct', 'Interpret', 'Verify', 'Compare', 'Reflect'];
+const PHASE_HINT = [
+  'Look without interpreting: light, hands, faces, objects, clothing, the space. No writing yet.',
+  'Record what you see. Mark each line Fact (Olgu) or Interpretation (Yorum). Tap Pin mode, then the picture, to tie a note to a spot.',
+  'The picture is hidden. Write every detail you remember — one per line.',
+  'Offer two or three explanations of the scene with probabilities (total ≤ 100%).',
+  'Read the museum notes, paraphrased from the cited sources.',
+  'Tick each museum point you had noticed yourself. Be strict.',
+  'What did you miss, and why? Where did you interpret while you thought you were observing?',
+];
 const EXPOSE = [60, 120, 180, 300];
+const DRAFT = 'sg-studio-draft-v1';
+const loadDraft = (key) => { try { const d = JSON.parse(localStorage.getItem(DRAFT) || 'null'); return d && d.key === key ? d : null; } catch (e) { return null; } };
 
-function Pins({ p, pins, setPins, hidden, editable }) {
-  const box = useRef(null);
-  const [z, setZ] = useState(1);
-  const [pend, setPend] = useState(null);
-  const [txt, setTxt] = useState('');
-  const add = (e) => {
-    if (!editable) return;
-    const r = box.current.getBoundingClientRect();
-    setPend({ x: (e.clientX - r.left) / r.width, y: (e.clientY - r.top) / r.height });
-    setTxt('');
-  };
-  const savePin = () => { if (pend && txt.trim()) { setPins([...pins, { ...pend, note: txt.trim() }]); } setPend(null); setTxt(''); };
+function Stepper({ ph, maxPh, setPh }) {
   return (
-    <div>
-      <div class="dur-chips" style={{ margin: '0 0 6px' }}>
-        {[1, 1.6, 2.4].map((v) => <button class={`chip ${z === v ? 'on' : ''}`} onClick={() => setZ(v)}>{v}×</button>)}
-        {editable && <span class="small muted" style={{ marginLeft: 6 }}>Tap the picture to pin a detail.</span>}
+    <ol class="st-steps" aria-label="Session phases">
+      {PHASES.map((x, i) => (
+        <li class={`${i === ph ? 'on' : ''} ${i < maxPh || (i <= maxPh && i !== ph) ? 'done' : ''}`}>
+          <button disabled={i > maxPh} aria-current={i === ph ? 'step' : undefined} onClick={() => setPh(i)} title={x}>
+            <span class="st-n">{i < maxPh && i !== ph ? <Icon name="check" size={14} /> : i + 1}</span>
+            <span class="st-l">{x}</span>
+          </button>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function ObsList({ obs, setObs, active, setActive, readOnly }) {
+  const [edit, setEdit] = useState(null);
+  const [txt, setTxt] = useState('');
+  const [undo, setUndo] = useState([]);
+  let pinN = 0;
+  const numbered = obs.map((o) => ({ ...o, n: o.pin ? ++pinN : null }));
+  const del = (i) => { setUndo([...undo, { o: obs[i], i }].slice(-10)); setObs(obs.filter((_, j) => j !== i)); };
+  const undoLast = () => { const u = undo[undo.length - 1]; if (!u) return; const n = [...obs]; n.splice(Math.min(u.i, n.length), 0, u.o); setObs(n); setUndo(undo.slice(0, -1)); };
+  const save = (i) => { if (txt.trim()) { const n = [...obs]; n[i] = { ...n[i], t: txt.trim() }; setObs(n); } setEdit(null); };
+  const kind = (i, k) => { const n = [...obs]; n[i] = { ...n[i], kind: k }; setObs(n); };
+  return (
+    <div class="st-obs">
+      <div class="st-obs-h">
+        <b>Observations</b>
+        <span class="muted">{obs.filter((o) => o.kind === 'fact').length} facts · {obs.filter((o) => o.kind === 'interp').length} interpretations</span>
+        {undo.length > 0 && <button class="btn ghost sm" onClick={undoLast}><Icon name="undo" size={16} /> Undo</button>}
       </div>
-      <div style={{ overflow: 'auto', maxHeight: '70vh', borderRadius: 12, border: '1px solid var(--line)' }}>
-        <div ref={box} onClick={add} style={{ position: 'relative', width: `${z * 100}%`, cursor: editable ? 'crosshair' : 'default' }}>
-          {hidden ? <div class="xs-paused" style={{ aspectRatio: '4/3', display: 'grid', placeItems: 'center' }}>Picture hidden</div>
-            : <img src={paintingUrl(p)} alt={p.title} style={{ width: '100%', display: 'block' }} />}
-          {pend && <span style={{ position: 'absolute', left: `${pend.x * 100}%`, top: `${pend.y * 100}%`, transform: 'translate(-50%,-50%)', width: 22, height: 22, borderRadius: '50%', border: '2px dashed var(--brass)' }} />}
-          {!hidden && pins.map((q, i) => (
-            <span title={q.note} style={{ position: 'absolute', left: `${q.x * 100}%`, top: `${q.y * 100}%`, transform: 'translate(-50%,-50%)', width: 22, height: 22, borderRadius: '50%', background: 'var(--brass)', color: 'var(--bg)', fontSize: 11, display: 'grid', placeItems: 'center', fontFamily: 'var(--mono)', boxShadow: '0 0 0 2px var(--bg)' }}>{i + 1}</span>
-          ))}
-        </div>
-      </div>
-      {pend && (
-        <div style={{ display: 'flex', gap: 6, marginTop: 6 }}>
-          <input style={{ flex: 1 }} autoFocus value={txt} placeholder="What is at this point? (objective)" onInput={(e) => setTxt(e.currentTarget.value)} onKeyDown={(e) => { if (e.key === 'Enter') savePin(); if (e.key === 'Escape') setPend(null); }} />
-          <button class="btn ghost" onClick={savePin}>Pin</button>
-        </div>
-      )}
+      {obs.length === 0 && <p class="muted small">No observations yet.</p>}
+      <ul>
+        {numbered.map((o, i) => (
+          <li id={'ob-' + o.id} class={`st-ob ${active === o.id ? 'on' : ''}`} onClick={() => setActive(o.id)}>
+            {o.n ? <span class={`st-pinno ${o.kind === 'interp' ? 'interp' : ''}`}>{o.n}</span> : <span class="st-pinno none" aria-hidden="true">·</span>}
+            <div class="st-ob-main">
+              {edit === i ? (
+                <input value={txt} autoFocus onInput={(e) => setTxt(e.currentTarget.value)} onKeyDown={(e) => { if (e.key === 'Enter') save(i); if (e.key === 'Escape') { e.stopPropagation(); setEdit(null); } }} onBlur={() => save(i)} aria-label="Edit observation" />
+              ) : <span class="st-ob-t">{o.t}</span>}
+              {!readOnly && (
+                <div class="st-ob-k" role="group" aria-label="Type">
+                  <button class={o.kind === 'fact' ? 'on' : ''} aria-pressed={o.kind === 'fact'} onClick={(e) => { e.stopPropagation(); kind(i, 'fact'); }}>Fact</button>
+                  <button class={o.kind === 'interp' ? 'on interp' : ''} aria-pressed={o.kind === 'interp'} onClick={(e) => { e.stopPropagation(); kind(i, 'interp'); }}>Interpretation</button>
+                </div>
+              )}
+              {readOnly && <span class={`st-kind ${o.kind}`}>{o.kind === 'fact' ? 'Fact' : 'Interpretation'}</span>}
+            </div>
+            {!readOnly && edit !== i && (
+              <div class="st-ob-act">
+                <button class="sg-tb" title="Edit" aria-label="Edit" onClick={(e) => { e.stopPropagation(); setEdit(i); setTxt(o.t); }}><Icon name="edit" size={17} /></button>
+                <button class="sg-tb" title="Delete" aria-label="Delete" onClick={(e) => { e.stopPropagation(); del(i); }}><Icon name="trash" size={17} /></button>
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
 
 function Session({ w }) {
-  const s = useStore();
-  const [ph, setPh] = useState(0);
-  const [secs, setSecs] = useState(120);
-  const [left, setLeft] = useState(null);
-  const [facts, setFacts] = useState([]); // {t, kind:'fact'|'interp'}
-  const [cur, setCur] = useState('');
-  const [pins, setPins] = useState([]);
-  const [recall, setRecall] = useState('');
-  const [hyp, setHyp] = useState([{ t: '', p: 50 }]);
-  const [caught, setCaught] = useState([]);
-  const [reflect, setReflect] = useState('');
-  const t0 = useRef(Date.now());
+  const d0 = useMemo(() => loadDraft(w.key), [w.key]);
+  const [ph, setPhRaw] = useState(d0 ? d0.ph : 0);
+  const [maxPh, setMaxPh] = useState(d0 ? d0.maxPh : 0);
+  const [secs, setSecs] = useState(d0 ? d0.secs : 120);
+  const [endsAt, setEndsAt] = useState(d0 ? d0.endsAt : null);
+  const [now, setNow] = useState(Date.now());
+  const [obs, setObs] = useState(d0 ? d0.obs : []); // {id, t, kind:'fact'|'interp', pin:{x,y}|null}
+  const [cur, setCur] = useState(d0 && d0.cur ? d0.cur : '');
+  const [curKind, setCurKind] = useState('fact');
+  const [pinMode, setPinMode] = useState(false);
+  const [pend, setPend] = useState(null);
+  const [active, setActive] = useState(null);
+  const [recall, setRecall] = useState(d0 ? d0.recall : '');
+  const [hyp, setHyp] = useState(d0 ? d0.hyp : [{ t: '', p: 50 }, { t: '', p: 30 }]);
+  const [caught, setCaught] = useState(d0 ? d0.caught : []);
+  const [reflect, setReflect] = useState(d0 ? d0.reflect : '');
+  const [peeked, setPeeked] = useState(d0 ? !!d0.peeked : false);
+  const [sheet, setSheet] = useState('mid');
+  const t0 = useRef(d0 ? d0.t0 : Date.now());
+  useEffect(() => { if (d0) toast('Unsaved session restored'); }, []);
+  // draft survives fold/unfold, app switching and process death
   useEffect(() => {
-    if (left == null || left <= 0) return;
-    const id = setTimeout(() => setLeft(left - 1), 1000);
+    try { localStorage.setItem(DRAFT, JSON.stringify({ key: w.key, ph, maxPh, secs, endsAt, obs, cur, recall, hyp, caught, reflect, peeked, t0: t0.current })); } catch (e) {}
+  }, [ph, maxPh, secs, endsAt, obs, cur, recall, hyp, caught, reflect, peeked]);
+  const left = endsAt == null ? null : Math.max(0, Math.ceil((endsAt - now) / 1000));
+  useEffect(() => {
+    if (endsAt == null || left <= 0) return;
+    const id = setTimeout(() => setNow(Date.now()), 250);
     return () => clearTimeout(id);
-  }, [left]);
-  useEffect(() => { if (left === 0 && ph === 0) { toast('Time — now record what you saw'); setPh(1); } }, [left]);
-  const addFact = (kind) => { if (!cur.trim()) return; setFacts([...facts, { t: cur.trim(), kind }]); setCur(''); };
-  const recalled = recall.split(/\n|;|,/).map((x) => x.trim()).filter((x) => x.length > 2);
-  const objective = facts.filter((f) => f.kind === 'fact').length + pins.length;
+  }, [endsAt, now]);
+  const setPh = (i) => {
+    if (maxPh >= 2 && i <= 1 && !peeked) setPeeked(true);
+    setPhRaw(i);
+    setMaxPh(Math.max(maxPh, i));
+    setPinMode(false);
+    setPend(null);
+  };
+  useEffect(() => { if (left === 0 && ph === 0 && endsAt != null) { toast('Time — now record what you saw'); setPh(1); } }, [left]);
+  const add = (kind, pin) => {
+    if (!cur.trim()) return;
+    const o = { id: uid(), t: cur.trim(), kind: kind || curKind, pin: pin || null };
+    setObs([...obs, o]);
+    setCur('');
+    setPend(null);
+    setActive(o.id);
+  };
+  const recalled = recall.split(/\n|;/).map((x) => x.trim()).filter((x) => x.length > 2);
+  const facts = obs.filter((o) => o.kind === 'fact');
+  const sum = hyp.reduce((a, h) => a + (+h.p || 0), 0);
+  const p = w.painting;
+  let n = 0;
+  const pins = obs.filter((o) => o.pin).map((o) => ({ id: o.id, x: o.pin.x, y: o.pin.y, n: ++n, kind: o.kind, note: o.t }));
+  if (pend) pins.push({ id: 'pend', x: pend.x, y: pend.y, n: '+', kind: curKind, note: '' });
   const finish = () => {
     update((st) => {
-      st.studio = [...(st.studio || []), { id: uid(), t: new Date().toISOString(), key: w.key, title: w.painting.title, secs, facts, pins, recalled: recalled.length, hyp: hyp.filter((h) => h.t.trim()), caught, total: w.notes.points.length, reflect, ms: Date.now() - t0.current }];
+      st.studio = [...(st.studio || []), {
+        id: uid(), t: new Date().toISOString(), key: w.key, title: p.title, secs,
+        facts: obs.map((o) => ({ t: o.t, kind: o.kind })),
+        pins: obs.filter((o) => o.pin).map((o) => ({ x: o.pin.x, y: o.pin.y, note: o.t, kind: o.kind })),
+        recalled: recalled.length, recallText: recalled, hyp: hyp.filter((h) => h.t.trim()), caught, total: w.notes.points.length,
+        reflect, peeked, ms: Date.now() - t0.current,
+      }];
     });
+    try { localStorage.removeItem(DRAFT); } catch (e) {}
     toast('Studio session saved');
     go('/studio');
   };
-  const p = w.painting;
+  const discard = () => {
+    if (!confirm(tr('Discard this session? Your notes for this painting will be lost.'))) return;
+    try { localStorage.removeItem(DRAFT); } catch (e) {}
+    go('/studio');
+  };
+  const hidden = ph === 2 || (ph === 0 && endsAt == null);
+  const cta = [
+    endsAt == null ? { l: 'Start viewing', run: () => { setEndsAt(Date.now() + secs * 1000); setNow(Date.now()); } } : { l: "I'm done looking", run: () => { setEndsAt(Date.now()); setPh(1); } },
+    { l: 'Hide picture, test recall', run: () => setPh(2), dis: facts.length < 1, why: 'Add at least one fact first.' },
+    { l: 'Next: interpret', run: () => setPh(3), dis: !recalled.length, why: 'Write at least one remembered detail.' },
+    { l: 'Reveal the museum notes', run: () => setPh(4), dis: hyp.filter((h) => h.t.trim()).length < 2 || sum > 100, why: sum > 100 ? 'Probabilities add up to more than 100%.' : 'Write at least two explanations.' },
+    { l: 'Compare with what you saw', run: () => setPh(5) },
+    { l: 'Next: reflect', run: () => setPh(6) },
+    { l: 'Save session', run: finish, dis: reflect.trim().length < 10, why: 'Write a short reflection (10+ characters).' },
+  ][ph];
   return (
-    <div>
-      <div class="lesson-nav">{PHASES.map((x, i) => <button class={`chip ${i === ph ? 'on' : ''}`} disabled={i > ph} onClick={() => setPh(i)}>{i + 1}. {x}</button>)}</div>
-      <p class="small muted" style={{ margin: '0 0 8px' }}>{p.artist} · <i>{p.title}</i> · {p.year} · {p.museum}</p>
-      {ph === 0 && (
-        <section>
-          <p>Look without interpreting. Notice light, hands, faces, objects, clothing, the space. No writing yet.</p>
-          {left == null ? (
-            <div class="dur-chips" style={{ marginBottom: 8 }}>
-              {EXPOSE.map((v) => <button class={`chip ${secs === v ? 'on' : ''}`} onClick={() => setSecs(v)}>{v / 60} min</button>)}
-              <button class="btn primary" data-primary onClick={() => setLeft(secs)}>Start viewing</button>
-            </div>
-          ) : <div class="xs-bar"><span class="mono">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span><button class="btn ghost" onClick={() => { setLeft(0); }}>I'm done looking</button></div>}
-          {left != null && <Pins p={p} pins={[]} setPins={() => {}} />}
-        </section>
-      )}
-      {ph === 1 && (
-        <section>
-          <p>Record what you <b>see</b>. Mark each line: objective fact, or interpretation. Pin details on the picture.</p>
-          <div style={{ display: 'flex', gap: 6 }}>
-            <input style={{ flex: 1 }} value={cur} placeholder="e.g. A man's left hand rests on the table, palm down" onInput={(e) => setCur(e.currentTarget.value)} onKeyDown={(e) => e.key === 'Enter' && addFact('fact')} />
-            <button class="btn ghost" onClick={() => addFact('fact')}>Fact</button>
-            <button class="btn ghost" onClick={() => addFact('interp')}>Interpretation</button>
+    <div class={`st-ws sheet-${sheet}`}>
+      <div class="st-img">
+        <ZoomPan
+          src={paintingUrl(p)} alt={p.title} hidden={hidden}
+          hiddenLabel={ph === 2 ? 'Picture hidden — recall from memory' : 'Choose a viewing time, then start'}
+          pins={ph >= 1 ? pins : []} pinMode={ph === 1 && pinMode}
+          onPin={(x, y) => { setPend({ x, y }); setSheet('mid'); setTimeout(() => { const el = document.getElementById('st-add'); el && el.focus(); }, 30); }}
+          onPinClick={(id) => { setActive(id); const el = document.getElementById('ob-' + id); el && el.scrollIntoView && el.scrollIntoView({ block: 'nearest' }); }}
+          activePin={active}
+          caption={<><b>{p.artist}</b> · <i>{p.title}</i> · {p.year} · {p.museum}</>}
+        />
+      </div>
+      <aside class="st-panel" aria-label="Session panel">
+        <button class="st-grab" onClick={() => setSheet(sheet === 'full' ? 'peek' : sheet === 'peek' ? 'mid' : 'full')} aria-label="Resize panel"><span /></button>
+        <Stepper ph={ph} maxPh={maxPh} setPh={setPh} />
+        <div class="st-body">
+          <h2 class="st-h">{ph + 1}. {PHASES[ph]}</h2>
+          <p class="st-hint">{ph === 3 ? w.paintingQuestion : PHASE_HINT[ph]}</p>
+          {ph === 3 && <p class="st-hint muted">{PHASE_HINT[3]}</p>}
+          {peeked && ph >= 2 && <p class="small" style={{ color: 'var(--warning)' }}>You reopened the picture after the recall step; this is noted in the saved session.</p>}
+
+          {ph === 0 && (
+            endsAt == null ? (
+              <div class="st-row">
+                <span class="muted">Viewing time</span>
+                {EXPOSE.map((v) => <button class={`chip ${secs === v ? 'on' : ''}`} aria-pressed={secs === v} onClick={() => setSecs(v)}>{v / 60} min</button>)}
+              </div>
+            ) : <div class="st-timer" role="timer" aria-live="off"><span class="num">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span><span class="muted">remaining</span></div>
+          )}
+
+          {ph === 1 && (
+            <>
+              <div class="st-add">
+                <div class="st-seg" role="group" aria-label="Observation type">
+                  <button class={curKind === 'fact' ? 'on' : ''} aria-pressed={curKind === 'fact'} onClick={() => setCurKind('fact')}>Fact</button>
+                  <button class={curKind === 'interp' ? 'on interp' : ''} aria-pressed={curKind === 'interp'} onClick={() => setCurKind('interp')}>Interpretation</button>
+                </div>
+                <div class="st-add-row">
+                  <input id="st-add" value={cur} placeholder={pend ? 'What is at this pin?' : "e.g. A man's left hand rests on the table, palm down"} onInput={(e) => setCur(e.currentTarget.value)} onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); add(null, pend); } if (e.key === 'Escape' && pend) { e.stopPropagation(); setPend(null); } }} aria-label="New observation" />
+                  <button class="btn ghost" onClick={() => add(null, pend)} disabled={!cur.trim()}><Icon name="plus" size={18} /> Add</button>
+                </div>
+                <div class="st-row">
+                  <button class={`btn sm ${pinMode ? 'primary' : 'ghost'}`} aria-pressed={pinMode} onClick={() => { setPinMode(!pinMode); setPend(null); }}><Icon name="pin" size={16} /> {pinMode ? 'Pin mode on — tap the picture' : 'Pin mode'}</button>
+                  {pend && <button class="btn sm ghost" onClick={() => setPend(null)}>Cancel pin</button>}
+                </div>
+              </div>
+              <ObsList obs={obs} setObs={setObs} active={active} setActive={setActive} />
+            </>
+          )}
+
+          {ph === 2 && (
+            <>
+              <textarea rows="8" value={recall} onInput={(e) => setRecall(e.currentTarget.value)} placeholder="One detail per line" aria-label="Recalled details" />
+              <p class="small muted">{recalled.length} recalled now · {facts.length} facts recorded while looking</p>
+            </>
+          )}
+
+          {ph === 3 && (
+            <>
+              {hyp.map((h, i) => (
+                <div class="st-hyp">
+                  <input value={h.t} placeholder={`Explanation ${i + 1}`} aria-label={`Explanation ${i + 1}`} onInput={(e) => { const nn = [...hyp]; nn[i] = { ...h, t: e.currentTarget.value }; setHyp(nn); }} />
+                  <label class="st-pct"><input type="number" min="0" max="100" inputMode="numeric" value={h.p} aria-label={`Probability ${i + 1}`} onInput={(e) => { const nn = [...hyp]; nn[i] = { ...h, p: +e.currentTarget.value }; setHyp(nn); }} />%</label>
+                  <button class="sg-tb" title="Remove" aria-label="Remove explanation" onClick={() => setHyp(hyp.filter((_, j) => j !== i))}><Icon name="x" size={16} /></button>
+                </div>
+              ))}
+              <div class="st-row"><button class="btn ghost sm" onClick={() => setHyp([...hyp, { t: '', p: 0 }])}><Icon name="plus" size={16} /> Explanation</button><span class={`small ${sum > 100 ? 'bad-t' : 'muted'}`}>Total {sum}%</span></div>
+            </>
+          )}
+
+          {ph === 4 && (
+            <>
+              <ol class="st-notes">{w.notes.points.map((x) => <li>{x}</li>)}</ol>
+              <p class="small">Sources: {w.notes.sources.map(([nm, u]) => <><a href={u} target="_blank" rel="noopener">{nm}</a> · </>)}<a href={paintingPage(p)} target="_blank" rel="noopener">image source</a></p>
+            </>
+          )}
+
+          {ph === 5 && (
+            <>
+              {w.notes.points.map((x, i) => (
+                <label class="st-check"><input type="checkbox" checked={caught.includes(i)} onChange={() => setCaught(caught.includes(i) ? caught.filter((c) => c !== i) : [...caught, i])} /><span>{x}</span></label>
+              ))}
+              <div class="st-metrics">
+                <div><b class="num">{caught.length}/{w.notes.points.length}</b><span>museum points caught</span></div>
+                <div><b class="num">{facts.length}</b><span>facts recorded</span></div>
+                <div><b class="num">{recalled.length}</b><span>recalled blind</span></div>
+                <div><b class="num">{obs.length - facts.length}</b><span>interpretations</span></div>
+              </div>
+              <ObsList obs={obs} setObs={setObs} active={active} setActive={setActive} readOnly />
+            </>
+          )}
+
+          {ph === 6 && <textarea rows="6" value={reflect} onInput={(e) => setReflect(e.currentTarget.value)} aria-label="Reflection" placeholder="What did you miss, and why?" />}
+        </div>
+        <div class="st-cta">
+          {cta.dis && cta.why && <p class="small muted" style={{ margin: '0 0 6px' }}>{cta.why}</p>}
+          <div class="st-cta-row">
+            <button class="btn ghost" onClick={discard} title="Discard session">Discard</button>
+            <button class="btn primary" data-primary disabled={cta.dis} onClick={cta.run}>{cta.l}<kbd>Ctrl ↵</kbd></button>
           </div>
-          <ul class="small">{facts.map((f, i) => <li><span class={`claim ${f.kind === 'fact' ? 'res' : 'src'}`}>{f.kind === 'fact' ? 'fact' : 'interp.'}</span>{f.t} <button class="link-btn" style={{ background: 'none', border: 0, color: 'var(--muted)', cursor: 'pointer' }} onClick={() => setFacts(facts.filter((_, j) => j !== i))}>✕</button></li>)}</ul>
-          <Pins p={p} pins={pins} setPins={setPins} editable />
-          <ol class="small">{pins.map((q) => <li>{q.note}</li>)}</ol>
-          <button class="btn primary block" data-primary disabled={objective < 1} onClick={() => setPh(2)}>Hide the picture and test recall ({objective} details)</button>
-        </section>
-      )}
-      {ph === 2 && (
-        <section>
-          <p>The picture is hidden. Write every detail you remember — one per line.</p>
-          <textarea rows="8" value={recall} onInput={(e) => setRecall(e.currentTarget.value)} placeholder="One detail per line" />
-          <p class="small muted">{recalled.length} recalled now · {objective} recorded while looking</p>
-          <button class="btn primary block" data-primary disabled={!recalled.length} onClick={() => setPh(3)}>Next: interpret</button>
-        </section>
-      )}
-      {ph === 3 && (
-        <section>
-          <p>{w.paintingQuestion}</p>
-          <p class="small muted">Write two or three possible explanations of the scene and give each a probability. They should not add up to more than 100%.</p>
-          {hyp.map((h, i) => (
-            <div class="opt-row">
-              <input value={h.t} placeholder={`Explanation ${i + 1}`} onInput={(e) => { const n = [...hyp]; n[i] = { ...h, t: e.currentTarget.value }; setHyp(n); }} />
-              <input type="number" min="0" max="100" value={h.p} onInput={(e) => { const n = [...hyp]; n[i] = { ...h, p: +e.currentTarget.value }; setHyp(n); }} />
-              <button class="btn ghost sm" onClick={() => setHyp(hyp.filter((_, j) => j !== i))}>✕</button>
-            </div>
-          ))}
-          <button class="btn ghost sm" onClick={() => setHyp([...hyp, { t: '', p: 0 }])}>+ explanation</button>
-          <span class="small muted" style={{ marginLeft: 8 }}>sum {hyp.reduce((a, h) => a + (+h.p || 0), 0)}%</span>
-          <button class="btn primary block" data-primary style={{ marginTop: 10 }} disabled={hyp.filter((h) => h.t.trim()).length < 2 || hyp.reduce((a, h) => a + (+h.p || 0), 0) > 100} onClick={() => setPh(4)}>Reveal the museum notes</button>
-        </section>
-      )}
-      {ph === 4 && (
-        <section>
-          <Pins p={p} pins={pins} setPins={() => {}} />
-          <h3 class="kicker brass" style={{ marginTop: 12 }}>Curatorial notes (paraphrased from the sources)</h3>
-          <ol>{w.notes.points.map((x) => <li style={{ margin: '4px 0' }}>{x}</li>)}</ol>
-          <p class="small">{w.notes.sources.map(([n, u]) => <><a href={u} target="_blank" rel="noopener">{n}</a> · </>)}<a href={paintingPage(p)} target="_blank" rel="noopener">image source</a></p>
-          <button class="btn primary block" data-primary onClick={() => setPh(5)}>Compare with what you saw</button>
-        </section>
-      )}
-      {ph === 5 && (
-        <section>
-          <p>Tick each museum point you had noticed yourself (in your record or recall). Be strict.</p>
-          {w.notes.points.map((x, i) => (
-            <label class="plan-row" style={{ cursor: 'pointer', margin: '4px 0' }}><input type="checkbox" checked={caught.includes(i)} onChange={() => setCaught(caught.includes(i) ? caught.filter((c) => c !== i) : [...caught, i])} /> <span class="small">{x}</span></label>
-          ))}
-          <div class="metric-row" style={{ margin: '10px 0' }}>
-            <div><span class="big-num">{caught.length}/{w.notes.points.length}</span><small>museum points caught</small></div>
-            <div><span class="big-num">{objective}</span><small>details recorded</small></div>
-            <div><span class="big-num">{recalled.length}</span><small>recalled blind</small></div>
-            <div><span class="big-num">{facts.filter((f) => f.kind === 'interp').length}</span><small>interpretations</small></div>
-          </div>
-          <button class="btn primary block" data-primary onClick={() => setPh(6)}>Reflect</button>
-        </section>
-      )}
-      {ph === 6 && (
-        <section>
-          <p>Which details did you miss, and why? Where did you interpret when you thought you were observing? What will you look for first next time?</p>
-          <textarea rows="5" value={reflect} onInput={(e) => setReflect(e.currentTarget.value)} />
-          <button class="btn primary block" data-primary disabled={reflect.trim().length < 10} onClick={finish}>Save session</button>
-        </section>
-      )}
+        </div>
+      </aside>
     </div>
   );
 }
@@ -173,11 +281,11 @@ export default function Studio({ a }) {
   const s = useStore();
   const hist = s.studio || [];
   const w = WORKS.find((x) => x.key === a);
-  if (w) return <div class="screen"><Header back title="Art Observation Studio" kicker="03 · 7-phase session" /><Session w={w} /></div>;
+  if (w) return <div class="screen st-screen"><Session w={w} /></div>;
   const last = (k) => hist.filter((h) => h.key === k).slice(-1)[0];
   return (
     <div class="screen">
-      <Header back title="Art Observation Studio" kicker="03 · Observation Academy" />
+      <Header back title="Art Observation Studio" kicker="7-phase session" />
       <p class="small muted">Observe → record → reconstruct from memory → interpret with probabilities → verify against museum notes → compare → reflect. Scores are your own count of sourced museum points you noticed.</p>
       {hist.length > 0 && (
         <section class="widget" style={{ marginBottom: 12 }}>

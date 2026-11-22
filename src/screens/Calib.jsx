@@ -25,7 +25,7 @@ function Item({ p, today }) {
       {multi && <div class="small" style={{ gridColumn: '1 / -1' }}>{p.options.map((o, k) => <span style={{ marginRight: 10 }} class={p.outcomeIdx === k ? 'brass' : ''}>{o.label} {p.probs[k] != null ? Math.round(p.probs[k] * 100) : '?'}%</span>)}</div>}
       {!resolved && (
         <div style={{ gridColumn: '1 / -1', display: 'grid', gap: 6 }}>
-          <input value={note} placeholder="How was it resolved? (what you checked)" onInput={(e) => setNote(e.currentTarget.value)} />
+          <input value={note} aria-label="How was it resolved?" placeholder="How was it resolved? (what you checked)" onInput={(e) => setNote(e.currentTarget.value)} />
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
             {multi ? p.options.map((o, k) => <button class="btn ghost" onClick={() => resolve(p.id, { outcomeIdx: k, resolution: note })}>{o.label}</button>)
               : <><button class="btn ghost" onClick={() => resolve(p.id, { outcome: 1, resolution: note })}>Happened (YES)</button><button class="btn ghost" onClick={() => resolve(p.id, { outcome: 0, resolution: note })}>Did not (NO)</button></>}
@@ -81,17 +81,17 @@ function NewPrediction() {
     <div style={{ display: 'grid', gap: 8 }}>
       <div class="dur-chips"><button class={`chip ${d.kind === 'binary' ? 'on' : ''}`} onClick={() => set('kind', 'binary')}>Yes / no</button><button class={`chip ${d.kind === 'multi' ? 'on' : ''}`} onClick={() => set('kind', 'multi')}>Several outcomes</button></div>
       <label class="lbl">Question</label>
-      <textarea rows="2" value={d.text} placeholder="e.g. Will the Thursday meeting start on time?" onInput={(e) => set('text', e.currentTarget.value)} />
+      <textarea rows="2" aria-label="Question" value={d.text} placeholder="e.g. Will the Thursday meeting start on time?" onInput={(e) => set('text', e.currentTarget.value)} />
       <label class="lbl">Outcome definition — what exactly counts as YES?</label>
-      <textarea rows="2" value={d.outcomeDef} placeholder="e.g. Everyone is in the room and talking business by 10:05 by my phone clock" onInput={(e) => set('outcomeDef', e.currentTarget.value)} />
+      <textarea rows="2" aria-label="Outcome definition" value={d.outcomeDef} placeholder="e.g. Everyone is in the room and talking business by 10:05 by my phone clock" onInput={(e) => set('outcomeDef', e.currentTarget.value)} />
       {d.kind === 'binary' ? (
-        <div class="bx-row"><span>Probability</span><input type="range" min="1" max="99" value={d.p} onInput={(e) => set('p', +e.currentTarget.value)} /><output>{d.p}%</output></div>
+        <div class="bx-row"><span>Probability</span><input type="range" aria-label="Probability" min="1" max="99" value={d.p} onInput={(e) => set('p', +e.currentTarget.value)} /><output>{d.p}%</output></div>
       ) : (
         <div>
           {d.options.map((o, i) => (
             <div class="opt-row">
-              <input value={o.label} placeholder={`Outcome ${i + 1}`} onInput={(e) => { const op = [...d.options]; op[i] = { ...o, label: e.currentTarget.value }; set('options', op); }} />
-              <input type="number" min="0" max="100" value={o.p} onInput={(e) => { const op = [...d.options]; op[i] = { ...o, p: e.currentTarget.value }; set('options', op); }} />
+              <input value={o.label} aria-label={`Outcome ${i + 1}`} placeholder={`Outcome ${i + 1}`} onInput={(e) => { const op = [...d.options]; op[i] = { ...o, label: e.currentTarget.value }; set('options', op); }} />
+              <input type="number" min="0" max="100" aria-label={`Probability ${i + 1}`} value={o.p} onInput={(e) => { const op = [...d.options]; op[i] = { ...o, p: e.currentTarget.value }; set('options', op); }} />
               <button class="btn ghost sm" onClick={() => set('options', d.options.filter((_, j) => j !== i))}>✕</button>
             </div>
           ))}
@@ -100,13 +100,13 @@ function NewPrediction() {
         </div>
       )}
       <label class="lbl">Resolve by</label>
-      <input type="date" value={d.resolveBy} onInput={(e) => set('resolveBy', e.currentTarget.value)} />
+      <input type="date" aria-label="Resolve by" value={d.resolveBy} onInput={(e) => set('resolveBy', e.currentTarget.value)} />
       <label class="lbl">Evidence for your number</label>
-      <textarea rows="2" value={d.evidence} onInput={(e) => set('evidence', e.currentTarget.value)} />
+      <textarea rows="2" aria-label="Evidence for your number" value={d.evidence} onInput={(e) => set('evidence', e.currentTarget.value)} />
       <label class="lbl">Alternative explanations / what would change your mind</label>
-      <textarea rows="2" value={d.alts} onInput={(e) => set('alts', e.currentTarget.value)} />
+      <textarea rows="2" aria-label="Alternative explanations" value={d.alts} onInput={(e) => set('alts', e.currentTarget.value)} />
       <label class="lbl">Resolution source (how you will check)</label>
-      <input value={d.source} onInput={(e) => set('source', e.currentTarget.value)} />
+      <input aria-label="Resolution source" value={d.source} onInput={(e) => set('source', e.currentTarget.value)} />
       {errs.length > 0 && <p class="small" style={{ color: 'var(--red)' }}>{errs[0]}</p>}
       <button class="btn primary block" data-primary disabled={errs.length > 0} onClick={save}>Save prediction</button>
     </div>

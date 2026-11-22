@@ -108,8 +108,10 @@ class AXML:
 
 def manifest(pkg, version_code, version_name, icon_ref, label='Bell Method', min_sdk=24, target_sdk=34):
     N = ANDROID_NS
-    # configChanges: keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize
-    cfg = 0x0010 | 0x0020 | 0x0080 | 0x0100 | 0x0200 | 0x0400 | 0x0800
+    # configChanges: keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|
+    # smallestScreenSize|density — fold/unfold and rotation are handled in place, so the WebView
+    # (and every timer, input, zoom level and chat in it) is never torn down.
+    cfg = 0x0010 | 0x0020 | 0x0040 | 0x0080 | 0x0100 | 0x0200 | 0x0400 | 0x0800 | 0x1000
     root = ('manifest', [
         (N, 'versionCode', T_DEC, version_code),
         (N, 'versionName', T_STRING, version_name),
@@ -129,7 +131,7 @@ def manifest(pkg, version_code, version_name, icon_ref, label='Bell Method', min
             ('activity', [
                 (N, 'name', T_STRING, pkg + '.MainActivity'),
                 (N, 'exported', T_BOOL, 0xFFFFFFFF),
-                (N, 'screenOrientation', T_DEC, 1),
+                (N, 'screenOrientation', T_DEC, 13),  # fullUser: rotate on the unfolded screen, honour the rotation lock
                 (N, 'configChanges', T_HEX, cfg),
                 (N, 'windowSoftInputMode', T_HEX, 0x10),
             ], [

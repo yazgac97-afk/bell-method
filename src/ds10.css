@@ -493,3 +493,11 @@ html[data-ds] .ex-lean-l { animation: exLeanL 2.6s ease-in-out infinite; } html[
   html[data-ds] .ex * { animation: none !important; }
   html[data-ds] .ex-draw { stroke-dashoffset: 0; }
 }
+
+/* open-ended practice */
+html[data-ds] .op textarea { width: 100%; min-height: 120px; margin: 6px 0 10px; }
+html[data-ds] .op-rub { list-style: none; padding: 0; margin: 6px 0; display: grid; gap: 8px; }
+html[data-ds] .op-rub label { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; cursor: pointer; }
+html[data-ds] .op-rub input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); }
+html[data-ds] .op-rub small { display: block; color: var(--muted, inherit); }
+html[data-ds] .op-res h4 { margin: 14px 0 6px; }

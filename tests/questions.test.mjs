@@ -45,3 +45,13 @@ test('every one of the 5 difficulty levels has questions', () => {
   for (const q of items) c[q.difficulty] = (c[q.difficulty] || 0) + 1;
   for (const n of [1, 2, 3, 4, 5]) assert.ok(c[n] > 10, `level ${n}: ${c[n] || 0}`);
 });
+
+test('open-answer rubric: calibrated answer scores, over-claiming answer does not', async () => {
+  const { autoScore } = await import('../src/qa/rubric.js');
+  const card = { back: 'Kitaba göre kol kavuşturma savunma ya da kapanma gösterebilir; ancak üşüme ve alışkanlık da nedendir, bu yüzden küme ve bağlam gerekir.' };
+  const good = autoScore('Kol kavuşturma savunma olabilir ama bağlama bakmak gerekir; üşüyor olabilir mi diye kontrol ederim, küme ararım.', card);
+  assert.ok(good.point && good.context && good.calibrated && good.alternative, JSON.stringify(good));
+  const bad = autoScore('Kollarını kavuşturan kişi kesinlikle yalan söylüyor, bu her zaman böyledir.', card);
+  assert.equal(bad.calibrated, false);
+  assert.equal(bad.context, false);
+});

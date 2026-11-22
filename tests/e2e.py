@@ -163,6 +163,16 @@ async def main():
                 check(await ex.count() == 1, 'card without a clip shows the animated explainer')
                 await ex.locator('button[aria-label="Next step"], button[aria-label="Sonraki adım"]').click(); await pg.wait_for_timeout(150)
                 check(await ex.locator('.ex-dots i.on').count() == 2, 'explainer steps forward on Next')
+                # open-ended practice: write, check against the rubric, override a tick, finish one item
+                await pg.goto(URL + '#/okuma/explain/all/all'); await pg.wait_for_timeout(500)
+                await pg.fill('#op-text', 'Kitaba göre bu bir olasılıktır; bağlama ve temel çizgiye bakmak, başka bir açıklama olabilir mi diye sormak gerekir.')
+                await pg.locator('.op .btn.primary').click(); await pg.wait_for_timeout(200)
+                boxes = pg.locator('.op-rub input[type=checkbox]')
+                check(await boxes.count() == 4, 'open answer is scored on a 4-point rubric')
+                check(await pg.locator('.op-rub input:checked').count() >= 3, 'a calibrated answer with context and a check earns the matching ticks')
+                await boxes.nth(0).click(); await pg.locator('.op-res .btn.primary').click(); await pg.wait_for_timeout(200)
+                st = await pg.evaluate("JSON.parse(localStorage.getItem('bell-method-v1')).qa.open")
+                check(len(st) == 1 and 0 <= st[0]['score'] <= 4, 'rubric score is saved')
                 # skill tree shows explicit mastery criteria
                 await pg.goto(URL + '#/lab/tree'); await pg.wait_for_timeout(400)
                 check(await pg.locator('details.crit').count() >= 5 and await pg.locator('details.crit li').count() >= 10, 'skill tree lists checkable mastery criteria per skill')

@@ -1,4 +1,5 @@
 import QuizRun from '../qa/QuizRun.jsx';
+import OpenRun from '../qa/OpenRun.jsx';
 import { CardMedia } from './BookCourse.jsx';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { useStore } from '../store.js';
@@ -31,6 +32,7 @@ export default function Okuma({ a, b, c }) {
   if (a === 'test') return <Quiz scope={b} book={c} mode="quiz" />;
   if (a === 'case') return <Quiz scope={b} book={c} mode="case" />;
   if (a === 'browse') return <Browse topic={b} />;
+  if (a === 'explain') return <div class="screen"><Header back kicker="Reading people" title="Explain it" /><OpenRun cards={filterCards(b || 'all', c || 'all')} n={5} title={topicOf(b || 'all')[1]} onExit={() => history.back()} /></div>;
   return <Hub />;
 }
 
@@ -127,6 +129,9 @@ function TopicPage({ topic }) {
         </button>
         <button class="ag-row" disabled={!ns} onClick={() => go(`/okuma/case/${topic}/${book}`)}>
           <span class="ag-n ic">?</span><span class="ag-t">Scenarios<small>{ns} situations to read</small></span><Icon name="chevron" size={18} />
+        </button>
+        <button class="ag-row" onClick={() => go(`/okuma/explain/${topic}/${book}`)}>
+          <span class="ag-n ic">✎</span><span class="ag-t">Explain it<small>Open answers scored with a 4-point rubric</small></span><Icon name="chevron" size={18} />
         </button>
         <button class="ag-row" onClick={() => go(`/okuma/browse/${topic}`)}>
           <span class="ag-n ic">≡</span><span class="ag-t">All cards<small>Browse and search</small></span><Icon name="chevron" size={18} />

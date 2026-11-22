@@ -266,10 +266,28 @@ function Review({ topic }) {
 }
 
 // ---------- case files ----------
+// transparent 8-point rubric for the case report (each point: met / not met, with the rule)
+const RUBRIC = [
+  ['facts', 'Olgular yazıldı ve yorum sözcüğü içermiyor', (r) => r.facts.length > 10 && !/(çünkü|demek|gösteriyor|yalan|kızgın|ilgileniyor)/i.test(r.facts)],
+  ['inf', 'Çıkarım bir olguya bağlandı (“çünkü”)', (r) => /çünkü|because|zira/i.test(r.inf)],
+  ['pro', 'Lehte kanıt yazıldı', (r) => r.pro.length > 8],
+  ['con', 'Aleyhte kanıt ya da eksik bilgi yazıldı', (r) => r.con.length > 8],
+  ['alt', 'En az bir rakip açıklama', (r) => r.alt.length > 5],
+  ['probs', 'Olasılıklar toplamı 100', (r, sum) => sum === 100],
+  ['flip', 'Fikri değiştirecek gözlem/soru yazıldı', (r) => r.flip.length > 5],
+  ['concl', 'Sonuç temkinli: kesinlik iddiası yok', (r) => r.concl.length > 8 && !/\bkesin(likle)?\b|kanıtlıyor|şüphesiz/i.test(r.concl)],
+];
+export function caseRubric(r, sum) { return RUBRIC.map(([k, l, f]) => ({ k, l, ok: !!f(r, sum) })); }
+
 function CaseVerdict({ cs, ev, vopts, total, onDone }) {
   const [p, setP] = useState(() => vopts.map(() => 25));
   const [alt, setAlt] = useState('');
   const [flip, setFlip] = useState('');
+  const [facts, setFacts] = useState(() => ev.map((e) => e.n).join('\n'));
+  const [inf, setInf] = useState('');
+  const [pro, setPro] = useState('');
+  const [con, setCon] = useState('');
+  const [concl, setConcl] = useState('');
   const sum = p.reduce((a, b) => a + b, 0);
   const evOk = ev.filter((e) => e.ok).length;
   const set = (k, v) => setP((q) => q.map((x, j) => (j === k ? Math.max(0, Math.min(100, v)) : x)));
@@ -280,7 +298,8 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
     const probs = p.map((x) => x / 100), idx = vopts.findIndex((o) => o.k === cs.theme);
     const brier = probs.reduce((a, q, k) => a + (q - (k === idx ? 1 : 0)) ** 2, 0);
     const stars = ok ? (evOk >= total ? 3 : evOk >= 2 ? 2 : 1) : 0;
-    saveCase(cs.id, stars, evOk, ok, { probs, brier, alt: alt.trim(), flip: flip.trim() });
+    const report = { facts: facts.trim(), inf: inf.trim(), pro: pro.trim(), con: con.trim(), alt: alt.trim(), flip: flip.trim(), concl: concl.trim() };
+    saveCase(cs.id, stars, evOk, ok, { probs, brier, alt: alt.trim(), flip: flip.trim(), report, rubric: caseRubric(report, sum) });
     if (stars >= 1) setTimeout(() => { confetti(stars * 60); sfx('fanfare'); }, 250);
     onDone(v);
   };
@@ -301,10 +320,23 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
         ))}
       </div>
       <p class={`small ${sum === 100 ? 'muted' : 'warn'}`} data-notr>Toplam: {sum}%{sum !== 100 ? ' — 100 olmalı' : ''}</p>
-      <label class="small">Aynı görüntüyü açıklayabilecek başka ne olabilir? (bağlam, yorgunluk, soğuk, alışkanlık…)
+      <h3 class="sec-h">8 maddelik vaka raporu</h3>
+      <p class="small muted">Puanlama şeffaf: her maddenin ölçütü yanında yazıyor; kaydettikten sonra hangilerinin tamam olduğunu görürsün.</p>
+      <label class="small"><b>1. Olgular</b> — yalnızca gördüğün davranışlar, yorum yok
+        <textarea rows="3" value={facts} onInput={(e) => setFacts(e.target.value)} /></label>
+      <label class="small"><b>2. Çıkarımlar</b> — her çıkarım hangi olguya dayanıyor? (“X, çünkü Y”)
+        <textarea rows="2" value={inf} onInput={(e) => setInf(e.target.value)} /></label>
+      <label class="small"><b>3. Lehte kanıt</b> — öndeki açıklamayı en çok destekleyen gözlem
+        <textarea rows="2" value={pro} onInput={(e) => setPro(e.target.value)} /></label>
+      <label class="small"><b>4. Aleyhte kanıt</b> — uymayan ya da eksik olan ne?
+        <textarea rows="2" value={con} onInput={(e) => setCon(e.target.value)} /></label>
+      <label class="small"><b>5. Rakip açıklamalar</b> — aynı görüntüyü başka ne açıklar? (bağlam, yorgunluk, soğuk, alışkanlık…)
         <textarea rows="2" value={alt} onInput={(e) => setAlt(e.target.value)} /></label>
-      <label class="small">Fikrini ne değiştirirdi? (hangi soru ya da gözlem)
+      <p class="small"><b>6. Olasılıklar</b> — yukarıdaki dağılım (toplam 100).</p>
+      <label class="small"><b>7. Fikrini ne değiştirirdi?</b> — hangi soru ya da gözlem
         <textarea rows="2" value={flip} onInput={(e) => setFlip(e.target.value)} /></label>
+      <label class="small"><b>8. Sonuç</b> — ne kadar eminsin ve neyi kanıtlamış sayılmazsın?
+        <textarea rows="2" value={concl} onInput={(e) => setConcl(e.target.value)} /></label>
       <button class="btn primary block" data-primary disabled={sum !== 100} onClick={submit}>Hükmü kaydet</button>
     </div>
   );
@@ -419,6 +451,10 @@ function Case({ id }) {
         <Stars n={stars} />
         <div class="kpis"><div><b>{evOk}/{clips.length}</b><span>Kanıt</span></div><div><b>{ok ? 'Doğru' : 'Yanlış'}</b><span>Hüküm</span></div></div>
         <p><b>Kitapların kümesine göre en olası okuma:</b> {cs.verdict}.</p>
+        {(caseRec(s, cs.id) || {}).rubric && (
+          <div class="case-rubric"><b>Vaka raporu: {caseRec(s, cs.id).rubric.filter((x) => x.ok).length}/8</b>
+            <ul>{caseRec(s, cs.id).rubric.map((x, k) => <li class={x.ok ? 'ok' : 'no'}>{x.ok ? '✓' : '○'} {k + 1}. {x.l}</li>)}</ul></div>
+        )}
         {(caseRec(s, cs.id) || {}).brier != null && <p class="small" data-notr>Olasılık dağılımın · Brier skoru: <b>{caseRec(s, cs.id).brier.toFixed(3)}</b> (0 kusursuz, 0,75 tek seçeneğe rastgele %100 vermek gibi; düşük daha iyi).</p>}
         {(caseRec(s, cs.id) || {}).alt && <p class="small"><b>Senin alternatif açıklaman:</b> {caseRec(s, cs.id).alt}</p>}
         <p class="small muted">Bu bir eğitim dosyası: kitaplardaki işaret kümelerini tanıma pratiği. Gerçek bir kişide görünen davranış, saklı bir niyetin ya da duygunun kanıtı sayılmaz; baz çizgisi, bağlam ve sormak gerekir.</p>

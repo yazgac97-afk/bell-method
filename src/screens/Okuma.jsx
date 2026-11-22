@@ -1,3 +1,4 @@
+import QuizRun from '../qa/QuizRun.jsx';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { useStore } from '../store.js';
 import { Header, Icon, go, buzz, toast } from '../components/ui.jsx';
@@ -216,81 +217,11 @@ function Study({ scope, book = 'all' }) {
 // ------------------------------------------------------------------ quiz + scenarios
 function Quiz({ scope, book = 'all', mode }) {
   const pool = (mode === 'case' ? SCEN : QUIZ).filter((q) => (scope === 'all' || q.topic === scope) && (book === 'all' || q.book === book));
-  const n = mode === 'case' ? Math.min(6, pool.length) : Math.min(10, pool.length);
-  const [qs] = useState(() => shuffle(pool).slice(0, n).map((q) => ({ ...q, order: shuffle(q.opts.map((_, i) => i)) })));
-  const [i, setI] = useState(0);
-  const [pick, setPick] = useState(null);
-  const [right, setRight] = useState(0);
-  const [wrong, setWrong] = useState([]);
-  const q = qs[i];
-  const done = i >= qs.length;
-  const choose = (k) => {
-    if (pick != null || !q) return;
-    setPick(k);
-    const good = k === q.a;
-    buzz(good ? 10 : 45);
-    if (good) setRight(right + 1); else setWrong([...wrong, q]);
-  };
-  const next = () => {
-    if (i + 1 >= qs.length) {
-      saveTest(scope, mode, right, qs.length, wrong.map((w) => w.id));
-      if (right === qs.length && qs.length >= 5) { sfx('fanfare'); confetti(); } else sfx('win');
-    }
-    setPick(null); setI(i + 1);
-  };
-  useEffect(() => {
-    const k = (e) => {
-      if (e.target.tagName === 'INPUT' || done) return;
-      if (['1', '2', '3', '4'].includes(e.key) && pick == null) { e.preventDefault(); e.stopPropagation(); const o = q.order[+e.key - 1]; if (o != null) choose(o); }
-      else if ((e.key === 'Enter' || e.key === ' ') && pick != null) { e.preventDefault(); e.stopPropagation(); next(); }
-    };
-    window.addEventListener('keydown', k, true);
-    return () => window.removeEventListener('keydown', k, true);
-  });
   const title = mode === 'case' ? 'Scenarios' : 'Test';
-  if (!qs.length) return (<div class="screen"><Header back title={title} /><p class="empty">No questions here yet.</p></div>);
   return (
     <div class="screen drill-screen">
-      <Header back kicker={done ? (scope === 'all' ? 'All topics' : topicOf(scope)[1]) : `${i + 1} / ${qs.length} · ${right} right`} title={title} />
-      {!done && (
-        <div class="ok-q">
-          <div class="seg-rail" style={{ marginBottom: 14 }}>{qs.map((_, k) => <i class={k < i ? 'on' : ''} />)}</div>
-          {q.scene && <div class="case-file"><p class="case-scene">{q.scene}</p></div>}
-          <p class="ok-qt">{q.q}</p>
-          <div class="case-opts">
-            {q.order.map((k, idx) => (
-              <button class={`btn ghost case-opt ${pick != null ? (k === q.a ? 'right' : k === pick ? 'wrong' : 'dim') : ''}`} onClick={() => choose(k)}>
-                <kbd>{idx + 1}</kbd>{q.opts[k]}
-              </button>
-            ))}
-          </div>
-          {pick != null && (
-            <div class="case-why">
-              <b>{pick === q.a ? 'Correct.' : 'Not quite.'}</b> {q.why}
-              <span class="fc-src">{q.src}</span>
-              <div class="sticky-cta"><button class="btn primary block" data-primary onClick={next}>{i + 1 >= qs.length ? 'See results' : 'Next'}</button></div>
-            </div>
-          )}
-        </div>
-      )}
-      {done && (
-        <div class="ok-done">
-          <h2>{right} / {qs.length}</h2>
-          <p>{right === qs.length ? 'Perfect run.' : `${qs.length - right} to review below.`}</p>
-          {wrong.map((w) => (
-            <div class="ok-review">
-              <b>{w.q}</b>
-              <span>Answer: {w.opts[w.a]}</span>
-              <small>{w.why}</small>
-              <small class="fc-src">{w.src}</small>
-            </div>
-          ))}
-          <div class="btn-row">
-            <button class="btn ghost" onClick={() => history.back()}>Back</button>
-            <button class="btn primary" data-primary onClick={() => location.reload()}>New set</button>
-          </div>
-        </div>
-      )}
+      <Header back kicker={scope === 'all' ? 'All topics' : topicOf(scope)[1]} title={title} />
+      <QuizRun items={pool} n={mode === 'case' ? 6 : 10} scope={scope} mode={mode} />
     </div>
   );
 }

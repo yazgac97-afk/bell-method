@@ -25,6 +25,35 @@ const EXPOSE = [60, 120, 180, 300];
 const DRAFT = 'sg-studio-draft-v1';
 const loadDraft = (key) => { try { const d = JSON.parse(localStorage.getItem(DRAFT) || 'null'); return d && d.key === key ? d : null; } catch (e) { return null; } };
 
+
+// interpretive words that often slip into "facts" (Turkish + English)
+const INTERP = /(?<!\p{L})(gibi|sanki|galiba|muhtemelen|belki|üzgün|mutlu|kızgın|öfkeli|korkmuş|endişeli|şaşkın|düşünüyor|bekliyor|istiyor|seviyor|seems?|looks? like|probably|maybe|perhaps|sad|happy|angry|afraid|worried|thinking|waiting|wants?|loves?)(?!\p{L})/iu;
+export const interpWord = (t) => { const m = (t || '').match(INTERP); return m ? m[0] : null; };
+
+// per-phase check question with a transparent rubric (auto-checked where the app can measure it)
+function PhaseCheck({ ph, obs, recall, hyp, sum, caught, reflect, secs }) {
+  const facts = obs.filter((o) => o.kind === 'fact');
+  const recalled = recall.split(/\n|;/).map((x) => x.trim()).filter((x) => x.length > 2);
+  const items = [
+    { q: 'Did you scan the whole picture before settling on one part?', r: [['Viewing time of at least 2 minutes', secs >= 120], ['Next time: edges, background, hands, then faces', null]] },
+    { q: 'Is every Fact something a camera could confirm?', r: [['At least 5 facts', facts.length >= 5], ['No interpretive words in Facts', facts.length > 0 && !facts.some((f) => interpWord(f.t))], ['At least one detail pinned on the picture', obs.some((o) => o.pin)], ['Interpretations kept separate', obs.some((o) => o.kind === 'interp') || facts.length >= 5]] },
+    { q: 'How much of what you recorded survived without the picture?', r: [['Recalled at least half of your facts', facts.length > 0 && recalled.length >= Math.ceil(facts.length / 2)], ['Each recalled detail on its own line', recalled.length > 0]] },
+    { q: 'Are your explanations competing, specific and calibrated?', r: [['Two or more explanations', hyp.filter((h) => h.t.trim()).length >= 2], ['Probabilities add up to 100% or less', sum <= 100], ['No explanation given 100%', !hyp.some((h) => +h.p >= 100)]] },
+    { q: 'Which museum point surprised you most, and why did you miss it?', r: [['Read every note before comparing', true]] },
+    { q: 'Were you strict about what you really noticed?', r: [['Ticked only points you had written or recalled', null]] },
+    { q: 'Does your reflection name a miss, a confusion and a plan?', r: [['Mentions something you missed', /kaçır|miss|görmedim|fark etmedim/i.test(reflect)], ['Mentions an interpretation you mistook for a fact', /yorum|interpret/i.test(reflect)], ['Says what you will look at first next time', /bir dahaki|next time|önce|first/i.test(reflect)]] },
+  ][ph];
+  if (!items) return null;
+  return (
+    <details class="st-check-q">
+      <summary>Check question</summary>
+      <p>{items.q}</p>
+      <ul>{items.r.map(([l, ok]) => <li class={ok === true ? 'ok' : ok === false ? 'no' : ''}>{ok === true ? '✓' : ok === false ? '○' : '·'} {l}</li>)}</ul>
+      <small class="muted">✓ checked by the app · ○ not yet · · for you to judge</small>
+    </details>
+  );
+}
+
 function Stepper({ ph, maxPh, setPh }) {
   return (
     <ol class="st-steps" aria-label="Session phases">
@@ -66,6 +95,7 @@ function ObsList({ obs, setObs, active, setActive, readOnly }) {
               {edit === i ? (
                 <input value={txt} autoFocus onInput={(e) => setTxt(e.currentTarget.value)} onKeyDown={(e) => { if (e.key === 'Enter') save(i); if (e.key === 'Escape') { e.stopPropagation(); setEdit(null); } }} onBlur={() => save(i)} aria-label="Edit observation" />
               ) : <span class="st-ob-t">{o.t}</span>}
+              {o.kind === 'fact' && interpWord(o.t) && <span class="st-warn">May be an interpretation: “{interpWord(o.t)}”</span>}
               {!readOnly && (
                 <div class="st-ob-k" role="group" aria-label="Type">
                   <button class={o.kind === 'fact' ? 'on' : ''} aria-pressed={o.kind === 'fact'} onClick={(e) => { e.stopPropagation(); kind(i, 'fact'); }}>Fact</button>
@@ -263,6 +293,7 @@ function Session({ w }) {
             </>
           )}
 
+          <PhaseCheck ph={ph} obs={obs} recall={recall} hyp={hyp} sum={sum} caught={caught} reflect={reflect} secs={secs} />
           {ph === 6 && <textarea rows="6" value={reflect} onInput={(e) => setReflect(e.currentTarget.value)} aria-label="Reflection" placeholder="What did you miss, and why?" />}
         </div>
         <div class="st-cta">

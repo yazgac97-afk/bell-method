@@ -1,3 +1,4 @@
+import QuizRun from '../qa/QuizRun.jsx';
 // Chase Hughes · Six-Minute X-Ray — a full course module that follows the book chapter by chapter.
 // Every card from the book (in book order), the real-person clips of each behaviour, the book's own
 // quiz questions per chapter, a video drill for the visible behaviours, the Behaviour Compass worksheet
@@ -90,44 +91,7 @@ function Learn({ ch, startAt, onExit }) {
 }
 
 function Quiz({ items, title, onExit }) {
-  const [list] = useState(() => shuffle(items).slice(0, 12));
-  const [i, setI] = useState(0);
-  const [pick, setPick] = useState(null);
-  const [right, setRight] = useState(0);
-  const [wrong, setWrong] = useState([]);
-  if (!list.length) return <div><p class="small muted">Bu bölüm için test sorusu yok.</p><button class="btn ghost" onClick={onExit}>← Geri</button></div>;
-  if (i >= list.length) {
-    return (
-      <div class="scene-reveal">
-        <div class="sr-head ok"><span>Sonuç</span><b>{right} / {list.length}</b></div>
-        <button class="btn primary block" data-primary onClick={onExit}>Bitir</button>
-      </div>
-    );
-  }
-  const q = list[i];
-  const answer = (j) => {
-    if (pick != null) return;
-    setPick(j); const ok = j === q.a; buzz(ok ? 10 : 40); sfx(ok ? 'win' : 'tap');
-    if (ok) setRight((x) => x + 1); else setWrong((w) => [...w, q.id]);
-    if (i === list.length - 1) saveTest('6mx:' + title, 'quiz', right + (ok ? 1 : 0), list.length, ok ? wrong : [...wrong, q.id]);
-  };
-  return (
-    <div class="hx-quiz">
-      <div class="pt-top"><button class="btn ghost" onClick={onExit}>← Bölüm</button><span class="small muted">{i + 1} / {list.length} · {right} doğru</span></div>
-      {q.scene && <p class="hx-scene">{q.scene}</p>}
-      <p class="hx-q"><b>{q.q}</b></p>
-      <div class="case-opts">
-        {q.opts.map((o, j) => {
-          const st = pick == null ? '' : j === q.a ? 'ok' : j === pick ? 'no' : '';
-          return <button class={`btn ghost case-opt ${st}`} onClick={() => answer(j)}><kbd>{j + 1}</kbd>{o}</button>;
-        })}
-      </div>
-      {pick != null && <>
-        <p class="hx-a">{q.why}</p>
-        <button class="btn primary block" data-primary onClick={() => { setI(i + 1); setPick(null); }}>Sonraki</button>
-      </>}
-    </div>
-  );
+  return <QuizRun items={items} n={12} scope={'6mx:' + title} onExit={onExit} />;
 }
 
 function Chapter({ ch, onBack }) {

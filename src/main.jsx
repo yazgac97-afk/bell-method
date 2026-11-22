@@ -39,6 +39,7 @@ import Mentor from './screens/Mentor.jsx';
 import { Field, Journal, QuickSheet } from './screens/Field.jsx';
 import { KeySettings } from './screens/More.jsx';
 import { applyTone } from './nav9.js';
+import Review10 from './screens/Review10.jsx';
 import { SideNav, TopBar, SubNav, BottomNav, trackHistory } from './components/Shell10.jsx';
 import { pushRecent } from './nav10.js';
 import { currentPosition } from './screens/Home.jsx';
@@ -98,6 +99,7 @@ function Route({ parts }) {
   if (a === 'lab') return <Lab a={b} b={c} />;
   if (a === 'bakis') return <Gaze a={b} />;
   if (a === 'guide') return <Guide />;
+  if (a === 'review') return <Review10 />;
   if (a === 'settings') return <Settings />;
   return <Home />;
 }

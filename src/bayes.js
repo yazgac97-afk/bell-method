@@ -109,3 +109,16 @@ export function seqCase(i) {
   return { ...c, steps, n: CASES.length };
 }
 export const caseCount = () => CASES.length;
+
+// 10.0: deterministic verification. The posterior shown to the learner is recomputed three
+// independent ways (Bayes' formula, odds × likelihood ratio, natural frequencies out of 100 000)
+// and the scenario is only marked "verified" when all three agree.
+export function verify(sc) {
+  const a = posterior(sc.prior, sc.sens, sc.fpr);
+  const b = updateOdds(sc.prior, lr(sc.sens, sc.fpr));
+  const N = 100000, withH = sc.prior * N, tp = withH * sc.sens, fp = (N - withH) * sc.fpr;
+  const c = tp / (tp + fp);
+  const ok = [a, b, c].every((x) => Number.isFinite(x) && Math.abs(x - sc.post) < 1e-9) && sc.post >= 0 && sc.post <= 1
+    && sc.prior > 0 && sc.prior < 1 && sc.sens > 0 && sc.sens <= 1 && sc.fpr > 0 && sc.fpr < 1;
+  return { ok, formula: a, oddsForm: b, freq: c };
+}

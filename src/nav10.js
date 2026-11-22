@@ -7,7 +7,7 @@ export const DESTS = [
   { id: 'train', icon: 'calendar', label: 'Daily Training', path: 'train', subs: [['train', 'Training plan'], ['week', 'Weeks & days'], ['field', 'Field notebook'], ['journal', 'Journal'], ['logs', 'Logs'], ['guide', 'Why it works']] },
   { id: 'gym', icon: 'gym', label: 'Observation Gym', path: 'gym', subs: [['gym', 'All games']] },
   { id: 'art', icon: 'frame', label: 'Art Observation', path: 'studio', subs: [['studio', 'Art Observation Studio']] },
-  { id: 'people', icon: 'person', label: 'Human Behaviour', path: 'okuma', subs: [['okuma', 'Cards & tests'], ['lab/test', 'Live reading'], ['scene', 'Scene'], ['lab/review', 'Smart review'], ['bakis', 'Gaze lab'], ['ekman', 'Ekman · Faces'], ['nlp', 'Eye-movement claims']] },
+  { id: 'people', icon: 'person', label: 'Human Behaviour', path: 'okuma', subs: [['okuma', 'Cards & tests'], ['lab/test', 'Live reading'], ['scene', 'Scene'], ['lab/review', 'Smart review'], ['review', 'Mistake review'], ['bakis', 'Gaze lab'], ['ekman', 'Ekman · Faces'], ['nlp', 'Eye-movement claims']] },
   { id: 'cases', icon: 'folder', label: 'Sherlock Cases', path: 'lab/cases', subs: [['lab/cases', 'Case files']] },
   { id: 'bayes', icon: 'target', label: 'Bayesian Reasoning', path: 'bayes', subs: [['bayes', 'Lessons'], ['bayes/practice', 'Practice'], ['bayes/sequence', 'Sequential updating'], ['bayes/correlated', 'Correlated evidence']] },
   { id: 'calib', icon: 'trend', label: 'Predictions', path: 'calib', subs: [['calib', 'Queue'], ['calib/new', 'New prediction'], ['calib/stats', 'Calibration']] },

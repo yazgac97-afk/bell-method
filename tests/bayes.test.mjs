@@ -35,3 +35,16 @@ test('sequential cases do not double-count duplicated clues', () => {
     c.steps.forEach((s, k) => { if (!s.indep) { near(s.after, c.steps[k - 1].after); assert.ok(s.naiveAfter > s.after); } });
   }
 });
+
+import { verify, scenario as scen10 } from '../src/bayes.js';
+test('10.0: every generated scenario verifies three independent ways', () => {
+  for (let s = 1; s <= 3000; s++) {
+    const sc = scen10(s * 7919);
+    const v = verify(sc);
+    assert.ok(v.ok, 'seed ' + s);
+  }
+});
+test('10.0: verify rejects a wrong posterior', () => {
+  const sc = scen10(42);
+  assert.equal(verify({ ...sc, post: sc.post + 0.01 }).ok, false);
+});

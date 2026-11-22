@@ -3,7 +3,7 @@ import { useMemo, useState } from 'preact/hooks';
 import { useStore, update, getState } from '../store.js';
 import { Header, go } from '../components/ui.jsx';
 import { ExerciseShell } from '../components/Shell.jsx';
-import { posterior, odds, prob, lr, scenario, frequencies, diagnose, seqCase, caseCount } from '../bayes.js';
+import { posterior, odds, prob, lr, scenario, frequencies, diagnose, seqCase, caseCount, verify } from '../bayes.js';
 
 const pct = (x, d = 0) => `${(x * 100).toFixed(d)}%`;
 const isTR = () => (getState().settings || {}).lang === 'tr';
@@ -107,6 +107,25 @@ const DIAG = {
   'too-low': 'Too low. The clue is more diagnostic than you allowed for.',
 };
 
+
+// 10.0: prior → likelihood → posterior, typeset as MathML, with the three-way verification
+const fx = (x, d = 2) => (Math.round(x * 10 ** d) / 10 ** d).toString();
+function BayesSteps({ sc }) {
+  const v = verify(sc);
+  const num = sc.sens * sc.prior, den = num + sc.fpr * (1 - sc.prior);
+  return (
+    <div class="bsteps">
+      <div class="bstep"><span class="bs-n">1</span><div><b>Prior</b> — before the clue
+        <math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>H</mi><mo stretchy="false">)</mo><mo>=</mo><mn>{fx(sc.prior)}</mn></mrow></math></div></div>
+      <div class="bstep"><span class="bs-n">2</span><div><b>Likelihood</b> — how often the clue appears with and without H
+        <math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">|</mo><mi>H</mi><mo stretchy="false">)</mo><mo>=</mo><mn>{fx(sc.sens)}</mn><mo>,</mo><mspace width="1em" /><mi>P</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">|</mo><mo>¬</mo><mi>H</mi><mo stretchy="false">)</mo><mo>=</mo><mn>{fx(sc.fpr, 3)}</mn><mo>,</mo><mspace width="1em" /><mi>LR</mi><mo>=</mo><mfrac><mn>{fx(sc.sens)}</mn><mn>{fx(sc.fpr, 3)}</mn></mfrac><mo>=</mo><mn>{fx(sc.LR, 1)}</mn></mrow></math></div></div>
+      <div class="bstep"><span class="bs-n">3</span><div><b>Posterior</b> — after the clue
+        <math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>H</mi><mo stretchy="false">|</mo><mi>E</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mn>{fx(sc.sens)}</mn><mo>·</mo><mn>{fx(sc.prior)}</mn></mrow><mrow><mn>{fx(sc.sens)}</mn><mo>·</mo><mn>{fx(sc.prior)}</mn><mo>+</mo><mn>{fx(sc.fpr, 3)}</mn><mo>·</mo><mn>{fx(1 - sc.prior)}</mn></mrow></mfrac><mo>=</mo><mfrac><mn>{fx(num, 4)}</mn><mn>{fx(den, 4)}</mn></mfrac><mo>=</mo><mn>{fx(sc.post, 3)}</mn></mrow></math></div></div>
+      <p class={`bs-ver ${v.ok ? 'ok' : 'bad'}`}>{v.ok ? `Verified three ways — formula, odds × LR and natural frequencies all give ${pct(sc.post, 1)}.` : 'Verification failed: this round is excluded from your score.'}</p>
+    </div>
+  );
+}
+
 function Practice() {
   const s = useStore();
   const [seed, setSeed] = useState(() => Math.floor(Math.random() * 1e9));
@@ -121,6 +140,7 @@ function Practice() {
   const submit = () => {
     const v = Math.max(0, Math.min(100, parseFloat(est)));
     if (Number.isNaN(v)) return;
+    if (!verify(sc).ok) { setDone(true); return; } // never score an unverified round
     logB({ mode: 'practice', seed, est: v / 100, truth: sc.post, err: v / 100 - sc.post, diag: diagnose(sc, v) });
     setDone(true);
   };
@@ -151,6 +171,7 @@ function Practice() {
         <div class="reveal">
           <div class={`sr-head ${d === 'close' ? 'ok' : 'no'}`}><span>Bayes</span><b>{pct(sc.post, 1)} · you said {est}%</b></div>
           <p>{DIAG[d]}</p>
+          <BayesSteps sc={sc} />
           <div class="formula" data-notr>{`LR = ${pct(sc.sens)} ÷ ${pct(sc.fpr, 1)} = ${sc.LR.toFixed(1)}\n${isTR() ? 'önsel oran' : 'prior odds'} ${odds(sc.prior).toFixed(3)} × ${sc.LR.toFixed(1)} = ${(odds(sc.prior) * sc.LR).toFixed(3)} → ${pct(sc.post, 1)}`}</div>
           <p class="small" data-notr>{isTR() ? `1000 kişide (${sc.popt}): ${f.withH} kişide H var → ${f.tp} tanesi ipucunu gösteriyor. H olmayan ${f.N - f.withH} kişiden ${f.fp} tanesi de gösteriyor. ${f.tp} / ${f.clue} = ${pct(f.clue ? f.tp / f.clue : 0, 1)}.` : `Out of 1000 ${sc.pop}: ${f.withH} with H → ${f.tp} show the clue. ${f.N - f.withH} without H → ${f.fp} show it anyway. ${f.tp} / ${f.clue} = ${pct(f.clue ? f.tp / f.clue : 0, 1)}.`}</p>
           <FreqGrid f={f} />

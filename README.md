@@ -16,7 +16,9 @@ No Android SDK needed: dex, manifest, resources and v2 signature are generated i
 ## Downloading updates on the phone
 Every new build is committed to the [`apk/`](apk/) folder of this repository:
 `BellMethod-<version>.apk` (Android) and `SherlockGym-<version>-Windows.zip` (Windows).
-On the phone, open the file in the GitHub app or in the browser while signed in, tap
-**Download raw file**, then install it over the old app (same signing key, data is kept).
+Each version is also published automatically as a **GitHub Release** (workflow `.github/workflows/release.yml`,
+run on every push to main when `android/version.json` has a new version). In the GitHub app: repository →
+**Releases** → newest version → tap `BellMethod-<version>.apk`, then install it over the old app
+(same signing key, data is kept). In a browser you can also open the file in `apk/` and tap **Download raw file**.
 
 The signing seed (`android/signing_seed.txt`) is deliberately not in this repository.

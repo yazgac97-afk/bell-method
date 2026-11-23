@@ -1,0 +1,56 @@
+# Automatic GitHub Releases (same idea as Verbum / Marginalia).
+# Every push to main reads "name" in android/version.json. If no tag v<name> exists yet, it publishes a
+# GitHub Release with the files already committed in apk/ (BellMethod-<name>.apk and
+# SherlockGym-<name>-Windows.zip). The APK is built and signed outside CI with the existing key, so no
+# signing secret is needed here and the key never leaves the build machine.
+# Releasing an update = commit the new files to apk/, bump android/version.json, push to main.
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Read version and check whether it is already released
+        id: ver
+        run: |
+          V=$(python3 -c "import json;print(json.load(open('android/version.json'))['name'])")
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          if git rev-parse -q --verify "refs/tags/v$V" >/dev/null; then
+            echo "v$V is already released - nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Releasing v$V"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check the release files exist
+        if: steps.ver.outputs.skip == 'false'
+        run: |
+          V="${{ steps.ver.outputs.version }}"
+          ls -l "apk/BellMethod-$V.apk" "apk/SherlockGym-$V-Windows.zip"
+
+      - name: Publish the release
+        if: steps.ver.outputs.skip == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${{ steps.ver.outputs.version }}"
+          gh release create "v$V" "apk/BellMethod-$V.apk" "apk/SherlockGym-$V-Windows.zip" \
+            --target "$GITHUB_SHA" --title "Sherlock Gym $V" \
+            --notes "Android: download BellMethod-$V.apk and install it over the previous version (same signing key, your data is kept). Windows: unzip SherlockGym-$V-Windows.zip and run Kur.cmd."

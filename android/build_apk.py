@@ -16,6 +16,7 @@ import sys
 import zipfile
 from datetime import datetime, timezone
 
+from PIL import ImageFont
 from PIL import Image, ImageDraw, ImageFilter
 from cryptography import x509
 from cryptography.hazmat.primitives import hashes, serialization
@@ -32,6 +33,39 @@ ROOT = os.path.dirname(HERE)
 
 
 # ---------------------------------------------------------------- icon art
+def draw_psi_eye(size, scale=1.0, bg=True, round_rect=True, eye=True):
+    """App icon (10.0): an almond eye whose blue iris carries a capital Psi."""
+    S = size * 4  # supersample
+    im = Image.new('RGBA', (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if bg:
+        mask = Image.new('L', (S, S), 0)
+        if round_rect:
+            ImageDraw.Draw(mask).rounded_rectangle([0, 0, S - 1, S - 1], radius=int(S * 0.225), fill=255)
+        else:
+            mask.paste(255, [0, 0, S, S])
+        im.paste(Image.new('RGBA', (S, S), (14, 14, 20, 255)), (0, 0), mask)
+    if not eye:
+        return im.resize((size, size), Image.LANCZOS)
+    u = S / 120 * scale
+    ox = oy = S / 2 - 60 * u
+
+    def P(x, y):
+        return (ox + x * u, oy + y * u)
+
+    def quad(p0, p1, p2, n=60):
+        return [((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0],
+                 (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]) for t in [i / n for i in range(n + 1)]]
+    almond = quad(P(12, 60), P(60, 18), P(108, 60)) + quad(P(108, 60), P(60, 102), P(12, 60))[1:]
+    d.polygon(almond, fill=(244, 241, 234, 255))
+    cx, cy = P(60, 60)
+    r = 25 * u
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(74, 158, 255, 255))
+    font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf', int(34 * u))
+    d.text((cx, cy + 1 * u), '\u03a8', font=font, fill=(14, 14, 20, 255), anchor='mm')
+    return im.resize((size, size), Image.LANCZOS)
+
+
 def draw_lens(size, scale=1.0, bg=True, round_rect=True, lens=True):
     S = size * 4  # supersample
     im = Image.new('RGBA', (S, S), (0, 0, 0, 0))
@@ -282,9 +316,9 @@ def main():
     table, ids = arsc(PKG, types)
     icon_ref = ids[('mipmap', 'ic_launcher')]
 
-    legacy = draw_lens(192)
-    bg_plain = draw_lens(432, bg=True, round_rect=False, lens=False)
-    fg = draw_lens(432, scale=0.62, bg=False)
+    legacy = draw_psi_eye(192)
+    bg_plain = draw_psi_eye(432, bg=True, round_rect=False, eye=False)
+    fg = draw_psi_eye(432, scale=0.8, bg=False)
 
     entries = [
         ('AndroidManifest.xml', manifest(PKG, ver['code'], ver['name'], icon_ref), False),

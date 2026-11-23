@@ -147,6 +147,16 @@ function Blink() {
 
 // Emotions Revealed, Ek: 14 maddelik yüz okuma testi, figüranlarımızla. Tur 1 kırpışlık, tur 2 bir saniye, tur 3 serbest.
 const EMO = ['Öfke', 'Korku', 'Üzüntü', 'İğrenme', 'Aşağılama', 'Şaşkınlık', 'Mutluluk'];
+// Key facial cues per emotion (Unmasking the Face, ch. 4–9), used to explain a wrong pick in the 14-face test.
+const CUE = {
+  'Öfke': 'kaşlar iner ve çatılır, bakış sertleşir, dudaklar bastırılır ya da kare biçimde açılır',
+  'Korku': 'kaşlar kalkıp birbirine yaklaşır, üst kapak kalkar, alt kapak gerilir, dudaklar yana gerilir',
+  'Üzüntü': 'kaşların iç uçları kalkar, üst kapak sarkar, dudak köşeleri aşağı iner',
+  'İğrenme': 'burun kırışır, üst dudak kalkar, yanaklar yükselir',
+  'Aşağılama': 'yalnızca bir taraftaki dudak köşesi gerilip hafifçe kalkar',
+  'Şaşkınlık': 'kaşlar kavisli kalkar, gözler açılır, çene düşer ve ifade bir saniyeden kısa sürer',
+  'Mutluluk': 'dudak köşeleri geri ve yukarı çekilir, yanaklar kalkar, göz kenarı kırışır',
+};
 const TEST = [
   { k: 'ek-test-01', ok: ['Üzüntü'], card: 'ek-er10-10' }, { k: 'ek-test-02', ok: ['İğrenme'], card: 'ek-er10-11' },
   { k: 'ek-test-03', ok: ['Üzüntü'], card: 'ek-er10-10' }, { k: 'ek-test-04', ok: ['Mutluluk'], card: 'ek-er10-12' },
@@ -184,7 +194,11 @@ function FaceTest() {
         <div class="sr-head ok"><span>Sonuç</span><b>{r}/{ans.length}</b></div>
         {ans.map((z, j) => { const t = items[j]; const card = CARDS.find((c) => c.id === t.card); return (
           <details class="ek-map"><summary><b>{j + 1}.</b> {z.ok ? '✓' : '✗'} senin: {z.p} · doğru: {t.ok.join(' / ')}</summary>
-            <Player clip={byKey[t.k]} hideTitle />{card && <p class="hx-a">{card.back}</p>}</details>); })}
+            <Player clip={byKey[t.k]} hideTitle />
+            {card && <><p class="rv-cq">{card.title}</p><p class="hx-a">{card.back}</p></>}
+            <p class="small"><b>{t.ok.join(' / ')}:</b> {t.ok.map((e) => CUE[e]).filter(Boolean).join('; ')}.</p>
+            {!z.ok && z.p && CUE[z.p] && <p class="rv-mine small"><b>Senin seçimin ({z.p}) neden değil:</b> {z.p} yüzünde {CUE[z.p]}. Bu yüzde bu işaretleri değil, yukarıdakileri ara.</p>}
+          </details>); })}
         <button class="btn primary block" data-primary onClick={() => { setRound(Math.min(round + 1, 2)); setI(-1); }}>Sonraki tura geç</button>
       </div>
     );

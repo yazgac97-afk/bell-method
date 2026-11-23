@@ -10,9 +10,10 @@ import { LINKS } from './links.js';
 import { REWRITES as RW1 } from './rewrites.js';
 import { RW2 } from './rewrites2.js';
 import { RW3 } from './rewrites3.js';
+import { RW4 } from './rewrites4.js';
 // RW3 only rebalances option wording/length; it is merged field-by-field over the earlier rewrite.
 const REWRITES = { ...RW2, ...RW1 };
-for (const [id, r] of Object.entries(RW3)) REWRITES[id] = { ...(REWRITES[id] || {}), ...r };
+for (const R of [RW3, RW4]) for (const [id, r] of Object.entries(R)) REWRITES[id] = { ...(REWRITES[id] || {}), ...r };
 
 // ---- reasoning-error categories (wrong-answer feedback) ----
 export const ERR = {

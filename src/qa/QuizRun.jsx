@@ -100,6 +100,7 @@ export default function QuizRun({ items, n = 10, scope = 'all', mode = 'quiz', o
       {i === 0 && pick == null && !res.length && levelPick}
       <div class="seg-rail" style={{ margin: '0 0 14px' }}>{list.map((_, k) => <i class={k < i ? 'on' : ''} />)}</div>
       {sq.context && <div class="qr-ctx"><small>Situation</small><p>{sq.context}</p></div>}
+      {sq.source && sq.source.ref && <p class="qr-src"><span>{LEVELS[sq.difficulty - 1].l}</span> · {sq.source.ref}</p>}
       <p class="qr-q">{sq.question}</p>
       <div class="qr-opts" role="radiogroup" aria-label="Options">
         {order.map((k, idx) => {
@@ -112,7 +113,7 @@ export default function QuizRun({ items, n = 10, scope = 'all', mode = 'quiz', o
           );
         })}
       </div>
-      {pick != null && <Reveal key={sq.id + ':' + attempt} sq={sq} pick={pick} cat={cat} last={i + 1 >= list.length} onNext={next} onRetry={retry} />}
+      {pick != null && <Reveal key={sq.id + ':' + attempt} sq={sq} pick={pick} cat={cat} order={order} last={i + 1 >= list.length} onNext={next} onRetry={retry} />}
     </div>
   );
 }

@@ -156,6 +156,8 @@ async def main():
                 check(dots.count('●') == int(want), f'choosing level {want} serves a level-{want} question')
                 await pg.locator('.qr-opt').first.click(); await pg.wait_for_timeout(300)
                 check(await pg.locator('.qr-opt.is-right').count() == 1, 'answering marks exactly one best-supported option')
+                check(await pg.locator('.rv-all li').count() == 4 and await pg.locator('.rv-all li.is-ok').count() == 1, 'answer shows a reason for every option at once')
+                check(await pg.locator('.rv-remember').count() == 1, 'answer ends with a line to remember')
                 # a card without a clip gets the code-drawn explainer, which steps forward
                 await pg.goto(URL + '#/okuma/browse/all'); await pg.wait_for_timeout(500)
                 await pg.locator('.ok-item .ag-row').first.click(); await pg.wait_for_timeout(200)

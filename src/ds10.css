@@ -501,3 +501,24 @@ html[data-ds] .op-rub label { display: flex; gap: 10px; align-items: flex-start;
 html[data-ds] .op-rub input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); }
 html[data-ds] .op-rub small { display: block; color: var(--muted, inherit); }
 html[data-ds] .op-res h4 { margin: 14px 0 6px; }
+
+/* full reveal */
+html[data-ds] .qr-src { margin: 0 0 6px; font-size: 13px; color: var(--muted, inherit); }
+html[data-ds] .qr-src span { color: var(--accent); }
+html[data-ds] .rv-mine { border-left: 3px solid var(--error, #e5484d); padding-left: 10px; border-radius: 0; }
+html[data-ds] .rv-cq { display: block; font-style: normal; color: var(--muted, inherit); font-size: 14px; margin: 2px 0 6px; }
+html[data-ds] .rv-all { list-style: none; padding: 0; margin: 6px 0 12px; display: grid; gap: 8px; }
+html[data-ds] .rv-all li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+html[data-ds] .rv-all li.is-ok { border-color: var(--success, #3fb950); }
+html[data-ds] .rv-all li.is-mine { border-color: var(--error, #e5484d); }
+html[data-ds] .rv-all b { display: block; margin-bottom: 2px; }
+html[data-ds] .rv-all span { display: block; font-size: 15px; line-height: 1.55; }
+html[data-ds] .rv-mark { font-weight: 700; color: var(--muted, inherit); }
+html[data-ds] .rv-all li.is-ok .rv-mark { color: var(--success, #3fb950); }
+html[data-ds] .rv-all li.is-mine .rv-mark { color: var(--error, #e5484d); }
+html[data-ds] .rv-tag { display: inline-block; margin-left: 6px; font-size: 11px; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); }
+html[data-ds] .rv-more { margin: 10px 0; } html[data-ds] .rv-more summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; }
+html[data-ds] .rv-err { display: grid; gap: 2px; margin: 12px 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+html[data-ds] .rv-err small, html[data-ds] .rv-follow small { font-size: 12px; color: var(--muted, inherit); }
+html[data-ds] .rv-follow { margin: 12px 0; }
+html[data-ds] .rv-all .rv-tag { display: inline-block; font-size: 11px; font-weight: 500; line-height: 1.4; }

@@ -11,7 +11,7 @@ import { CARDS, QUIZ, SCEN, srsOf, isLearned, rate, saveTest, shuffle } from '..
 import { CLIPS } from '../videos.js';
 import { Player, FIG10 } from './Videos.jsx';
 import Explainer from '../components/Explainer.jsx';
-import { BookTest, AskAI } from './BookCourse.jsx';
+import { BookTest, AskAI, DrillReveal } from './BookCourse.jsx';
 
 const SIX = CARDS.filter((c) => c.book === '6mx');
 // "Hughes, Bölüm 4 — Gözler: Göz Kırpma Hızı" / "Hughes, Bölüm 8 — Bilgi Çekme / Giriş" / "Hughes, Giriş"
@@ -167,15 +167,8 @@ function Drill() {
         })}
       </div>
       {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>Bilmiyorum — göster</button>}
-      {pick && (
-        <div class="scene-reveal">
-          <div class={`sr-head ${pick === q.card.id ? 'ok' : 'no'}`}><span>{pick === q.card.id ? 'Doğru' : 'Cevap'}</span><b>{q.card.title}</b></div>
-          <p class="hx-a">{q.card.back}</p>
-          {q.card.context && <p class="small muted">{q.card.context}</p>}
-          <p class="small muted">{q.card.src}</p>
-          <button class="btn primary block" data-primary onClick={next}>Sonraki</button>
-        </div>
-      )}
+      {pick && <DrillReveal q={q} pick={pick} />}
+      {pick && <button class="btn primary block" data-primary onClick={next}>Sonraki</button>}
     </div>
   );
 }

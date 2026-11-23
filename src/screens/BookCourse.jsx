@@ -174,19 +174,47 @@ export function Drill({ cards, logKey }) {
       </div>
       {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>Bilmiyorum — göster</button>}
       {pick && (
-        <div class="scene-reveal">
-          <div class={`sr-head ${pick === q.card.id ? 'ok' : 'no'}`}><span>{pick === q.card.id ? 'Doğru' : 'Cevap'}</span><b>{q.card.title}</b></div>
-          <p class="hx-a">{q.card.back}</p>
-          {q.card.hook && <p class="hx-hook"><b>Akılda tut:</b> {q.card.hook}</p>}
-          {q.card.context && <p class="small muted">{q.card.context}</p>}
-          <p class="small muted">{q.card.src}</p>
-          <button class="btn primary block" data-primary onClick={next}>Sonraki</button>
-        </div>
+        <DrillReveal q={q} pick={pick} />
       )}
+      {pick && <button class="btn primary block" data-primary onClick={next}>Sonraki</button>}
     </div>
   );
 }
 
+
+const first = (t) => { const m = String(t || '').match(/^.*?[.!?](\s|$)/); return (m ? m[0] : String(t || '')).trim(); };
+
+// Drill answer: the full card for the right concept, why the picked one is a different concept, and one line per option.
+export function DrillReveal({ q, pick }) {
+  const ok = pick === q.card.id;
+  const mine = !ok && q.opts.find((o) => o.id === pick);
+  return (
+    <div class="scene-reveal">
+      <div class={`sr-head ${ok ? 'ok' : 'no'}`}><span>{ok ? 'Doğru' : 'Cevap'}</span><b>{q.card.title}</b></div>
+      <h4 class="rv-h"><span class="n">1</span>Videoda ne görüyorsun</h4>
+      {q.card.front && <p class="rv-cq">{q.card.front}</p>}
+      <p class="hx-a">{q.card.back}</p>
+      {q.card.context && <p class="small muted">{q.card.context}</p>}
+      {mine && (
+        <>
+          <h4 class="rv-h"><span class="n">2</span>Senin seçimin neden değil</h4>
+          <p class="rv-mine"><b>{mine.title}:</b> {first(mine.back)} Bu kavram videodaki davranışı anlatmıyor; videodaki davranış “{q.card.title}” kartına uyuyor.</p>
+        </>
+      )}
+      <h4 class="rv-h"><span class="n">{mine ? 3 : 2}</span>Şık şık</h4>
+      <ul class="rv-all">
+        {q.opts.map((o) => (
+          <li class={o.id === q.card.id ? 'is-ok' : o.id === pick ? 'is-mine' : ''}>
+            <span class="rv-mark">{o.id === q.card.id ? '✓' : '✗'}</span>
+            <div><b>{o.title}{o.id === pick && <span class="rv-tag">senin seçimin</span>}</b><span>{first(o.back)}</span></div>
+          </li>
+        ))}
+      </ul>
+      {q.card.hook && <div class="rv-remember"><small>Akılda tut</small><b>{q.card.hook}</b></div>}
+      <p class="small muted">{q.card.src}</p>
+    </div>
+  );
+}
 
 // Kitap testi: tüm bölümlerden karışık 20 soru (quiz + sahne).
 export function BookTest({ book }) {

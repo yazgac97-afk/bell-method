@@ -5,10 +5,11 @@ import fs from 'fs';
 import { REWRITES as RW1 } from '../src/qa/rewrites.js';
 import { RW2 } from '../src/qa/rewrites2.js';
 import { RW3 } from '../src/qa/rewrites3.js';
+import { RW4 } from '../src/qa/rewrites4.js';
 // Audit what the app actually shows: book items with every rewrite layer applied (--raw audits the book text only).
 const RAW = process.argv.includes('--raw');
 const RW = { ...RW2, ...RW1 };
-for (const [id, r] of Object.entries(RW3)) RW[id] = { ...(RW[id] || {}), ...r };
+for (const R of [RW3, RW4]) for (const [id, r] of Object.entries(R)) RW[id] = { ...(RW[id] || {}), ...r };
 const fix = (q) => (RAW ? q : { ...q, ...(RW[q.id] || {}) });
 const all = [...QUIZ.map((q) => ({ ...fix(q), kind: 'quiz' })), ...SCEN.map((q) => ({ ...fix(q), kind: 'scen' }))];
 const norm = (s) => (s || '').toLocaleLowerCase('tr').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();

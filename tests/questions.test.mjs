@@ -55,3 +55,9 @@ test('open-answer rubric: calibrated answer scores, over-claiming answer does no
   assert.equal(bad.calibrated, false);
   assert.equal(bad.context, false);
 });
+
+test('every multiple-choice item explains each wrong option', () => {
+  const missing = [];
+  for (const q of items) q.options.forEach((o, i) => { if (!o.ok && !o.why) missing.push(q.id + ':' + i); });
+  assert.deepEqual(missing.slice(0, 10), []);
+});

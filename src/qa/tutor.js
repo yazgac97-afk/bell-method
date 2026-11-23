@@ -41,7 +41,7 @@ const cardText = (cards) => cards.map((c, i) => `[${i + 1}] ${c.title} (${c.src}
 export async function askTutor(sq, pick, cards) {
   const tr = getLang() === 'tr';
   const sys = `You are the tutor of a behaviour-reading training app. Answer in ${tr ? 'natural Turkish' : 'English'}. ${RULES}
-Explain: (1) why the best-supported answer is best, (2) for EACH other option why it is weaker, citing card numbers like [1], (3) one principle to remember. Keep it under 220 words.`;
+Explain in plain, simple language for someone who did not understand the short explanation, with these headed sections: (1) the idea in one or two sentences, (2) what the source cards say, citing card numbers like [1], (3) why the best-supported answer follows from that, step by step, (4) for EACH other option why it is weaker, (5) if the learner chose a wrong option, the exact misunderstanding behind that choice, (6) one everyday example of the idea, (7) one line to remember. 250–400 words.`;
   const user = `${sq.context ? 'Scene: ' + sq.context + '\n' : ''}Question: ${sq.question}
 Options:\n${sq.options.map((o, i) => `${String.fromCharCode(65 + i)}. ${o.t}${o.ok ? '  (best-supported)' : ''}`).join('\n')}
 Learner chose: ${sq.options[pick] ? sq.options[pick].t : 'nothing'}

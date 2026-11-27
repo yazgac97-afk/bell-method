@@ -139,6 +139,7 @@ async def main():
                 check(not await pg.locator('button:has-text("Hükmü kaydet")').is_enabled(), 'sum != 100 blocks the verdict')
                 for j, v in enumerate(['70', '10', '10', '10']): await rows.nth(j).fill(v)
                 tx = pg.locator('textarea')
+                await tx.nth(0).fill('Konu açılınca eli boynuna gitti.')
                 await tx.nth(1).fill('Gerginlik var, çünkü konu açılınca boynuna dokundu.')
                 await tx.nth(4).fill('Yorgun olabilir, vardiya sonu.')
                 await tx.nth(6).fill('Gerginlik olası; yalan kanıtlanmış sayılmaz, soruyla doğrulamak gerek.')

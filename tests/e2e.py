@@ -181,8 +181,8 @@ async def main():
                 check(await pg.locator('details.crit').count() >= 5 and await pg.locator('details.crit li').count() >= 10, 'skill tree lists checkable mastery criteria per skill')
                 # A/B player: pick two clips from the archive
                 await pg.goto(URL + '#/videos'); await pg.wait_for_timeout(500)
-                await pg.click('button:has-text("A/B karşılaştır")')
-                await pg.locator('.vid-tile').nth(0).click(); await pg.locator('.vid-tile').nth(1).click(); await pg.wait_for_timeout(500)
+                await pg.click('.vl-actions button:has-text("A/B")')
+                await pg.locator('.vt-main').nth(0).click(); await pg.locator('.vt-main').nth(1).click(); await pg.wait_for_timeout(500)
                 check('/videos/ab/' in pg.url and await pg.locator('.ab-cell').count() == 2, 'A/B compare opens two clips side by side')
                 # AI mentor: no key → explains; with a dummy key the request is intercepted (mocked, no real API call)
                 await pg.goto(URL + '#/mentor'); await pg.wait_for_timeout(400)

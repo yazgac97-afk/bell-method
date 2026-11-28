@@ -9,8 +9,9 @@
 import { TR as TR0 } from './i18n_tr.js';
 import { TR9 } from './i18n_tr9.js';
 import { TR10 } from './i18n_tr10.js';
+import { TR11 } from './i18n_tr11.js';
 import { options } from 'preact';
-const TR = { ...TR0, ...TR9, ...TR10 };
+const TR = { ...TR0, ...TR9, ...TR10, ...TR11 };
 
 const NUM = /\d+(?:[.,]\d+)?/g;
 let dict = null;
@@ -33,19 +34,25 @@ function fill(tpl, vals) {
 }
 export function t(core, depth = 0) {
   if (!dict) build();
-  if (!core || !/[A-Za-z]/.test(core)) return null;
+  if (!core) return null;
+  // Turkish writes the percent sign first: "40%" → "%40", "12.5%" → "%12,5"
+  const pc = core.match(/^([+−-]?)(\d+(?:[.,]\d+)?)%$/);
+  if (pc) return `${pc[1]}%${pc[2].replace('.', ',')}`;
+  if (!/[A-Za-z]/.test(core)) return null;
   if (dict[core] != null) return dict[core];
   const nums = core.match(NUM);
   if (nums) { const k = core.replace(NUM, '{n}'); if (dict[k] != null) return fill(dict[k], nums); }
   // icon / number prefix, e.g. "◫ Kim's Game" or "1 · ☺ Witness"
   const pm = core.match(/^([^A-Za-z]+?\s)([A-Za-z].*)$/);
-  if (pm && depth < 3) { const r = t(pm[2], depth + 1); if (r != null) return pm[1] + r; }
+  if (pm && depth < 3) { const r = t(pm[2], depth + 1); if (r != null && r !== pm[2]) return pm[1] + r; }
   if (depth < 2) {
     for (const p of patterns) {
       const m = core.match(p.re);
       if (!m) continue;
       const vals = m.slice(1).map((v, i) => (p.types[i] === 's' ? (t(v.trim(), depth + 1) ?? v) : v));
-      return fill(p.tr, vals);
+      const r = fill(p.tr, vals);
+      if (r === core) continue; // a generic joiner that translated nothing: keep looking
+      return r;
     }
   }
   return null;
@@ -120,9 +127,10 @@ options.vnode = (v) => {
   if (lang === 'tr' && typeof v.type === 'string' && v.props && typeof v.props === 'object') {
     const p = v.props;
     if (p['data-notr'] != null) restore(p.children);
-    else if (!notr && !SKIP.has(v.type)) {
+    else if (!notr && v.type !== 'script' && v.type !== 'style') {
       let rec = null;
-      if (p.children != null && !p.dangerouslySetInnerHTML) {
+      // textarea / code / pre: keep the content as typed, but still translate placeholder, title and labels
+      if (!SKIP.has(v.type) && p.children != null && !p.dangerouslySetInnerHTML) {
         const n = trKids(p.children);
         if (n !== p.children) { rec = { c: p.children, a: {} }; p.children = n; }
       }

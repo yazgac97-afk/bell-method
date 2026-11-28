@@ -1,11 +1,12 @@
 // AI tutor + AI question generation. The Claude API key stays on this device
 // (same key as the Lexicon tool). Every call is grounded in the app's own source cards
 // and every output is checked before it is shown or stored.
+import { bestModel, getKey } from '../ai11.js';
 import { getLang } from '../i18n.js';
 import { LEVELS } from './engine.js';
 
 export const AI_KEY = 'bell-lexicon-key';
-const key = () => { try { return localStorage.getItem(AI_KEY) || ''; } catch (e) { return ''; } };
+const key = () => getKey();
 
 const RULES = `Rules:
 - Use ONLY the source cards given. If they do not support something, say so; never invent books, studies, page numbers or quotes.
@@ -19,7 +20,7 @@ async function call(system, user, max = 900) {
     const res = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'x-api-key': k, 'anthropic-version': '2023-06-01', 'content-type': 'application/json', 'anthropic-dangerous-direct-browser-access': 'true' },
-      body: JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: max, system, messages: [{ role: 'user', content: user }] }),
+      body: JSON.stringify({ model: bestModel(), max_tokens: max, system, messages: [{ role: 'user', content: user }] }),
     });
     const j = await res.json();
     const text = j.content ? j.content.map((b) => b.text || '').join('') : (j.error && j.error.message) || 'No answer.';

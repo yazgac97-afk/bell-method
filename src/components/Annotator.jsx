@@ -135,7 +135,7 @@ export function Editor({ p, onClose }) {
     const close = () => onClose();
     const key = (e) => {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); e.shiftKey ? redo() : undo(); }
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); e.shiftKey ? redo() : undo(); } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); }
       else if ((e.key === 'Delete' || e.key === 'Backspace') && sel) { e.preventDefault(); del(); }
     };
     window.addEventListener('bm:close', close);
@@ -286,8 +286,8 @@ export function Editor({ p, onClose }) {
             <button class={`seg ${fill ? 'yes' : ''}`} onClick={refill} title="Fill">{fill ? '◼ Fill' : '◻ Fill'}</button>
           </div>
           <div class="anno-acts">
-            <button class="icon-btn" title="Undo (Ctrl+Z)" aria-label="Undo" disabled={!hist.length} onClick={undo}>↶</button>
-            <button class="icon-btn" title="Redo" aria-label="Redo" disabled={!fut.length} onClick={redo}>↷</button>
+            <button class="icon-btn" title="Undo (Ctrl+Z)" aria-label="Undo" disabled={!hist.length} onClick={undo}><Icon name="undo" size={18} /></button>
+            <button class="icon-btn" title="Redo (Ctrl+Shift+Z / Ctrl+Y)" aria-label="Redo" disabled={!fut.length} onClick={redo}><Icon name="redo" size={18} /></button>
             <button class="icon-btn" title="Delete selected" aria-label="Delete selected" disabled={!sel} onClick={del}>🗑</button>
             <button class="icon-btn" title="Zoom out" aria-label="Zoom out" onClick={() => setZ(Math.max(1, z - 0.5))}>−</button>
             <button class="icon-btn" title="Zoom in" aria-label="Zoom in" onClick={() => setZ(Math.min(4, z + 0.5))}>+</button>

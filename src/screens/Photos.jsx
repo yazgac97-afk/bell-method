@@ -1,7 +1,8 @@
 // Photo album + photo test: every movement from the books as a still photo of a real-looking person.
 // The photos are frames taken from the Higgsfield video clips (the same 10 figures as the Videolar
 // screen), frozen at the peak of the gesture. Tap a photo to see the whole clip and what the books say.
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
+import { ZoomBox, useViewerKeys } from '../components/MediaView.jsx';
 import { useStore, update } from '../store.js';
 import { Header, Icon, buzz } from '../components/ui.jsx';
 import { sfx } from '../components/fx.js';
@@ -14,21 +15,25 @@ const TORDER = TOPICS.map((t) => t[0]);
 function Viewer({ clip, list, onClose, onGo }) {
   const i = list.findIndex((c) => c.k === clip.k);
   const [video, setVideo] = useState(false);
+  const zref = useRef(null);
   useEffect(() => setVideo(false), [clip.k]);
+  const prev = () => i > 0 && onGo(list[i - 1]), next = () => i < list.length - 1 && onGo(list[i + 1]);
+  useViewerKeys({ prev, next, close: onClose, zoom: video ? null : (d) => zref.current && zref.current(d) });
   return (
-    <div class="alb-view" onClick={onClose}>
+    <div class="alb-view" role="dialog" aria-modal="true" aria-label={clip.n} onClick={onClose}>
       <div class="alb-view-in" onClick={(e) => e.stopPropagation()}>
-        <div class="alb-big">{video ? <Player clip={clip} /> : <Still clip={clip} eager />}</div>
+        <div class="alb-big">{video ? <Player clip={clip} /> : <ZoomBox resetKey={clip.k} zref={zref}><Still clip={clip} eager /></ZoomBox>}</div>
         <div class="alb-meta">
+          <div class="alb-count small muted">{`${i + 1} / ${list.length}`} · <span>← → · Esc</span></div>
           <span class="chip">{topicOf(clip.t)[1]}</span> <span class="chip">{FIG10[clip.g]}</span> <span class="chip">{FRAME[clip.fr]}</span>
           <h3>{clip.n}</h3>
-          {!video && <button class="btn ghost block" onClick={() => setVideo(true)}>▶ Hareketi videoda izle</button>}
-          <h4 class="sr-h">Kitaplar ne diyor</h4>
+          {!video ? <button class="btn ghost block" onClick={() => setVideo(true)}><Icon name="play" size={16} /> Watch the movement on video</button> : <button class="btn ghost block" onClick={() => setVideo(false)}><Icon name="image" size={16} /> Back to the photo</button>}
+          <h4 class="sr-h">What the books say</h4>
           <Cards clip={clip} />
           <div class="vid-nav">
-            <button class="btn ghost" disabled={i <= 0} onClick={() => onGo(list[i - 1])}>← Önceki</button>
-            <button class="btn ghost" onClick={onClose}>Kapat</button>
-            <button class="btn ghost" disabled={i >= list.length - 1} onClick={() => onGo(list[i + 1])}>Sonraki →</button>
+            <button class="btn ghost" disabled={i <= 0} onClick={prev}><Icon name="left" size={16} /> Previous</button>
+            <button class="btn ghost" onClick={onClose}>Close</button>
+            <button class="btn ghost" disabled={i >= list.length - 1} onClick={next}>Next <Icon name="chevron" size={16} /></button>
           </div>
         </div>
       </div>
@@ -60,23 +65,23 @@ function Test({ clips, onExit }) {
   };
   return (
     <div class="pt">
-      <div class="pt-top"><button class="btn ghost" onClick={onExit}>← Albüm</button><span class="small muted">{score.r}/{score.n} doğru</span></div>
+      <div class="pt-top"><button class="btn ghost" onClick={onExit}><Icon name="back" size={16} /> Album</button><span class="small muted">{`${score.r}/${score.n} correct`}</span></div>
       {video ? <Player clip={q.c} hideTitle /> : <div class="pt-photo"><Still clip={q.c} eager /></div>}
-      <p class="lbl">Bu fotoğraftaki hareket ne? Önce eller, kollar, baş ve duruşa bak, sonra cevapla.</p>
+      <p class="lbl">Which movement is in this photo? Look at the hands, arms, head and posture first, then answer.</p>
       <div class="case-opts">
         {q.opts.map((o, i) => {
           const st = pick ? (o.k === q.c.k ? 'ok' : o.k === pick ? 'no' : '') : '';
           return <button class={`btn ghost case-opt ${st}`} onClick={() => answer(o.k)}><kbd>{i + 1}</kbd>{o.n}</button>;
         })}
       </div>
-      {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>Bilmiyorum — göster</button>}
+      {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>I don't know — show me</button>}
       {pick && (
         <div class="scene-reveal">
-          <div class={`sr-head ${pick === q.c.k ? 'ok' : 'no'}`}><span>{pick === q.c.k ? 'Doğru' : 'Cevap'}</span><b>{q.c.n}</b></div>
-          {!video && <button class="btn ghost block" onClick={() => setVideo(true)}>▶ Hareketi videoda izle</button>}
-          <h4 class="sr-h">Kitaplar ne diyor</h4>
+          <div class={`sr-head ${pick === q.c.k ? 'ok' : 'no'}`}><span>{pick === q.c.k ? 'Correct' : 'Answer'}</span><b>{q.c.n}</b></div>
+          {!video && <button class="btn ghost block" onClick={() => setVideo(true)}><Icon name="play" size={16} /> Watch the movement on video</button>}
+          <h4 class="sr-h">What the books say</h4>
           <Cards clip={q.c} />
-          <button class="btn primary block" data-primary onClick={next}>Sonraki fotoğraf</button>
+          <button class="btn primary block" data-primary onClick={next}>Next photo</button>
         </div>
       )}
     </div>
@@ -89,43 +94,45 @@ export default function Photos() {
   const [fig, setFig] = useState('all');
   const [open, setOpen] = useState(null);
   const [testing, setTesting] = useState(false);
+  const [more, setMore] = useState({});
   const topics = [...new Set(CLIPS.map((c) => c.t))].sort((a, b) => TORDER.indexOf(a) - TORDER.indexOf(b));
   const shown = CLIPS.filter((c) => (topic === 'all' || c.t === topic) && (fig === 'all' || c.g === +fig));
   const log = (s.photoTest || {}).log || [];
-  const scope = topic === 'all' ? 'Tüm bölgeler' : topicOf(topic)[1];
-  if (testing && shown.length) return <div class="screen"><Header back title="Fotoğraf testi" kicker={scope} /><Test clips={shown} onExit={() => setTesting(false)} /></div>;
+  const scope = topic === 'all' ? 'All regions' : topicOf(topic)[1];
+  if (testing && shown.length) return <div class="screen"><Header back title="Photo test" kicker={scope} /><Test clips={shown} onExit={() => setTesting(false)} /></div>;
   const ordered = (t) => shown.filter((c) => c.t === t);
   const flat = (topic === 'all' ? topics : [topic]).flatMap(ordered);
   return (
     <div class="screen photos-screen">
-      <Header back title="Fotoğraf albümü" kicker={`${CLIPS.length} fotoğraf · ${log.filter((r) => r.right).length}/${log.length} doğru`} />
-      <p class="small muted">Kitaplardaki her hareket, 10 figüranımızın videolarından alınmış gerçek insan fotoğraflarıyla. Fotoğrafa dokun: hareketin videosu ve kitapların açıklaması açılır.</p>
+      <Header back title="Photo album" kicker={`${CLIPS.length} photos · ${log.filter((r) => r.right).length}/${log.length} correct`} />
+      <p class="small muted">Every movement from the books as a photo of a real-looking person, taken from the clips. Tap a photo to open the clip and what the books say; zoom in to study details.</p>
       <div class="scene-top">
-        <select class="scene-part" value={fig} onChange={(e) => setFig(e.currentTarget.value)} aria-label="Figüran">
-          <option value="all">Tüm figüranlar</option>
+        <select class="scene-part" value={fig} onChange={(e) => setFig(e.currentTarget.value)} aria-label="Actor">
+          <option value="all">All actors</option>
           {Object.entries(FIG10).map(([k, l]) => <option value={k}>{k}. {l}</option>)}
         </select>
       </div>
       <div class="chip-row">
-        <button class={`chip ${topic === 'all' ? 'on' : ''}`} onClick={() => setTopic('all')}>Tümü</button>
+        <button class={`chip ${topic === 'all' ? 'on' : ''}`} onClick={() => setTopic('all')}>All</button>
         {topics.map((t) => <button class={`chip ${topic === t ? 'on' : ''}`} onClick={() => setTopic(t)}>{topicOf(t)[2]} {topicOf(t)[1]}</button>)}
       </div>
       <button class="continue" data-primary disabled={!shown.length} onClick={() => setTesting(true)}>
-        <span class="c-l"><span class="c-k">Fotoğraf testi</span><span class="c-t">{scope} · {shown.length} fotoğraf</span></span>
+        <span class="c-l"><span class="c-k">Photo test</span><span class="c-t">{scope} · <span>{`${shown.length} photos`}</span></span></span>
         <span class="c-go"><Icon name="chevron" size={22} /></span>
       </button>
-      {!shown.length && <p class="small muted">Bu figüranla bu bölümde fotoğraf yok.</p>}
+      {!shown.length && <div class="sg-state"><Icon name="images" size={18} /><p>No photos of this actor in this region.</p><div class="row"><button class="btn sm" onClick={() => { setFig('all'); setTopic('all'); }}>Show all photos</button></div></div>}
       {(topic === 'all' ? topics : [topic]).filter((t) => ordered(t).length).map((t) => (
         <section class="alb-sec">
           <h3 class="alb-h">{topicOf(t)[2]} {topicOf(t)[1]}</h3>
           <div class="alb-grid">
-            {ordered(t).map((c) => (
+            {ordered(t).slice(0, more[t] || topic !== 'all' ? undefined : 24).map((c) => (
               <button class="alb-tile" onClick={() => setOpen(c)}>
                 <Still clip={c} />
                 <span class="alb-cap">{c.n}</span>
               </button>
             ))}
           </div>
+          {topic === 'all' && !more[t] && ordered(t).length > 24 && <button class="btn ghost sm vl-more" onClick={() => setMore({ ...more, [t]: true })}>{`Show all ${ordered(t).length} photos`}</button>}
         </section>
       ))}
       {open && <Viewer clip={open} list={flat} onClose={() => setOpen(null)} onGo={setOpen} />}

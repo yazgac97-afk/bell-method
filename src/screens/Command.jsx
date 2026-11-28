@@ -2,7 +2,12 @@
 // hidden, collapsed and reordered (stored in settings.dash). Every number comes from stored records.
 import { useMemo, useState } from 'preact/hooks';
 import { useStore, update, getState, allReads, brier, dayRec, todayISO } from '../store.js';
-import { Header, go } from '../components/ui.jsx';
+import { Header, go, Icon } from '../components/ui.jsx';
+import { navState, labelOf } from '../nav10.js';
+import { dueCards } from '../okuma.js';
+import { CARDS } from '../okuma_data.js';
+import { dueClips, CASES, caseRec } from '../lab.js';
+import { dueIds } from '../qa/engine.js';
 import { nextUp } from '../components/Palette.jsx';
 import { CORE } from '../modules/index.js';
 import { currentPosition } from './Home.jsx';
@@ -13,19 +18,19 @@ import { duePredictions, openPredictions } from '../calib.js';
 
 // ---------- daily training engine ----------
 const TASKS = [
-  { id: 'obs', kind: 'core', area: 'Observation', title: 'Painting observation', min: 8 },
-  { id: 'mem', kind: 'core', area: 'Visual memory', title: 'Memory game', min: 4 },
-  { id: 'reason', kind: 'core', area: 'Reasoning', title: 'Bayes practice', min: 5 },
-  { id: 'calib', kind: 'core', area: 'Calibration', title: 'Resolve or make a prediction', min: 3 },
-  { id: 'att', kind: 'opt', area: 'Attention', title: 'Attention game', min: 3 },
-  { id: 'gaze', kind: 'opt', area: 'Gaze', title: 'Gaze exam (15 clips)', min: 6 },
-  { id: 'case', kind: 'opt', area: 'Case study', title: 'Sherlock case file', min: 10 },
-  { id: 'people', kind: 'opt', area: 'Body language', title: 'People-reading test', min: 5 },
-  { id: 'field', kind: 'opt', area: 'Field', title: 'Field assignment: 15 objective details', min: 5 },
-  { id: 'seq', kind: 'opt', area: 'Probability', title: 'Sequential updating case', min: 6 },
-  { id: 'video', kind: 'opt', area: 'Video analysis', title: 'Clip test', min: 5 },
-  { id: 'studio', kind: 'opt', area: 'Art observation', title: 'Art Observation Studio (7 phases)', min: 15 },
-  { id: 'review', kind: 'opt', area: 'Review', title: 'Evening review', min: 4 },
+  { id: 'obs', why: 'Separate what a camera would see from what you conclude.', kind: 'core', area: 'Observation', title: 'Painting observation', min: 8 },
+  { id: 'mem', why: 'Hold exact details for longer.', kind: 'core', area: 'Visual memory', title: 'Memory game', min: 4 },
+  { id: 'reason', why: 'Update a probability correctly from one clue.', kind: 'core', area: 'Reasoning', title: 'Bayes practice', min: 5 },
+  { id: 'calib', why: 'Close the loop: check what you predicted.', kind: 'core', area: 'Calibration', title: 'Resolve or make a prediction', min: 3 },
+  { id: 'att', why: 'Faster, steadier visual search.', kind: 'opt', area: 'Attention', title: 'Attention game', min: 3 },
+  { id: 'gaze', why: 'Read gaze cues with their research limits.', kind: 'opt', area: 'Gaze', title: 'Gaze exam (15 clips)', min: 6 },
+  { id: 'case', why: 'Weigh a cluster of evidence, not a single cue.', kind: 'opt', area: 'Case study', title: 'Sherlock case file', min: 10 },
+  { id: 'people', why: 'Recall what the books actually claim.', kind: 'opt', area: 'Body language', title: 'People-reading test', min: 5 },
+  { id: 'field', why: 'Practise objective description in real life.', kind: 'opt', area: 'Field', title: 'Field assignment: 15 objective details', min: 5 },
+  { id: 'seq', why: 'Update step by step without double counting.', kind: 'opt', area: 'Probability', title: 'Sequential updating case', min: 6 },
+  { id: 'video', why: 'Recognise movements on real people.', kind: 'opt', area: 'Video analysis', title: 'Clip test', min: 5 },
+  { id: 'studio', why: 'Deep observation with memory and verification.', kind: 'opt', area: 'Art observation', title: 'Art Observation Studio (7 phases)', min: 15 },
+  { id: 'review', why: 'Resolve readings and name one miss.', kind: 'opt', area: 'Review', title: 'Evening review', min: 4 },
 ];
 const T = Object.fromEntries(TASKS.map((t) => [t.id, t]));
 
@@ -119,7 +124,8 @@ export function TrainingPlan({ compact }) {
           return (
             <div class={`plan-row ${it.st === 'skip' ? 'skipped' : done ? 'done' : ''}`}>
               <span class="tick" style={{ width: 18, textAlign: 'center' }}>{done ? '✓' : t.kind === 'core' ? '●' : '○'}</span>
-              <button class="link-btn" style={{ textAlign: 'left', background: 'none', border: 0, color: 'inherit', padding: 0, cursor: 'pointer' }} onClick={() => go(taskRoute(s, it.id))}><b>{t.title}</b><br /><span class="tag">{t.area} · {t.min} min{t.kind === 'core' ? ' · core' : ''}</span></button>
+              <button class="link-btn plan-main" onClick={() => go(taskRoute(s, it.id))}><b>{t.title}</b><span class="plan-why">{t.why}</span><span class="tag">{t.area} · {t.min} min{t.kind === 'core' ? ' · core' : ' · optional'}{done ? ' · done' : it.st === 'skip' ? ' · skipped' : ''}</span></button>
+              {!done && it.st !== 'skip' && <button class="btn sm ghost plan-go" onClick={() => go(taskRoute(s, it.id))} aria-label={`Start: ${t.title}`}>Start</button>}
               {!compact && (
                 <span class="acts">
                   <button title="Move up" onClick={() => move(i, -1)}>↑</button>
@@ -175,39 +181,56 @@ function Spark({ data }) {
 }
 
 const WIDGETS = [
-  { id: 'objectives', title: "Today's objectives", wide: true },
-  { id: 'next', title: 'Next recommended' },
   { id: 'calib', title: 'Prediction calibration' },
   { id: 'skills', title: 'Skill evidence', wide: true },
   { id: 'trend', title: 'Last 14 days' },
   { id: 'records', title: 'Personal records' },
+  { id: 'preds', title: 'Pending predictions' },
+  { id: 'cases', title: 'Recent case files' },
+  { id: 'library', title: 'Recent library activity' },
   { id: 'field', title: 'Recent field notes' },
   { id: 'sections', title: 'All sections', wide: true },
 ];
+// 10.x widget ids that moved into the fixed "Today" area (kept so saved layouts stay valid)
+const LEGACY = ['objectives', 'next'];
 
 function Widget({ w, dash, children }) {
   const hidden = dash.hidden.includes(w.id), coll = dash.collapsed.includes(w.id);
   if (hidden) return null;
+  const size = (dash.size || {})[w.id] || (w.wide ? 'wide' : 'normal');
   const tog = (key) => update((st) => { const d = st.settings.dash; d[key] = d[key].includes(w.id) ? d[key].filter((x) => x !== w.id) : [...d[key], w.id]; });
   const mv = (dir) => update((st) => {
     const d = st.settings.dash; const ord = orderOf(d);
     const i = ord.indexOf(w.id), j = i + dir; if (j < 0 || j >= ord.length) return;
-    [ord[i], ord[j]] = [ord[j], ord[i]]; d.order = ord;
+    [ord[i], ord[j]] = [ord[j], ord[i]]; d.order = [...LEGACY.filter((x) => (d.order || []).includes(x)), ...ord];
   });
+  const resize = () => update((st) => { const d = st.settings.dash; d.size = { ...(d.size || {}), [w.id]: size === 'wide' ? 'normal' : 'wide' }; });
   return (
-    <section class={`widget ${w.wide ? 'w-wide' : ''} ${coll ? 'collapsed' : ''}`}>
+    <section class={`widget ${size === 'wide' ? 'w-wide' : ''} ${coll ? 'collapsed' : ''}`} aria-label={w.title}>
       <div class="widget-h"><h3>{w.title}</h3>
-        <span class="w-tools"><button title="Move up" onClick={() => mv(-1)}>↑</button><button title="Move down" onClick={() => mv(1)}>↓</button><button title={coll ? 'Expand' : 'Collapse'} onClick={() => tog('collapsed')}>{coll ? '▸' : '▾'}</button><button title="Hide" onClick={() => tog('hidden')}>✕</button></span>
+        <span class="w-tools">
+          <button title="Move up" aria-label={`Move ${w.title} up`} onClick={() => mv(-1)}><Icon name="left" size={15} /></button>
+          <button title="Move down" aria-label={`Move ${w.title} down`} onClick={() => mv(1)}><Icon name="chevron" size={15} /></button>
+          <button title={size === 'wide' ? 'Make narrow' : 'Make wide'} aria-label={size === 'wide' ? `Make ${w.title} narrow` : `Make ${w.title} wide`} onClick={resize}><Icon name="expand" size={14} /></button>
+          <button title={coll ? 'Expand' : 'Collapse'} aria-expanded={!coll} aria-label={coll ? `Expand ${w.title}` : `Collapse ${w.title}`} onClick={() => tog('collapsed')}><Icon name={coll ? 'chevron' : 'down'} size={15} /></button>
+          <button title="Hide" aria-label={`Hide ${w.title}`} onClick={() => tog('hidden')}><Icon name="x" size={15} /></button>
+        </span>
       </div>
-      {children}
+      {!coll && children}
     </section>
   );
 }
 const orderOf = (d) => { const o = (d.order || []).filter((x) => WIDGETS.some((w) => w.id === x)); WIDGETS.forEach((w) => { if (!o.includes(w.id)) o.push(w.id); }); return o; };
 
+function lastSession(path0) {
+  const rec = (navState().recent || []).filter((p) => p && p !== 'today' && p !== path0 && labelOf(p));
+  return rec[0] || null;
+}
+function Explain({ children }) { return <p class="cc-explain">{children}</p>; }
+
 export default function CommandCenter() {
   const s = useStore();
-  const dash = s.settings.dash || { hidden: [], collapsed: [], order: [] };
+  const dash = { hidden: [], collapsed: [], order: [], ...(s.settings.dash || {}) };
   const pos = currentPosition(s);
   const nu = nextUp();
   const reads = allReads(s);
@@ -216,41 +239,56 @@ export default function CommandCenter() {
   const domains = useMemo(() => skillDomains(s), [s]);
   const series = useMemo(() => activitySeries(s), [s]);
   const recs = useMemo(() => personalRecords(s), [s]);
-  const weakest = domains.filter((d) => d.n > 0 && (d.acc != null || d.trend != null)).sort((a, b2) => (a.acc ?? (0.5 + (a.trend || 0))) - (b2.acc ?? (0.5 + (b2.trend || 0))))[0];
+  const date = todayISO();
+  const plan = (s.train || {})[date] || buildPlan((s.settings.train || {}).minutes || 20, s, date);
+  const core = plan.items.filter((it) => (T[it.id] || {}).kind === 'core');
+  const coreDone = core.filter((it) => it.st === 'done' || taskDone(s, it.id, date)).length;
+  const left = plan.items.filter((it) => it.st !== 'skip' && it.st !== 'done' && !taskDone(s, it.id, date)).reduce((a, it) => a + ((T[it.id] || {}).min || 0), 0);
+  const dueCardsN = useMemo(() => dueCards(s, CARDS).length, [s]);
+  const dueClipsN = useMemo(() => dueClips(s).length, [s]);
+  const dueQs = useMemo(() => dueIds(s).length, [s]);
+  const reviews = [
+    { n: dueCardsN, label: 'Book cards due', sub: 'Spaced repetition', path: '/okuma/study/all/all' },
+    { n: dueClipsN, label: 'Video clips due', sub: 'Smart review', path: '/lab/review' },
+    { n: dueQs, label: 'Questions to retry', sub: 'Mistake review', path: '/review' },
+    { n: due.length, label: 'Predictions to resolve', sub: 'Past their date', path: '/calib' },
+  ];
+  const rv = reviews.filter((r) => r.n > 0);
+  const scored = domains.filter((d) => d.n > 0 && (d.acc != null || d.trend != null));
+  const rank = (d) => d.acc ?? (0.5 + (d.trend || 0));
+  const weakest = [...scored].sort((a, b2) => rank(a) - rank(b2))[0];
+  const strongest = scored.length > 1 ? [...scored].sort((a, b2) => rank(b2) - rank(a))[0] : null;
   const unused = domains.filter((d) => !d.n);
+  const resume = lastSession('');
+  const casesDone = CASES.map((c) => ({ c, r: caseRec(s, c.id) })).filter((x) => x.r);
+  const tests = ((s.okuma || {}).tests || []).slice(-3).reverse();
+  const metric = (d) => (!d.n ? 'no data yet' : d.acc != null ? `${fmtPct(d.acc)} accuracy · ${d.n}` : d.brier != null ? `Brier ${d.brier.toFixed(3)} · ${d.n}` : d.err != null ? `±${Math.round(d.err * 100)} pts error · ${d.n}` : d.trend != null ? `${d.trend >= 0 ? '+' : ''}${Math.round(d.trend * 100)}% vs first sessions` : d.stars != null ? `${d.stars.toFixed(1)}★ avg · ${d.n} cases` : `${d.n} records`);
   const body = {
-    objectives: <TrainingPlan compact />,
-    next: (
-      <div>
-        <p style={{ margin: '0 0 8px' }}><b>{nu.label}</b></p>
-        <button class="btn primary block" onClick={() => go(nu.path)}>Go <kbd class="k">N</kbd></button>
-        {weakest && <p class="small muted" style={{ marginTop: 10 }}>Weakest measured area: <a href={'#' + weakest.path}>{weakest.name}</a>{weakest.acc != null ? ` · ${fmtPct(weakest.acc)} recent accuracy` : ''}</p>}
-        {unused.length > 0 && <p class="small muted"><span>No data yet:</span> {unused.map((d, i) => <><span>{d.name}</span>{i < unused.length - 1 ? ', ' : '.'}</>)}</p>}
-      </div>
-    ),
     calib: (
       <div>
         <div class="metric-row">
-          <div><span class="big-num">{b == null ? '—' : b.toFixed(3)}</span><small>Brier ({reads.length} resolved)</small></div>
-          <div><span class="big-num">{due.length}</span><small>due to resolve</small></div>
-          <div><span class="big-num">{open.length}</span><small>open</small></div>
+          <div><span class="big-num num">{b == null ? '—' : b.toFixed(3)}</span><small>Brier score ({reads.length} resolved)</small></div>
+          <div><span class="big-num num">{due.length}</span><small>due to resolve</small></div>
+          <div><span class="big-num num">{open.length}</span><small>open</small></div>
         </div>
-        <div style={{ display: 'flex', gap: 6, marginTop: 10 }}>
-          <button class="btn ghost" onClick={() => go('/calib')}>Queue</button>
-          <button class="btn ghost" onClick={() => go('/calib/new')}>New <kbd class="k">Ctrl P</kbd></button>
-          <button class="btn ghost" onClick={() => go('/calib/stats')}>Calibration</button>
+        <Explain><span>Brier = average squared gap between your probabilities and what happened. 0 is perfect, 0.25 equals guessing 50%.</span> {reads.length < 10 && <span>{`Only ${reads.length} resolved — too few to judge; aim for 10+.`}</span>}</Explain>
+        <div class="cc-actions">
+          <button class="btn sm ghost" onClick={() => go('/calib')}>Queue</button>
+          <button class="btn sm ghost" onClick={() => go('/calib/new')}>New <kbd class="k">Ctrl P</kbd></button>
+          <button class="btn sm ghost" onClick={() => go('/calib/stats')}>Calibration</button>
         </div>
       </div>
     ),
     skills: (
-      <div style={{ display: 'grid', gap: 6, gridTemplateColumns: 'repeat(auto-fill, minmax(190px, 1fr))' }}>
-        {domains.map((d) => (
-          <a class="plan-row" href={'#' + d.path} style={{ textDecoration: 'none', color: 'inherit' }}>
-            <span><b>{d.name}</b><br /><span class="tag">
-              {!d.n ? 'no data yet' : d.acc != null ? `${fmtPct(d.acc)} accuracy · ${d.n}` : d.brier != null ? `Brier ${d.brier.toFixed(3)} · ${d.n}` : d.err != null ? `±${Math.round(d.err * 100)} pts error · ${d.n}` : d.trend != null ? `${d.trend >= 0 ? '+' : ''}${Math.round(d.trend * 100)}% vs first sessions` : d.stars != null ? `${d.stars.toFixed(1)}★ avg · ${d.n} cases` : `${d.n} records`}
-            </span></span>
-          </a>
-        ))}
+      <div>
+        <div class="cc-skillcols">
+          <div><h4>Strongest</h4>{strongest ? <a class="cc-skill" href={'#' + strongest.path}><b>{strongest.name}</b><span>{metric(strongest)}</span></a> : <p class="small muted">Needs data in at least two skills.</p>}</div>
+          <div><h4>Needs attention</h4>{weakest ? <a class="cc-skill" href={'#' + weakest.path}><b>{weakest.name}</b><span>{metric(weakest)}</span></a> : <p class="small muted">No measured skill yet.</p>}</div>
+        </div>
+        <div class="cc-skilllist">
+          {domains.map((d) => <a class={`cc-skill ${d.n ? '' : 'none'}`} href={'#' + d.path}><b>{d.name}</b><span>{metric(d)}</span></a>)}
+        </div>
+        <Explain>Each skill shows the measure it is based on (accuracy, Brier, error or change since your first sessions) and how many records it uses.</Explain>
       </div>
     ),
     trend: (
@@ -260,13 +298,22 @@ export default function CommandCenter() {
       </div>
     ),
     records: recs.length ? (
-      <ul class="obj-list">{recs.map((r) => <li><span>{r.name}</span><small>{r.best}{r.unit} best{r.isNew ? ' · new!' : ''} · {r.n}×</small></li>)}</ul>
+      <ul class="obj-list">{recs.map((r) => <li><span>{r.name}</span><small class="num">{r.best}{r.unit} <span>best</span>{r.isNew ? <> · <span class="sg-badge ok">new</span></> : ''} · {r.n}×</small></li>)}</ul>
     ) : <p class="small muted">Play a game at least three times to set a record.</p>,
+    preds: open.length ? (
+      <ul class="obj-list">{[...open].sort((x, y) => (x.resolveBy || '').localeCompare(y.resolveBy || '')).slice(0, 4).map((p) => <li><span>{p.text}</span><small class="num">{Math.round((p.p || 0) * (p.p > 1 ? 1 : 100))}% · {p.resolveBy || '—'}</small></li>)}</ul>
+    ) : <div><p class="small muted">No open predictions.</p><button class="btn sm ghost" onClick={() => go('/calib/new')}>New prediction</button></div>,
+    cases: casesDone.length ? (
+      <ul class="obj-list">{casesDone.slice(-3).reverse().map(({ c, r }) => <li><span>#{String(CASES.indexOf(c) + 1).padStart(2, '0')} {c.title}</span><small>{'★'.repeat(r.stars || 0)}{'☆'.repeat(3 - (r.stars || 0))}</small></li>)}</ul>
+    ) : <div><p class="small muted">No case file solved yet.</p><button class="btn sm ghost" onClick={() => go('/lab/cases')}>Open case files</button></div>,
+    library: tests.length ? (
+      <ul class="obj-list">{tests.map((t) => <li><span>{t.scope} · {t.mode}</span><small class="num">{t.right}/{t.n} · {t.t.slice(0, 10)}</small></li>)}</ul>
+    ) : <div><p class="small muted">No book tests taken yet.</p><button class="btn sm ghost" onClick={() => go('/pease')}>Open the library</button></div>,
     field: (
       <div>
-        {(s.field || []).slice(-3).reverse().map((f) => <p class="small" style={{ margin: '4px 0' }}><span class="mono muted">{f.t.slice(5, 16).replace('T', ' ')}</span> · {f.text.slice(0, 90)}</p>)}
+        {(s.field || []).slice(-3).reverse().map((f) => <p class="small" style={{ margin: '4px 0' }}><span class="num muted">{f.t.slice(5, 16).replace('T', ' ')}</span> · {f.text.slice(0, 90)}</p>)}
         {!(s.field || []).length && <p class="small muted">No field notes yet.</p>}
-        <button class="btn ghost" onClick={() => window.dispatchEvent(new CustomEvent('bm:quick', { detail: 'field' }))}>Quick observation <kbd class="k">Ctrl N</kbd></button>
+        <button class="btn sm ghost" onClick={() => window.dispatchEvent(new CustomEvent('bm:quick', { detail: 'field' }))}>Quick observation <kbd class="k">Ctrl N</kbd></button>
       </div>
     ),
     sections: (
@@ -275,14 +322,52 @@ export default function CommandCenter() {
       </div>
     ),
   };
-  const hiddenN = dash.hidden.length;
+  const hiddenN = dash.hidden.filter((x) => WIDGETS.some((w) => w.id === x)).length;
+  const pct = core.length ? Math.round((coreDone / core.length) * 100) : 0;
   return (
-    <div class="screen cc">
-      <Header title="Command Center" kicker={`01 · Week ${pos.week} · Day ${pos.n}`} />
+    <div class="screen cc cc11">
+      <header class="cc-head">
+        <div class="sg-eyebrow">Week {pos.week} · Day {pos.n}</div>
+        <h1>Command Center</h1>
+        <div class="cc-prog" role="group" aria-label="Daily progress">
+          <div class="cc-bar" role="progressbar" aria-valuemin="0" aria-valuemax={core.length} aria-valuenow={coreDone} aria-label="Core tasks done"><i style={{ width: pct + '%' }} /></div>
+          <span>{coreDone}/{core.length} core tasks done{left ? ` · ~${left} min left` : ''}</span>
+        </div>
+      </header>
+      <div class="cc-top">
+        <section class="cc-today" aria-labelledby="cc-today-h">
+          <div class="cc-sec-h"><h2 id="cc-today-h">Today’s training</h2><button class="btn sm ghost" onClick={() => go('/train')}>Edit plan</button></div>
+          <TrainingPlan compact />
+        </section>
+        <div class="cc-side">
+          {resume && (
+            <section class="cc-box" aria-labelledby="cc-res-h">
+              <h2 id="cc-res-h">Resume</h2>
+              <button class="cc-row" onClick={() => go('/' + resume)}><Icon name="history" size={18} /><span><b>{labelOf(resume)}</b><small>Last opened</small></span><Icon name="chevron" size={16} /></button>
+            </section>
+          )}
+          <section class="cc-box" aria-labelledby="cc-next-h">
+            <h2 id="cc-next-h">Recommended next</h2>
+            <button class="cc-row" onClick={() => go(nu.path)}><Icon name="target" size={18} /><span><b>{nu.label}</b><small>{weakest ? `Weakest measured area: ${weakest.name}` : 'First unfinished task'}</small></span><kbd class="k">N</kbd></button>
+            {unused.length > 0 && <p class="cc-explain"><span>No data yet:</span> {unused.map((d, i) => <><span>{d.name}</span>{i < unused.length - 1 ? ', ' : '.'}</>)}</p>}
+          </section>
+          <section class="cc-box" aria-labelledby="cc-rev-h">
+            <h2 id="cc-rev-h">Pending reviews</h2>
+            {rv.length ? rv.map((r) => (
+              <button class="cc-row" onClick={() => go(r.path)}><span class="cc-count num">{r.n}</span><span><b>{r.label}</b><small>{r.sub}</small></span><Icon name="chevron" size={16} /></button>
+            )) : <p class="small muted" style={{ margin: 0 }}>Nothing is due right now.</p>}
+          </section>
+        </div>
+      </div>
+      <div class="cc-sec-h cc-over"><h2>Overview</h2>
+        <span class="cc-actions">
+          {hiddenN > 0 && <button class="btn sm ghost" onClick={() => update((st) => { st.settings.dash.hidden = []; })}>Show {hiddenN} hidden</button>}
+          <button class="btn sm ghost" onClick={() => update((st) => { st.settings.dash = { hidden: [], collapsed: [], order: [], size: {} }; })}>Restore default layout</button>
+        </span>
+      </div>
       <div class="cc-grid">
         {orderOf(dash).map((id) => { const w = WIDGETS.find((x) => x.id === id); return <Widget w={w} dash={dash}>{body[id]}</Widget>; })}
       </div>
-      {hiddenN > 0 && <button class="btn ghost" style={{ marginTop: 10 }} onClick={() => update((st) => { st.settings.dash.hidden = []; })}>Show {hiddenN} hidden widget{hiddenN > 1 ? 's' : ''}</button>}
     </div>
   );
 }

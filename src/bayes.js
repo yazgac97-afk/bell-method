@@ -51,7 +51,7 @@ export function frequencies(sc, N = 1000) {
   const withH = Math.round(N * sc.prior);
   const tp = Math.round(withH * sc.sens), fn = withH - tp;
   const fp = Math.round((N - withH) * sc.fpr);
-  return { N, withH, tp, fn, fp, clue: tp + fp };
+  return { N, withH, tp, fn, fp, tn: N - withH - fp, clue: tp + fp };
 }
 
 // what kind of mistake an estimate shows (feedback, not a grade)

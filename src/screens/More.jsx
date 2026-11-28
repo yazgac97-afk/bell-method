@@ -9,7 +9,7 @@ import { lastMigration } from '../store.js';
 import { ACTIONS, DEFAULTS, keymapOf, keyOf, conflicts, pretty, RESERVED } from '../keymap.js';
 import { useEffect } from 'preact/hooks';
 
-function DataSafety() {
+export function DataSafety() {
   const s = useStore();
   const [list, setList] = useState(() => listBackups(localStorage));
   const [armed, setArmed] = useState(null);
@@ -17,12 +17,12 @@ function DataSafety() {
   return (
     <Card>
       <div class="kicker brass">Data safety</div>
-      <p class="small">Data schema v{s.schema || 1} (current v{SCHEMA}). Your records: {Object.entries(c).map(([k, v]) => `${v} ${k}`).join(' · ')}.</p>
+      <p class="small"><span>{`Data schema v${s.schema || 1} (current v${SCHEMA}).`}</span> <span>Your records:</span> {Object.entries(c).map(([k, v]) => <span class="census-i">{`${v} ${k}`}</span>)}</p>
       {lastMigration && lastMigration.migrated && <p class="small" style={{ color: 'var(--green)' }}>Upgraded from schema v{lastMigration.from} this session — a snapshot of the old data was saved first.</p>}
       {lastMigration && lastMigration.error && <p class="small" style={{ color: 'var(--red)' }}>Upgrade skipped to protect your data: {lastMigration.error}</p>}
       {list.length ? list.map((b) => (
         <div class="plan-row" style={{ marginTop: 6 }}>
-          <span><b>Snapshot · schema v{b.schema}</b><br /><span class="tag">{String(b.at).slice(0, 16).replace('T', ' ')} · {b.census.predictions} predictions · {b.census.gym} gym sessions · {b.census.days} days</span></span>
+          <span><b>Snapshot · schema v{b.schema}</b><br /><span class="tag">{String(b.at).slice(0, 16).replace('T', ' ')} · <span>{`${b.census.predictions} predictions`}</span> · <span>{`${b.census.gym} gym sessions`}</span> · <span>{`${b.census.days} days`}</span></span></span>
           <span class="acts">
             <button title="Download" onClick={() => { const blob = new Blob([JSON.stringify(readBackup(localStorage, b.key), null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `BellMethod-snapshot-v${b.schema}.json`; a.click(); }}>⤓</button>
             <button title="Restore this snapshot" onClick={() => { if (armed !== b.key) { setArmed(b.key); toast('Tap restore again to confirm — current data will be replaced'); return; } replaceAll(readBackup(localStorage, b.key)); setArmed(null); toast('Snapshot restored'); }}>{armed === b.key ? 'Confirm' : '↺'}</button>
@@ -152,7 +152,7 @@ export function Guide() {
   );
 }
 
-function copyText(txt) {
+export function copyText(txt) {
   const ta = document.getElementById('backup-ta');
   try {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -175,7 +175,7 @@ function copyText(txt) {
   }
 }
 
-const IS_ANDROID = typeof location !== 'undefined' && location.href.indexOf('file:///android_asset/') === 0;
+export const IS_ANDROID = typeof location !== 'undefined' && location.href.indexOf('file:///android_asset/') === 0;
 
 export function Settings() {
   const s = useStore();
@@ -352,7 +352,7 @@ export function Settings() {
             <span class="muted small">{m.days.length} days</span>
           </div>
         ))}
-        <p class="small muted">App version 6.0 · new weekly modules arrive as app updates and keep all your logs.</p>
+        <p class="small muted">App version {__APP_VERSION__} · new weekly modules arrive as app updates and keep all your logs.</p>
       </Card>
 
       <Card>

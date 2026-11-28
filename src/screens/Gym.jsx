@@ -1,6 +1,6 @@
 import { ExerciseShell } from '../components/Shell.jsx';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { useStore, update } from '../store.js';
+import { useStore, update, getState } from '../store.js';
 import { Card, Header, Icon, go, toast } from '../components/ui.jsx';
 import { Missing, Corsi, Peripheral, OddOne, Targets, Stroop, Plate, Sequence, Witness } from './GymMore.jsx';
 import { Cases, FaceNames, Emotions, Mirror, Shadow, Clock, NBack, GoNoGo, Count } from './GymPlus.jsx';
@@ -122,6 +122,20 @@ export function Spark({ data, w = 90, h = 26, lower }) {
 }
 
 // ---------------------------------------------------------------- hub
+// 11.0: skill families (display only; d.cat still drives workouts and stars)
+export const FAMILIES = [
+  ['search', 'Visual search', ['schulte', 'odd', 'targets']],
+  ['attention', 'Visual attention', ['stroop', 'gonogo', 'mirror']],
+  ['speed', 'Perceptual speed', ['flash', 'peripheral', 'plate', 'shadow', 'clock', 'count']],
+  ['working', 'Working memory', ['nback', 'corsi', 'sequence']],
+  ['detail', 'Detail retention', ['kim', 'missing']],
+  ['people', 'People & scenes', ['witness', 'change', 'faces', 'emotions']],
+  ['reason', 'Deductive reasoning', ['cases', 'estimate']],
+];
+export const familyOf = (id) => (FAMILIES.find((f) => f[2].includes(id)) || FAMILIES[0]);
+// typical session length in minutes (estimate shown with ~)
+export const MINS = { schulte: 2, odd: 2, targets: 3, stroop: 2, flash: 2, peripheral: 2, plate: 2, kim: 3, missing: 3, corsi: 3, sequence: 3, witness: 3, change: 3, mirror: 2, gonogo: 2, shadow: 2, clock: 2, count: 2, nback: 3, faces: 4, emotions: 2, cases: 5, estimate: 3 };
+
 export default function Gym({ drill, workout }) {
   const s = useStore();
   if (drill) {
@@ -135,27 +149,68 @@ export default function Gym({ drill, workout }) {
   const woDone = wo.filter(played).length;
   const nextWo = wo.find((d) => !played(d)) || wo[0];
   const allStars = bestStars(s);
-  const [filter, setFilter] = useState(() => { try { return sessionStorage.getItem('bell-gym-filter') || 'all'; } catch (e) { return 'all'; } });
-  const setF = (f) => { setFilter(f); try { sessionStorage.setItem('bell-gym-filter', f); } catch (e) {} };
-  const shown = DRILLS.filter((d) => filter === 'all' || d.cat === filter || (filter === 'unplayed' && !((s.gym || {})[d.id] || []).length) || (filter === 'stars' && (allStars[d.id] || [0, 0, 0]).reduce((a, x) => a + x, 0) < 9));
+  const ss = (k, d) => { try { return sessionStorage.getItem(k) || d; } catch (e) { return d; } };
+  const [fam, setFamRaw] = useState(() => ss('sg-gym-fam', 'all'));
+  const [status, setStatusRaw] = useState(() => { const f = ss('bell-gym-filter', 'all'); return ['unplayed', 'stars', 'today', 'all'].includes(f) ? f : 'all'; });
+  const [lvl, setLvlRaw] = useState(() => +ss('sg-gym-lvl', '0'));
+  const [view, setViewRaw] = useState(() => { try { return localStorage.getItem('sg-gym-view') || 'grid'; } catch (e) { return 'grid'; } });
+  const keep = (k, v) => { try { sessionStorage.setItem(k, String(v)); } catch (e) {} };
+  const setFam = (v) => { setFamRaw(v); keep('sg-gym-fam', v); };
+  const setStatus = (v) => { setStatusRaw(v); keep('bell-gym-filter', v); };
+  const setLvl = (v) => { setLvlRaw(v); keep('sg-gym-lvl', v); };
+  const setView = (v) => { setViewRaw(v); try { localStorage.setItem('sg-gym-view', v); } catch (e) {} };
+  const stars = (d) => allStars[d.id] || [0, 0, 0];
+  const shown = DRILLS.filter((d) => {
+    if (fam !== 'all' && familyOf(d.id)[0] !== fam) return false;
+    const n = ((s.gym || {})[d.id] || []).length;
+    if (status === 'unplayed' && n) return false;
+    if (status === 'today' && !played(d)) return false;
+    if (status === 'stars' && (lvl ? stars(d)[lvl - 1] >= 3 : stars(d).reduce((a, x) => a + x, 0) >= 9)) return false;
+    return true;
+  });
+  const groups = FAMILIES.map((f) => [f, shown.filter((d) => familyOf(d.id)[0] === f[0])]).filter(([, l]) => l.length);
+  const levelName = ['Easy', 'Medium', 'Hard'];
+  const card = (d) => {
+    const st = drillStats(s, d);
+    const b = stars(d);
+    return (
+      <article class={`gm-card fam-${familyOf(d.id)[0]} ${played(d) ? 'played' : ''}`}>
+        <button class="gm-open" onClick={() => go(`/gym/${d.id}`)}>
+          <span class="gm-ic" aria-hidden="true">{d.icon}</span>
+          <span class="gm-txt">
+            <span class="gm-name">{d.name}{d.isNew && !st.n && <span class="sg-badge info">new</span>}</span>
+            <span class="gm-blurb">{d.blurb}</span>
+            <span class="gm-meta">
+              <span>{familyOf(d.id)[1]}</span><span>~{MINS[d.id] || 3} min</span>
+              <span>{st.n ? `best ${st.best}${d.unit}` : 'Not played yet'}</span>{st.n > 0 && <span>last {st.last}{d.unit}</span>}
+            </span>
+          </span>
+        </button>
+        <span class="gm-lv" aria-label="Stars per level">
+          {levelName.map((l, i) => <span title={`${l}: ${b[i]} of 3 stars`}><small>{l}</small><span class="gm-st">{'★'.repeat(b[i])}<i>{'★'.repeat(3 - b[i])}</i></span></span>)}
+        </span>
+        <button class="btn sm gm-start" onClick={() => go(`/gym/${d.id}`)}>Start</button>
+      </article>
+    );
+  };
   return (
-    <div class="screen">
+    <div class="screen gm">
       <Header kicker={`Observation gym · ${DRILLS.length} games`} title="Gym"
         actions={<>
-          <button class="icon-btn" title="Random game" aria-label="Random game" onClick={() => go(`/gym/${DRILLS[Math.floor(Math.random() * DRILLS.length)].id}`)}>🎲</button>
-          <button class="icon-btn" title="Trophies" aria-label="Trophies" onClick={() => go('/trophies')}>🏆</button>
+          <button class="icon-btn" title="Random game" aria-label="Random game" onClick={() => go(`/gym/${DRILLS[Math.floor(Math.random() * DRILLS.length)].id}`)}><Icon name="shuffle" size={18} /></button>
+          <button class="icon-btn" title="Trophies" aria-label="Trophies" onClick={() => go('/trophies')}><Icon name="trophy" size={18} /></button>
         </>} />
 
-      <section class="wo-card">
+      <section class="wo-card gm-wo">
         <div class="wo-head">
           <div>
             <h3>Today's workout</h3>
             <span class="muted small">3 games, about 10 minutes · {doneToday} played today</span>
           </div>
-          <span class="wo-count">{woDone}/3</span>
+          <span class="wo-count num">{woDone}/3</span>
         </div>
         <div class="wo-steps">
-          {wo.map((d, i) => (
+          {wo.map((d) => (
             <button class={`wo-step ${played(d) ? 'done' : d === nextWo && woDone < 3 ? 'next' : ''}`} onClick={() => go(`/gym/${d.id}/w`)}>
               <span class="ws-ic">{played(d) ? '✓' : d.icon}</span>
               <span class="ws-n">{d.name}</span>
@@ -167,31 +222,26 @@ export default function Gym({ drill, workout }) {
         </button>
       </section>
 
-      <div class="filter-row" role="tablist">
-        {[['all', 'All'], ...CATS.map(([c]) => [c, { attention: 'Attention', speed: 'Speed', memory: 'Memory', people: 'People', judgment: 'Judgment' }[c]]), ['unplayed', 'Not played'], ['stars', 'Stars to win']].map(([k, l]) => (
-          <button role="tab" aria-selected={filter === k} class={`fchip ${filter === k ? 'on' : ''}`} onClick={() => setF(k)}>{l}</button>
-        ))}
+      <div class="gm-tools">
+        <div class="gm-filters">
+          <label><span>Skill</span><select value={fam} onChange={(e) => setFam(e.currentTarget.value)}><option value="all">All skills</option>{FAMILIES.map(([k, l]) => <option value={k}>{l}</option>)}</select></label>
+          <label><span>Status</span><select value={status} onChange={(e) => setStatus(e.currentTarget.value)}><option value="all">All games</option><option value="unplayed">Not played</option><option value="today">Played today</option><option value="stars">Stars to win</option></select></label>
+          <label><span>Difficulty</span><select value={lvl} onChange={(e) => setLvl(+e.currentTarget.value)} disabled={status !== 'stars'} title="Used with “Stars to win”"><option value={0}>Any level</option><option value={1}>Easy</option><option value={2}>Medium</option><option value={3}>Hard</option></select></label>
+        </div>
+        <div class="seg" role="group" aria-label="View">
+          <button aria-pressed={view === 'grid'} onClick={() => setView('grid')} title="Grid view"><Icon name="grid" size={16} /> Grid</button>
+          <button aria-pressed={view === 'list'} onClick={() => setView('list')} title="List view"><Icon name="list" size={16} /> List</button>
+        </div>
       </div>
-      <div class="star-total" onClick={() => go('/trophies')}>★ {totalStars(s)} of {DRILLS.length * 9} stars</div>
+      <button class="star-total linkish" onClick={() => go('/trophies')}>★ {totalStars(s)} of {DRILLS.length * 9} stars</button>
 
-      <div class="game-grid">
-        {shown.map((d) => {
-          const st = drillStats(s, d);
-          const b = allStars[d.id] || [0, 0, 0];
-          const sum = b[0] + b[1] + b[2];
-          return (
-            <button class={`game-tile cat-${d.cat} ${played(d) ? 'played' : ''}`} onClick={() => go(`/gym/${d.id}`)}>
-              <span class="gt-top">
-                <span class="gt-ic">{d.icon}</span>
-                {d.isNew && !st.n ? <span class="new-tag">new</span> : <span class="gt-stars" title={`${sum} of 9 stars`}>{'★'.repeat(Math.min(3, Math.ceil(sum / 3)))}<i>{'★'.repeat(3 - Math.min(3, Math.ceil(sum / 3)))}</i></span>}
-              </span>
-              <span class="gt-name">{d.name}</span>
-              <span class="gt-meta">{st.n ? `best ${st.best}${d.unit}` : 'Not played yet'}</span>
-            </button>
-          );
-        })}
-      </div>
-      {!shown.length && <p class="empty">Every game here has all 9 stars. Pick another filter.</p>}
+      {groups.map(([f, l]) => (
+        <section class="gm-fam" aria-labelledby={`gm-${f[0]}`}>
+          <h2 id={`gm-${f[0]}`}>{f[1]} <span class="muted">· {l.length}</span></h2>
+          <div class={view === 'list' ? 'gm-list' : 'gm-grid'}>{l.map(card)}</div>
+        </section>
+      ))}
+      {!shown.length && <div class="sg-state"><b>No game matches these filters</b><span>Every game here has all its stars, or the filter is too narrow.</span><div class="row"><button class="btn sm" onClick={() => { setFam('all'); setStatus('all'); setLvl(0); }}>Clear filters</button></div></div>}
     </div>
   );
 }
@@ -204,7 +254,7 @@ function DrillShell({ d, workout: woFlag }) {
   const s = useStore();
   const opts0 = loadOpts()[d.id] || {};
   const [phase, setPhase] = useState('intro');
-  const [level, setLevelRaw] = useState(opts0.level || 1);
+  const [level, setLevelRaw] = useState(opts0.level || (getState().settings || {}).difficulty || 1); // 11.0: default from Settings → Training
   const [rounds, setRoundsRaw] = useState(opts0.rounds || (d.rounds ? d.rounds[1] : undefined));
   const setLevel = (v) => { setLevelRaw(v); const o = loadOpts(); o[d.id] = { ...(o[d.id] || {}), level: v }; saveOpts(o); };
   const setRounds = (v) => { setRoundsRaw(v); const o = loadOpts(); o[d.id] = { ...(o[d.id] || {}), rounds: v }; saveOpts(o); };

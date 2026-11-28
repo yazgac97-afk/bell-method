@@ -6,7 +6,7 @@ import { EXTRAS, addToToday, shuffleExtras } from '../extras.js';
 import { currentPosition } from '../screens/Home.jsx';
 import { go, toast } from './ui.jsx';
 import { keyOf, keymapOf, actionFor, ACTIONS, pretty } from '../keymap.js';
-import { TONES, themeOf } from '../nav9.js';
+import { THEMES, resolveTheme, themeOfId } from '../prefs11.js';
 import { ALL_PAGES, navState, labelOf, DESTS } from '../nav10.js';
 import { tr } from '../i18n.js';
 
@@ -24,11 +24,14 @@ export function nextUp() {
 }
 
 export function cycleTheme() {
-  const order = TONES.map((t) => t[0]).filter((t) => t !== 'system');
-  const t0 = getState().settings.tone || 'dark'; const cur = t0 === 'sepia' ? 'light' : t0 === 'light' ? 'light' : 'dark';
-  const nxt = order[(order.indexOf(cur) + 1) % order.length];
-  update((s) => { s.settings.tone = nxt; s.settings.theme = themeOf(nxt); });
-  toast(`Mode: ${TONES.find((t) => t[0] === nxt)[1]}`);
+  // 11.0: D flips between your preferred dark and light theme (Settings → Appearance has all eight)
+  const cur = resolveTheme(getState().settings.tone);
+  let u = {}; try { u = JSON.parse(localStorage.getItem('sg-ui11') || '{}'); } catch (e) {}
+  const nxt = cur.light ? (u.lastDark || 'obsidian') : (u.lastLight || 'ivory');
+  if (cur.light) u.lastLight = cur.id; else u.lastDark = cur.id;
+  try { localStorage.setItem('sg-ui11', JSON.stringify(u)); } catch (e) {}
+  update((s) => { s.settings.tone = nxt; s.settings.theme = themeOfId(nxt); });
+  toast(`Theme: ${THEMES.find((t) => t.id === nxt).label}`);
 }
 
 function actions() {

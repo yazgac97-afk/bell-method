@@ -1,10 +1,12 @@
+import { bestModel, fastModel, getKey, openAiSettings, explainError, HEADERS } from '../ai11.js';
+import { copyText } from './More.jsx';
 import QuizRun from '../qa/QuizRun.jsx';
 // Generic book course: every card of a book in book order, grouped by part and chapter, taught through
 // our real-person clips (figüranlar). Used by the Pandora's Box and Ekman modules.
 // src format: "<Part>, Bölüm N — Chapter / Section" (or "Chapter: Section"); "<Part>, Giriş" etc. → chapter 0.
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { useStore, update } from '../store.js';
-import { Header, buzz } from '../components/ui.jsx';
+import { Header, Icon, buzz, toast } from '../components/ui.jsx';
 import { sfx } from '../components/fx.js';
 import { CARDS, QUIZ, SCEN, srsOf, isLearned, rate, saveTest, shuffle } from '../okuma.js';
 import { CLIPS } from '../videos.js';
@@ -67,12 +69,33 @@ export function CardClips({ card }) {
   );
 }
 
-function Learn({ ch, startAt, onExit }) {
+// 11.0 book workspace helpers: bookmarks, per-card notes and the last position per book
+// (additive store keys: bookmarks, cardNotes, bookPos).
+export const isMarked = (s, id) => (s.bookmarks || []).includes(id);
+export function toggleMark(id) { update((st) => { const b = st.bookmarks || []; st.bookmarks = b.includes(id) ? b.filter((x) => x !== id) : [...b, id]; }); }
+function CardTools({ c }) {
+  const s = useStore();
+  const note = (s.cardNotes || {})[c.id] || '';
+  const [open, setOpen] = useState(!!note);
+  useEffect(() => setOpen(!!note), [c.id]);
+  return (
+    <div class="bk-tools">
+      <div class="bk-row">
+        <button class={`btn ghost sm ${isMarked(s, c.id) ? 'on' : ''}`} aria-pressed={isMarked(s, c.id)} onClick={() => { toggleMark(c.id); toast(isMarked(s, c.id) ? 'Bookmark removed' : 'Bookmarked'); }}><Icon name="bookmark" size={14} /> {isMarked(s, c.id) ? 'Bookmarked' : 'Bookmark'}</button>
+        <button class="btn ghost sm" aria-expanded={open} onClick={() => setOpen(!open)}><Icon name="note" size={14} /> {note ? 'Note' : 'Add note'}</button>
+      </div>
+      {open && <textarea class="bk-note" rows="3" aria-label="Your note on this card" placeholder="Your note: an example you saw, a question, a link to another card…" value={note} onInput={(e) => { const v = e.currentTarget.value; update((st) => { st.cardNotes = { ...(st.cardNotes || {}), [c.id]: v }; if (!v) delete st.cardNotes[c.id]; }); }} />}
+    </div>
+  );
+}
+
+function Learn({ ch, startAt, onExit, book }) {
   const s = useStore();
   const [i, setI] = useState(startAt || 0);
   const [shown, setShown] = useState(false);
   const c = ch.cards[i];
   useEffect(() => setShown(false), [c.id]);
+  useEffect(() => { if (book) update((st) => { st.bookPos = { ...(st.bookPos || {}), [book]: { ch: ch.key, i, t: Date.now() } }; }); }, [c.id]);
   const r = srsOf(s, c.id);
   const go = (d) => setI((x) => Math.max(0, Math.min(ch.cards.length - 1, x + d)));
   const mark = (v) => { rate(c.id, v); buzz(8); if (i < ch.cards.length - 1) go(1); else onExit(); };
@@ -85,6 +108,7 @@ function Learn({ ch, startAt, onExit }) {
       <h3 class="hx-title">{c.title}{isLearned(r) && <span class="chip on" style={{ marginLeft: 8 }}>öğrenildi</span>}</h3>
       {vid && <CardClips card={c} />}
       <p class="hx-q">{c.front}</p>
+      <CardTools c={c} />
       {!shown && <button class="btn primary block" data-primary onClick={() => setShown(true)}>{vid ? 'Videoyu izledim — cevabı göster' : 'Cevabı göster'}</button>}
       {shown && <>
         <p class="hx-a">{c.back}</p>
@@ -109,19 +133,21 @@ function Quiz({ items, scope, onExit, n = 12 }) {
   return <QuizRun items={items} n={n} scope={scope} onExit={onExit} />;
 }
 
-function Chapter({ ch, qs, book, onBack }) {
+function Chapter({ ch, qs, book, onBack, jump }) {
   const s = useStore();
-  const [mode, setMode] = useState(null);
-  const [start, setStart] = useState(0);
+  const [mode, setMode] = useState(jump != null ? 'learn' : null);
+  const [start, setStart] = useState(jump || 0);
   const learned = ch.cards.filter((c) => isLearned(srsOf(s, c.id))).length;
   const vids = ch.cards.filter((c) => CLIPS_OF[c.id]).length;
-  if (mode === 'learn') return <Learn ch={ch} startAt={start} onExit={() => setMode(null)} />;
+  if (mode === 'learn') return <Learn ch={ch} startAt={start} book={book} onExit={() => setMode(null)} />;
   if (mode === 'quiz') return <Quiz items={qs} scope={book + ':' + ch.key} onExit={() => setMode(null)} />;
   const firstNew = Math.max(0, ch.cards.findIndex((c) => !isLearned(srsOf(s, c.id))));
   const row = (c) => (
     <button class="hx-row" onClick={() => { setStart(ch.cards.indexOf(c)); setMode('learn'); }}>
       <span class={`hx-dot ${isLearned(srsOf(s, c.id)) ? 'on' : srsOf(s, c.id) ? 'mid' : ''}`} />
       <span class="hx-row-t">{c.title}</span>
+      {isMarked(s, c.id) && <span class="bk-ic" title="Bookmarked"><Icon name="bookmark" size={14} label="Bookmarked" /></span>}
+      {(s.cardNotes || {})[c.id] && <span class="bk-ic" title="Has a note"><Icon name="note" size={14} label="Has a note" /></span>}
       {CLIPS_OF[c.id] && <span class="chip">▶ {CLIPS_OF[c.id].length}</span>}
     </button>
   );
@@ -243,12 +269,16 @@ export function pickCards(cards, q, k = 28) {
   return (scored.length ? scored.slice(0, k).map((x) => x[1]) : shuffle(cards).slice(0, 12));
 }
 export function AskAI({ cards, title }) {
-  const key = (() => { try { return localStorage.getItem(AI_KEY) || ''; } catch (e) { return ''; } })();
-  const [model, setModel] = useState('claude-sonnet-5-5');
+  const key = getKey();
+  const [model, setModel] = useState(bestModel());
   const [q, setQ] = useState('');
   const [chat, setChat] = useState([]);
   const [busy, setBusy] = useState(false);
-  if (!key) return <p class="small muted">AI için Claude API anahtarı gerekiyor. Anahtarı “Aa” dil aracına bir kez girdiysen burada da kullanılır (yalnızca bu cihazda saklanır).</p>;
+  if (!key) return (
+    <div class="sg-state"><Icon name="key" size={20} /><b>Add a Claude API key to ask the books</b>
+      <p>The key is stored only on this device and is never included in backups. Cards, tests and clips work without it.</p>
+      <div class="row"><button class="btn primary sm" onClick={openAiSettings}><Icon name="gear" size={14} /> Open AI settings</button></div></div>
+  );
   const ask = async () => {
     const text = q.trim(); if (!text || busy) return;
     const ctx = pickCards(cards, text + ' ' + chat.slice(-2).map((m) => m.text).join(' '));
@@ -256,21 +286,32 @@ export function AskAI({ cards, title }) {
     const msgs = [...chat.slice(-6).map((m) => ({ role: m.role, content: m.text })), { role: 'user', content: text }];
     setChat((c) => [...c, { role: 'user', text }]); setQ(''); setBusy(true);
     try {
-      const res = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST',
-        headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json', 'anthropic-dangerous-direct-browser-access': 'true' },
+      const res = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers: HEADERS(key),
         body: JSON.stringify({ model, max_tokens: 1800, system: sys, messages: msgs }) });
-      const j = await res.json();
-      const out = j.content ? j.content.map((b) => b.text || '').join('') : (j.error && j.error.message) || 'Cevap alınamadı.';
-      setChat((c) => [...c, { role: 'assistant', text: out, refs: ctx.slice(0, 6).map((c) => c.title) }]);
-      update((st) => { st.aiAsk = [...(st.aiAsk || []), { t: Date.now(), m: title, q: text }].slice(-300); });
-    } catch (e) { setChat((c) => [...c, { role: 'assistant', text: 'Bağlantı hatası: ' + e.message }]); }
+      const j = await res.json().catch(() => ({}));
+      if (res.ok && j.content) {
+        setChat((c) => [...c, { role: 'assistant', text: j.content.map((b) => b.text || '').join(''), refs: ctx.slice(0, 6).map((c) => c.title), q: text }]);
+        update((st) => { st.aiAsk = [...(st.aiAsk || []), { t: Date.now(), m: title, q: text }].slice(-300); });
+      } else setChat((c) => [...c, { role: 'assistant', text: explainError(res.status, j), err: true, q: text }]);
+    } catch (e) { setChat((c) => [...c, { role: 'assistant', text: explainError(0), err: true, q: text }]); }
     setBusy(false);
   };
   return (
     <div>
       <p class="small muted">Bu modüldeki her şey hakkında soru sor: kavramlar, tipler, ifadeler, “şu durumda ne yapmalıyım?”. AI yalnızca bu modülün kartlarına dayanır ve kaynağını gösterir.</p>
-      <div class="chip-row">{[['claude-sonnet-5-5', 'En iyi'], ['claude-haiku-5-5', 'Hızlı']].map(([m, l]) => <button class={`chip ${model === m ? 'on' : ''}`} onClick={() => setModel(m)}>{l}</button>)}</div>
-      {chat.map((m) => <div class={m.role === 'user' ? 'hx-q' : 'hx-a'} style={{ whiteSpace: 'pre-wrap' }}>{m.role === 'user' ? <b>{m.text}</b> : m.text}</div>)}
+      <div class="chip-row">{[[bestModel(), 'Best'], [fastModel(), 'Fast']].map(([m, l]) => <button class={`chip ${model === m ? 'on' : ''}`} aria-pressed={model === m} onClick={() => setModel(m)}>{l}</button>)}</div>
+      <p class="small muted ai-disclose"><Icon name="shield" size={14} /> Sent to Anthropic with your key: your question, the last 6 messages of this chat and up to 28 matching cards from this module.</p>
+      {chat.map((m) => (
+        <div class={`${m.role === 'user' ? 'hx-q' : 'hx-a'} ${m.err ? 'hx-err' : ''}`} style={{ whiteSpace: 'pre-wrap' }}>
+          {m.role === 'user' ? <b>{m.text}</b> : m.err ? <span><Icon name="alert" size={14} /> {m.text}</span> : <span data-notr>{m.text}</span>}
+          {m.role === 'assistant' && !m.err && (
+            <div class="hx-tools">
+              <button class="btn ghost sm" onClick={async () => toast((await copyText(m.text)) ? 'Copied' : 'Copy failed')}><Icon name="copy" size={14} /> Copy</button>
+              <button class="btn ghost sm" onClick={() => { update((st) => { st.journal = [...(st.journal || []), { id: Math.random().toString(36).slice(2, 10), t: new Date().toISOString(), text: `${title} · AI\nQ: ${m.q || ''}\n\n${m.text}` }]; }); toast('Saved to the journal'); }}><Icon name="notebook" size={14} /> Save to journal</button>
+            </div>
+          )}
+        </div>
+      ))}
       {busy && <p class="small muted">Düşünüyor…</p>}
       <textarea class="input" rows={3} value={q} placeholder="Örn: Playette ile ilk randevuda nereye gitmeliyim? / Duchenne gülümsemesini nasıl ayırırım?" onInput={(e) => setQ(e.currentTarget.value)} />
       <div class="btn-row">
@@ -292,6 +333,15 @@ export default function BookCourse({ book, title, intro, parts, extraTabs = [], 
   }, [book]);
   const [tab, setTab] = useState('ch');
   const [open, setOpen] = useState(null);
+  const [jump, setJump] = useState(null);
+  const [bq, setBq] = useState('');
+  const openAt = (ch, i) => { setJump(i); setOpen(ch); };
+  const chOf = (c) => chapters.find((x) => x.cards.includes(c));
+  const pos = (s.bookPos || {})[book];
+  const posCh = pos && chapters.find((x) => x.key === pos.ch);
+  const marks = cards.filter((c) => isMarked(s, c.id) || (s.cardNotes || {})[c.id]);
+  const bqq = bq.trim().toLocaleLowerCase('tr');
+  const hits = bqq.length > 1 ? cards.filter((c) => (c.title + ' ' + c.front + ' ' + c.back + ' ' + ((s.cardNotes || {})[c.id] || '')).toLocaleLowerCase('tr').includes(bqq)) : null;
   const learned = cards.filter((c) => isLearned(srsOf(s, c.id))).length;
   const vis = cards.filter((c) => CLIPS_OF[c.id]).length;
   const tabs = [['ch', 'Bölümler'], ['drill', 'Video drill'], ...extraTabs.map(([k, l]) => [k, l]), ['test', 'Kitap testi'], ['ai', 'AI’ye sor']];
@@ -300,10 +350,28 @@ export default function BookCourse({ book, title, intro, parts, extraTabs = [], 
     <div class="screen">
       <Header back title={title} kicker={`${cards.length} kart · ${learned} öğrenildi · ${vis} kavram videolu`} />
       {!open && <div class="chip-row">{tabs.map(([k, l]) => <button class={`chip ${tab === k ? 'on' : ''}`} onClick={() => setTab(k)}>{l}</button>)}</div>}
-      {tab === 'ch' && (open ? <Chapter ch={open} qs={qsOf(open)} book={book} onBack={() => setOpen(null)} /> : (
+      {tab === 'ch' && (open ? <Chapter key={open.key + ':' + jump} ch={open} qs={qsOf(open)} book={book} jump={jump} onBack={() => { setOpen(null); setJump(null); }} /> : (
         <div>
           {intro && <p class="small muted">{intro}</p>}
-          {chapters.map((ch) => {
+          <div class="bk-home">
+            <label class="ok-search bk-search"><Icon name="search" size={16} /><input type="search" aria-label="Search this book" placeholder="Search this book (cards and your notes)" value={bq} onInput={(e) => setBq(e.currentTarget.value)} /></label>
+            {posCh && !hits && <button class="continue" onClick={() => openAt(posCh, Math.min(pos.i, posCh.cards.length - 1))}><span class="c-l"><span class="c-k">Continue reading</span><span class="c-t">{`${posCh.ch ? posCh.ch + ' · ' : ''}${posCh.title} · ${Math.min(pos.i, posCh.cards.length - 1) + 1}/${posCh.cards.length}`}</span></span><span class="c-go"><Icon name="chevron" size={22} /></span></button>}
+          </div>
+          {hits && (
+            <div class="bk-hits">
+              <p class="small muted">{`${hits.length} cards match`}</p>
+              {hits.slice(0, 80).map((c) => { const ch = chOf(c); return <button class="hx-row" onClick={() => openAt(ch, ch.cards.indexOf(c))}><span class={`hx-dot ${isLearned(srsOf(s, c.id)) ? 'on' : srsOf(s, c.id) ? 'mid' : ''}`} /><span class="hx-row-t">{c.title}<small class="muted"> · {ch.ch ? `${ch.ch}. ` : ''}{ch.title}</small></span></button>; })}
+              {hits.length > 80 && <p class="small muted">{`Showing the first 80 of ${hits.length}. Add a word to narrow the search.`}</p>}
+            </div>
+          )}
+          {!hits && marks.length > 0 && (
+            <details class="bk-marks" open>
+              <summary><b>{`Bookmarks & notes (${marks.length})`}</b></summary>
+              {marks.map((c) => { const ch = chOf(c); return <button class="hx-row" onClick={() => openAt(ch, ch.cards.indexOf(c))}><Icon name={isMarked(s, c.id) ? 'bookmark' : 'note'} size={14} /><span class="hx-row-t">{c.title}{(s.cardNotes || {})[c.id] && <small class="muted"> · {(s.cardNotes || {})[c.id].slice(0, 80)}</small>}</span></button>; })}
+            </details>
+          )}
+          {!hits && <h4 class="sr-h">Contents</h4>}
+          {!hits && chapters.map((ch) => {
             const l = ch.cards.filter((c) => isLearned(srsOf(s, c.id))).length;
             const v = ch.cards.filter((c) => CLIPS_OF[c.id]).length;
             const head = parts && parts.length > 1 && ch.part !== lastPart ? <h4 class="sr-h hx-part">{ch.part}</h4> : null;

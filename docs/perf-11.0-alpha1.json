@@ -1,0 +1,34 @@
+{
+ "tag": "p11",
+ "bundle_kb": 4794,
+ "load_ms_median": 336,
+ "nav_ms_median": 64,
+ "nav_ms_p90": 99,
+ "nav_slowest": [
+  [
+   "photos",
+   143
+  ],
+  [
+   "bayes",
+   142
+  ],
+  [
+   "today",
+   137
+  ],
+  [
+   "videos",
+   114
+  ],
+  [
+   "calib/stats",
+   99
+  ]
+ ],
+ "dom_nodes_videos": 3232,
+ "dom_nodes_photos": 2167,
+ "videos_scroll_fps": 61,
+ "search_type_ms": 75,
+ "js_heap_mb": 16
+}

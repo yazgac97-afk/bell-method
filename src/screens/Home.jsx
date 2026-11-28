@@ -78,7 +78,7 @@ function Dash({ s, xp, rank, st }) {
             <div><b>{lab(s).best || 0}</b><span>Rekor</span></div>
           </div>
         </div>
-        <button class="dh-r" onClick={() => go('/lab/tree')} aria-label="Yetenek ağacı"><Radar data={br.map((b) => ({ ...b, short: b.name.split(' ')[0] }))} size={230} /></button>
+        <button class="dh-r" onClick={() => go("/lab/tree")} title="Skill tree"><Radar data={br.map((b) => ({ ...b, short: b.name.split(' ')[0] }))} size={230} /></button>
       </div>
       <div class="lab-grid">
         <button class="mission m-case" onClick={() => go('/lab/case/' + nc.id)}>
@@ -169,7 +169,7 @@ export default function Home() {
         <div class="today-date">Day {pos.n} · {fmtDate(dateForDay(s.settings.startDate, pos.week, pos.n))}</div>
         <h2 class="today-title">{day.title}</h2>
         <p class="today-task clamp2">{day.assignment}</p>
-        <div class="seg-rail" aria-label={`${done} of ${total} required done`}>
+        <div class="seg-rail" role="img" aria-label={`${done} of ${total} required done`}>
           {Array.from({ length: total }, (_, i) => <i class={i < done ? 'on' : ''} />)}
         </div>
         <div class="rail-cap"><span>{done}/{total} required</span><span>{exDone}/{exList.length} extras · {woDone}/3 gym</span></div>

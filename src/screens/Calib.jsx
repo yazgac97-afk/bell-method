@@ -1,12 +1,16 @@
 // 11 Prediction & Calibration — queue, due list, resolution workflow, Brier, Murphy decomposition, reliability diagram.
 import { useState } from 'preact/hooks';
 import { useStore, update, uid, allReads, addDays, todayISO, getState } from '../store.js';
-import { Header, go, toast } from '../components/ui.jsx';
-import { openPredictions, duePredictions, decompose, confidenceGap, multiReads, validatePrediction, brierBinary, brierMulti } from '../calib.js';
+import { Header, go, toast, Icon } from '../components/ui.jsx';
+import { Tex } from '../components/Tex.jsx';
+import { exportText } from '../exportfile.js';
+import { openPredictions, duePredictions, decompose, confidenceGap, multiReads, validatePrediction, brierBinary, brierMulti, vagueness, brierTrend, predictionsCSV } from '../calib.js';
 
 function resolve(id, patch) {
   update((st) => { const p = st.predictions.find((x) => x.id === id); Object.assign(p, patch, { resolvedAt: new Date().toISOString() }); });
 }
+
+const overdue = (d, today) => Math.round((Date.parse(today) - Date.parse(d)) / 864e5);
 
 function Item({ p, today }) {
   const [note, setNote] = useState(p.resolution || '');
@@ -18,8 +22,11 @@ function Item({ p, today }) {
     <div class={`pq-item ${due ? 'due' : ''}`}>
       <div>
         <div>{p.text}</div>
-        {p.outcomeDef && <div class="small muted">YES means: {p.outcomeDef}</div>}
-        <div class="meta">made {String(p.made || '').slice(0, 10)} · resolve by {p.resolveBy || '—'}{p.source ? ` · source: ${p.source}` : ''}{due ? ' · DUE' : ''}</div>
+        {p.outcomeDef && <div class="small muted"><span>YES means:</span> {p.outcomeDef}</div>}
+        <div class="meta"><span>made</span> {String(p.made || '').slice(0, 10)} · <span>resolve by</span> {p.resolveBy || '—'}{p.source ? <> · <span>source:</span> {p.source}</> : ''}</div>
+        {due && <span class="sg-badge warn">{overdue(p.resolveBy, today) > 0 ? `Overdue ${overdue(p.resolveBy, today)} d` : 'Due today'}</span>}
+        {!resolved && !due && p.resolveBy && <span class="sg-badge">{`In ${-overdue(p.resolveBy, today)} d`}</span>}
+        {resolved && <span class={`sg-badge ${p.void ? '' : 'ok'}`}>{p.void ? 'Void' : 'Resolved'}</span>}
       </div>
       <div class="prob-pill">{multi ? `${p.options.length} outcomes` : `${p.p}%`}</div>
       {multi && <div class="small" style={{ gridColumn: '1 / -1' }}>{p.options.map((o, k) => <span style={{ marginRight: 10 }} class={p.outcomeIdx === k ? 'brass' : ''}>{o.label} {p.probs[k] != null ? Math.round(p.probs[k] * 100) : '?'}%</span>)}</div>}
@@ -39,24 +46,44 @@ function Item({ p, today }) {
   );
 }
 
+async function exportPreds(kind) {
+  const preds = getState().predictions || [];
+  const day = todayISO();
+  const r = kind === 'csv' ? await exportText(`SherlockGym-predictions-${day}.csv`, predictionsCSV(preds), 'text/csv') : await exportText(`SherlockGym-predictions-${day}.json`, JSON.stringify(preds, null, 1), 'application/json');
+  toast(r === 'file' ? 'Export saved to Downloads' : r === 'copied' ? 'Export copied to the clipboard' : 'Export failed');
+}
+
 function Queue() {
   const s = useStore();
   const today = todayISO();
-  const due = duePredictions(s, today), open = openPredictions(s).filter((p) => !due.includes(p));
-  const done = (s.predictions || []).filter((p) => !openPredictions(s).includes(p)).slice(-30).reverse();
+  const [tab, setTab] = useState('due');
+  const [q, setQ] = useState('');
+  const all = s.predictions || [];
+  const openAll = openPredictions(s);
+  const due = duePredictions(s, today), open = openAll.filter((p) => !due.includes(p));
+  const resolved = all.filter((p) => !openAll.includes(p) && !p.void).slice().reverse();
+  const voided = all.filter((p) => p.void).slice().reverse();
+  const lists = { due, open, resolved, void: voided };
+  const match = (p) => !q || `${p.text} ${p.outcomeDef || ''} ${p.resolution || ''}`.toLowerCase().includes(q.toLowerCase());
+  const cur = (lists[tab] || []).filter(match);
+  const EMPTY = { due: 'Nothing is due. Open predictions appear here on their resolution date.', open: 'No open predictions. Make one about something you will be able to check.', resolved: 'Nothing resolved yet. Resolve due predictions to see your calibration.', void: 'No void predictions.' };
   return (
     <div>
-      <div style={{ display: 'flex', gap: 6, marginBottom: 10 }}>
-        <button class="btn primary" data-primary onClick={() => go('/calib/new')}>New prediction</button>
-        <button class="btn ghost" onClick={() => go('/calib/stats')}>Calibration</button>
+      <div class="pq-tools">
+        <button class="btn primary" data-primary onClick={() => go('/calib/new')}><Icon name="plus" size={16} /> New prediction</button>
+        <button class="btn ghost" onClick={() => go('/calib/stats')}><Icon name="trend" size={16} /> Calibration</button>
+        <span class="grow" />
+        <button class="btn ghost sm" disabled={!all.length} onClick={() => exportPreds('csv')}><Icon name="download" size={14} /> CSV</button>
+        <button class="btn ghost sm" disabled={!all.length} onClick={() => exportPreds('json')}><Icon name="download" size={14} /> JSON</button>
       </div>
-      <h3 class="kicker brass">Due ({due.length})</h3>
-      {due.map((p) => <Item p={p} today={today} />)}
-      {!due.length && <p class="small muted">Nothing due.</p>}
-      <h3 class="kicker brass">Open ({open.length})</h3>
-      {open.map((p) => <Item p={p} today={today} />)}
-      <h3 class="kicker brass">Resolved (last 30)</h3>
-      {done.map((p) => <Item p={p} today={today} />)}
+      <div class="tabs pq-tabs" role="tablist" aria-label="Prediction states">
+        {[['due', 'Due'], ['open', 'Open'], ['resolved', 'Resolved'], ['void', 'Void']].map(([k, l]) => (
+          <button role="tab" aria-selected={tab === k} class={`tab ${tab === k ? 'on' : ''}`} onClick={() => setTab(k)}>{l} <span class="tab-n">{lists[k].length}</span></button>
+        ))}
+      </div>
+      {all.length > 6 && <input class="pq-search" type="search" aria-label="Search predictions" placeholder="Search predictions" value={q} onInput={(e) => setQ(e.currentTarget.value)} />}
+      {cur.map((p) => <Item p={p} today={today} />)}
+      {!cur.length && <div class="sg-state"><Icon name="info" size={18} /><p>{q ? 'No prediction matches the search.' : EMPTY[tab]}</p>{tab === 'open' && !q && <button class="btn sm" onClick={() => go('/calib/new')}>New prediction</button>}</div>}
     </div>
   );
 }
@@ -66,6 +93,7 @@ function NewPrediction() {
   const [d, setD] = useState({ kind: 'binary', text: '', outcomeDef: '', p: 60, resolveBy: addDays(today, 7), context: '', evidence: '', alts: '', source: '', notes: '', options: [{ label: '', p: 50 }, { label: '', p: 50 }] });
   const set = (k, v) => setD({ ...d, [k]: v });
   const errs = validatePrediction(d);
+  const vg = vagueness(d);
   const save = () => {
     if (errs.length) return toast(errs[0]);
     update((st) => {
@@ -85,7 +113,7 @@ function NewPrediction() {
       <label class="lbl">Outcome definition — what exactly counts as YES?</label>
       <textarea rows="2" aria-label="Outcome definition" value={d.outcomeDef} placeholder="e.g. Everyone is in the room and talking business by 10:05 by my phone clock" onInput={(e) => set('outcomeDef', e.currentTarget.value)} />
       {d.kind === 'binary' ? (
-        <div class="bx-row"><span>Probability</span><input type="range" aria-label="Probability" min="1" max="99" value={d.p} onInput={(e) => set('p', +e.currentTarget.value)} /><output>{d.p}%</output></div>
+        <div class="bx-row bx11"><label for="np-p">Probability</label><input type="range" aria-label="Probability" min="1" max="99" value={d.p} onInput={(e) => set('p', +e.currentTarget.value)} /><span class="bx-num"><input id="np-p" type="number" min="1" max="99" value={d.p} onInput={(e) => { const v = Math.round(+e.currentTarget.value); if (v >= 1 && v <= 99) set('p', v); }} /><span>%</span></span></div>
       ) : (
         <div>
           {d.options.map((o, i) => (
@@ -107,6 +135,17 @@ function NewPrediction() {
       <textarea rows="2" aria-label="Alternative explanations" value={d.alts} onInput={(e) => set('alts', e.currentTarget.value)} />
       <label class="lbl">Resolution source (how you will check)</label>
       <input aria-label="Resolution source" value={d.source} onInput={(e) => set('source', e.currentTarget.value)} />
+      {(d.text.trim().length > 7 || d.outcomeDef.trim().length > 7) && vg.vague && (
+        <div class="sg-state warn vague-warn" role="status">
+          <Icon name="alert" size={18} />
+          <div>
+            <b>This may be hard to judge later.</b>
+            {vg.words.length > 0 && <p class="small" data-notr>{(getState().settings.lang === 'tr' ? 'Belirsiz sözcükler: ' : 'Vague words: ') + vg.words.map((w) => `“${w}”`).join(', ')}</p>}
+            {vg.measurable === false && <p class="small">The outcome definition has no number, time or threshold. Say exactly what you will check and when.</p>}
+            <p class="small muted">You can still save it; vague predictions make your calibration less informative.</p>
+          </div>
+        </div>
+      )}
       {errs.length > 0 && <p class="small" style={{ color: 'var(--red)' }}>{errs[0]}</p>}
       <button class="btn primary block" data-primary disabled={errs.length > 0} onClick={save}>Save prediction</button>
     </div>
@@ -129,12 +168,35 @@ function Reliability({ table }) {
   );
 }
 
+function TrendChart({ pts }) {
+  const W = 560, H = 190, pl = 40, pr = 12, pt = 12, pb = 26;
+  const top = Math.max(0.3, ...pts.map((p) => p.rolling), ...pts.map((p) => p.cumulative));
+  const X = (i) => pl + ((i - 1) / Math.max(1, pts.length - 1)) * (W - pl - pr);
+  const Y = (v) => pt + (1 - v / top) * (H - pt - pb);
+  const line = (k) => pts.map((p, j) => `${j ? 'L' : 'M'}${X(p.i).toFixed(1)},${Y(p[k]).toFixed(1)}`).join(' ');
+  const last = pts[pts.length - 1];
+  return (
+    <figure class="seqchart">
+      <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={`Brier over ${pts.length} resolved predictions: cumulative ${last.cumulative.toFixed(3)}, last 10 ${last.rolling.toFixed(3)}`}>
+        {[0, 0.1, 0.2, 0.25, top].filter((g, k, a) => g <= top && a.indexOf(g) === k).map((g) => <g><line x1={pl} x2={W - pr} y1={Y(g)} y2={Y(g)} class={`sc-grid ${g === 0.25 ? 'ref' : ''}`} /><text x={pl - 6} y={Y(g) + 4} class="sc-ax" text-anchor="end">{g.toFixed(2)}</text></g>)}
+        <text x={W - pr} y={Y(0.25) - 4} class="sc-ax" text-anchor="end">0.25 = 50% guess</text>
+        <path d={line('cumulative')} class="sc-truth" />
+        <path d={line('rolling')} class="sc-mine" />
+        <text x={pl} y={H - 6} class="sc-ax">{pts[0].t}</text><text x={W - pr} y={H - 6} class="sc-ax" text-anchor="end">{last.t}</text>
+      </svg>
+      <figcaption class="legend small"><span><i class="lg-truth" />Cumulative Brier</span><span><i class="lg-mine" />Last 10</span><span class="muted">Lower is better</span></figcaption>
+    </figure>
+  );
+}
+
 function Stats() {
   const s = useStore();
   const reads = allReads(s);
   const dc = decompose(reads);
   const gap = confidenceGap(reads);
   const mr = multiReads(s);
+  const tr3 = getState().settings.lang === 'tr' ? ['güvenilirlik', 'ayırma gücü', 'belirsizlik'] : ['reliability', 'resolution', 'uncertainty'];
+  const trend = brierTrend(s.predictions || [], 10);
   return (
     <div>
       {!dc ? <p class="muted">No resolved predictions yet. Make a few, resolve them when due, and your calibration appears here.</p> : (
@@ -146,8 +208,13 @@ function Stats() {
           </div>
           <Reliability table={dc.table} />
           <p class="small muted" style={{ textAlign: 'center' }}>Dots on the dashed line = perfectly calibrated. Above the line: things happened more often than you said.</p>
+          <h3 class="kicker brass">Calibration over time</h3>
+          {trend.length >= 3 ? <TrendChart pts={trend} /> : <p class="small muted">{`Resolve at least 3 yes/no predictions to see a trend (now ${trend.length}).`}</p>}
           <h3 class="kicker brass">Murphy decomposition</h3>
-          <div class="formula" data-notr>{`${getState().settings.lang === 'tr' ? 'Brier ≈ güvenilirlik − ayırma gücü + belirsizlik' : 'Brier ≈ reliability − resolution + uncertainty'}\n${dc.brier.toFixed(3)} ≈ ${dc.reliability.toFixed(3)} − ${dc.resolution.toFixed(3)} + ${dc.uncertainty.toFixed(3)}`}</div>
+          <div class="formula tex-f">
+            <Tex block tex={`\\mathrm{BS}=\\tfrac{1}{N}\\sum_{i=1}^{N}(p_i-o_i)^2\\;\\approx\\;\\underbrace{${dc.reliability.toFixed(3)}}_{\\text{${tr3[0]}}}-\\underbrace{${dc.resolution.toFixed(3)}}_{\\text{${tr3[1]}}}+\\underbrace{${dc.uncertainty.toFixed(3)}}_{\\text{${tr3[2]}}}`} />
+            <Tex block tex={`\\mathrm{BS}=${dc.brier.toFixed(3)}`} />
+          </div>
           <p class="small">Reliability (want low): how far your stated numbers sit from what happened. Resolution (want high): how well your numbers separate events that happen from those that do not. Uncertainty: fixed by how unpredictable the questions were. Values use 10% bins, so the identity holds approximately.</p>
           <h3 class="kicker brass">Confidence vs accuracy</h3>
           <p>{gap.gap == null ? gap.verdict : <>When you lean one way you claim <b>{Math.round(gap.conf * 100)}%</b> and are right <b>{Math.round(gap.acc * 100)}%</b> of the time ({gap.n} reads): {gap.verdict}.</>}</p>

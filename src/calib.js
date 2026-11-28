@@ -63,3 +63,46 @@ export function validatePrediction(d) {
   } else if (!(d.p > 0 && d.p < 100)) errs.push('Probability must be between 1% and 99%.');
   return errs;
 }
+
+// 11.0: vagueness check (non-blocking). Flags words that make an outcome hard to judge
+// later and an outcome definition with nothing measurable (no number, time or count).
+const VAGUE_EN = ['soon', 'maybe', 'probably', 'possibly', 'some', 'several', 'a lot', 'lots', 'good', 'bad', 'better', 'worse', 'significant', 'significantly', 'likely', 'kind of', 'sort of', 'things', 'stuff', 'eventually', 'often', 'many', 'few', 'nice', 'happy', 'successful', 'big', 'large', 'small', 'mostly', 'fairly', 'quite', 'improve', 'improves'];
+const VAGUE_TR = ['yakında', 'belki', 'muhtemelen', 'biraz', 'bazı', 'birkaç', 'çok', 'iyi', 'kötü', 'daha iyi', 'önemli', 'galiba', 'sanırım', 'bir şeyler', 'genelde', 'sık sık', 'büyük', 'küçük', 'başarılı', 'epey', 'oldukça', 'gibi'];
+export function vagueness(d) {
+  const txt = `${d.text || ''} ${d.outcomeDef || ''}`.toLocaleLowerCase('tr');
+  const words = [];
+  for (const w of [...VAGUE_EN, ...VAGUE_TR]) {
+    const re = new RegExp(`(^|[^\\p{L}])${w.replace(/ /g, '\\s+')}(?=$|[^\\p{L}])`, 'u');
+    if (re.test(txt) && !words.includes(w)) words.push(w);
+  }
+  const def = (d.outcomeDef || '').trim();
+  const measurable = /\d/.test(def) || /\b(by|before|after|at least|at most|more than|less than|exactly|until)\b/i.test(def) || /(en az|en fazla|daha fazla|daha az|tam olarak|önce|sonra|kadar|saat|gün|hafta)/i.test(def);
+  return { words, measurable: def.length === 0 ? null : measurable, vague: words.length > 0 || (def.length > 0 && !measurable) };
+}
+
+// 11.0: calibration over time — resolved binary predictions in resolution order with a
+// rolling-window Brier (default 10) and the cumulative Brier up to each point.
+export function brierTrend(preds, win = 10) {
+  const rs = (preds || []).filter((p) => !p.void && p.kind !== 'multi' && (p.outcome === 0 || p.outcome === 1) && p.p > 0 && p.p < 100)
+    .map((p) => ({ t: p.resolvedAt || p.resolveBy || p.made || '', b: brierBinary(p.p / 100, p.outcome) }))
+    .sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0));
+  let sum = 0;
+  return rs.map((r, i) => {
+    sum += r.b;
+    const w = rs.slice(Math.max(0, i - win + 1), i + 1);
+    return { i: i + 1, t: String(r.t).slice(0, 10), b: r.b, cumulative: sum / (i + 1), rolling: w.reduce((a, x) => a + x.b, 0) / w.length, full: w.length === win };
+  });
+}
+
+// 11.0: CSV export of predictions (one row per prediction; multi-outcome probabilities joined).
+export function predictionsCSV(preds) {
+  const q = (v) => { const s = v == null ? '' : String(v); return /[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  const head = ['id', 'kind', 'question', 'outcome_definition', 'probability', 'options', 'made', 'resolve_by', 'resolved_at', 'outcome', 'void', 'brier', 'resolution_note', 'evidence', 'alternatives', 'source'];
+  const rows = (preds || []).map((p) => {
+    const multi = p.kind === 'multi';
+    const out = p.void ? '' : multi ? (p.outcomeIdx != null ? (p.options[p.outcomeIdx] || {}).label : '') : p.outcome === 1 ? 'YES' : p.outcome === 0 ? 'NO' : '';
+    const br = p.void ? '' : multi ? (p.outcomeIdx != null ? brierMulti(p.probs, p.outcomeIdx).toFixed(4) : '') : (p.outcome === 0 || p.outcome === 1) ? brierBinary(p.p / 100, p.outcome).toFixed(4) : '';
+    return [p.id, multi ? 'multi' : 'binary', p.text, p.outcomeDef, multi ? '' : p.p, multi ? (p.options || []).map((o, k) => `${o.label}=${Math.round((p.probs[k] || 0) * 100)}%`).join(' | ') : '', p.made, p.resolveBy, p.resolvedAt, out, p.void ? 'yes' : '', br, p.resolution, p.evidence, p.alts, p.source].map(q).join(',');
+  });
+  return [head.join(','), ...rows].join('\n');
+}

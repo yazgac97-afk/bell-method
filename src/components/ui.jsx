@@ -1,3 +1,4 @@
+import * as L from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
 import { sfx } from './fx.js';
@@ -6,133 +7,29 @@ export function go(path) {
   location.hash = path;
 }
 
-export function Icon({ name, size = 20 }) {
-  const p = {
-    width: size,
-    height: size,
-    viewBox: '0 0 24 24',
-    fill: 'none',
-    stroke: 'currentColor',
-    'stroke-width': 1.7,
-    'stroke-linecap': 'round',
-    'stroke-linejoin': 'round',
-  };
-  const paths = {
-    lens: (
-      <>
-        <circle cx="10" cy="10" r="6" />
-        <path d="M14.5 14.5 20 20" />
-      </>
-    ),
-    frame: (
-      <>
-        <rect x="3.5" y="4.5" width="17" height="15" rx="1.5" />
-        <path d="m6.5 16 4-4.5 3 3 2-2 2.5 3.5" />
-        <circle cx="9" cy="8.5" r="1.2" />
-      </>
-    ),
-    person: (
-      <>
-        <circle cx="12" cy="8" r="3.5" />
-        <path d="M5 20c1-3.6 3.8-5.5 7-5.5s6 1.9 7 5.5" />
-      </>
-    ),
-    target: (
-      <>
-        <circle cx="12" cy="12" r="8" />
-        <circle cx="12" cy="12" r="4.5" />
-        <circle cx="12" cy="12" r="1" />
-      </>
-    ),
-    moon: <path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5Z" />,
-    home: (
-      <>
-        <path d="M4 10.5 12 4l8 6.5" />
-        <path d="M6 9.5V20h12V9.5" />
-      </>
-    ),
-    calendar: (
-      <>
-        <rect x="4" y="5" width="16" height="15" rx="2" />
-        <path d="M4 10h16M9 3v4M15 3v4" />
-      </>
-    ),
-    book: (
-      <>
-        <path d="M5 4.5h10a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3Z" />
-        <path d="M5 17a3 3 0 0 1 3-3h10" />
-      </>
-    ),
-    chart: (
-      <>
-        <path d="M4 20h16" />
-        <path d="M7 16v-5M12 16V7M17 16v-8" />
-      </>
-    ),
-    gear: (
-      <>
-        <circle cx="12" cy="12" r="3" />
-        <path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8" />
-      </>
-    ),
-    back: <path d="M15 5 8 12l7 7" />,
-    check: <path d="m5 12.5 4.5 4.5L19 7.5" />,
-    eye: <><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" /><circle cx="12" cy="12" r="3" /></>,
-    plus: <path d="M12 5v14M5 12h14" />,
-    x: <path d="M6 6l12 12M18 6 6 18" />,
-    chevron: <path d="m9 5 7 7-7 7" />,
-    play: <path d="M8 5.5v13l10-6.5Z" />,
-    pause: <path d="M8 5v14M16 5v14" />,
-    list: <path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" />,
-    flame: <path d="M12 21c4 0 6.5-2.6 6.5-6.2 0-3.6-2.8-5.5-3.9-8.8-.6 1.8-1.6 3-3 3.6.3-2.6-.7-4.9-2.6-6.6.2 3.2-3.5 5.6-3.5 10.3C5.5 17.9 8 21 12 21Z" />,
-    bolt: <path d="M13 3 5 14h6l-1 7 8-11h-6Z" />,
-    sun: (
-      <>
-        <circle cx="12" cy="12" r="4" />
-        <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" />
-      </>
-    ),
-    gym: (
-      <>
-        <path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11" />
-      </>
-    ),
-    search: (
-      <>
-        <circle cx="11" cy="11" r="6.5" />
-        <path d="m16 16 4.5 4.5" />
-      </>
-    ),
-    download: <path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" />,
-    folder: <path d="M3.5 7.5A1.5 1.5 0 0 1 5 6h4l2 2h8a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5Z" />,
-    trend: <><path d="M4 18 10 12l4 4 6-8" /><path d="M15 8h5v5" /></>,
-    spark: <><path d="M12 3.5 13.8 10.2 20.5 12 13.8 13.8 12 20.5 10.2 13.8 3.5 12 10.2 10.2Z" /></>,
-    menu: <path d="M4 7h16M4 12h16M4 17h16" />,
-    forward: <path d="m9 5 7 7-7 7" />,
-    star: <path d="m12 4 2.5 5.1 5.6.8-4 3.9.9 5.6L12 16.8l-5 2.6.9-5.6-4-3.9 5.6-.8Z" />,
-    starOn: <path fill="currentColor" d="m12 4 2.5 5.1 5.6.8-4 3.9.9 5.6L12 16.8l-5 2.6.9-5.6-4-3.9 5.6-.8Z" />,
-    panel: <><rect x="3.5" y="4.5" width="17" height="15" rx="2" /><path d="M9 4.5v15" /></>,
-    grid: <><rect x="4" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" /></>,
-    focus: <path d="M4 9V5.5A1.5 1.5 0 0 1 5.5 4H9M15 4h3.5A1.5 1.5 0 0 1 20 5.5V9M20 15v3.5a1.5 1.5 0 0 1-1.5 1.5H15M9 20H5.5A1.5 1.5 0 0 1 4 18.5V15" />,
-    globe: <><circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5Z" /></>,
-    zoomIn: <><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5M8.5 11h5M11 8.5v5" /></>,
-    zoomOut: <><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5M8.5 11h5" /></>,
-    fit: <><rect x="4" y="4" width="16" height="16" rx="2" /><path d="M9 9h6v6H9z" /></>,
-    reset: <><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3" /><path d="M4.5 4.5v4h4" /></>,
-    edit: <><path d="M5 19h4L19 9l-4-4L5 15Z" /><path d="m13.5 6.5 4 4" /></>,
-    trash: <><path d="M5 7h14M10 7V4.5h4V7M7 7l1 12.5h8L17 7" /></>,
-    undo: <><path d="M9 7 4.5 11.5 9 16" /><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-3" /></>,
-    pin: <><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.3" /></>,
-    expand: <path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" />,
-
-    link: (
-      <>
-        <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" />
-        <path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" />
-      </>
-    ),
-  };
-  return <svg {...p}>{paths[name] || null}</svg>;
+// 11.0: one icon family (Lucide, ISC licence) behind the original <Icon name> API.
+const ICONS = {
+  lens: L.Search, frame: L.Images, person: L.Users, target: L.Sigma, moon: L.Moon, home: L.LayoutDashboard,
+  calendar: L.CalendarDays, book: L.LibraryBig, chart: L.ChartLine, gear: L.Settings, back: L.ArrowLeft, check: L.Check,
+  eye: L.Eye, plus: L.Plus, x: L.X, chevron: L.ChevronRight, play: L.Play, pause: L.Pause, list: L.List, flame: L.Flame,
+  bolt: L.Zap, sun: L.Sun, gym: L.ScanEye, search: L.Search, download: L.Download, folder: L.FolderSearch,
+  trend: L.ChartNoAxesCombined, spark: L.Bot, menu: L.Menu, forward: L.ArrowRight, star: L.Star, starOn: L.Star,
+  panel: L.PanelLeft, grid: L.LayoutGrid, focus: L.Focus, globe: L.Globe, zoomIn: L.ZoomIn, zoomOut: L.ZoomOut,
+  fit: L.Maximize, reset: L.RotateCcw, edit: L.Pencil, trash: L.Trash2, undo: L.Undo2, redo: L.Redo2, pin: L.Pin,
+  expand: L.Expand, link: L.Link, notebook: L.NotebookPen, journal: L.BookOpen, logs: L.ScrollText, keyboard: L.Keyboard,
+  help: L.CircleHelp, sigma: L.Sigma, users: L.Users, history: L.History, panelRight: L.PanelRight, palette: L.Palette,
+  sliders: L.SlidersHorizontal, wifiOff: L.WifiOff, refresh: L.RefreshCw, alert: L.TriangleAlert, info: L.Info,
+  clock: L.Clock, trophy: L.Trophy, tree: L.Network, unpin: L.PinOff, grip: L.GripVertical, video: L.Video,
+  image: L.Image, copy: L.Copy, save: L.Save, send: L.Send, square: L.Square, down: L.ChevronDown, left: L.ChevronLeft,
+  ok: L.CircleCheck, bad: L.CircleX, lock: L.Lock, type: L.Type, bookmark: L.Bookmark, lab: L.FlaskConical,
+  brain: L.Brain, timer: L.Timer, shield: L.Shield, key: L.KeyRound, images: L.Images, cases: L.FolderSearch,
+  stepBack: L.StepBack, stepFwd: L.StepForward, rotate: L.RotateCcw, maximize: L.Maximize2, columns: L.Columns2, move: L.Move, filter: L.Filter, sort: L.ArrowUpDown, note: L.StickyNote,
+  shuffle: L.Shuffle, bayes: L.Sigma, calib: L.ChartNoAxesCombined, ai: L.Bot, library: L.LibraryBig, progress: L.ChartLine,
+};
+export function Icon({ name, size = 20, label }) {
+  const C = ICONS[name];
+  if (!C) return <svg width={size} height={size} aria-hidden="true" />;
+  return <C size={size} strokeWidth={1.75} aria-hidden={label ? undefined : 'true'} aria-label={label} fill={name === 'starOn' ? 'currentColor' : 'none'} />;
 }
 
 export function Header({ title, kicker, back, actions }) {

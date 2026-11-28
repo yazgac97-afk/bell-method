@@ -313,29 +313,61 @@ export default function Studio({ a }) {
   const hist = s.studio || [];
   const w = WORKS.find((x) => x.key === a);
   if (w) return <div class="screen st-screen"><Session w={w} /></div>;
-  const last = (k) => hist.filter((h) => h.key === k).slice(-1)[0];
+  const [cmp, setCmp] = useState(null);
+  const sessionsOf = (k) => hist.filter((h) => h.key === k);
+  const ratio = (h) => (h.total ? h.caught.length / h.total : 0);
+  const details = (h) => h.facts.filter((f) => f.kind === 'fact').length + h.pins.length;
   return (
     <div class="screen">
       <Header back title="Art Observation Studio" kicker="7-phase session" />
       <p class="small muted">Observe → record → reconstruct from memory → interpret with probabilities → verify against museum notes → compare → reflect. Scores are your own count of sourced museum points you noticed.</p>
-      {hist.length > 0 && (
-        <section class="widget" style={{ marginBottom: 12 }}>
-          <div class="widget-h"><h3>Your sessions ({hist.length})</h3></div>
-          {hist.slice(-6).reverse().map((h) => <p class="small" style={{ margin: '3px 0' }}><span class="mono muted">{h.t.slice(0, 10)}</span> · {h.title} · {h.caught.length}/{h.total} caught · {h.facts.filter((f) => f.kind === 'fact').length + h.pins.length} details · {h.recalled} recalled</p>)}
-        </section>
-      )}
-      <div style={{ display: 'grid', gap: 8, gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))' }}>
+      <div class="st-gallery">
         {WORKS.map((x) => {
-          const l = last(x.key);
+          const ss = sessionsOf(x.key), l = ss[ss.length - 1];
           return (
-            <button class="plan-row" style={{ border: 0, textAlign: 'left', cursor: 'pointer', color: 'inherit', alignItems: 'flex-start', flexDirection: 'column' }} onClick={() => go('/studio/' + x.key)}>
-              <b>{x.painting.title}</b>
-              <span class="tag">{x.painting.artist} · {x.painting.year}</span>
-              <span class="small muted">{l ? `last: ${l.caught.length}/${l.total} caught` : `${x.notes.points.length} museum points`}</span>
-            </button>
+            <article class="st-card">
+              <button class="st-thumb" onClick={() => go('/studio/' + x.key)} aria-label={`Start a session: ${x.painting.title}`}>
+                <img src={paintingUrl(x.painting)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+                <span class="st-thumb-ph" aria-hidden="true"><Icon name="image" size={28} /></span>
+              </button>
+              <div class="st-card-b">
+                <b class="st-card-t">{x.painting.title}</b>
+                <span class="small muted">{x.painting.artist} · {x.painting.year}</span>
+                <div class="st-card-m">
+                  {l ? <span class="sg-badge ok">{`last: ${l.caught.length}/${l.total} caught`}</span> : <span class="sg-badge">{`${x.notes.points.length} museum points`}</span>}
+                  {ss.length > 0 && <span class="small muted">{`${ss.length} sessions`}</span>}
+                </div>
+                {ss.length > 1 && <span class="st-spark" aria-label={`Points caught per session: ${ss.map((h) => h.caught.length).join(', ')}`}>{ss.slice(-10).map((h) => <i style={{ height: `${Math.max(8, ratio(h) * 100)}%` }} title={`${h.t.slice(0, 10)} · ${h.caught.length}/${h.total}`} />)}</span>}
+                <div class="st-card-a">
+                  <button class="btn primary sm" onClick={() => go('/studio/' + x.key)}><Icon name="play" size={14} /> {ss.length ? 'New session' : 'Start'}</button>
+                  {ss.length > 1 && <button class="btn ghost sm" aria-pressed={cmp === x.key} onClick={() => setCmp(cmp === x.key ? null : x.key)}><Icon name="columns" size={14} /> Compare sessions</button>}
+                </div>
+              </div>
+            </article>
           );
         })}
       </div>
+      {cmp && (() => {
+        const ss = sessionsOf(cmp), A = ss[0], B = ss[ss.length - 1], w = WORKS.find((x) => x.key === cmp);
+        const rows = [['Museum points caught', (h) => `${h.caught.length}/${h.total}`, (h) => h.caught.length], ['Details recorded', details, details], ['Recalled blind', (h) => h.recalled, (h) => h.recalled], ['Interpretations', (h) => h.facts.filter((f) => f.kind !== 'fact').length, null], ['Viewing time', (h) => `${Math.round(h.secs / 60 * 10) / 10} min`, null], ['Picture re-checked during recall', (h) => (h.peeked ? 'yes' : 'no'), null]];
+        return (
+          <section class="widget st-cmp" aria-label="Session comparison">
+            <div class="widget-h"><h3>{`${w.painting.title}: first vs latest session`}</h3><button class="btn ghost sm" onClick={() => setCmp(null)} aria-label="Close comparison"><Icon name="x" size={14} /></button></div>
+            <table class="tbl">
+              <thead><tr><th /><th>{A.t.slice(0, 10)}</th><th>{B.t.slice(0, 10)}</th><th>Change</th></tr></thead>
+              <tbody>{rows.map(([l, f, n]) => { const d = n ? n(B) - n(A) : null; return <tr><td>{l}</td><td class="num">{f(A)}</td><td class="num">{f(B)}</td><td class={`num ${d > 0 ? 'ok-t' : d < 0 ? 'bad-t' : ''}`}>{d == null ? '' : d > 0 ? `+${d}` : d}</td></tr>; })}</tbody>
+            </table>
+            <p class="small muted">Museum points you caught only in the latest session: {w.notes.points.filter((_, i) => B.caught.includes(i) && !A.caught.includes(i)).length || 'none'}.</p>
+          </section>
+        );
+      })()}
+      {hist.length > 0 && (
+        <section class="widget" style={{ marginTop: 14 }}>
+          <div class="widget-h"><h3>{`Your sessions (${hist.length})`}</h3></div>
+          {hist.slice(-6).reverse().map((h) => <p class="small" style={{ margin: '3px 0' }}><span class="mono muted">{h.t.slice(0, 10)}</span> · {h.title} · {h.caught.length}/{h.total} caught · {h.facts.filter((f) => f.kind === 'fact').length + h.pins.length} details · {h.recalled} recalled</p>)}
+        </section>
+      )}
     </div>
   );
 }
+

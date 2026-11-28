@@ -3,6 +3,8 @@ import { useStore, update, fmtDate } from '../store.js';
 import { Card, Header, Icon, Resolve, toast } from '../components/ui.jsx';
 import { getState } from '../store.js';
 import { PredRow } from './Predict.jsx';
+import { DRILLS } from './Gym.jsx';
+const GNAME = Object.fromEntries(DRILLS.map((d) => [d.id, d.name]));
 
 export function HypRow({ owner, i, h, coll }) {
   const listKey = coll === 'spaces' ? 'inferences' : 'hypotheses';
@@ -40,6 +42,7 @@ function DeleteBtn({ onDelete }) {
 }
 
 const TABS = [
+  ['timeline', 'Timeline'],
   ['open', 'Open'],
   ['predictions', 'Predictions'],
   ['people', 'People'],
@@ -48,7 +51,54 @@ const TABS = [
   ['other', 'Tests & more'],
 ];
 
-export default function Logs({ tab = 'open' }) {
+// 11.0 activity timeline across every store collection (read-only; existing tabs unchanged)
+const KINDS = [['training', 'Training'], ['predictions', 'Predictions'], ['notes', 'Notes'], ['cases', 'Case files'], ['art', 'Art'], ['behaviour', 'Human behaviour']];
+function timeline(s) {
+  const ev = [];
+  Object.entries(s.gym || {}).forEach(([id, l]) => (l || []).forEach((e) => e.t && ev.push({ t: e.t, k: 'training', text: `Gym · ${GNAME[id] || id} · ${e.score}`, sub: e.level ? ['Easy', 'Medium', 'Hard'][e.level - 1] : '' })));
+  const byDay = (l, k, label) => { const m = {}; (l || []).forEach((e) => { if (!e.t) return; const d = e.t.slice(0, 10); m[d] = m[d] || { n: 0, ok: 0, t: e.t }; m[d].n++; if (e.ok) m[d].ok++; if (e.t > m[d].t) m[d].t = e.t; }); Object.entries(m).forEach(([d, v]) => ev.push({ t: v.t, k, text: `${label} · ${v.n}`, sub: v.ok ? `${v.ok}/${v.n} correct` : '' })); };
+  byDay((s.bayes || {}).log, 'training', 'Bayes practice');
+  byDay((s.lab || {}).log, 'behaviour', 'Clip answers');
+  byDay((s.gaze || {}).log, 'behaviour', 'Gaze exercises');
+  ((s.okuma || {}).tests || []).forEach((e) => ev.push({ t: e.t, k: 'behaviour', text: `Book test · ${e.scope}`, sub: `${e.right}/${e.n}` }));
+  (s.predictions || []).forEach((p) => { if (p.made) ev.push({ t: p.made, k: 'predictions', text: `Prediction made · ${p.text}`, sub: `${p.p}%` }); if (p.resolvedAt) ev.push({ t: p.resolvedAt, k: 'predictions', text: `Prediction resolved · ${p.text}`, sub: p.outcome === 1 ? 'happened' : p.outcome === 0 ? 'did not happen' : '' }); });
+  (s.field || []).forEach((f) => ev.push({ t: f.t, k: 'notes', text: `Field note · ${f.text}`, sub: f.kind === 'impression' ? 'interpretation' : 'fact' }));
+  (s.journal || []).forEach((j) => ev.push({ t: j.t, k: 'notes', text: `Journal · ${j.text}`, sub: '' }));
+  Object.entries(s.reviews || {}).forEach(([d, x]) => ev.push({ t: d, k: 'notes', text: `Evening review · ${typeof x === 'string' ? x : ''}`, sub: '' }));
+  Object.entries((s.lab || {}).cases || {}).forEach(([id, c]) => (c.hist || [{ t: c.t, stars: c.stars }]).forEach((h) => h.t && ev.push({ t: h.t, k: 'cases', text: `Case file · ${id}`, sub: '★'.repeat(h.stars || 0) || 'not solved' })));
+  (s.studio || []).forEach((x) => ev.push({ t: x.t, k: 'art', text: `Art studio · ${x.title || x.painting || ''}`, sub: x.caught != null ? `${(x.caught || []).length ?? x.caught} museum notes` : '' }));
+  (s.paintings || []).forEach((p) => p.date && ev.push({ t: p.date, k: 'art', text: `Painting drill · ${p.title || ''}`, sub: p.facts ? `${p.facts.length} facts` : '' }));
+  (s.people || []).forEach((p) => p.date && ev.push({ t: p.date, k: 'training', text: `People log · ${p.descriptor || ''}`, sub: p.facts ? `${p.facts.length} facts` : '' }));
+  return ev.filter((e) => e.t).sort((a, b) => (a.t < b.t ? 1 : -1));
+}
+function Timeline({ q }) {
+  const s = useStore();
+  const [k, setK] = useState('');
+  const [range, setRange] = useState(30);
+  const [limit, setLimit] = useState(150);
+  const since = range ? new Date(Date.now() - range * 864e5).toISOString() : '';
+  const ql = (q || '').toLocaleLowerCase('tr');
+  const all = timeline(s).filter((e) => (!k || e.k === k) && (!since || e.t >= since) && (!ql || (e.text + ' ' + e.sub).toLocaleLowerCase('tr').includes(ql)));
+  const days = [];
+  all.slice(0, limit).forEach((e) => { const d = String(e.t).slice(0, 10); if (!days.length || days[days.length - 1][0] !== d) days.push([d, []]); days[days.length - 1][1].push(e); });
+  return (
+    <div class="tl">
+      <div class="tl-filters">
+        <div class="dur-chips"><button class={`chip ${!k ? 'on' : ''}`} onClick={() => setK('')}>All</button>{KINDS.map(([id, l]) => <button class={`chip ${k === id ? 'on' : ''}`} onClick={() => setK(id)}>{l}</button>)}</div>
+        <select value={range} onChange={(e) => setRange(+e.currentTarget.value)} aria-label="Date range"><option value={7}>Last 7 days</option><option value={30}>Last 30 days</option><option value={90}>Last 90 days</option><option value={0}>All time</option></select>
+      </div>
+      {days.map(([d, l]) => (
+        <section class="tl-day"><h4>{fmtDate(d)} <span class="muted">· {l.length}</span></h4>
+          {l.map((e) => <div class={`tl-ev k-${e.k}`}><span class="tl-time num">{String(e.t).length > 10 ? String(e.t).slice(11, 16) : ''}</span><span class="tl-txt">{e.text}</span>{e.sub && <span class="tl-sub">{e.sub}</span>}</div>)}
+        </section>
+      ))}
+      {all.length > limit && <button class="btn ghost" onClick={() => setLimit(limit + 300)}>Show more ({all.length - limit})</button>}
+      {!all.length && <div class="sg-state"><b>Nothing in this range</b><span>Change the filter or date range.</span></div>}
+    </div>
+  );
+}
+
+export default function Logs({ tab = 'timeline' }) {
   const s = useStore();
   const [t, setT] = useState(tab);
   const [q, setQ] = useState('');
@@ -114,6 +164,7 @@ export default function Logs({ tab = 'open' }) {
         ))}
       </div>
 
+      {t === 'timeline' && <Timeline q={q} />}
       {t === 'open' && (
         <>
           {openPreds.length + openHyps.length === 0 && <Card class="empty small">No open reads. Nice.</Card>}

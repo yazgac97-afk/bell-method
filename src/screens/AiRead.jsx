@@ -1,9 +1,10 @@
 // AI okuma: Claude watches one of our real-person clips (5 frames taken from the video on this device),
 // describes only what is observable, gives a reading with alternatives, and coaches the user's own reading
 // against what the books say. Uses the same Claude API key as the Aa language tool (kept on this device).
+import { bestModel, fastModel , getKey, openAiSettings, explainError } from '../ai11.js';
 import { useEffect, useState } from 'preact/hooks';
 import { useStore, update } from '../store.js';
-import { Header, toast } from '../components/ui.jsx';
+import { Header, Icon, toast } from '../components/ui.jsx';
 import { TOPICS, topicOf, shuffle } from '../okuma.js';
 import { CLIPS } from '../videos.js';
 import { Player, Cards, CARD, FIG10, FRAME, urlOf } from './Videos.jsx';
@@ -12,7 +13,7 @@ import { putImg, getImg } from '../idb.js';
 const KEY_STORE = 'bell-lexicon-key';
 const PREF = 'bell-ai-read';
 const TORDER = TOPICS.map((t) => t[0]);
-const MODELS = [['claude-sonnet-5-5', 'En iyi'], ['claude-haiku-5-5', 'Hızlı']];
+const MODELS = [[bestModel(), 'En iyi'], [fastModel(), 'Hızlı']];
 const TIMES = [0.4, 1.2, 2.0, 2.8, 3.6];
 const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 
@@ -77,7 +78,7 @@ async function analyse({ key, model, clip, frames, mine }) {
     body: JSON.stringify({ model, max_tokens: 2500, system: system(), messages: [{ role: 'user', content }] }),
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) { const e = new Error((data.error && data.error.message) || 'HTTP ' + res.status); e.status = res.status; throw e; }
+  if (!res.ok) { const e = new Error((data.error && data.error.message) || 'HTTP ' + res.status); e.status = res.status; e.body = data; throw e; }
   return parseJSON((data.content || []).filter((b) => b.type === 'text').map((b) => b.text).join(''));
 }
 
@@ -94,7 +95,7 @@ export default function AiRead() {
   const [busy, setBusy] = useState('');
   const [res, setRes] = useState(null);
   const [err, setErr] = useState('');
-  const key = ls(KEY_STORE, '');
+  const key = getKey();
   const topics = [...new Set(CLIPS.map((x) => x.t))].sort((a, b) => TORDER.indexOf(a) - TORDER.indexOf(b));
   const pool = CLIPS.filter((x) => (fig === 'all' || x.g === +fig) && (topic === 'all' || x.t === topic));
   useEffect(() => { try { localStorage.setItem(PREF, JSON.stringify({ fig, topic, model })); } catch (e) {} }, [fig, topic, model]);
@@ -103,7 +104,7 @@ export default function AiRead() {
   const log = (s.aiRead || {}).log || [];
 
   const run = async () => {
-    if (!key) { setErr('Önce Claude API anahtarını gir: sağ alttaki “Aa” düğmesi → anahtar ayarı. Anahtar yalnızca bu cihazda kalır.'); return; }
+    if (!key) { openAiSettings(); return; }
     setErr(''); setRes(null);
     try {
       setBusy('Videodan kareler alınıyor…');
@@ -114,7 +115,7 @@ export default function AiRead() {
       update((st) => { st.aiRead = st.aiRead || { log: [] }; st.aiRead.log = [...st.aiRead.log, { t: new Date().toISOString(), k: clip.k, mine, score: r.ogrenci ? r.ogrenci.puan : null }].slice(-200); });
     } catch (e) {
       console.error(e);
-      setErr(e.status === 401 ? 'API anahtarı reddedildi; Aa → anahtar ayarından kontrol et.' : e.message === 'video' || /video|Failed to fetch|tainted|insecure/i.test(e.message) ? 'Videodan kare alınamadı (internet bağlantısı ya da video erişimi). Videolar ekranından bu bölümü cihaza kaydedip tekrar dene.' : 'Analiz yapılamadı: ' + e.message);
+      setErr(e.status ? explainError(e.status, e.body) : e.message === 'video' || /video|Failed to fetch|tainted|insecure/i.test(e.message) ? 'Videodan kare alınamadı (internet bağlantısı ya da video erişimi). Videolar ekranından bu bölümü cihaza kaydedip tekrar dene.' : 'Analiz yapılamadı: ' + e.message);
     } finally { setBusy(''); }
   };
   const scored = log.filter((r) => r.score != null);
@@ -144,9 +145,11 @@ export default function AiRead() {
           </div>
           <div class="btn-row">
             <button class="btn ghost" disabled={!!busy} onClick={pickNew}>Başka video</button>
-            <button class="btn primary" data-primary disabled={!!busy} onClick={run}>{busy || 'Claude ile analiz et'}</button>
+            <button class="btn primary" data-primary disabled={!!busy || !key} onClick={run}>{busy || 'Claude ile analiz et'}</button>
           </div>
-          {err && <p class="small" style={{ color: 'var(--red, #e07070)' }}>{err}</p>}
+          {key ? <p class="small muted ai-disclose"><Icon name="shield" size={14} /> When you press analyse, 5 small still frames from this clip (JPEG, 384 px wide), your reading, the movement name and its book cards are sent to Anthropic with your key. Nothing else from the app is sent.</p>
+            : <div class="sg-state"><Icon name="key" size={18} /><b>Add a Claude API key to use AI reading</b><p>The key stays on this device. You can still watch the clip and write your reading.</p><div class="row"><button class="btn primary sm" onClick={openAiSettings}><Icon name="gear" size={14} /> Open AI settings</button></div></div>}
+          {err && <div class="sg-state err" role="alert"><Icon name="alert" size={18} /><p>{err}</p><div class="row"><button class="btn sm" disabled={!!busy || !key} onClick={run}><Icon name="refresh" size={14} /> Retry</button></div></div>}
         </div>
       )}
       {res && clip && (

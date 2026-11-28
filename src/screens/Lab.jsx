@@ -1,6 +1,6 @@
 // Saha — the field lab: live clip reading, case files, skill tree, analytics + smart review.
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { useStore } from '../store.js';
+import { useStore, update } from '../store.js';
 import { Header, Icon, go, toast, buzz } from '../components/ui.jsx';
 import { sfx, confetti } from '../components/fx.js';
 import { Player, FIG10, FRAME } from './Videos.jsx';
@@ -22,7 +22,7 @@ export function Radar({ data, size = 240 }) {
   const pt = (i, v) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / n; return [c + Math.cos(a) * R * v, c + Math.sin(a) * R * v]; };
   const poly = data.map((d, i) => pt(i, Math.max(0.04, d.m / 100)).join(',')).join(' ');
   return (
-    <svg class="radar" viewBox={`0 0 ${size} ${size}`} width="100%" role="img" aria-label="Yetenek radarı">
+    <svg class="radar" viewBox={`0 0 ${size} ${size}`} width="100%" role="img" aria-label="Skill radar">
       {[0.25, 0.5, 0.75, 1].map((r) => <polygon class="rd-ring" points={data.map((_, i) => pt(i, r).join(',')).join(' ')} />)}
       {data.map((_, i) => { const [x, y] = pt(i, 1); return <line class="rd-axis" x1={c} y1={c} x2={x} y2={y} />; })}
       <polygon class="rd-area" points={poly} />
@@ -290,6 +290,7 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
   const [concl, setConcl] = useState('');
   const sum = p.reduce((a, b) => a + b, 0);
   const evOk = ev.filter((e) => e.ok).length;
+  const live = caseRubric({ facts: facts.trim(), inf: inf.trim(), pro: pro.trim(), con: con.trim(), alt: alt.trim(), flip: flip.trim(), concl: concl.trim() }, sum);
   const set = (k, v) => setP((q) => q.map((x, j) => (j === k ? Math.max(0, Math.min(100, v)) : x)));
   const submit = () => {
     if (sum !== 100) return toast('Olasılıkların toplamı 100 olmalı.');
@@ -304,8 +305,16 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
     onDone(v);
   };
   return (
-    <div class="screen lab">
+    <div class="screen lab case-ws-screen">
       <Header back title={cs.title} kicker="Hipotezler → hüküm" />
+      <div class="case-ws">
+      <aside class="cw-side cw-file" aria-label="Dosya">
+        <details open class="cw-box"><summary><b>Dosya</b><span class="mono small muted">#{String(cs.no).padStart(2, '0')}</span></summary>
+          <div class="mono small muted">{cs.place}</div>
+          <p class="small">{cs.brief}</p>
+        </details>
+      </aside>
+      <div class="cw-main">
       <section class="dossier">
         <div class="mono small muted">Toplanan kanıtlar</div>
         {ev.map((e) => <div class={`ev-line ${e.ok ? 'ok' : 'no'}`}><span>{e.ok ? '✓' : '✗'}</span>{e.n}</div>)}
@@ -338,7 +347,45 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
       <label class="small"><b>8. Sonuç</b> — ne kadar eminsin ve neyi kanıtlamış sayılmazsın?
         <textarea rows="2" value={concl} onInput={(e) => setConcl(e.target.value)} /></label>
       <button class="btn primary block" data-primary disabled={sum !== 100} onClick={submit}>Hükmü kaydet</button>
+      </div>
+      <CaseNotes id={cs.id}>
+        <div class="cw-box cw-rubric" aria-live="polite"><b class="small">{`Rapor kontrolü · ${live.filter((x) => x.ok).length}/8`}</b>
+          <ul>{live.map((x, k) => <li class={x.ok ? 'ok' : ''}><span aria-hidden="true">{x.ok ? '✓' : '○'}</span> {k + 1}. {x.l}</li>)}</ul>
+          <p class="small muted">Olgu = gördüğün davranış. Çıkarım = olgudan vardığın yorum. Sonuç = olasılık ve sınırları.</p>
+        </div>
+      </CaseNotes>
+      </div>
     </div>
+  );
+}
+
+// 11.0: three-panel case workspace (≥1100px): case file · evidence/question · notes and the
+// live report checklist. Below that width the side panels fold into collapsible sections.
+function CaseFile({ cs, clips, ev, cur, fig }) {
+  return (
+    <aside class="cw-side cw-file" aria-label="Dosya">
+      <details open class="cw-box"><summary><b>Dosya</b><span class="mono small muted">#{String(cs.no).padStart(2, '0')}</span></summary>
+        <div class="mono small muted">{cs.place}</div>
+        <p class="small">{cs.brief}</p>
+        <p class="small muted">Kişi: {fig} · Kanıt: {clips.length} klip</p>
+        <p class="small cw-rule">Kural: tek bir işaret kanıt değildir. Kümeye, bağlama ve kişinin olağan haline bak.</p>
+      </details>
+      <div class="cw-box"><b class="small">Kanıt panosu</b>
+        <ol class="cw-ev">{clips.map((x, j) => <li class={j < ev.length ? (ev[j].ok ? 'ok' : 'no') : j === cur ? 'cur' : ''}><span class="cw-n">{j < ev.length ? (ev[j].ok ? '✓' : '✗') : j + 1}</span><span>{j < ev.length ? ev[j].n : j === cur ? 'İnceleniyor' : 'Henüz açılmadı'}</span></li>)}</ol>
+      </div>
+    </aside>
+  );
+}
+function CaseNotes({ id, children }) {
+  const s = useStore();
+  const val = ((s.caseNotes || {})[id]) || '';
+  return (
+    <aside class="cw-side cw-notes" aria-label="Notlar">
+      <details open class="cw-box"><summary><b>Notlarım</b><span class="small muted">otomatik kaydedilir</span></summary>
+        <textarea rows="7" aria-label="Vaka notları" placeholder="Olgu mu, yorum mu? Gördüğünü yaz; çıkarımı ayrı satıra koy." value={val} onInput={(e) => { const v = e.currentTarget.value; update((st) => { st.caseNotes = { ...(st.caseNotes || {}), [id]: v }; }); }} />
+      </details>
+      {children}
+    </aside>
   );
 }
 
@@ -414,8 +461,11 @@ function Case({ id }) {
     const nextEv = () => { setPick(null); if (i + 1 >= clips.length) setStage('verdict'); };
     const card = c.c.map((x) => CARD[x]).find(Boolean);
     return (
-      <div class="screen lab drill">
+      <div class="screen lab drill case-ws-screen">
         <Header back title={cs.title} kicker={`Kanıt ${i + 1} / ${clips.length}`} />
+        <div class="case-ws">
+        <CaseFile cs={cs} clips={clips} ev={ev} cur={i} fig={fig} />
+        <div class="cw-main">
         <div class="evidence-board">{clips.map((x, j) => <span class={`ev-pin ${j < ev.length ? (ev[j].ok ? 'ok' : 'no') : j === i ? 'cur' : ''}`}>{j < ev.length ? (ev[j].ok ? '✓' : '✗') : j + 1}</span>)}</div>
         <Player clip={c} hideTitle />
         <p class="dr-q">Kanıt #{i + 1}: Ne görüyorsun?</p>
@@ -433,6 +483,9 @@ function Case({ id }) {
             <button class="btn primary block" data-primary onClick={nextEv}>{i + 1 < clips.length ? 'Sonraki kanıt' : 'Hükme geç'}</button>
           </div>
         )}
+        </div>
+        <CaseNotes id={cs.id} />
+        </div>
       </div>
     );
   }
@@ -478,7 +531,7 @@ function Tree() {
       <Header back title="Yetenek ağacı" kicker={`${rankTR(rank.name)} · ${xp} XP`} />
       <section class="dossier ranks">
         <div class="mono small muted">Rütbe merdiveni</div>
-        <div class="rank-ladder">
+        <div class="rank-ladder" tabIndex={0} role="group" aria-label="Rank ladder">
           {RANKS.map(([need, name, ic], i) => <div class={`rl ${i < rank.i ? 'past' : i === rank.i ? 'cur' : ''}`}><Seal text={ic} size={34} /><span>{rankTR(name)}</span><small class="mono">{need}</small></div>)}
         </div>
       </section>

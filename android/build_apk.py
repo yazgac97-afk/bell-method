@@ -306,28 +306,37 @@ def main():
             (res_config(density=640, sdk=4), {'ic_launcher': 'res/mipmap-xxxhdpi-v4/ic_launcher.png'}),
             (res_config(density=0xFFFE, sdk=26), {'ic_launcher': 'res/mipmap-anydpi-v26/ic_launcher.xml'}),
         ]),
-        ('drawable', ['ic_bg', 'ic_fg'], [
+        ('drawable', ['ic_bg', 'ic_fg', 'ic_mono'], [
             (res_config(density=640, sdk=4), {
                 'ic_bg': 'res/drawable-xxxhdpi-v4/ic_bg.png',
                 'ic_fg': 'res/drawable-xxxhdpi-v4/ic_fg.png',
+                'ic_mono': 'res/drawable-xxxhdpi-v4/ic_mono.png',
             }),
         ]),
     ]
     table, ids = arsc(PKG, types)
     icon_ref = ids[('mipmap', 'ic_launcher')]
 
-    legacy = draw_psi_eye(192)
-    bg_plain = draw_psi_eye(432, bg=True, round_rect=False, eye=False)
-    fg = draw_psi_eye(432, scale=0.8, bg=False)
+    # 11.0: the Sherlock Gym mark (brand/png, rendered from brand/*.svg by brand/raster.py);
+    # the drawn 10.0 eye stays as a fallback when the brand files are missing.
+    bp = os.path.join(ROOT, 'brand', 'png')
+    def brand(name, size):
+        f = os.path.join(bp, name)
+        return Image.open(f).convert('RGBA').resize((size, size), Image.LANCZOS) if os.path.exists(f) else None
+    legacy = brand('icon-192.png', 192) or draw_psi_eye(192)
+    bg_plain = brand('android-bg-432.png', 432) or draw_psi_eye(432, bg=True, round_rect=False, eye=False)
+    fg = brand('android-fg-432.png', 432) or draw_psi_eye(432, scale=0.8, bg=False)
+    mono = brand('android-mono-432.png', 432) or fg
 
     entries = [
-        ('AndroidManifest.xml', manifest(PKG, ver['code'], ver['name'], icon_ref), False),
+        ('AndroidManifest.xml', manifest(PKG, ver['code'], ver['name'], icon_ref, label='Sherlock Gym'), False),
         ('classes.dex', build_dex(PKG), False),
         ('resources.arsc', table, True),
         ('res/mipmap-xxxhdpi-v4/ic_launcher.png', png_bytes(legacy), True),
-        ('res/mipmap-anydpi-v26/ic_launcher.xml', adaptive_icon(ids[('drawable', 'ic_bg')], ids[('drawable', 'ic_fg')]), False),
+        ('res/mipmap-anydpi-v26/ic_launcher.xml', adaptive_icon(ids[('drawable', 'ic_bg')], ids[('drawable', 'ic_fg')], ids[('drawable', 'ic_mono')]), False),
         ('res/drawable-xxxhdpi-v4/ic_bg.png', png_bytes(bg_plain), True),
         ('res/drawable-xxxhdpi-v4/ic_fg.png', png_bytes(fg), True),
+        ('res/drawable-xxxhdpi-v4/ic_mono.png', png_bytes(mono), True),
         ('assets/www/index.html', www, False),
     ]
     unsigned = build_zip(entries)

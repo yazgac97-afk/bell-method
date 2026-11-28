@@ -145,12 +145,15 @@ def manifest(pkg, version_code, version_name, icon_ref, label='Bell Method', min
     return AXML(root).build()
 
 
-def adaptive_icon(bg_ref, fg_ref):
+def adaptive_icon(bg_ref, fg_ref, mono_ref=None):
     N = ANDROID_NS
-    root = ('adaptive-icon', [], [
+    kids = [
         ('background', [(N, 'drawable', T_REF, bg_ref)], []),
         ('foreground', [(N, 'drawable', T_REF, fg_ref)], []),
-    ])
+    ]
+    if mono_ref is not None:  # Android 13+ themed icon
+        kids.append(('monochrome', [(N, 'drawable', T_REF, mono_ref)], []))
+    root = ('adaptive-icon', [], kids)
     return AXML(root).build()
 
 

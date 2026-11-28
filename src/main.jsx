@@ -3,6 +3,9 @@ import { useEffect, useState } from 'preact/hooks';
 import './fonts.css';
 import './style.css';
 import './ds10.css';
+import './ds11-tokens.css';
+import './ds11.css';
+import './katex-lite.css';
 import { setLang } from './i18n.js';
 import Home from './screens/Home.jsx';
 import Week from './screens/Week.jsx';
@@ -38,9 +41,12 @@ import Analytics from './screens/Analytics.jsx';
 import Mentor from './screens/Mentor.jsx';
 import { Field, Journal, QuickSheet } from './screens/Field.jsx';
 import { KeySettings } from './screens/More.jsx';
-import { applyTone } from './nav9.js';
+import { applyAppearance } from './prefs11.js';
+import Help11 from './screens/Help11.jsx';
+import Settings11 from './screens/Settings11.jsx';
+import Onboarding from './screens/Onboarding.jsx';
 import Review10 from './screens/Review10.jsx';
-import { SideNav, TopBar, SubNav, BottomNav, trackHistory } from './components/Shell10.jsx';
+import { SideNav, SideResize, TopBar, SubNav, BottomNav, PageStrip, ContextPanel, trackHistory } from './components/Shell11.jsx';
 import { pushRecent } from './nav10.js';
 import { currentPosition } from './screens/Home.jsx';
 import { syncProgress } from './game.js';
@@ -99,8 +105,9 @@ function Route({ parts }) {
   if (a === 'lab') return <Lab a={b} b={c} />;
   if (a === 'bakis') return <Gaze a={b} />;
   if (a === 'guide') return <Guide />;
+  if (a === 'help') return <Help11 />;
   if (a === 'review') return <Review10 />;
-  if (a === 'settings') return <Settings />;
+  if (a === 'settings') return <Settings11 />;
   return <Home />;
 }
 
@@ -124,6 +131,7 @@ function App() {
   useEffect(() => {
     const msgs = syncProgress(st, currentPosition(st), workoutFor(new Date().toISOString().slice(0, 10)), DRILLS);
     if (!msgs.length) return;
+    if ((st.settings.gamify || {}).toasts === false) return; // rewards are still recorded; Trophies lists them
     if (msgs.length > 3) msgs.splice(2, msgs.length, `…and ${msgs.length - 2} more — see Trophies`);
     // let the game's own result sound play first
     setTimeout(() => { sfx('fanfare'); confetti(120); }, 1300);
@@ -135,15 +143,28 @@ function App() {
     if (prev != null && rankI > +prev) setTimeout(() => { toast(`🎖️ Promoted: ${rankOf(xpBreakdown(st).total).name}!`); confetti(160); sfx('fanfare'); }, 900);
     try { localStorage.setItem('bell-rank', String(rankI)); } catch (e) {}
   }, [rankI]);
-  const tone = st.settings.tone || (st.settings.theme === 'light' ? 'light' : st.settings.theme === 'system' ? 'system' : 'dark');
+  const ap = st.settings;
+  const apKey = [ap.tone, ap.theme, ap.accent, ap.density, ap.textScale, ap.lineHeight, ap.readWidth, ap.uiFont, ap.readFont, ap.motion].join('|');
   useEffect(() => {
-    applyTone(tone);
-    if (tone !== 'system' || !window.matchMedia) return;
+    applyAppearance(ap);
+    if (!window.matchMedia) return;
     const mq = window.matchMedia('(prefers-color-scheme: light)');
-    const on = () => applyTone('system');
+    const on = () => applyAppearance(getState().settings);
     mq.addEventListener && mq.addEventListener('change', on);
     return () => mq.removeEventListener && mq.removeEventListener('change', on);
-  }, [tone]);
+  }, [apKey]);
+  const [ctx, setCtxRaw] = useState(() => { try { return JSON.parse(localStorage.getItem('sg-ui11') || '{}').ctx === true && window.innerWidth >= 1200; } catch (e) { return false; } });
+  const setCtx = (v) => { setCtxRaw(v); try { const o = JSON.parse(localStorage.getItem('sg-ui11') || '{}'); o.ctx = v; localStorage.setItem('sg-ui11', JSON.stringify(o)); } catch (e) {} };
+  useEffect(() => {
+    const k = (e) => {
+      const tg = e.target; const typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.tagName === 'SELECT' || tg.isContentEditable);
+      if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === 'i' || e.key === 'I') { e.preventDefault(); setCtx(!ctx); }
+      if (e.key === 'Escape' && ctx && window.innerWidth < 1200) setCtx(false);
+    };
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [ctx]);
   const [quick, setQuick] = useState(null);
   useEffect(() => { const on = (e) => setQuick(e.detail || 'field'); window.addEventListener('bm:quick', on); return () => window.removeEventListener('bm:quick', on); }, []);
   useEffect(() => {
@@ -209,18 +230,23 @@ function App() {
   }, []);
   return (
     <>
+      <a class="skip-link" href="#sg-content" onClick={(e) => { e.preventDefault(); const m = document.getElementById('sg-content'); if (m) { m.setAttribute('tabindex', '-1'); m.focus(); } }}>Skip to content</a>
       <SideNav parts={parts} />
+      <SideResize />
       <main key={parts.join('/')} id="main">
-        <TopBar parts={parts} lang={lang} />
+        <TopBar parts={parts} lang={lang} ctx={ctx} setCtx={setCtx} />
         <SubNav parts={parts} />
-        <Route parts={parts} />
+        <PageStrip parts={parts} openCtx={() => setCtx(true)} />
+        <div id="sg-content"><Route parts={parts} /></div>
       </main>
+      <ContextPanel parts={parts} open={ctx} onClose={() => setCtx(false)} />
       <BottomNav parts={parts} />
       <button class="btn sm ghost sg-focus-exit" onClick={() => document.body.classList.remove('focus-mode')}>Exit focus (Esc)</button>
       <Lexicon />
       {pal && <Palette onClose={() => setPal(false)} />}
       {help && <Help onClose={() => setHelp(false)} />}
       {quick && <QuickSheet kind={quick} onClose={() => setQuick(null)} />}
+      <Onboarding />
       <Toast msg={msg} />
     </>
   );
@@ -234,4 +260,6 @@ try {
   if (last && (!location.hash || location.hash === '#/') && last.h && last.h !== '#/' && Date.now() - last.t < 6 * 3600e3) location.replace(last.h);
 } catch (e) {}
 window.addEventListener('hashchange', () => { try { localStorage.setItem('sg-last-route', JSON.stringify({ h: location.hash, t: Date.now() })); } catch (e) {} });
+const splash = document.getElementById('sg-splash');
+if (splash) splash.remove(); // static splash shown until the app script runs
 render(<App />, document.getElementById('app'));

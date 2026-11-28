@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sherlock Gym">
+  <!-- Sherlock Gym symbol: an observing eye inside an optical focus ring. The lids sweep
+       in a shallow S (left corner high, right corner low); the pupil is opened like a G
+       whose crossbar doubles as a verification stroke. -->
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <circle cx="32" cy="32" r="22.5" fill="none" stroke="#2F5FD0" stroke-width="3.4"/>
+  <path d="M11 30 C 18 19.5, 44 20.5, 53 34 C 46 44.5, 20 43.5, 11 30 Z" fill="#14171D"/>
+  <path d="M38.2 28.4 A 7.2 7.2 0 1 0 39.2 33.6 L 32.6 33.6" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

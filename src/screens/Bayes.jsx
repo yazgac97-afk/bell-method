@@ -3,6 +3,8 @@ import { useMemo, useState } from 'preact/hooks';
 import { useStore, update, getState } from '../store.js';
 import { Header, go } from '../components/ui.jsx';
 import { ExerciseShell } from '../components/Shell.jsx';
+import { Tex } from '../components/Tex.jsx';
+import { ProbInput, ProbTree, SeqChart, DepCompare } from '../components/BayesViz.jsx';
 import { posterior, odds, prob, lr, scenario, frequencies, diagnose, seqCase, caseCount, verify } from '../bayes.js';
 
 const pct = (x, d = 0) => `${(x * 100).toFixed(d)}%`;
@@ -18,9 +20,9 @@ function OddsBar({ p, label = 'H' }) {
   );
 }
 
-function Slider({ label, v, set, min = 0.01, max = 0.99, step = 0.01 }) {
-  return <div class="bx-row"><span class="small">{label}</span><input type="range" aria-label={label} min={min} max={max} step={step} value={v} onInput={(e) => set(+e.currentTarget.value)} /><output>{pct(v)}</output></div>;
-}
+const Slider = ProbInput;
+const f2 = (x) => (+x).toFixed(2), f3 = (x) => (+x).toFixed(3);
+const treeLabels = () => (isTR() ? { pop: 'kişi', h: 'H', nh: 'H değil', e: 'ipucu', ne: 'ipucu yok' } : {});
 
 function FreqGrid({ f }) {
   // 100-cell picture of the same proportions (rounded)
@@ -85,8 +87,12 @@ function Lessons() {
         <OddsBar p={prior} />
         <p class="small muted" style={{ margin: '8px 0 4px' }}>After the clue (LR {lr(pEH, pEnH).toFixed(2)})</p>
         <OddsBar p={post} />
-        <div class="formula" style={{ marginTop: 10 }}>{`P(H|E) = ${pEH.toFixed(2)}×${prior.toFixed(2)} / (${pEH.toFixed(2)}×${prior.toFixed(2)} + ${pEnH.toFixed(2)}×${(1 - prior).toFixed(2)}) = ${pct(post, 1)}\nodds: ${odds(prior).toFixed(3)} × ${lr(pEH, pEnH).toFixed(2)} = ${(odds(prior) * lr(pEH, pEnH)).toFixed(3)} → ${pct(prob(odds(prior) * lr(pEH, pEnH)), 1)}`}</div>
+        <div class="formula tex-f" style={{ marginTop: 10 }}>
+          <Tex block tex={`P(H\\mid E)=\\frac{P(E\\mid H)\\,P(H)}{P(E\\mid H)\\,P(H)+P(E\\mid\\neg H)\\,(1-P(H))}=\\frac{${f2(pEH)}\\cdot ${f2(prior)}}{${f2(pEH)}\\cdot ${f2(prior)}+${f2(pEnH)}\\cdot ${f2(1 - prior)}}=${(post * 100).toFixed(1)}\\%`} />
+          <Tex block tex={`\\underbrace{${f3(odds(prior))}}_{\\text{${isTR() ? 'önsel oran' : 'prior odds'}}}\\times\\underbrace{${lr(pEH, pEnH).toFixed(2)}}_{\\text{LR}}=${f3(odds(prior) * lr(pEH, pEnH))}\\;\\Rightarrow\\;${(prob(odds(prior) * lr(pEH, pEnH)) * 100).toFixed(1)}\\%`} />
+        </div>
         <p class="small">Out of 1000: {f.withH} have H; {f.tp} of them show the clue; {f.fp} without H also show it. Of the {f.clue} who show the clue, {f.tp} have H = {pct(f.clue ? f.tp / f.clue : 0, 1)}.</p>
+        <ProbTree f={f} labels={treeLabels()} />
         <FreqGrid f={f} />
       </section>
       <div style={{ display: 'flex', gap: 6, marginTop: 12, flexWrap: 'wrap' }}>
@@ -116,11 +122,11 @@ function BayesSteps({ sc }) {
   return (
     <div class="bsteps">
       <div class="bstep"><span class="bs-n">1</span><div><b>Prior</b> — before the clue
-        <math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>H</mi><mo stretchy="false">)</mo><mo>=</mo><mn>{fx(sc.prior)}</mn></mrow></math></div></div>
+        <Tex block tex={`P(H)=${fx(sc.prior)}`} /></div></div>
       <div class="bstep"><span class="bs-n">2</span><div><b>Likelihood</b> — how often the clue appears with and without H
-        <math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">|</mo><mi>H</mi><mo stretchy="false">)</mo><mo>=</mo><mn>{fx(sc.sens)}</mn><mo>,</mo><mspace width="1em" /><mi>P</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">|</mo><mo>¬</mo><mi>H</mi><mo stretchy="false">)</mo><mo>=</mo><mn>{fx(sc.fpr, 3)}</mn><mo>,</mo><mspace width="1em" /><mi>LR</mi><mo>=</mo><mfrac><mn>{fx(sc.sens)}</mn><mn>{fx(sc.fpr, 3)}</mn></mfrac><mo>=</mo><mn>{fx(sc.LR, 1)}</mn></mrow></math></div></div>
+        <Tex block tex={`P(E\\mid H)=${fx(sc.sens)},\\quad P(E\\mid\\neg H)=${fx(sc.fpr, 3)},\\quad \\mathrm{LR}=\\frac{${fx(sc.sens)}}{${fx(sc.fpr, 3)}}=${fx(sc.LR, 1)}`} /></div></div>
       <div class="bstep"><span class="bs-n">3</span><div><b>Posterior</b> — after the clue
-        <math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>H</mi><mo stretchy="false">|</mo><mi>E</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mn>{fx(sc.sens)}</mn><mo>·</mo><mn>{fx(sc.prior)}</mn></mrow><mrow><mn>{fx(sc.sens)}</mn><mo>·</mo><mn>{fx(sc.prior)}</mn><mo>+</mo><mn>{fx(sc.fpr, 3)}</mn><mo>·</mo><mn>{fx(1 - sc.prior)}</mn></mrow></mfrac><mo>=</mo><mfrac><mn>{fx(num, 4)}</mn><mn>{fx(den, 4)}</mn></mfrac><mo>=</mo><mn>{fx(sc.post, 3)}</mn></mrow></math></div></div>
+        <Tex block tex={`P(H\\mid E)=\\frac{${fx(sc.sens)}\\cdot ${fx(sc.prior)}}{${fx(sc.sens)}\\cdot ${fx(sc.prior)}+${fx(sc.fpr, 3)}\\cdot ${fx(1 - sc.prior)}}=\\frac{${fx(num, 4)}}{${fx(den, 4)}}=${fx(sc.post, 3)}`} /></div></div>
       <p class={`bs-ver ${v.ok ? 'ok' : 'bad'}`}>{v.ok ? `Verified three ways — formula, odds × LR and natural frequencies all give ${pct(sc.post, 1)}.` : 'Verification failed: this round is excluded from your score.'}</p>
     </div>
   );
@@ -172,8 +178,9 @@ function Practice() {
           <div class={`sr-head ${d === 'close' ? 'ok' : 'no'}`}><span>Bayes</span><b>{pct(sc.post, 1)} · you said {est}%</b></div>
           <p>{DIAG[d]}</p>
           <BayesSteps sc={sc} />
-          <div class="formula" data-notr>{`LR = ${pct(sc.sens)} ÷ ${pct(sc.fpr, 1)} = ${sc.LR.toFixed(1)}\n${isTR() ? 'önsel oran' : 'prior odds'} ${odds(sc.prior).toFixed(3)} × ${sc.LR.toFixed(1)} = ${(odds(sc.prior) * sc.LR).toFixed(3)} → ${pct(sc.post, 1)}`}</div>
+          <div class="formula tex-f"><Tex block tex={`\\mathrm{LR}=\\frac{${(sc.sens * 100).toFixed(0)}\\%}{${(sc.fpr * 100).toFixed(1)}\\%}=${sc.LR.toFixed(1)},\\qquad ${f3(odds(sc.prior))}\\times ${sc.LR.toFixed(1)}=${f3(odds(sc.prior) * sc.LR)}\\;\\Rightarrow\\;${(sc.post * 100).toFixed(1)}\\%`} /></div>
           <p class="small" data-notr>{isTR() ? `1000 kişide (${sc.popt}): ${f.withH} kişide H var → ${f.tp} tanesi ipucunu gösteriyor. H olmayan ${f.N - f.withH} kişiden ${f.fp} tanesi de gösteriyor. ${f.tp} / ${f.clue} = ${pct(f.clue ? f.tp / f.clue : 0, 1)}.` : `Out of 1000 ${sc.pop}: ${f.withH} with H → ${f.tp} show the clue. ${f.N - f.withH} without H → ${f.fp} show it anyway. ${f.tp} / ${f.clue} = ${pct(f.clue ? f.tp / f.clue : 0, 1)}.`}</p>
+          <ProbTree f={f} labels={treeLabels()} />
           <FreqGrid f={f} />
           <p class="small muted">One clue rarely settles it: a plausible explanation is not automatically the most probable one.</p>
         </div>
@@ -208,13 +215,14 @@ function Sequence() {
       {c.steps.slice(0, Math.min(step + 1, c.steps.length)).map((x, k) => (
         <div class={`ev-step ${k === step ? 'cur' : ''}`}>
           <p style={{ margin: '0 0 4px' }} data-notr>{isTR() ? `İpucu ${k + 1}: ${c.ctr[k]}` : `Clue ${k + 1}: ${x.t}`}</p>
-          <p class="small muted" style={{ margin: 0 }}>P(clue | H) ≈ {pct(x.pEH)} · P(clue | not H) ≈ {pct(x.pEnH)}</p>
-          <label class="small" style={{ display: 'flex', gap: 6, alignItems: 'center', marginTop: 4 }}><input type="checkbox" checked={marks.includes(k)} disabled={finished} onChange={() => setMarks(marks.includes(k) ? marks.filter((m) => m !== k) : [...marks, k])} /> this clue repeats an earlier one</label>
+          <p class="small muted" style={{ margin: 0 }}><Tex tex={`P(E_{${k + 1}}\\mid H)\\approx ${(x.pEH * 100).toFixed(0)}\\%,\\; P(E_{${k + 1}}\\mid\\neg H)\\approx ${(x.pEnH * 100).toFixed(0)}\\%,\\; \\mathrm{LR}=${x.LR.toFixed(2)}`} /></p>
+          <label class="small chk-row"><input type="checkbox" checked={marks.includes(k)} disabled={finished} onChange={() => setMarks(marks.includes(k) ? marks.filter((m) => m !== k) : [...marks, k])} /> this clue repeats an earlier one</label>
           {k < ests.length && <p class="small" style={{ margin: '4px 0 0' }} data-notr>{isTR() ? 'Senin güncellemen' : 'Your update'}: <b>{pct(ests[k])}</b>{finished && <> · Bayes: <b>{pct(x.after)}</b>{!x.indep && <span style={{ color: 'var(--red)' }}>{isTR() ? ` — ${x.dup + 1}. ipucuyla aynı kaynak: tekrar saymak ${pct(x.naiveAfter)} verirdi` : ` — same source as clue ${x.dup + 1}: counting it again would give ${pct(x.naiveAfter)}`}</span>}</>}</p>}
         </div>
       ))}
+      {ests.length > 0 && <SeqChart prior={c.prior} steps={c.steps} ests={ests} reveal={finished} />}
       {!finished && (
-        <div style={{ display: 'flex', gap: 8, alignItems: 'center', marginTop: 8 }}>
+        <div style={{ display: 'flex', gap: 8, alignItems: 'center', marginTop: 8, flexWrap: 'wrap' }}>
           <span data-notr>{isTR() ? `${step + 1}. ipucundan sonra olasılık:` : `After clue ${step + 1}, probability:`}</span>
           <input class="est-in" inputMode="decimal" value={cur} placeholder="?" onInput={(e) => setCur(e.currentTarget.value)} onKeyDown={(e) => e.key === 'Enter' && commit()} /><span>%</span>
           <button class="btn primary" data-primary disabled={cur === ''} onClick={commit}>Update</button>
@@ -242,13 +250,15 @@ function Correlated() {
     <div>
       <p data-notr>{isTR() ? `${n} tanık şüphelinin istasyonda olduğunu söylüyor. Her ifadenin tek başına LR'si ${lr(pEH, pEnH)} (%80'e karşı %20). Ama ifade vermeden önce birbirleriyle konuştular mı?` : `${n} witnesses each say the suspect was at the station. Each statement alone has LR ${lr(pEH, pEnH)} (80% vs 20%). But did they speak to each other before giving statements?`}</p>
       <Slider label="Prior" v={prior} set={setPrior} />
-      <div class="bx-row"><span class="small">Witnesses</span><input type="range" aria-label="Witnesses" min="1" max="6" step="1" value={n} onInput={(e) => setN(+e.currentTarget.value)} /><output>{n}</output></div>
+      <div class="bx-row bx11"><label class="small" for="bx-wit">Witnesses</label><input type="range" aria-label="Witnesses" min="1" max="6" step="1" value={n} onInput={(e) => setN(+e.currentTarget.value)} /><span class="bx-num"><input id="bx-wit" type="number" min="1" max="6" value={n} onInput={(e) => { const v = Math.round(+e.currentTarget.value); if (v >= 1 && v <= 6) setN(v); }} /></span></div>
       <div class="dur-chips" style={{ margin: '8px 0' }}>
         <button class={`chip ${!dep ? 'on' : ''}`} onClick={() => setDep(false)}>Independent witnesses</button>
         <button class={`chip ${dep ? 'on' : ''}`} onClick={() => setDep(true)}>They agreed a story together</button>
       </div>
       <OddsBar p={dep ? once : indep} />
-      <div class="formula" style={{ marginTop: 10 }} data-notr>{dep ? (isTR() ? `tek ortak kaynak → LR'yi bir kez say: ${pct(once, 1)}` : `one shared source → count LR once: ${pct(once, 1)}`) : (isTR() ? `bağımsız → çarp: oran × ${lr(pEH, pEnH)}^${n} → ${pct(indep, 1)}` : `independent → multiply: odds × ${lr(pEH, pEnH)}^${n} → ${pct(indep, 1)}`)}</div>
+      <DepCompare prior={prior} once={once} indep={indep} />
+      <div class="formula tex-f" style={{ marginTop: 10 }}><Tex block tex={dep ? `O_{\\text{post}}=O_{\\text{prior}}\\times ${lr(pEH, pEnH)}^{1}\\Rightarrow ${(once * 100).toFixed(1)}\\%` : `O_{\\text{post}}=O_{\\text{prior}}\\times ${lr(pEH, pEnH)}^{${n}}\\Rightarrow ${(indep * 100).toFixed(1)}\\%`} /></div>
+      <div class="formula" style={{ marginTop: 6 }} tabIndex={0} data-notr>{dep ? (isTR() ? `tek ortak kaynak → LR'yi bir kez say: ${pct(once, 1)}` : `one shared source → count LR once: ${pct(once, 1)}`) : (isTR() ? `bağımsız → çarp: oran × ${lr(pEH, pEnH)}^${n} → ${pct(indep, 1)}` : `independent → multiply: odds × ${lr(pEH, pEnH)}^${n} → ${pct(indep, 1)}`)}</div>
       <p data-notr>{isTR() ? <>İlişkili ifadeleri bağımsız saymak seni <b>{pct(once)}</b>'den <b>{pct(indep)}</b>'e taşırdı — tek bir bilgiden üretilmiş sahte güven.</> : <>Counting correlated statements as independent would move you from <b>{pct(once)}</b> to <b>{pct(indep)}</b> — false confidence built from one piece of information.</>}</p>
       <p class="small muted">Real cases are in between: witnesses who only overheard each other are partly dependent. When in doubt, count the cluster as one strong clue.</p>
     </div>

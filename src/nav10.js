@@ -21,7 +21,7 @@ export const DESTS = [
 export const BOTTOM = ['dash', 'train', 'art', 'people'];
 
 // route prefixes that belong to a destination without being one of its listed subs
-const EXTRA = { day: 'train', drill: 'train', 'videos/ab': 'library' };
+const EXTRA = { day: 'train', drill: 'train', 'videos/ab': 'library', 'lab/case': 'cases', lab: 'people', help: 'settings' };
 
 export function destOf(parts) {
   const full = parts.join('/');

@@ -1,3 +1,4 @@
+import { bestModel, fastModel , getKey, setKey as setAiKey, clearKey } from '../ai11.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icon, toast } from './ui.jsx';
 
@@ -20,8 +21,8 @@ const MODES = [
   ['conj', 'Conjugate'],
 ];
 const MODELS = [
-  ['claude-haiku-5-5', 'Fast'],
-  ['claude-sonnet-5-5', 'Best'],
+  [fastModel(), 'Fast'],
+  [bestModel(), 'Best'],
 ];
 const KEY_STORE = 'bell-lexicon-key';
 const PREF_STORE = 'bell-lexicon-prefs';
@@ -239,8 +240,8 @@ export default function Lexicon() {
   const [from, setFrom] = useState(prefs0.from || 'en');
   const [to, setTo] = useState(prefs0.to || 'fr');
   const [explain, setExplain] = useState(prefs0.explain || 'en');
-  const [model, setModel] = useState(prefs0.model || 'claude-haiku-5-5');
-  const [key, setKey] = useState(lsGet(KEY_STORE, ''));
+  const [model, setModel] = useState(prefs0.model || fastModel());
+  const [key, setKey] = useState(getKey());
   const [keyDraft, setKeyDraft] = useState('');
   const [showKey, setShowKey] = useState(false);
   const [text, setText] = useState('');
@@ -335,7 +336,7 @@ export default function Lexicon() {
         <button
           class="lx-fab"
           style={fabStyle}
-          aria-label="Open translator"
+          aria-label="Aa → Open translator"
           onMouseDown={onDown}
           onMouseMove={onMove}
           onMouseUp={onUp}
@@ -393,7 +394,7 @@ export default function Lexicon() {
                       const k = keyDraft.trim();
                       if (!k) return;
                       setKey(k);
-                      lsSet(KEY_STORE, k);
+                      setAiKey(k);
                       setKeyDraft('');
                       setShowKey(false);
                       toast('API key saved');
@@ -407,7 +408,7 @@ export default function Lexicon() {
                     class="btn ghost sm"
                     onClick={() => {
                       setKey('');
-                      lsSet(KEY_STORE, '');
+                      clearKey();
                       toast('Key removed');
                     }}
                   >

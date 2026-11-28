@@ -1,5 +1,5 @@
 // 17 · Performance analytics terminal. Every chart is computed from stored records; empty data shows as empty.
-import { useMemo } from 'preact/hooks';
+import { useMemo, useState } from 'preact/hooks';
 import { useStore, allReads } from '../store.js';
 import { Header } from '../components/ui.jsx';
 import { DRILLS } from './Gym.jsx';
@@ -44,7 +44,7 @@ function Line({ pts, lo = 0, hi = 1, fmt = (v) => `${Math.round(v * 100)}%`, inv
       <svg viewBox={`0 0 ${W} ${H}`} style={{ width: '100%', height: 90 }} preserveAspectRatio="none">
         <path d={pts.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join(' ')} fill="none" stroke={better ? 'var(--green)' : 'var(--brass)'} stroke-width="1.8" />
       </svg>
-      <p class="small muted" style={{ margin: 0 }}>{pts[0].d} → {last.d} · first {fmt(first.v)} · latest {fmt(last.v)}</p>
+      <p class="small muted" style={{ margin: 0 }}>{pts[0].d} → {last.d} · <span>first</span> {fmt(first.v)} · <span>latest</span> {fmt(last.v)}</p>
     </div>
   );
 }
@@ -60,7 +60,11 @@ function rolling(ev, f, win = 20) {
 
 export default function Analytics() {
   const s = useStore();
-  const ev = useMemo(() => allEvents(s), [s]);
+  const evAll = useMemo(() => allEvents(s), [s]);
+  const [range, setRangeV] = useState(() => { try { return +(localStorage.getItem('sg-an-range') || 0) || 0; } catch (e) { return 0; } });
+  const setRange = (r) => { setRangeV(r); try { localStorage.setItem('sg-an-range', String(r)); } catch (e) {} };
+  const since = range ? Date.now() - range * DAY : 0;
+  const ev = range ? evAll.filter((e) => new Date(e.t).getTime() >= since) : evAll;
   const gaze = ev.filter((e) => e.src === 'gaze');
   const lab = ev.filter((e) => e.src === 'lab');
   const bayes = ev.filter((e) => e.src === 'bayes' && e.err != null);
@@ -71,16 +75,21 @@ export default function Analytics() {
   const ms = lab.filter((e) => e.ms);
   const last30 = ev.filter((e) => Date.now() - new Date(e.t) < 30 * DAY);
   const activeDays = new Set(last30.map((e) => String(e.t).slice(0, 10))).size;
-  const gymBy = DRILLS.map((d) => ({ d, n: ((s.gym || {})[d.id] || []).length })).filter((x) => x.n).sort((a, b) => b.n - a.n);
+  const gymBy = DRILLS.map((d) => ({ d, n: ((s.gym || {})[d.id] || []).filter((e) => !range || new Date(e.t).getTime() >= since).length })).filter((x) => x.n).sort((a, b) => b.n - a.n);
   return (
     <div class="screen">
       <Header back title="Performance analytics" kicker="17 · Analytics terminal" />
+      <div class="an-range" role="group" aria-label="Time range">
+        <span class="small muted">Time range</span>
+        {[[7, '7 days'], [30, '30 days'], [90, '90 days'], [0, 'All time']].map(([k, l]) => <button class={`chip ${range === k ? 'on' : ''}`} aria-pressed={range === k} onClick={() => setRange(k)}>{l}</button>)}
+        <span class="small muted">{range ? `${ev.length} of ${evAll.length} records` : `${evAll.length} records`}</span>
+      </div>
       <div class="cc-grid">
         <section class="widget w-wide">
           <div class="widget-h"><h3>Practice volume · 12 weeks</h3></div>
-          <Heatmap ev={ev} />
+          <Heatmap ev={evAll} />
           <div class="metric-row" style={{ marginTop: 8 }}>
-            <div><span class="big-num">{ev.length}</span><small>records total</small></div>
+            <div><span class="big-num">{evAll.length}</span><small>records total</small></div>
             <div><span class="big-num">{last30.length}</span><small>last 30 days</small></div>
             <div><span class="big-num">{activeDays}/30</span><small>active days</small></div>
           </div>
@@ -88,7 +97,7 @@ export default function Analytics() {
         <section class="widget"><div class="widget-h"><h3>Gaze reading accuracy (rolling 20)</h3></div><Line pts={rolling(gaze, (e) => (e.ok ? 1 : 0))} /></section>
         <section class="widget"><div class="widget-h"><h3>Live reading accuracy (rolling 20)</h3></div><Line pts={rolling(lab, (e) => (e.ok ? 1 : 0))} /></section>
         <section class="widget"><div class="widget-h"><h3>Bayes error (rolling 20, lower is better)</h3></div><Line pts={rolling(bayes, (e) => Math.abs(e.err))} invert fmt={(v) => `±${Math.round(v * 100)} pts`} /></section>
-        <section class="widget"><div class="widget-h"><h3>Calibration · Brier (rolling 20, lower is better)</h3></div><Line pts={rolling(reads.map((r, i) => ({ t: String(i).padStart(6, '0'), r })), (e) => (e.r.p - e.r.o) ** 2).map((p, i) => ({ d: `#${i + 1}`, v: p.v }))} hi={0.5} invert fmt={(v) => v.toFixed(3)} /></section>
+        <section class="widget"><div class="widget-h"><h3>Calibration · Brier (rolling 20, lower is better)</h3></div><p class="small muted" style={{ margin: '0 0 4px' }}>All resolved reads (not filtered by range).</p><Line pts={rolling(reads.map((r, i) => ({ t: String(i).padStart(6, '0'), r })), (e) => (e.r.p - e.r.o) ** 2).map((p, i) => ({ d: `#${i + 1}`, v: p.v }))} hi={0.5} invert fmt={(v) => v.toFixed(3)} /></section>
         <section class="widget"><div class="widget-h"><h3>Art studio · museum points caught</h3></div><Line pts={rolling(studio, (e) => e.r, 5)} /></section>
         <section class="widget"><div class="widget-h"><h3>Response time · live reading</h3></div>{ms.length ? <Line pts={rolling(ms, (e) => e.ms / 1000)} lo={0} hi={Math.max(...ms.map((e) => e.ms / 1000))} invert fmt={(v) => `${v.toFixed(1)} s`} /> : <p class="small muted">No timed answers yet.</p>}</section>
         <section class="widget">

@@ -1,0 +1,1950 @@
+{
+ "Toplantı zamanında başlar": [
+  "home",
+  "calib"
+ ],
+ "@aria-label: EN — Türkçe’ye geç": [
+  "home",
+  "today",
+  "train",
+  "week",
+  "field",
+  "journal",
+  "logs",
+  "guide",
+  "gym",
+  "studio",
+  "okuma",
+  "lab/test",
+  "scene",
+  "lab/review",
+  "review",
+  "bakis",
+  "ekman",
+  "nlp",
+  "lab/cases",
+  "bayes",
+  "bayes/practice",
+  "bayes/sequence",
+  "bayes/correlated",
+  "calib",
+  "calib/new",
+  "calib/stats",
+  "mentor",
+  "ai",
+  "sor",
+  "pease",
+  "etkili",
+  "6mx",
+  "pandora",
+  "videos",
+  "photos",
+  "board",
+  "stats",
+  "analytics",
+  "lab/stats",
+  "lab/tree",
+  "trophies",
+  "settings",
+  "settings/keys",
+  "help",
+  "lab/case/c01",
+  "calib/new"
+ ],
+ "@title: Türkçe’ye geç": [
+  "home",
+  "today",
+  "train",
+  "week",
+  "field",
+  "journal",
+  "logs",
+  "guide",
+  "gym",
+  "studio",
+  "okuma",
+  "lab/test",
+  "scene",
+  "lab/review",
+  "review",
+  "bakis",
+  "ekman",
+  "nlp",
+  "lab/cases",
+  "bayes",
+  "bayes/practice",
+  "bayes/sequence",
+  "bayes/correlated",
+  "calib",
+  "calib/new",
+  "calib/stats",
+  "mentor",
+  "ai",
+  "sor",
+  "pease",
+  "etkili",
+  "6mx",
+  "pandora",
+  "videos",
+  "photos",
+  "board",
+  "stats",
+  "analytics",
+  "lab/stats",
+  "lab/tree",
+  "trophies",
+  "settings",
+  "settings/keys",
+  "help",
+  "lab/case/c01",
+  "calib/new"
+ ],
+ "Beyoğlu, bir meyhane — 23:40": [
+  "today",
+  "lab/cases",
+  "lab/case/c01"
+ ],
+ "Otonom işaretler": [
+  "today"
+ ],
+ "Açıklayıcı el hareketleri azalır": [
+  "today"
+ ],
+ "Dolambaçlı cevap": [
+  "today"
+ ],
+ "Sürçme: öfke patlaması": [
+  "today"
+ ],
+ "Çok hızlı varsayım yaptığımı fark ettim.": [
+  "journal"
+ ],
+ "Prediction made · Toplantı zamanında başlar": [
+  "logs"
+ ],
+ "Prediction made · Müşteri salıya kadar yanıt verir": [
+  "logs"
+ ],
+ "Evening review · Çok hızlı varsayım yaptığımı fark ettim.": [
+  "logs"
+ ],
+ "Üzüntü-öfke karışımı": [
+  "scene"
+ ],
+ "Şaşkınlıktan mutluluğa": [
+  "scene",
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: saat ve manşetle oynamak": [
+  "scene",
+  "photos"
+ ],
+ "Ahlaki öfke": [
+  "scene"
+ ],
+ "Gergin sızıntı: tırnak yemek": [
+  "lab/review",
+  "videos",
+  "photos"
+ ],
+ "Olumlu işaret: cepte başparmak dışarıda": [
+  "lab/review"
+ ],
+ "Sol ayakla adım tekniği": [
+  "lab/review"
+ ],
+ "@placeholder: Topic, e.g. kol kavuşturma, Duchenne gülümsemesi": [
+  "review"
+ ],
+ "İş bakışı": [
+  "bakis",
+  "videos",
+  "photos"
+ ],
+ "Sosyal bakış": [
+  "bakis",
+  "videos",
+  "photos"
+ ],
+ "Mahrem bakış": [
+  "bakis",
+  "videos",
+  "photos"
+ ],
+ "Yan bakış": [
+  "bakis",
+  "videos",
+  "photos"
+ ],
+ "Tepeden bakış": [
+  "bakis",
+  "videos",
+  "photos"
+ ],
+ "Gözlüğün üstünden": [
+  "bakis"
+ ],
+ "Dışarıda bırakma": [
+  "bakis"
+ ],
+ "Nötr": [
+  "bakis"
+ ],
+ "İki göz ile ağız arasındaki üçgen": [
+  "bakis"
+ ],
+ "Sosyal ortamın olağan bakışı. Tek başına ilgi demek değildir.": [
+  "bakis"
+ ],
+ "Sosyal bir ortam; deneyler sosyal karşılaşmalarda bakışın gözler ve ağız arasındaki üçgene yöneldiğini göstermiştir.": [
+  "bakis"
+ ],
+ "Pease, Bölüm 9 — Sosyal Bakış (Şekil 110)": [
+  "bakis"
+ ],
+ "Paul Ekman · Yüz, duygu, yalan": [
+  "ekman"
+ ],
+ "Yüz haritası": [
+  "ekman"
+ ],
+ "Göz kırpma testi": [
+  "ekman"
+ ],
+ "14 yüz testi": [
+  "ekman"
+ ],
+ "Ekman'ın üç kitabı tek modülde: önce yüzdeki duygu haritaları (Unmasking the Face), sonra duyguların deneyimi (Emotions Revealed), en son yalan ipuçları (Telling Lies). Her ifade ve ipucu figüranlarımızın yakın plan videolarıyla öğretilir.": [
+  "ekman"
+ ],
+ "Giriş": [
+  "ekman",
+  "pease",
+  "6mx",
+  "pandora"
+ ],
+ "Yüz ifadelerini anlamada neden hata yapılır": [
+  "ekman"
+ ],
+ "Yüz ifadeleri üzerine araştırmalar": [
+  "ekman"
+ ],
+ "Şaşkınlık": [
+  "ekman",
+  "videos",
+  "photos"
+ ],
+ "İğrenme": [
+  "ekman"
+ ],
+ "Öfke": [
+  "ekman",
+  "videos",
+  "photos"
+ ],
+ "Üzüntü": [
+  "ekman",
+  "videos",
+  "photos"
+ ],
+ "Alıştırma yüzleri": [
+  "ekman"
+ ],
+ "Yüzde aldatma": [
+  "ekman"
+ ],
+ "Kendi yüz ifadeni denetlemek": [
+  "ekman"
+ ],
+ "Sonuç ve fotoğrafların yapımı": [
+  "ekman"
+ ],
+ "Giriş ve 1. bölüm: Kültürler arası duygular": [
+  "ekman"
+ ],
+ "Ne zaman duygusallaşırız": [
+  "ekman"
+ ],
+ "Neye duygusallaştığımızı değiştirmek": [
+  "ekman"
+ ],
+ "Üzüntü ve ıstırap": [
+  "ekman"
+ ],
+ "Şaşkınlık ve korku": [
+  "ekman"
+ ],
+ "İğrenme ve aşağılama": [
+  "ekman"
+ ],
+ "Sonuç: Duyguyla yaşamak + Ek: Yüz okuma testi": [
+  "ekman"
+ ],
+ "Yalan, sızıntı ve aldatma ipuçları": [
+  "ekman"
+ ],
+ "Yalanlar neden başarısız olur": [
+  "ekman"
+ ],
+ "Söz, ses ve bedenden yalan yakalamak": [
+  "ekman"
+ ],
+ "Yüzdeki yalan ipuçları": [
+  "ekman"
+ ],
+ "Tehlikeler ve önlemler": [
+  "ekman"
+ ],
+ "Yalan ve yalan yakalama hakkında yeni bulgular": [
+  "ekman"
+ ],
+ "Mikro, ince ve tehlikeli yüz ifadeleri": [
+  "ekman"
+ ],
+ "Sonsöz ve ekler (tablolar ve 38 soruluk kontrol listesi)": [
+  "ekman"
+ ],
+ "NLP göz hareketleri (eleştirel)": [
+  "nlp"
+ ],
+ "NLP göz erişim ipuçları iddiası, kitaplardaki anlatımı ve Wiseman ve ark. (2012) testinin sonucu ile birlikte.": [
+  "nlp"
+ ],
+ "Aklın Nerede": [
+  "nlp",
+  "etkili"
+ ],
+ "Gözler; Wiseman ve ark. (2012)": [
+  "nlp"
+ ],
+ "PLoS ONE 7(7): e40259 — giriş": [
+  "nlp"
+ ],
+ "PLoS ONE — giriş": [
+  "nlp"
+ ],
+ "AI’ye sor · tüm kitaplar": [
+  "sor"
+ ],
+ "Kitabın tamamı bölüm bölüm, kitaptaki sırasıyla: kartlar, figüranlarımızın canlandırdığı videolar, bölüm testleri, tüm kitap testi ve AI.": [
+  "pease"
+ ],
+ "Anlamaya Yönelik Bir Çerçeve": [
+  "pease"
+ ],
+ "Bölgeler": [
+  "pease"
+ ],
+ "Açıklık ve Dürüstlük": [
+  "pease"
+ ],
+ "Elleri Ovuşturmak (Şekil 38)": [
+  "pease"
+ ],
+ "Aldatma, Şüphe, Yalan (Şekil 53)": [
+  "pease"
+ ],
+ "Kavuşturulmuş Kollarla Yapılan Hareketler": [
+  "pease"
+ ],
+ "Bacak Bacak Üstüne Atma Hareketleri": [
+  "pease"
+ ],
+ "Sandalyeye Binmek (Şekil 91)": [
+  "pease"
+ ],
+ "Göz İşaretleri": [
+  "pease"
+ ],
+ "Flört Hareket ve İşaretleri": [
+  "pease"
+ ],
+ "Sigara İçme Hareketleri": [
+  "pease"
+ ],
+ "Bölge Hareketleri (Şekil 129, Şekil 130)": [
+  "pease"
+ ],
+ "Kopyalar ve Ayna Görüntüleri (Şekil 134)": [
+  "pease"
+ ],
+ "Vücut Eğme ve Statü (Şekil 137)": [
+  "pease"
+ ],
+ "Göstergeler (Şekil 139)": [
+  "pease"
+ ],
+ "Masada Oturma Konumları": [
+  "pease"
+ ],
+ "Koltuklarla Oynanan İktidar Oyunları": [
+  "pease"
+ ],
+ "Kitabın her konusu sırasıyla: kartlar, videolar, konu testleri, tüm kitap testi ve AI.": [
+  "etkili"
+ ],
+ "Tokalaşma Stillerinin Analizi": [
+  "etkili"
+ ],
+ "Tokalaşma": [
+  "etkili"
+ ],
+ "Gülümseme": [
+  "etkili"
+ ],
+ "En Sık Rastlanan Beş Gülümseme — 1. Dudaklar Gergin Gülümseme": [
+  "etkili"
+ ],
+ "En Sık Rastlanan Beş Gülümseme — 2. Çarpık Gülümseme": [
+  "etkili"
+ ],
+ "En Sık Rastlanan Beş Gülümseme — 3. Açık Ağız Gülümseme": [
+  "etkili"
+ ],
+ "En Sık Rastlanan Beş Gülümseme — 4. Yan Gözle Yukarı Bakan Gülümseme": [
+  "etkili"
+ ],
+ "En Sık Rastlanan Beş Gülümseme — 5. George W Bush Sırıtışı": [
+  "etkili"
+ ],
+ "Gülmece Nasıl İyileştirir?": [
+  "etkili"
+ ],
+ "Sürekli Dudak Bükmek": [
+  "etkili"
+ ],
+ "Aşkta Kahkaha": [
+  "etkili"
+ ],
+ "Kol İşaretleri": [
+  "etkili"
+ ],
+ "El ve Başparmak Hareketleri": [
+  "etkili"
+ ],
+ "El-Yüz Jestleri": [
+  "etkili"
+ ],
+ "Bıkkınlık": [
+  "etkili"
+ ],
+ "Değerlendirme Jesti": [
+  "etkili"
+ ],
+ "Çeneyi Sıvazlama": [
+  "etkili"
+ ],
+ "Erteleme Kümeleri": [
+  "etkili"
+ ],
+ "Başını Ovuşturma ve Tokatlama Jestleri": [
+  "etkili"
+ ],
+ "Görme İşaretleri": [
+  "etkili"
+ ],
+ "Kaş Kaldırma Hareketi": [
+  "etkili"
+ ],
+ "Başı Eğip Gözleri Yukarı Dikerek Bakmak": [
+  "etkili"
+ ],
+ "Erkekleri Etkileme Yolları": [
+  "etkili"
+ ],
+ "Çıplaklar Kampında Göz Temasını Korumanın Yolları": [
+  "etkili"
+ ],
+ "Bir Erkeğin İlgisini Çekmenin Yolları": [
+  "etkili"
+ ],
+ "Çoğu Yalancı Konuşurken Gözlerinizin İçine Bakar": [
+  "etkili"
+ ],
+ "Göz Kırpma Süresinin Uzaması": [
+  "etkili"
+ ],
+ "Sağa Sola Oynayan Bakışlar": [
+  "etkili"
+ ],
+ "Bakışlar": [
+  "etkili"
+ ],
+ "Hangimiz Daha Güçlü Bakışması": [
+  "etkili"
+ ],
+ "Bakışlardaki Güç": [
+  "etkili"
+ ],
+ "Zihnin Yapmak İstediklerini Bacaklar Nasıl Ortaya Koyar": [
+  "etkili"
+ ],
+ "Her Gün Görebileceğiniz Yaygın Jestler": [
+  "etkili"
+ ],
+ "Sigara, Gözlük ve Makyaj — Gizli Sinyaller": [
+  "etkili"
+ ],
+ "Beden Zihnin Gitmek İstediği Yönü Nasıl İşaret Eder?": [
+  "etkili"
+ ],
+ "Kur Yapma Belirtileri ve Çekicilik Sinyalleri": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — Giriş": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 1. Kafayı Atmak ve Saç Savurmak": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 2. Islak Dudaklar ve Dudak Büzme, Ağzın Hafifçe Açılması": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 3. Kendine Dokunma": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 4. Bükülmüş Bilek": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 5. Yuvarlak Bir Nesneyi Okşama": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 6. Bileklerin Gösterilmesi": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 7. Kalkık Omuzdan Yana Doğru Bakmak": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 8. Kalçaları Kıvırma": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 9. Pelvisin Dışarı Çıkarılması": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 10. Çantanın Yakında Tutulması": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 11. Diz Ucu": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 12. Ayakkabıyı Okşamak": [
+  "etkili"
+ ],
+ "Kadınlarda En Yaygın 13 Flört Jesti ve Sinyali — 13. Bacak Dolamak": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 1. Bu Çizimdeki Üç Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 2. Beş Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 3. Üç Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 4. Beş Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 5. Dört Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 6. Üç Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 7. Beş Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 8. Altı Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 9. On Üç Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 10. On Dört Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 11. On İki Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 12. On Bir Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 13. On İki Ana Sinyal Neler": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 14. Sekiz Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 15. On Beş Ana Sinyal Neler?": [
+  "etkili"
+ ],
+ "Genel Değerlendirme — 16a-c. Savunma, Saldırı ve Kur Kümeleri": [
+  "etkili"
+ ],
+ "Şafak Keklik Beden Dili Bilgileri": [
+  "etkili"
+ ],
+ "Erzurumlu İbrahim Hakkı'nın Marifetname'sine Göre Beden Dili": [
+  "etkili"
+ ],
+ "İnsanları Yepyeni Bir Gözle Görmek": [
+  "6mx"
+ ],
+ "Davranış Becerileri": [
+  "6mx"
+ ],
+ "Gözler": [
+  "6mx"
+ ],
+ "Yüz": [
+  "6mx"
+ ],
+ "Bilgi Çekme (Elicitation)": [
+  "6mx"
+ ],
+ "İnsan İhtiyaçları Haritası": [
+  "6mx"
+ ],
+ "Karar Haritası": [
+  "6mx"
+ ],
+ "Sıfatların Kullanımı": [
+  "6mx"
+ ],
+ "Uyum (Compliance) Nasıl İşler": [
+  "6mx"
+ ],
+ "Dörtlü (Quadrant)": [
+  "6mx"
+ ],
+ "Davranış Pusulası": [
+  "6mx"
+ ],
+ "Etki İçin Nasıl Çalışır: Kritik Senaryolar": [
+  "6mx"
+ ],
+ "Eğitim Planınız": [
+  "6mx"
+ ],
+ "Kitabın tamamı (26 bölüm) kitaptaki sırasıyla: sistem ve üç çizgi, sekiz tip tek tek, yaklaşma, cold read, konuşma ustalığı ve duygu dizisi, buluşmalar, bağlılık. Her kart figüranlarımızın canlandırdığı sahneler ve akılda tutma ipucuyla; her bölümde test ve sahne soruları, ayrıca tüm kitap testi ve AI. Manipülatif ya da rıza dışı öneriler kartlarda eleştirel notla işaretli ve saygılı alternatifiyle verildi; açık cinsel içerik alınmadı.": [
+  "pandora"
+ ],
+ "Tam Bağlılık": [
+  "pandora"
+ ],
+ "Kadın ve Erkek Arasındaki Fark": [
+  "pandora"
+ ],
+ "Kadın zihninin üç büyük çatışması": [
+  "pandora"
+ ],
+ "Zaman çizgisi: test etmek mi yatırım yapmak mı": [
+  "pandora"
+ ],
+ "Seks çizgisi: inkâr etmek mi gerekçelendirmek mi": [
+  "pandora"
+ ],
+ "İlişki çizgisi: gerçekçi mi idealist mi": [
+  "pandora"
+ ],
+ "Sınav": [
+  "pandora"
+ ],
+ "Social Butterfly (TJI: test eden, gerekçelendiren, idealist)": [
+  "pandora"
+ ],
+ "Hopeful Romantic (NDI: yatırım yapan, inkâr eden, idealist)": [
+  "pandora"
+ ],
+ "Cinderella (NJI: yatırım yapan, gerekçelendiren, idealist)": [
+  "pandora"
+ ],
+ "Private Dancer (TDR: test eden, inkâr eden, gerçekçi)": [
+  "pandora"
+ ],
+ "Seductress (TJR: test eden, gerekçelendiren, gerçekçi)": [
+  "pandora"
+ ],
+ "Connoisseur (NDR: yatırım yapan, inkâr eden, gerçekçi)": [
+  "pandora"
+ ],
+ "Modern Woman (NJR: yatırım yapan, gerekçelendiren, gerçekçi)": [
+  "pandora"
+ ],
+ "Reddedilmeden yaklaşmak": [
+  "pandora"
+ ],
+ "İleri cold read (soğuk okuma) — eleştirel": [
+  "pandora"
+ ],
+ "Konuşma ustalığı ve Duygu Tetik Dizisi": [
+  "pandora"
+ ],
+ "Buluşma stratejileri": [
+  "pandora"
+ ],
+ "Fiziksel yakınlık — güven ve saygı çerçevesi (açık içerik alınmadı)": [
+  "pandora"
+ ],
+ "Bağlılık: tek hedef, biz çerçevesi, vizyon (eleştirel)": [
+  "pandora"
+ ],
+ "“Bring Out the Freak” — derleme dışı (açık içerik)": [
+  "pandora"
+ ],
+ "Toplam bağlılık — eleştirel okuma ve son söz": [
+  "pandora"
+ ],
+ "Kürsüdeki politikacı": [
+  "videos",
+  "photos"
+ ],
+ "Havuz kuralı": [
+  "videos",
+  "photos"
+ ],
+ "Ceket giyme ve yoldan geçme farkı": [
+  "videos",
+  "photos"
+ ],
+ "Konuşmacının dinleyiciyi okuması": [
+  "videos",
+  "photos"
+ ],
+ "En büyük hata: tek harekete bakmak": [
+  "videos",
+  "photos"
+ ],
+ "Takıntı: gözlüğü düzeltmek": [
+  "videos",
+  "photos"
+ ],
+ "Takıntı: cepte bozuk para şıngırdatmak": [
+  "videos",
+  "photos"
+ ],
+ "Takıntı: tırnak uçlarına bakmak": [
+  "videos",
+  "photos"
+ ],
+ "Takıntı: saçı sürekli kıvırmak": [
+  "videos",
+  "photos"
+ ],
+ "Küme: savunma (yeni tanışanlar)": [
+  "videos",
+  "photos"
+ ],
+ "Küme: saldırı / öfke": [
+  "videos",
+  "photos"
+ ],
+ "Hor görme": [
+  "videos",
+  "photos"
+ ],
+ "Burun kanadı genişlemesi": [
+  "videos",
+  "photos"
+ ],
+ "Kınama kümesi": [
+  "videos",
+  "photos"
+ ],
+ "Gerçek şaşkınlık: yavaşça solar": [
+  "videos",
+  "photos"
+ ],
+ "Sahte şaşkınlık: aniden kesilir": [
+  "videos",
+  "photos"
+ ],
+ "Sahte gülümseme: asimetrik ve aniden düşer": [
+  "videos",
+  "photos"
+ ],
+ "Tam şaşkınlık: kaş, göz, çene": [
+  "videos",
+  "photos"
+ ],
+ "Mutluluk (gerçek gülümseme)": [
+  "videos",
+  "photos"
+ ],
+ "Gerçek ve sahte gülümseme": [
+  "videos",
+  "photos"
+ ],
+ "Hafif aralık ıslak dudaklar": [
+  "videos",
+  "photos"
+ ],
+ "Dudaklar Gergin Gülümseme": [
+  "videos",
+  "photos"
+ ],
+ "Çarpık Gülümseme": [
+  "videos",
+  "photos"
+ ],
+ "Açık Ağız Gülümseme": [
+  "videos",
+  "photos"
+ ],
+ "Sürekli dudak bükme": [
+  "videos",
+  "photos"
+ ],
+ "Dudak sıkıştırma": [
+  "videos",
+  "photos"
+ ],
+ "Dişleri göstermenin kökeni": [
+  "videos",
+  "photos"
+ ],
+ "Kalıcı sırıtış ve bölge kültürü": [
+  "videos",
+  "photos"
+ ],
+ "Gülümseme, sırıtma, geniş sırıtma": [
+  "videos",
+  "photos"
+ ],
+ "Kaş kaldırma selamı": [
+  "videos",
+  "photos"
+ ],
+ "Gözbebeği büyümesi: heyecan": [
+  "videos",
+  "photos"
+ ],
+ "Boncuk/yılan gözler": [
+  "videos",
+  "photos"
+ ],
+ "Üçte birden az göz teması": [
+  "videos",
+  "photos"
+ ],
+ "Gözle dışarıda bırakma": [
+  "videos",
+  "photos"
+ ],
+ "Sağa sola oynayan bakışlar": [
+  "videos",
+  "photos"
+ ],
+ "Yırtıcı bakış tekniği": [
+  "videos",
+  "photos"
+ ],
+ "Stresle hızlanan kırpma": [
+  "videos",
+  "photos"
+ ],
+ "Görsel hatırlama: yukarı": [
+  "videos",
+  "photos"
+ ],
+ "Klasik şema: kurgu ve hatıra": [
+  "videos",
+  "photos"
+ ],
+ "İşitsel hatırlama: yana": [
+  "videos",
+  "photos"
+ ],
+ "His/duygu: sağ-aşağı": [
+  "videos",
+  "photos"
+ ],
+ "İç konuşma: sol-aşağı": [
+  "videos",
+  "photos"
+ ],
+ "GHT ile kapanış": [
+  "videos",
+  "photos"
+ ],
+ "Göz Evi (Eye Home)": [
+  "videos",
+  "photos"
+ ],
+ "Göz Evi'nden sapma": [
+  "videos",
+  "photos"
+ ],
+ "Duygusal anılar: aşağı bakış": [
+  "videos",
+  "photos"
+ ],
+ "David: olumlu tarafa eğilmek": [
+  "videos",
+  "photos"
+ ],
+ "Düşünürken bakışı kaydırmak": [
+  "videos",
+  "photos"
+ ],
+ "Baş sallama: evet": [
+  "videos",
+  "photos"
+ ],
+ "'Evet' derken başı yana sallamak": [
+  "videos",
+  "photos"
+ ],
+ "Baş yana eğik: ilgi": [
+  "videos",
+  "photos"
+ ],
+ "Baş aşağı: onaylamama": [
+  "videos",
+  "photos"
+ ],
+ "İngiliz baş selamı": [
+  "videos",
+  "photos"
+ ],
+ "Başı omuzlara gömmek (kaplumbağa)": [
+  "videos",
+  "photos"
+ ],
+ "Başı iki yana sallama: hayır": [
+  "videos",
+  "photos"
+ ],
+ "Arkada el tutma (avuç içinde el)": [
+  "videos",
+  "photos"
+ ],
+ "Arkada bileği tutma": [
+  "videos",
+  "photos"
+ ],
+ "Halka (OK) işareti": [
+  "videos",
+  "photos"
+ ],
+ "Avuç yukarı rica": [
+  "videos",
+  "photos"
+ ],
+ "Avuç aşağı komut": [
+  "videos",
+  "photos"
+ ],
+ "İşaret parmağı copu": [
+  "videos",
+  "photos"
+ ],
+ "İki avucu açmak: dürüstlük": [
+  "videos",
+  "photos"
+ ],
+ "Avuç-Yukarı'nın türevleri": [
+  "videos",
+  "photos"
+ ],
+ "Avuçları saklamak": [
+  "videos",
+  "photos"
+ ],
+ "Parmak uçlarını başparmağa bastırma": [
+  "videos",
+  "photos"
+ ],
+ "Elleri ovuşturmak": [
+  "videos",
+  "photos"
+ ],
+ "Ağız koruyucu": [
+  "videos",
+  "photos"
+ ],
+ "Ağız örtme: olası aldatma, aslında stres": [
+  "videos",
+  "photos"
+ ],
+ "Üç maymun ilkesi": [
+  "videos",
+  "photos"
+ ],
+ "Gerçek kaşıntı ile burna dokunma": [
+  "videos",
+  "photos"
+ ],
+ "Göz ovuşturma": [
+  "videos",
+  "photos"
+ ],
+ "Kulak ovuşturma": [
+  "videos",
+  "photos"
+ ],
+ "Boyun kaşıma (beş kez)": [
+  "videos",
+  "photos"
+ ],
+ "Yaka çekiştirme": [
+  "videos",
+  "photos"
+ ],
+ "Parmaklar ağızda": [
+  "videos",
+  "photos"
+ ],
+ "Başı elle desteklemek: can sıkıntısı": [
+  "videos",
+  "photos"
+ ],
+ "Standart kol kavuşturma": [
+  "videos",
+  "photos"
+ ],
+ "Yumruklu kol kavuşturma": [
+  "videos",
+  "photos"
+ ],
+ "Kavuşuk kol, yukarı başparmak": [
+  "videos",
+  "photos"
+ ],
+ "Kısmi kol engeli": [
+  "videos",
+  "photos"
+ ],
+ "Gizlenen kol kavuşturma": [
+  "videos",
+  "photos"
+ ],
+ "Çanta ve iki elle kadeh": [
+  "videos",
+  "photos"
+ ],
+ "Erkeklerde diğer gizli bariyerler": [
+  "videos",
+  "photos"
+ ],
+ "Dirsek kapanması": [
+  "videos",
+  "photos"
+ ],
+ "Kavuşuk kol + bacak: konuşmadan çekilme": [
+  "videos",
+  "photos"
+ ],
+ "4 şeklinde bacak kenetleme": [
+  "videos",
+  "photos"
+ ],
+ "Ayakta kavuşuk kol ve bacak": [
+  "videos",
+  "photos"
+ ],
+ "Açılma süreci: 5 aşama": [
+  "videos",
+  "photos"
+ ],
+ "Savunmada mı üşümüş mü?": [
+  "videos",
+  "photos"
+ ],
+ "Bilek kilitleme (kadın)": [
+  "videos",
+  "photos"
+ ],
+ "Beden gitmek istediği yeri gösterir": [
+  "videos",
+  "photos"
+ ],
+ "Hazır Ol duruşu": [
+  "videos",
+  "photos"
+ ],
+ "Ayrık bacaklar / Kasık gösterisi": [
+  "videos",
+  "photos"
+ ],
+ "Anlaşma hazırlığı kuralı": [
+  "videos",
+  "photos"
+ ],
+ "Eller belde (kalçada)": [
+  "videos",
+  "photos"
+ ],
+ "Ceket açık mı kapalı mı?": [
+  "videos",
+  "photos"
+ ],
+ "Erkekler arası ölçüp biçme": [
+  "videos",
+  "photos"
+ ],
+ "Selam ve eğilme derecesi": [
+  "videos",
+  "photos"
+ ],
+ "Polis tekniği": [
+  "videos",
+  "photos"
+ ],
+ "Meydan okuyan çocuk": [
+  "videos",
+  "photos"
+ ],
+ "Açık üçgen oluşum (90 derece)": [
+  "videos",
+  "photos"
+ ],
+ "Kapalı oluşum (0 derece)": [
+  "videos",
+  "photos"
+ ],
+ "Tenha yerde yaşayanlar": [
+  "videos",
+  "photos"
+ ],
+ "Altın kural: mesafeli davran": [
+  "videos",
+  "photos"
+ ],
+ "Bariyer biçimleri": [
+  "videos",
+  "photos"
+ ],
+ "Bacağı koltuk kolundan sarkıtmak": [
+  "videos",
+  "photos"
+ ],
+ "Başkasının eşyasını kullanmak": [
+  "videos",
+  "photos"
+ ],
+ "Asansör ve kalabalık kuralları": [
+  "videos",
+  "photos"
+ ],
+ "Sorguda bölge ihlali": [
+  "videos",
+  "photos"
+ ],
+ "Öpüşmede kalça mesafesi": [
+  "videos",
+  "photos"
+ ],
+ "Restoran masası deneyi": [
+  "videos",
+  "photos"
+ ],
+ "Çene okşamadan sonra: hazır": [
+  "videos",
+  "photos"
+ ],
+ "Başlangıç (bitirme) pozisyonu": [
+  "videos",
+  "photos"
+ ],
+ "Koltuk kolları ve güç": [
+  "videos",
+  "photos"
+ ],
+ "Koltuk kenarına oturma": [
+  "videos",
+  "photos"
+ ],
+ "Köşe pozisyonu (B1)": [
+  "videos",
+  "photos"
+ ],
+ "İşbirliği pozisyonu (B2)": [
+  "videos",
+  "photos"
+ ],
+ "Bağımsız pozisyon (B4)": [
+  "videos",
+  "photos"
+ ],
+ "Koltuk yüksekliği": [
+  "videos",
+  "photos"
+ ],
+ "Sandalye binicisini etkisizleştirmek": [
+  "videos",
+  "photos"
+ ],
+ "Oturarak açık üçgen": [
+  "videos",
+  "photos"
+ ],
+ "Esneme bulaşıcılığı": [
+  "videos",
+  "photos"
+ ],
+ "Kopyalayarak yakınlık kurmak": [
+  "videos",
+  "photos"
+ ],
+ "Küme: bulaşıcı kapanma": [
+  "videos",
+  "photos"
+ ],
+ "Yanlış aynalama: yöneticiyi kopyalamak": [
+  "videos",
+  "photos"
+ ],
+ "Çiftte karar vereni bulmak": [
+  "videos",
+  "photos"
+ ],
+ "Kanepede ayna görüntüsü": [
+  "videos",
+  "photos"
+ ],
+ "Karşılıklı bakış + aynalama": [
+  "videos",
+  "photos"
+ ],
+ "Yan Gözle Yukarı Bakan Gülümseme": [
+  "videos",
+  "photos"
+ ],
+ "Erkek hazırlık hareketleri": [
+  "videos",
+  "photos"
+ ],
+ "Kadın hazırlık hareketleri": [
+  "videos",
+  "photos"
+ ],
+ "Saç atma": [
+  "videos",
+  "photos"
+ ],
+ "Bilek ve avuç gösterme": [
+  "videos",
+  "photos"
+ ],
+ "Kalça yuvarlama": [
+  "videos",
+  "photos"
+ ],
+ "Uzaktaki erkeğin ilgisini çekmek": [
+  "videos",
+  "photos"
+ ],
+ "Kalkık omuz üzerinden bakış": [
+  "videos",
+  "photos"
+ ],
+ "Yüz Tabağı": [
+  "videos",
+  "photos"
+ ],
+ "Bacak açıp kapama ve uyluk okşama": [
+  "videos",
+  "photos"
+ ],
+ "Silindir biçimli nesneyi ellemek": [
+  "videos",
+  "photos"
+ ],
+ "Ağza nesne: kararı geciktirme": [
+  "videos",
+  "photos"
+ ],
+ "Gözlükle oyalama": [
+  "videos",
+  "photos"
+ ],
+ "Oyalamadan sonra gözlük": [
+  "videos",
+  "photos"
+ ],
+ "Gözlüğün üzerinden bakmak": [
+  "videos",
+  "photos"
+ ],
+ "Gözlükle konuşmayı yönetmek": [
+  "videos",
+  "photos"
+ ],
+ "Gözlüğü başa takmak": [
+  "videos",
+  "photos"
+ ],
+ "Dumanı yukarı üflemek": [
+  "videos",
+  "photos"
+ ],
+ "Dumanı aşağı üflemek": [
+  "videos",
+  "photos"
+ ],
+ "Dumanı burundan üflemek": [
+  "videos",
+  "photos"
+ ],
+ "Dişçi kapısında bekleyen korku": [
+  "videos",
+  "photos"
+ ],
+ "Aşağılama: tek köşe yukarı": [
+  "videos",
+  "photos"
+ ],
+ "Alaycı dudak bükme": [
+  "videos",
+  "photos"
+ ],
+ "Öfkenin bedeni: kızaran yüz, dikleşen duruş": [
+  "videos",
+  "photos"
+ ],
+ "Kahkaha ile sessiz mutluluk farkı": [
+  "videos",
+  "photos"
+ ],
+ "Sıkıntıdan üzüntüye: ağlamadan sessizliğe": [
+  "videos",
+  "photos"
+ ],
+ "Öfkeli bakış: inik kaş + kalkık üst kapak": [
+  "videos",
+  "photos"
+ ],
+ "Kararlı, saldırmayan öfke": [
+  "videos",
+  "photos"
+ ],
+ "Aşağılama: tek dudak köşesi": [
+  "videos",
+  "photos"
+ ],
+ "Aşağılama: çene yukarı, burnun ucundan bakış": [
+  "videos",
+  "photos"
+ ],
+ "Bıkkınlık iğrenmesi: duvar ören eşe": [
+  "videos",
+  "photos"
+ ],
+ "Dişlerinin arasından yalan": [
+  "videos",
+  "photos"
+ ],
+ "Beden diliyle yalan söylenebilir mi?": [
+  "videos",
+  "photos"
+ ],
+ "Yutkunma öncesi hareket": [
+  "videos",
+  "photos"
+ ],
+ "Hayali pamukçuk toplamak": [
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: ayakla yere vurmak": [
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: bacak sallamak": [
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: saçla oynamak": [
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: takılarla oynamak": [
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: koltukta sallanmak": [
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: koltuğa yığılmak": [
+  "videos",
+  "photos"
+ ],
+ "Gergin sızıntı: koltuğun ucunda oturmak": [
+  "videos",
+  "photos"
+ ],
+ "Tereddüt: alışılmadık duraklama": [
+  "videos",
+  "photos"
+ ],
+ "Acınma: beden ve sağlık işaretleri": [
+  "videos",
+  "photos"
+ ],
+ "Güç: beden dili işaretleri": [
+  "videos",
+  "photos"
+ ],
+ "Güç: göz teması örüntüsü": [
+  "videos",
+  "photos"
+ ],
+ "Emily: gönüllü işte parmaklar açılıyor": [
+  "videos",
+  "photos"
+ ],
+ "Emily: eski ilişkide parmaklar bükülüyor": [
+  "videos",
+  "photos"
+ ],
+ "Emily: ilaç konusunda dudak sıkıştırma": [
+  "videos",
+  "photos"
+ ],
+ "Emily: günlük tutmada göz kırpma azalıyor": [
+  "videos",
+  "photos"
+ ],
+ "David: yeni telefonda parmaklar açılıyor": [
+  "videos",
+  "photos"
+ ],
+ "David: evrak işinde parmaklar bükülüyor": [
+  "videos",
+  "photos"
+ ],
+ "David: vergilerde dudak sıkıştırma": [
+  "videos",
+  "photos"
+ ],
+ "David: güvenlik konusunda kırpma artıyor": [
+  "videos",
+  "photos"
+ ],
+ "David: sözle çelişen tek omuz silkme": [
+  "videos",
+  "photos"
+ ],
+ "İki kişiyle görüşmede dahil etme tekniği": [
+  "videos",
+  "photos"
+ ],
+ "Dik açı pozisyonu (baskısız)": [
+  "videos",
+  "photos"
+ ],
+ "Doğrudan bedenle işaret etme (baskı)": [
+  "videos",
+  "photos"
+ ],
+ "Küme: kur": [
+  "photos"
+ ],
+ "Küme: açıklık ve dürüstlük": [
+  "photos"
+ ],
+ "Stres kümesi": [
+  "photos"
+ ],
+ "Flörtten geri çekilmeye: yanlış anda hamle": [
+  "photos"
+ ],
+ "Ölçülü, seçici kadın": [
+  "photos"
+ ],
+ "Sosyal, çok flört eden kadın": [
+  "photos"
+ ],
+ "Empati: arkadaşın acısını bedende hissetmek": [
+  "photos"
+ ],
+ "Erkek çözüm arar, kadın duygu bekler": [
+  "photos"
+ ],
+ "Suçu kendinde aramak": [
+  "photos"
+ ],
+ "Rahatsız edici bakışlar: kendini koruma": [
+  "photos"
+ ],
+ "Yalnız kaş: şüphe/soru amblemi": [
+  "photos"
+ ],
+ "Kaş flaşı: selamlaşma": [
+  "photos"
+ ],
+ "Konuşurken kaş ve göz vurgusu": [
+  "photos"
+ ],
+ "Bir an açılan göz: “vay”": [
+  "photos"
+ ],
+ "Yalnız düşen çene: apışmışlık": [
+  "photos"
+ ],
+ "Soran şaşkınlık (kaş+göz)": [
+  "photos"
+ ],
+ "Sersem şaşkınlık (kaş+ağız)": [
+  "photos"
+ ],
+ "İrkilme: göz kırp, baş geri, sıçra": [
+  "photos"
+ ],
+ "Tam korku: kaş, göz, ağız": [
+  "photos"
+ ],
+ "Yalnız korku kaşı: endişe": [
+  "photos"
+ ],
+ "Bir anlık korku gözü": [
+  "photos"
+ ],
+ "Yalnız gergin açık ağız: tedirginlik": [
+  "photos"
+ ],
+ "Çok hafif gülümseme": [
+  "photos"
+ ],
+ "Kendini beğenmiş sırıtış": [
+  "photos"
+ ],
+ "“Yakaladım seni!”": [
+  "photos"
+ ],
+ "Öfkeden sonra yorum gülümsemesi": [
+  "photos"
+ ],
+ "Dişçi koltuğunda korkulu gülümseme": [
+  "photos"
+ ],
+ "Yan gözle yukarı utangaç gülüş": [
+  "photos"
+ ],
+ "Gülerken gözlerini ondan ayırmıyor": [
+  "photos"
+ ],
+ "Deklanşör hızı": [
+  "photos"
+ ],
+ "Onay bakışı": [
+  "photos"
+ ],
+ "Kalemle bakışı yönetme": [
+  "photos"
+ ],
+ "Kaş kaldırmaya karşılık": [
+  "photos"
+ ],
+ "Tehditte göz bebeği": [
+  "photos"
+ ],
+ "Burun üzerinden bakan ama savunmada": [
+  "photos"
+ ],
+ "Üçte ikiden uzun göz teması": [
+  "photos"
+ ],
+ "Yan bakış + kalkık kaş + gülümseme": [
+  "photos"
+ ],
+ "Kaş flaşı + parlayan gözler": [
+  "photos"
+ ],
+ "Yavaşlayan göz kırpma: büyülenmiş dinleme": [
+  "photos"
+ ],
+ "Uzun, yumuşak bakış (loş ışık)": [
+  "photos"
+ ],
+ "Kibar sosyal bakış (nötr)": [
+  "photos"
+ ],
+ "NLP: yukarı-sol (hatırlanan görüntü)": [
+  "photos"
+ ],
+ "NLP: yukarı-sağ (kurgulanan görüntü)": [
+  "photos"
+ ],
+ "NLP: yatay sol (hatırlanan ses)": [
+  "photos"
+ ],
+ "NLP: yatay sağ (kurgulanan ses)": [
+  "photos"
+ ],
+ "NLP: aşağı-sağ (duygu)": [
+  "photos"
+ ],
+ "NLP: aşağı-sol (iç ses)": [
+  "photos"
+ ],
+ "NLP: düz yukarı (görsel hatırlama)": [
+  "photos"
+ ],
+ "Göz Evi sapması": [
+  "photos"
+ ],
+ "Ovuşturma hızı": [
+  "photos"
+ ],
+ "Başparmağı parmaklara sürtmek": [
+  "photos"
+ ],
+ "Kenetlenmiş eller": [
+  "photos"
+ ],
+ "Çatı (parmak uçlarını birleştirme)": [
+  "photos"
+ ],
+ "Başparmak gösterme": [
+  "photos"
+ ],
+ "Başparmak ve çelişen söz": [
+  "photos"
+ ],
+ "Arka cepten başparmak": [
+  "photos"
+ ],
+ "Başparmakla birini göstermek": [
+  "photos"
+ ],
+ "Mengene / adam gibi el sıkışma": [
+  "photos"
+ ],
+ "Baskın el sıkışma": [
+  "photos"
+ ],
+ "İlgili değerlendirme": [
+  "photos"
+ ],
+ "Başparmak çenede: eleştirel değerlendirme": [
+  "photos"
+ ],
+ "Çene okşama: karar": [
+  "photos"
+ ],
+ "Çene okşamadan sonra: hayır": [
+  "photos"
+ ],
+ "Ense ovuşturma ('boyun ağrısı')": [
+  "photos"
+ ],
+ "Alın mı ense mi tokatlanıyor?": [
+  "photos"
+ ],
+ "'Şşş' jesti": [
+  "photos"
+ ],
+ "Başparmak ağızda, tırnak dudakta": [
+  "photos"
+ ],
+ "Burun deliklerini elle tıkamak": [
+  "photos"
+ ],
+ "Yüze dayalı yumruk": [
+  "photos"
+ ],
+ "Boğaz kavrama / boyuna dokunma": [
+  "photos"
+ ],
+ "Dinleyicide ağız koruyucu": [
+  "photos"
+ ],
+ "Engelin arkasına saklanma": [
+  "photos"
+ ],
+ "Kolları çözdürme yöntemleri": [
+  "photos"
+ ],
+ "İstisna: kendine sarılma": [
+  "photos"
+ ],
+ "Kadınlarda çanta ve çiçek bariyeri": [
+  "photos"
+ ],
+ "Küme: kollar kavuşturulmuş ama \"evet\"": [
+  "photos"
+ ],
+ "Sunum sonu: kollar açılıyor": [
+  "photos"
+ ],
+ "Kol bariyerini kırmak": [
+  "photos"
+ ],
+ "Bir ayak önde": [
+  "photos"
+ ],
+ "Ayak öne / ayak geri": [
+  "photos"
+ ],
+ "Baskın bacak geri çekilmesi": [
+  "photos"
+ ],
+ "Dizle işaret etme (oturarak)": [
+  "photos"
+ ],
+ "Tahsilat elemanı örneği": [
+  "photos"
+ ],
+ "Çıkışa dönen beden": [
+  "photos"
+ ],
+ "Küme: kapalıdan açığa geçiş": [
+  "photos"
+ ],
+ "Toplantıda bacak duruşları değişiyor": [
+  "photos"
+ ],
+ "Mülakatta bilek kilidini açtırmak": [
+  "photos"
+ ],
+ "Ayaklar karar vericiyi gösterir": [
+  "photos"
+ ],
+ "İlgisiz: telefona bakış": [
+  "photos"
+ ],
+ "İktidar oyununa karşı koymak": [
+  "photos"
+ ],
+ "Baskın omuz geri çekilmesi": [
+  "photos"
+ ],
+ "Nefes yeri: karın ve göğüs": [
+  "photos"
+ ],
+ "Kaygı ve inen omuzlar": [
+  "photos"
+ ],
+ "Tek taraflı omuz silkme": [
+  "photos"
+ ],
+ "Tokalaşmada küçük adım": [
+  "photos"
+ ],
+ "Sosyal boşluk (geri adım)": [
+  "photos"
+ ],
+ "Başkasının evinde yayılmak": [
+  "photos"
+ ],
+ "Otoriteye saygı omzu": [
+  "photos"
+ ],
+ "İktidar: omzun üzerinden okumak": [
+  "photos"
+ ],
+ "İktidar: başkasının masasına oturmak": [
+  "photos"
+ ],
+ "Mahrem bölge": [
+  "photos"
+ ],
+ "Kişisel bölge": [
+  "photos"
+ ],
+ "Sosyal bölge": [
+  "photos"
+ ],
+ "Ortak bölge": [
+  "photos"
+ ],
+ "Yabancı mahrem bölgede": [
+  "photos"
+ ],
+ "Uzaklık belirleme": [
+  "photos"
+ ],
+ "Sahiplenme duruşunu kırmak": [
+  "photos"
+ ],
+ "Bariyeri kaldırtmak": [
+  "photos"
+ ],
+ "Bariyer: gömleği önden kapatmak": [
+  "photos"
+ ],
+ "Bariyer: bardağı araya koymak": [
+  "photos"
+ ],
+ "Katapultla başa çıkmak": [
+  "photos"
+ ],
+ "Yüksek arkalıklı koltuk, alçak sandalye": [
+  "photos"
+ ],
+ "Döner koltuk ve sabit sandalye": [
+  "photos"
+ ],
+ "Masada köşe pozisyonu": [
+  "photos"
+ ],
+ "Masada işbirliği pozisyonu": [
+  "photos"
+ ],
+ "Bağımsız oturuş": [
+  "photos"
+ ],
+ "Dikdörtgen masada baş köşe": [
+  "photos"
+ ],
+ "Küme: hazır olma + çene sıvazlama": [
+  "photos"
+ ],
+ "Üç kişilik toplantı sahnesi": [
+  "photos"
+ ],
+ "Ters oturana karşılık": [
+  "photos"
+ ],
+ "10. Çantayı yakında tutmak": [
+  "photos"
+ ],
+ "Dizle gösterme": [
+  "photos"
+ ],
+ "Ayakkabıyla oynama": [
+  "photos"
+ ],
+ "Ayakla gösterme": [
+  "photos"
+ ],
+ "Kadında kovboy duruşu": [
+  "photos"
+ ],
+ "Bacak açma (kadın)": [
+  "photos"
+ ],
+ "4. Bükülmüş bilek": [
+  "photos"
+ ],
+ "Kur 1: göz teması": [
+  "photos"
+ ],
+ "Kur 2: yarım gülümseme": [
+  "photos"
+ ],
+ "Kur 3: kadının çekidüzen vermesi": [
+  "photos"
+ ],
+ "Sigarayı avuçta gizlemek": [
+  "photos"
+ ],
+ "İki elle bardak tutmak": [
+  "photos"
+ ],
+ "Sigara içme bir yerine koyma hareketidir": [
+  "photos"
+ ],
+ "Pokerde blöf ve duman": [
+  "photos"
+ ],
+ "Puro: üstünlük ve kutlama": [
+  "photos"
+ ],
+ "Evrak çantası sinyalleri": [
+  "photos"
+ ],
+ "Hijyenik: tüy toplamak": [
+  "photos"
+ ],
+ "Hijyenik: kırışıklığı düzeltmek": [
+  "photos"
+ ],
+ "Hijyenik: kravat/ceket düzeltmek": [
+  "photos"
+ ],
+ "Hijyenik: saçı düzeltmek": [
+  "photos"
+ ],
+ "Eğlenme: gülümsemeden kahkahaya": [
+  "photos"
+ ],
+ "Hoşnutluk: gevşeyen yüz": [
+  "photos"
+ ],
+ "Rahatlama: iç çekiş": [
+  "photos"
+ ],
+ "Fiero: zoru başarmak": [
+  "photos"
+ ],
+ "Naches: çocuğunla ışıldamak": [
+  "photos"
+ ],
+ "Kavuşma": [
+  "photos"
+ ],
+ "Beklenmedik tat: şaşkınlık": [
+  "photos"
+ ],
+ "Beklenen gelince şaşkınlık olmaz": [
+  "photos"
+ ],
+ "Kısa şaşkınlık, sonra değerlendirme": [
+  "photos"
+ ],
+ "Sürpriz sever: sürpriz partiye sevinmek": [
+  "photos"
+ ],
+ "Zararla eşzamanlı korku: ani acı": [
+  "photos"
+ ],
+ "Yavaş büyüyen korku: gece gelen ses": [
+  "photos"
+ ],
+ "Gergin sızıntı: dosyayı göğse bastırmak": [
+  "photos"
+ ],
+ "Gergin sızıntı: sürekli kaşınmak": [
+  "photos"
+ ],
+ "Gergin sızıntı: boğaz temizlemek": [
+  "photos"
+ ],
+ "Gergin sızıntı: kravatı gevşetmek": [
+  "photos"
+ ],
+ "Gergin sızıntı: elleri cebe sokmak": [
+  "photos"
+ ],
+ "Saldırgan sızıntı: dik dik bakmak": [
+  "photos"
+ ],
+ "Saldırgan sızıntı: yumrukları sıkmak": [
+  "photos"
+ ],
+ "Saldırgan sızıntı: birinin üzerine eğilmek": [
+  "photos"
+ ],
+ "Kaba sızıntı: biri konuşurken çalışmak": [
+  "photos"
+ ],
+ "Kaba sızıntı: masada parmak tıkırdatmak": [
+  "photos"
+ ],
+ "Kaba sızıntı: puflamak": [
+  "photos"
+ ],
+ "Saha: doğru okumalar": [
+  "stats",
+  "trophies"
+ ],
+ "Bakış egzersizleri": [
+  "stats",
+  "trophies"
+ ],
+ "Vaka dosyaları: yıldızlar": [
+  "stats",
+  "trophies"
+ ],
+ "Türkçe": [
+  "settings"
+ ],
+ "Kasadan 3.000 TL eksik çıktı. Vardiyadaki garson sorulara kısa cevaplar veriyor. Patron, onun rahat mı yoksa gergin mi olduğunu bilmek istiyor.": [
+  "lab/case/c01"
+ ]
+}

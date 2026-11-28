@@ -50,6 +50,9 @@ import { SideNav, SideResize, TopBar, SubNav, BottomNav, PageStrip, ContextPanel
 import { pushRecent } from './nav10.js';
 import { currentPosition } from './screens/Home.jsx';
 import { syncProgress } from './game.js';
+import { setTopicLang } from './okuma.js';
+import { getLang } from './i18n.js';
+setTopicLang(getLang);
 import { sfx, confetti } from './components/fx.js';
 import { Palette, Help, handleKey } from './components/Palette.jsx';
 import { useStore } from './store.js';

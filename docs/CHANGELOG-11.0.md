@@ -1,6 +1,6 @@
-# Sherlock Gym 11.0-alpha1 — Değişiklik günlüğü
+# Sherlock Gym 11.0-beta1 — Değişiklik günlüğü
 
-Sürüm kodu 45 · önceki sürüm 10.0-beta8 · Android paket adı, imza anahtarı ve veri anahtarı (`bell-method-v1`) değişmedi; güncelleme mevcut kayıtların üzerine kurulur.
+Sürüm kodu 46 · önceki sürümler 10.0-beta8 ve 11.0-alpha1 · Android paket adı, imza anahtarı ve veri anahtarı (`bell-method-v1`) değişmedi; güncelleme mevcut kayıtların üzerine kurulur.
 
 ## Tasarım sistemi
 - Anlamsal renk belirteçleri (`tools/tokens.py` → `src/ds11-tokens.css`), 7 tema (Obsidian varsayılan, Lacivert, Grafit, OLED, Fildişi, Yüksek kontrast açık/koyu) ve 6 vurgu rengi. Her tema/vurgu çifti WCAG AA kontrastına göre üretim sırasında doğrulanıyor (0 hata). Eski tema seçimleri yeni temalara eşleniyor.
@@ -48,3 +48,11 @@ Sürüm kodu 45 · önceki sürüm 10.0-beta8 · Android paket adı, imza anahta
 - Yeni uçtan uca testler: `tests/fold11.py` (14 kontrol), `tests/e2e11.py` (28 kontrol); mevcut `tests/e2e.py` geçmeye devam ediyor.
 - Erişilebilirlik denetimi `tools/a11y11.py` (axe-core yalnızca geliştirmede): 44 sayfa × 7 tema (1440 px), ayrıca 360 px ve 820 px — 0 ihlal.
 - Ekran görüntüleri `tools/shots11.py`: 43 sayfa × 4 mod, taşma ve sayfa hatası 0.
+
+## 11.0-beta1 — ikinci tur denetim
+- **İngilizce arayüz genişletildi:** Sherlock Vakaları (liste, dosya, kanıt, hüküm, rapor), Canlı okuma, Akıllı tekrar, Yetenek ağacı ve ölçütleri, Laboratuvar analitiği, Günlük program, Sahne, AI okuma, kitap modülleri (Pease, Etkili, Pandora, Ekman, NLP), Chase Hughes 6MX, Bakış laboratuvarı ana sayfası, figüran adları, XP tablosu ve 22 konunun adı İngilizce modda artık İngilizce. Türkçe arayüz birebir aynı kaldı (aynı Türkçe metinler sözlükten geliyor).
+- **AI okuma** İngilizce modda cevabı İngilizce istiyor; AI çıktıları çeviri katmanından korunuyor.
+- **Vaka raporu kontrolü** İngilizce yazılan raporlarda da çalışıyor ("because", "certainly/proves" gibi sözcükler tanınıyor).
+- **Çeviri katmanı:** "{s} · {s}" gibi birleştirici kalıplar artık yalnızca tüm parçalar çevrilebiliyorsa uygulanıyor (yarım çeviri — ör. "Erkek · navy suit" — oluşmuyor); Türkçede yalın yüzdeler "%40" biçiminde yazılıyor.
+- **Görsel düzeltmeler:** Ayarlar bölüm çipleri ve seçim düğmeleri tek satırda; Gözlem Salonu "Başla" düğmeleri devre dışı gibi görünmüyor; günlük yazma ipuçları telefonda kırpılmıyor; Sahne/AI okuma seçim kutuları dar ekranda taşmıyor; Kayıtlar'da oyun kimliği yerine oyun adı; dar ekranda KaTeX daha küçük.
+- Denetim araçları: `tools/en_leftovers.py` (Türkçe modda kalan İngilizce) ve `tools/tr_leftovers_en.py` (İngilizce modda kalan Türkçe).

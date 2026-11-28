@@ -102,27 +102,27 @@ function Learn({ ch, startAt, onExit, book }) {
   const vid = !!CLIPS_OF[c.id];
   return (
     <div class="hx-learn">
-      <div class="pt-top"><button class="btn ghost" onClick={onExit}>← Bölüm</button><span class="small muted">{i + 1} / {ch.cards.length}</span></div>
+      <div class="pt-top"><button class="btn ghost" onClick={onExit}><Icon name="back" size={16} /> Chapter</button><span class="small muted">{i + 1} / {ch.cards.length}</span></div>
       <div class="hx-bar"><span style={{ width: `${((i + 1) / ch.cards.length) * 100}%` }} /></div>
       {c._sec && <div class="small muted">{c._sec}</div>}
-      <h3 class="hx-title">{c.title}{isLearned(r) && <span class="chip on" style={{ marginLeft: 8 }}>öğrenildi</span>}</h3>
+      <h3 class="hx-title">{c.title}{isLearned(r) && <span class="chip on" style={{ marginLeft: 8 }}>learned</span>}</h3>
       {vid && <CardClips card={c} />}
       <p class="hx-q">{c.front}</p>
       <CardTools c={c} />
-      {!shown && <button class="btn primary block" data-primary onClick={() => setShown(true)}>{vid ? 'Videoyu izledim — cevabı göster' : 'Cevabı göster'}</button>}
+      {!shown && <button class="btn primary block" data-primary onClick={() => setShown(true)}>{vid ? 'I watched the clip — show the answer' : 'Show the answer'}</button>}
       {shown && <>
         <p class="hx-a">{c.back}</p>
         {!vid && <Explainer card={c} />}
-        {c.hook && <p class="hx-hook"><b>Akılda tut:</b> {c.hook}</p>}
+        {c.hook && <p class="hx-hook"><b>Remember:</b> {c.hook}</p>}
         {c.context && <p class="small muted hx-ctx">{c.context}</p>}
         <div class="btn-row three">
-          <button class="btn ghost" onClick={() => mark(0)}>Tekrar göster</button>
+          <button class="btn ghost" onClick={() => mark(0)}>Show again</button>
           <button class="btn ghost" onClick={() => mark(1)}>Zor</button>
-          <button class="btn primary" data-primary onClick={() => mark(2)}>Öğrendim</button>
+          <button class="btn primary" data-primary onClick={() => mark(2)}>Learned it</button>
         </div>
       </>}
       <div class="vid-nav">
-        <button class="btn ghost" disabled={i === 0} onClick={() => go(-1)}>← Önceki</button>
+        <button class="btn ghost" disabled={i === 0} onClick={() => go(-1)}><Icon name="left" size={16} /> Previous</button>
         <button class="btn ghost" disabled={i === ch.cards.length - 1} onClick={() => go(1)}>Sonraki →</button>
       </div>
     </div>
@@ -153,12 +153,12 @@ function Chapter({ ch, qs, book, onBack, jump }) {
   );
   return (
     <div>
-      <div class="pt-top"><button class="btn ghost" onClick={onBack}>← Bölümler</button><span class="small muted">{learned}/{ch.cards.length} öğrenildi · {vids} videolu kart</span></div>
+      <div class="pt-top"><button class="btn ghost" onClick={onBack}><Icon name="back" size={16} /> Chapters</button><span class="small muted">{`${learned}/${ch.cards.length} learned · ${vids} cards with clips`}</span></div>
       {ch.part && <div class="small muted">{ch.part}</div>}
-      <h3 class="hx-title">{ch.ch ? `Bölüm ${ch.ch} — ` : ''}{ch.title}</h3>
+      <h3 class="hx-title">{ch.ch ? <span>{`Chapter ${ch.ch} —`}</span> : ''} <span data-notr>{ch.title}</span></h3>
       <div class="btn-row">
-        <button class="btn primary" data-primary onClick={() => { setStart(firstNew); setMode('learn'); }}>{learned ? 'Kaldığın yerden öğren' : 'Öğrenmeye başla'}</button>
-        <button class="btn ghost" disabled={!qs.length} onClick={() => setMode('quiz')}>Bölüm testi ({qs.length})</button>
+        <button class="btn primary" data-primary onClick={() => { setStart(firstNew); setMode('learn'); }}>{learned ? 'Continue where you left off' : 'Start learning'}</button>
+        <button class="btn ghost" disabled={!qs.length} onClick={() => setMode('quiz')}>{`Chapter test (${qs.length})`}</button>
       </div>
       {ch.secs.length ? ch.secs.map((sec) => (
         <div class="hx-sec"><h4 class="sr-h">{sec}</h4>{ch.cards.filter((c) => c._sec === sec).map(row)}</div>
@@ -180,7 +180,7 @@ export function Drill({ cards, logKey }) {
     setQ({ card, clip, opts: shuffle([card, ...others]) }); setPick(null);
   };
   useEffect(next, [VIS.length]);
-  if (VIS.length < 2) return <p class="small muted">Bu modülün videoları henüz üretiliyor; videolar geldikçe drill burada açılacak.</p>;
+  if (VIS.length < 2) return <p class="small muted">The clips for this module are still being produced; the drill opens here as they arrive.</p>;
   if (!q) return null;
   const answer = (id) => {
     if (pick) return;
@@ -190,7 +190,7 @@ export function Drill({ cards, logKey }) {
   };
   return (
     <div>
-      <p class="small muted">Videodaki kişi kitaptaki hangi kavramı gösteriyor? ({score.r}/{score.n})</p>
+      <p class="small muted">{`Which concept from the book is the person in the clip showing? (${score.r}/${score.n})`}</p>
       <Player clip={q.clip} hideTitle />
       <div class="case-opts">
         {q.opts.map((o, j) => {
@@ -198,7 +198,7 @@ export function Drill({ cards, logKey }) {
           return <button class={`btn ghost case-opt ${st}`} onClick={() => answer(o.id)}><kbd>{j + 1}</kbd>{o.title}</button>;
         })}
       </div>
-      {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>Bilmiyorum — göster</button>}
+      {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>I don't know — show me</button>}
       {pick && (
         <DrillReveal q={q} pick={pick} />
       )}
@@ -216,27 +216,27 @@ export function DrillReveal({ q, pick }) {
   const mine = !ok && q.opts.find((o) => o.id === pick);
   return (
     <div class="scene-reveal">
-      <div class={`sr-head ${ok ? 'ok' : 'no'}`}><span>{ok ? 'Doğru' : 'Cevap'}</span><b>{q.card.title}</b></div>
-      <h4 class="rv-h"><span class="n">1</span>Videoda ne görüyorsun</h4>
+      <div class={`sr-head ${ok ? 'ok' : 'no'}`}><span>{ok ? 'Correct' : 'Answer'}</span><b>{q.card.title}</b></div>
+      <h4 class="rv-h"><span class="n">1</span><span>What you see in the clip</span></h4>
       {q.card.front && <p class="rv-cq">{q.card.front}</p>}
       <p class="hx-a">{q.card.back}</p>
       {q.card.context && <p class="small muted">{q.card.context}</p>}
       {mine && (
         <>
-          <h4 class="rv-h"><span class="n">2</span>Senin seçimin neden değil</h4>
-          <p class="rv-mine"><b>{mine.title}:</b> {first(mine.back)} Bu kavram videodaki davranışı anlatmıyor; videodaki davranış “{q.card.title}” kartına uyuyor.</p>
+          <h4 class="rv-h"><span class="n">2</span><span>Why your choice is not it</span></h4>
+          <p class="rv-mine"><b>{mine.title}:</b> <span data-notr>{first(mine.back)}</span> <span>{`This concept does not describe the behaviour in the clip; the behaviour fits the “${q.card.title}” card.`}</span></p>
         </>
       )}
-      <h4 class="rv-h"><span class="n">{mine ? 3 : 2}</span>Şık şık</h4>
+      <h4 class="rv-h"><span class="n">{mine ? 3 : 2}</span><span>Option by option</span></h4>
       <ul class="rv-all">
         {q.opts.map((o) => (
           <li class={o.id === q.card.id ? 'is-ok' : o.id === pick ? 'is-mine' : ''}>
             <span class="rv-mark">{o.id === q.card.id ? '✓' : '✗'}</span>
-            <div><b>{o.title}{o.id === pick && <span class="rv-tag">senin seçimin</span>}</b><span>{first(o.back)}</span></div>
+            <div><b>{o.title}{o.id === pick && <span class="rv-tag">your choice</span>}</b><span>{first(o.back)}</span></div>
           </li>
         ))}
       </ul>
-      {q.card.hook && <div class="rv-remember"><small>Akılda tut</small><b>{q.card.hook}</b></div>}
+      {q.card.hook && <div class="rv-remember"><small>Remember</small><b>{q.card.hook}</b></div>}
       <p class="small muted">{q.card.src}</p>
     </div>
   );
@@ -246,11 +246,11 @@ export function DrillReveal({ q, pick }) {
 export function BookTest({ book }) {
   const items = useMemo(() => [...QUIZ, ...SCEN].filter((q) => q.book === book), [book]);
   const [run, setRun] = useState(0);
-  if (!items.length) return <p class="small muted">Bu kitap için henüz test sorusu yok.</p>;
+  if (!items.length) return <p class="small muted">No test questions for this book yet.</p>;
   if (!run) return (
     <div>
-      <p class="small muted">Kitabın bütün bölümlerinden karışık sorular ve sahneler ({items.length} soru havuzu). Her test 20 soru; yanlışların test geçmişine kaydedilir.</p>
-      <button class="btn primary block" data-primary onClick={() => setRun(Date.now())}>Kitap testini başlat</button>
+      <p class="small muted">{`Mixed questions and scenes from every chapter (${items.length} in the pool). Each test has 20 questions; your mistakes are saved to the test history.`}</p>
+      <button class="btn primary block" data-primary onClick={() => setRun(Date.now())}>Start the book test</button>
     </div>
   );
   return <Quiz key={run} items={items} scope={book + ':all'} n={20} onExit={() => setRun(0)} />;
@@ -298,7 +298,7 @@ export function AskAI({ cards, title }) {
   };
   return (
     <div>
-      <p class="small muted">Bu modüldeki her şey hakkında soru sor: kavramlar, tipler, ifadeler, “şu durumda ne yapmalıyım?”. AI yalnızca bu modülün kartlarına dayanır ve kaynağını gösterir.</p>
+      <p class="small muted">Ask anything about this module: concepts, types, expressions, “what should I do in this situation?”. The AI relies only on this module’s cards and shows its sources.</p>
       <div class="chip-row">{[[bestModel(), 'Best'], [fastModel(), 'Fast']].map(([m, l]) => <button class={`chip ${model === m ? 'on' : ''}`} aria-pressed={model === m} onClick={() => setModel(m)}>{l}</button>)}</div>
       <p class="small muted ai-disclose"><Icon name="shield" size={14} /> Sent to Anthropic with your key: your question, the last 6 messages of this chat and up to 28 matching cards from this module.</p>
       {chat.map((m) => (
@@ -312,8 +312,8 @@ export function AskAI({ cards, title }) {
           )}
         </div>
       ))}
-      {busy && <p class="small muted">Düşünüyor…</p>}
-      <textarea class="input" rows={3} value={q} placeholder="Örn: Playette ile ilk randevuda nereye gitmeliyim? / Duchenne gülümsemesini nasıl ayırırım?" onInput={(e) => setQ(e.currentTarget.value)} />
+      {busy && <p class="small muted" role="status">Thinking…</p>}
+      <textarea class="input" rows={3} value={q} placeholder="e.g. How do I tell a Duchenne smile from a polite one?" aria-label="Your question" onInput={(e) => setQ(e.currentTarget.value)} />
       <div class="btn-row">
         <button class="btn primary" data-primary disabled={busy || !q.trim()} onClick={ask}>Sor</button>
         {chat.length > 0 && <button class="btn ghost" onClick={() => setChat([])}>Yeni sohbet</button>}
@@ -344,11 +344,11 @@ export default function BookCourse({ book, title, intro, parts, extraTabs = [], 
   const hits = bqq.length > 1 ? cards.filter((c) => (c.title + ' ' + c.front + ' ' + c.back + ' ' + ((s.cardNotes || {})[c.id] || '')).toLocaleLowerCase('tr').includes(bqq)) : null;
   const learned = cards.filter((c) => isLearned(srsOf(s, c.id))).length;
   const vis = cards.filter((c) => CLIPS_OF[c.id]).length;
-  const tabs = [['ch', 'Bölümler'], ['drill', 'Video drill'], ...extraTabs.map(([k, l]) => [k, l]), ['test', 'Kitap testi'], ['ai', 'AI’ye sor']];
+  const tabs = [['ch', 'Chapters'], ['drill', 'Video drill'], ...extraTabs.map(([k, l]) => [k, l]), ['test', 'Book test'], ['ai', 'Ask AI']];
   let lastPart = null;
   return (
     <div class="screen">
-      <Header back title={title} kicker={`${cards.length} kart · ${learned} öğrenildi · ${vis} kavram videolu`} />
+      <Header back title={title} kicker={`${cards.length} cards · ${learned} learned · ${vis} concepts with clips`} />
       {!open && <div class="chip-row">{tabs.map(([k, l]) => <button class={`chip ${tab === k ? 'on' : ''}`} onClick={() => setTab(k)}>{l}</button>)}</div>}
       {tab === 'ch' && (open ? <Chapter key={open.key + ':' + jump} ch={open} qs={qsOf(open)} book={book} jump={jump} onBack={() => { setOpen(null); setJump(null); }} /> : (
         <div>

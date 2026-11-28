@@ -1,10 +1,10 @@
-# Sherlock Gym 11.0-alpha1 — Özellik koruma raporu
+# Sherlock Gym 11.0-beta1 — Özellik koruma raporu
 
-Amaç: 11.0 yeniden tasarımının hiçbir özelliği, içeriği ya da kaydı kaldırmadığını kanıtlamak. Her satırdaki "Nasıl doğrulandı" sütunu, bu sürümde çalıştırılan otomatik testi ya da ölçümü gösterir. Tüm testler 28 Kasım 2026'da `www/index.html` derlemesi üzerinde, internet bağlantısı olmadan çalıştırıldı.
+Amaç: 11.0 yeniden tasarımının hiçbir özelliği, içeriği ya da kaydı kaldırmadığını kanıtlamak. Her satırdaki "Nasıl doğrulandı" sütunu, bu sürümde çalıştırılan otomatik testi ya da ölçümü gösterir. Tüm testler 28 Kasım 2026 (11.0-beta1)'da `www/index.html` derlemesi üzerinde, internet bağlantısı olmadan çalıştırıldı.
 
 ## İçerik sayıları (kaynak koddan sayıldı)
 
-| Öğe | 10.0-beta8 | 11.0-alpha1 | Nasıl doğrulandı |
+| Öğe | 10.0-beta8 | 11.0-beta1 | Nasıl doğrulandı |
 |---|---|---|---|
 | Kitap kartı | 2.197 | 2.197 | `src/okuma.js` CARDS uzunluğu |
 | Test sorusu + senaryo | 918 + 285 | 918 + 285 | QUIZ / SCEN uzunluğu |
@@ -42,15 +42,15 @@ Amaç: 11.0 yeniden tasarımının hiçbir özelliği, içeriği ya da kaydı ka
 - API anahtarı yedeklere, dışa aktarmalara ve kayıtlara yazılmaz.
 - Android imza sertifikası SHA-256 `c1a715e5…7b23` aynı: APK eski sürümün üzerine kurulur, veriler kalır.
 
-## Ölçümler (10.0-beta8 → 11.0-alpha1)
+## Ölçümler (10.0-beta8 → 11.0-beta1)
 
-| Ölçüm | 10.0-beta8 | 11.0-alpha1 |
+| Ölçüm | 10.0-beta8 | 11.0-beta1 |
 |---|---|---|
-| Tek dosya boyutu | 3.888 KB | 4.794 KB (KaTeX, yeni yazı tipleri, simgeler) |
-| Açılış (medyan) | 277 ms | 336 ms |
-| Sayfa geçişi (medyan / p90) | 44 / 91 ms | 64 / 99 ms |
+| Tek dosya boyutu | 3.888 KB | 4.821 KB (KaTeX, yeni yazı tipleri, simgeler) |
+| Açılış (medyan) | 277 ms | 289 ms |
+| Sayfa geçişi (medyan / p90) | 44 / 91 ms | 51 / 90 ms |
 | Klip arşivi DOM düğümü | 4.050 | 3.232 |
 | Fotoğraf albümü DOM düğümü | 3.340 | 2.167 |
 | Klip arşivi kaydırma | 61 fps | 61 fps |
-| Arama yazma gecikmesi | 84 ms | 75 ms |
-| JS yığını | 20 MB | 16 MB |
+| Arama yazma gecikmesi | 84 ms | 87 ms |
+| JS yığını | 20 MB | 26 MB |

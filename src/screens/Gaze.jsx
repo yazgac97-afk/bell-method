@@ -54,7 +54,7 @@ export function Eyes({ look = [0, 0], pupil = 5, light = 0.6, lid = 0, blink = f
 
 function Score({ ex }) {
   const s = useStore(); const st = exStats(s, ex);
-  return <span class="mono small muted">{st.n ? `${st.r}/${st.n} · son 20: %${st.recent}` : 'henüz yok'}</span>;
+  return <span class="mono small muted">{st.n ? `${st.r}/${st.n} · last 20: ${st.recent}%` : 'none yet'}</span>;
 }
 
 function Opts({ opts, right, picked, onPick }) {
@@ -586,7 +586,7 @@ function FaceMap() {
   const [z, setZ] = useState(ZONES[1]);
   return (
     <section class="dossier facemap">
-      <div class="mono small muted">Bakış haritası · bölgeye dokun</div>
+      <div class="mono small muted">Gaze map · tap a zone</div>
       <svg viewBox="0 0 220 230" class="fm-svg">
         <ellipse class="fm-face" cx="110" cy="100" rx="70" ry="90" />
         <ellipse class="fm-eye" cx="84" cy="88" rx="12" ry="6" /><ellipse class="fm-eye" cx="136" cy="88" rx="12" ry="6" />
@@ -609,17 +609,17 @@ function FaceMap() {
 }
 
 const EXS = [
-  { id: 'sinav', t: 'Karma sınav', d: '15 soru · ilgi + bakış türü + NLP · yanlışlar geri gelir, ustalaşana kadar', ic: '★', video: true },
-  { id: 'cift', t: 'Aynı hareket, zıt anlam', d: 'İki klip yan yana: kitaba göre hangisi ilgi sinyali? Yüzün geri kalanı belirler', ic: '⇄', video: true },
-  { id: 'tur', t: 'Bakış türü (Pease)', d: 'İş, sosyal, mahrem, yan, tepeden, gözlük üstü, dışarıda bırakma', ic: '△', video: true },
-  { id: 'nlpv', t: 'NLP göz yönü · video', d: 'Gerçek kadın yüzünde: gözler nereye, şemada ne anlama gelir?', ic: '↖', video: true },
-  { id: 'asama', t: 'Cezbetme aşaması', d: 'Göz teması, gülümseme, çekidüzen: hangi aşamadasınız?', ic: '❧', video: true },
-  { id: 'ilgi', t: 'Gözlem → yorum', d: 'Önce görünen hareketi adlandır, sonra kitabın yorumunu ve sınırlarını gör', ic: '♡', video: true },
-  { id: 'oran', t: 'Göz teması oranı', d: '⅓ altı, ⅓–⅔, ⅔ üstü — ve uzun bakış çekim mi meydan okuma mı?', ic: '◐' },
-  { id: 'pupil', t: 'Gözbebeği', d: 'Büyüme ilgi mi, yoksa ışık mı? Daralma ne der?', ic: '◉' },
-  { id: 'kirpma', t: 'Kırpma sayacı', d: '15 sn say, ×4: büyülenmiş mi, stresli mi?', ic: '◡' },
-  { id: 'yon', t: 'Göz yönü (NLP)', d: 'Gözbebeği nereye giderse klasik anlamı + ayna çevirisi', ic: '↗' },
-  { id: 'baz', t: 'Göz Evi ve sapma', d: 'Önce kişinin alışkanlığını öğren, sonra sapmayı yakala', ic: '⌂' },
+  { id: 'sinav', t: 'Mixed exam', d: '15 questions · interest + gaze type + NLP · mistakes come back until mastered', ic: '★', video: true },
+  { id: 'cift', t: 'Same movement, opposite meaning', d: 'Two clips side by side: which is the interest signal according to the book? The rest of the face decides', ic: '⇄', video: true },
+  { id: 'tur', t: 'Type of gaze (Pease)', d: 'Business, social, intimate, sideways, looking down, over the glasses, shutting out', ic: '△', video: true },
+  { id: 'nlpv', t: 'NLP eye direction · video', d: 'On a real woman’s face: where do the eyes go, and what does the chart say?', ic: '↖', video: true },
+  { id: 'asama', t: 'Courtship stage', d: 'Eye contact, smile, preening: which stage are you at?', ic: '❧', video: true },
+  { id: 'ilgi', t: 'Observation → interpretation', d: 'Name the visible movement first, then see the book’s reading and its limits', ic: '♡', video: true },
+  { id: 'oran', t: 'Eye-contact ratio', d: 'Under ⅓, ⅓–⅔, over ⅔ — and is a long gaze attraction or a challenge?', ic: '◐' },
+  { id: 'pupil', t: 'Pupils', d: 'Is dilation interest, or the light? What does constriction say?', ic: '◉' },
+  { id: 'kirpma', t: 'Blink counter', d: 'Count for 15 s, ×4: captivated or stressed?', ic: '◡' },
+  { id: 'yon', t: 'Eye direction (NLP)', d: 'The classic meaning of each direction + the mirror view', ic: '↗' },
+  { id: 'baz', t: 'Eye home and deviation', d: 'Learn the person’s habit first, then catch the deviation', ic: '⌂' },
 ];
 const SCREENS = { sinav: Exam, cift: Pairs, tur: Types, nlpv: NlpVideo, asama: Stages, ilgi: Interest, oran: Ratio, pupil: Pupils, kirpma: Blink, yon: Direction, baz: Baseline };
 
@@ -627,25 +627,25 @@ export default function Gaze({ a }) {
   const s = useStore();
   if (a && SCREENS[a]) {
     const C = SCREENS[a]; const e = EXS.find((x) => x.id === a);
-    return <div class="screen lab drill"><Header back title={e.t} kicker="Bakış laboratuvarı" /><C /></div>;
+    return <div class="screen lab drill"><Header back title={e.t} kicker="Gaze lab" /><C /></div>;
   }
   const log = gz(s).log || [];
   const acc = log.length ? Math.round((log.filter((r) => r.ok).length / log.length) * 100) : null;
   const eyeCards = CARDS.filter((c) => c.topic === 'gozler').length + CARDS.filter((c) => c.topic === 'nlp').length;
   return (
     <div class="screen lab">
-      <Header back title="Bakış" kicker="07 · Gaze & facial expression · önce gözlem" />
+      <Header back title="Gaze" kicker="07 · Gaze & facial expression · observation first" />
       <section class="dossier">
-        <span class="stamp">BAKIŞ</span>
-        <p class="br-text" style={{ fontSize: 17 }}>Bakışı okumayı videolarla ve canlı göz simülasyonlarıyla, defalarca çalışıyorsun. Her soruda önce görünen hareketi adlandırıyorsun; sonra kitapların (Pease, Etkili Beden Dili, Hughes, NLP) yorumunu ve o yorumun araştırmadaki durumunu görüyorsun.</p>
-        <p class="small muted"><span class="claim src">Kaynak iddiası</span>kitabın yorumu <span class="claim res">Araştırma</span>test edilmiş bulgu <span class="claim weak">Desteklenmedi</span>araştırmada tutmayan iddia. Tek bir işaret ilgiyi, yalanı ya da niyeti kanıtlamaz.</p>
-        <div class="kpis"><div><b>{log.length}</b><span>Deneme</span></div><div><b>{acc == null ? '—' : acc + '%'}</b><span>Doğruluk</span></div><div><b>{gazeClips().length + nlpClips().length}</b><span>Klip</span></div><div><b>{mastery(s, [...gazeClips(), ...nlpClips()].map((c) => c.k)).m}</b><span>Ustalaşılan</span></div><div><b>{eyeCards}</b><span>Kart</span></div></div>
+        <span class="stamp">GAZE</span>
+        <p class="br-text" style={{ fontSize: 17 }}>You practise reading gaze again and again with clips and live eye simulations. In every question you first name the visible movement, then see how the books (Pease, Effective Body Language, Hughes, NLP) interpret it and where that interpretation stands in research.</p>
+        <p class="small muted"><span class="claim src">Source claim</span><span>the book’s interpretation</span> <span class="claim res">Research</span><span>a tested finding</span> <span class="claim weak">Not supported</span><span>a claim that failed in research.</span> <span>A single sign does not prove interest, a lie or an intention.</span></p>
+        <div class="kpis"><div><b>{log.length}</b><span>Attempts</span></div><div><b>{acc == null ? '—' : acc + '%'}</b><span>Accuracy</span></div><div><b>{gazeClips().length + nlpClips().length}</b><span>Clips</span></div><div><b>{mastery(s, [...gazeClips(), ...nlpClips()].map((c) => c.k)).m}</b><span>Mastered</span></div><div><b>{eyeCards}</b><span>Cards</span></div></div>
       </section>
       <div class="gz-grid">
         {EXS.map((e) => (
           <button class="mission" onClick={() => go('/bakis/' + e.id)}>
             <span class="ms-ic">{e.ic}</span>
-            <span class="ms-k mono">{e.video ? 'Video' : 'Simülasyon'}</span>
+            <span class="ms-k mono">{e.video ? 'Video' : 'Simulation'}</span>
             <b>{e.t}</b>
             <small>{e.d}</small>
             <Score ex={e.id} />
@@ -653,9 +653,9 @@ export default function Gaze({ a }) {
         ))}
       </div>
       <FaceMap />
-      <button class="row-link" onClick={() => go('/okuma/study/gozler/all')}><span>Göz kartlarını çalış</span><small>Pease · Etkili · Hughes · Ekman</small><Icon name="chevron" size={18} /></button>
-      <button class="row-link" onClick={() => go('/okuma/study/flort/all')}><span>Flört ve ilgi kartları</span><small>Pandora's Box dahil</small><Icon name="chevron" size={18} /></button>
-      <button class="row-link" onClick={() => go('/okuma/study/nlp/all')}><span>NLP göz hareketleri kartları</span><small>bilimsel durumu dahil</small><Icon name="chevron" size={18} /></button>
+      <button class="row-link" onClick={() => go('/okuma/study/gozler/all')}><span>Study the eye cards</span><small>Pease · Etkili · Hughes · Ekman</small><Icon name="chevron" size={18} /></button>
+      <button class="row-link" onClick={() => go('/okuma/study/flort/all')}><span>Flirting and interest cards</span><small>Including Pandora’s Box</small><Icon name="chevron" size={18} /></button>
+      <button class="row-link" onClick={() => go('/okuma/study/nlp/all')}><span>NLP eye-movement cards</span><small>with their scientific status</small><Icon name="chevron" size={18} /></button>
     </div>
   );
 }

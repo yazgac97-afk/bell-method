@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { useStore, update } from '../store.js';
 import { Header, Icon, go, toast, buzz } from '../components/ui.jsx';
+import { tr, getLang } from '../i18n.js';
 import { sfx, confetti } from '../components/fx.js';
 import { Player, FIG10, FRAME } from './Videos.jsx';
 import { CARD } from './Videos.jsx';
@@ -14,7 +15,7 @@ import {
 } from '../lab.js';
 
 export const RANK_TR = { Recruit: 'Er', Constable: 'Polis Memuru', Sergeant: 'Komiser Yardımcısı', Inspector: 'Komiser', 'Chief Inspector': 'Başkomiser', Detective: 'Dedektif', 'Consulting Detective': 'Danışman Dedektif' };
-export const rankTR = (n) => RANK_TR[n] || n;
+export const rankTR = (n) => (getLang() === 'tr' ? RANK_TR[n] || n : n);
 
 // ---------- radar ----------
 export function Radar({ data, size = 240 }) {
@@ -58,20 +59,20 @@ function Hub() {
     <div class="screen lab">
       <Header kicker="Saha · Operasyon merkezi" title="Saha" actions={<button class="icon-btn" onClick={() => go('/lab/stats')} aria-label="Analitik"><Icon name="chart" /></button>} />
       <section class="dossier hero-dossier">
-        <div class="dz-tab">DOSYA · {String(xp).padStart(5, '0')}</div>
+        <div class="dz-tab"><span>FILE</span> · {String(xp).padStart(5, '0')}</div>
         <div class="hd-row">
           <Seal text={rank.icon} size={72} />
           <div class="hd-mid">
-            <span class="kicker mono">Rütbe</span>
+            <span class="kicker mono">Rank</span>
             <b class="hd-rank">{rankTR(rank.name)}</b>
             <Bar v={rank.frac * 100} cls="gold" />
-            <span class="small muted">{xp} XP{rank.next ? ` · ${rankTR(rank.nextName)} için ${rank.next - xp}` : ' · en üst rütbe'}</span>
+            <span class="small muted">{xp} XP · {rank.next ? <span>{`${rank.next - xp} to ${rankTR(rank.nextName)}`}</span> : <span>top rank</span>}</span>
           </div>
         </div>
-        <div class="hd-radar"><Radar data={br.map((b) => ({ ...b, short: b.name.split(' ')[0] }))} /></div>
+        <div class="hd-radar"><Radar data={br.map((b) => ({ ...b, short: tr(b.name).split(' ')[0] }))} /></div>
         <div class="kpis">
-          <div><b>{overall}</b><span>Ustalık</span></div>
-          <div><b>{acc == null ? '—' : acc + '%'}</b><span>Doğruluk</span></div>
+          <div><b>{overall}</b><span>Mastery</span></div>
+          <div><b>{acc == null ? '—' : acc + '%'}</b><span>Accuracy</span></div>
           <div><b>{solved}/{CASES.length}</b><span>Vaka</span></div>
           <div><b>{L.best || 0}</b><span>Rekor</span></div>
         </div>
@@ -80,37 +81,37 @@ function Hub() {
       <div class="lab-grid">
         <button class="mission m-live" onClick={() => go('/lab/test')}>
           <span class="ms-ic">◉</span>
-          <span class="ms-k mono">Canlı okuma</span>
-          <b>10 klip, 15 saniye</b>
-          <small>Süreye karşı oku, seri yap, rekoru kır.</small>
+          <span class="ms-k mono">Live reading</span>
+          <b>10 clips, 15 seconds</b>
+          <small>Read against the clock, build a streak, beat your record.</small>
         </button>
         <button class="mission m-case" onClick={() => go('/lab/case/' + nc.id)}>
           <span class="ms-ic">✉</span>
-          <span class="ms-k mono">Sıradaki vaka · #{String(nc.no).padStart(2, '0')}</span>
+          <span class="ms-k mono"><span>Next case</span> · #{String(nc.no).padStart(2, '0')}</span>
           <b>{nc.title}</b>
           <small>{nc.place}</small>
         </button>
         <button class="mission m-rev" onClick={() => go('/lab/review')}>
           <span class="ms-ic">↻</span>
-          <span class="ms-k mono">Akıllı tekrar</span>
-          <b>{due ? `${due} klip vakti geldi` : 'Zayıf noktaların'}</b>
+          <span class="ms-k mono">Smart review</span>
+          <b>{due ? `${due} clips due` : 'Your weak spots'}</b>
           <small>{weakTopics(s, 2).map((w) => topicOf(w.t)[1]).join(' · ')}</small>
         </button>
         <button class="mission m-tree" onClick={() => go('/lab/tree')}>
           <span class="ms-ic">⚘</span>
-          <span class="ms-k mono">Yetenek ağacı</span>
+          <span class="ms-k mono">Skill tree</span>
           <b>{tierOf(overall).name}</b>
-          <small>6 dal · {br.reduce((a, b) => a + b.nodes.length, 0)} beceri</small>
+          <small>{`6 branches · ${br.reduce((a, b) => a + b.nodes.length, 0)} skills`}</small>
         </button>
       </div>
 
       <button class="continue gz-cta" data-primary onClick={() => go('/bakis')}>
-        <span class="c-l"><span class="c-k">Yeni · Bakış laboratuvarı</span><span class="c-t">Kadınların gözleri: etkileniyor mu?</span></span>
+        <span class="c-l"><span class="c-k">New · Gaze lab</span><span class="c-t">Her eyes: is she attracted?</span></span>
         <span class="c-go"><Icon name="eye" size={22} /></span>
       </button>
-      <button class="row-link" onClick={() => go('/lab/cases')}><span>Tüm vaka dosyaları</span><small>{solved}/{CASES.length} çözüldü</small><Icon name="chevron" size={18} /></button>
-      <button class="row-link" onClick={() => go('/lab/stats')}><span>Analitik</span><small>{all.length} okuma</small><Icon name="chevron" size={18} /></button>
-      <button class="row-link" onClick={() => go('/videos')}><span>Klip arşivi</span><small>{CLIPS.length} klip</small><Icon name="chevron" size={18} /></button>
+      <button class="row-link" onClick={() => go('/lab/cases')}><span>All case files</span><small>{`${solved}/${CASES.length} solved`}</small><Icon name="chevron" size={18} /></button>
+      <button class="row-link" onClick={() => go('/lab/stats')}><span>Analytics</span><small>{`${all.length} readings`}</small><Icon name="chevron" size={18} /></button>
+      <button class="row-link" onClick={() => go('/videos')}><span>Clip library</span><small>{`${CLIPS.length} clips`}</small><Icon name="chevron" size={18} /></button>
     </div>
   );
 }
@@ -167,7 +168,7 @@ function Drill({ queue, timed, title, kicker, mode }) {
     return () => clearInterval(id);
   }, [timed, started, pick, i]);
   useEffect(() => { setLeft(LIMIT); setPick(null); }, [i]);
-  if (!queue.length) return <div class="screen"><Header back title={title} kicker={kicker} /><div class="empty">Burada şu an klip yok.</div></div>;
+  if (!queue.length) return <div class="screen"><Header back title={title} kicker={kicker} /><div class="empty">No clips here right now.</div></div>;
 
   function answer(id) {
     if (pick) return;
@@ -199,19 +200,19 @@ function Drill({ queue, timed, title, kicker, mode }) {
       </div>
       {timed && <div class={`tbar ${left < 5 ? 'hot' : ''}`}><i style={{ width: `${(left / LIMIT) * 100}%` }} /></div>}
       <div ref={wrap} class="dr-vid"><Player clip={q.c} hideTitle /></div>
-      <p class="dr-q">{q.type === 'move' ? 'Bu hareket ne?' : 'Bu sinyal hangi alana ait?'}{!started && <span class="small muted"> · video yükleniyor, süre başlamadı</span>}</p>
+      <p class="dr-q">{q.type === 'move' ? 'Which movement is this?' : 'Which area does this signal belong to?'}{!started && <span class="small muted"> · video loading, timer not started</span>}</p>
       <div class="case-opts">
         {q.opts.map((o, k) => {
           const st = pick ? (o.id === q.right ? 'ok' : o.id === pick ? 'no' : '') : '';
           return <button class={`btn ghost case-opt ${st}`} onClick={() => answer(o.id)}><kbd>{k + 1}</kbd>{o.label}</button>;
         })}
       </div>
-      {!pick && <button class="btn ghost block" onClick={() => answer(null)}>Bilmiyorum — göster</button>}
+      {!pick && <button class="btn ghost block" onClick={() => answer(null)}>I don't know — show me</button>}
       {pick && (
         <div class="reveal">
-          <div class={`sr-head ${pick === q.right ? 'ok' : 'no'}`}><span>{pick === q.right ? 'Doğru' : pick === 'none' && timed && left <= 0 ? 'Süre doldu' : 'Cevap'}</span><b>{q.type === 'move' ? rightLabel : `${q.c.n} — ${rightLabel}`}</b></div>
+          <div class={`sr-head ${pick === q.right ? 'ok' : 'no'}`}><span>{pick === q.right ? 'Correct' : pick === 'none' && timed && left <= 0 ? 'Time is up' : 'Answer'}</span><b>{q.type === 'move' ? rightLabel : `${q.c.n} — ${rightLabel}`}</b></div>
           {card && <p class="small rv-card"><b>{card.title}:</b> {card.back}</p>}
-          <button class="btn primary block" data-primary onClick={() => setI(i + 1)}>{i + 1 < qs.length ? 'Sonraki klip' : 'Sonucu gör'}</button>
+          <button class="btn primary block" data-primary onClick={() => setI(i + 1)}>{i + 1 < qs.length ? 'Next clip' : 'See the result'}</button>
         </div>
       )}
     </div>
@@ -228,22 +229,22 @@ function Summary({ hist, score, timed, title, mode }) {
   const msAvg = hist.filter((h) => h.ms).reduce((a, h, _, x) => a + h.ms / x.length, 0);
   return (
     <div class="screen lab">
-      <Header back title={title} kicker="Rapor" />
+      <Header back title={title} kicker="Report" />
       <section class="dossier report">
-        {saved && <span class="stamp red">YENİ REKOR</span>}
-        {!saved && r === hist.length && <span class="stamp">KUSURSUZ</span>}
+        {saved && <span class="stamp red">NEW RECORD</span>}
+        {!saved && r === hist.length && <span class="stamp">FLAWLESS</span>}
         <div class="kpis big">
-          {timed && <div><b>{score}</b><span>Puan</span></div>}
-          <div><b>{r}/{hist.length}</b><span>Doğru</span></div>
-          <div><b>{msAvg ? (msAvg / 1000).toFixed(1) + ' sn' : '—'}</b><span>Ort. süre</span></div>
-          {timed && <div><b>{Math.max(best, score)}</b><span>Rekor</span></div>}
+          {timed && <div><b>{score}</b><span>Score</span></div>}
+          <div><b>{r}/{hist.length}</b><span>Correct</span></div>
+          <div><b>{msAvg ? (msAvg / 1000).toFixed(1) + ' s' : '—'}</b><span>Avg. time</span></div>
+          {timed && <div><b>{Math.max(best, score)}</b><span>Record</span></div>}
         </div>
       </section>
       {miss.length > 0 && (
         <>
-          <h3 class="sec-h mono">Kaçanlar</h3>
+          <h3 class="sec-h mono">Missed</h3>
           {miss.map((h) => <div class="miss-row"><span class="chip">{topicOf(h.c.t)[1]}</span><b>{h.c.n}</b></div>)}
-          <p class="small muted">Bunlar akıllı tekrara eklendi; 10 dakika sonra tekrar karşına çıkacaklar.</p>
+          <p class="small muted">These were added to smart review; they come back in 10 minutes.</p>
         </>
       )}
       <div class="btn-row2">
@@ -257,25 +258,25 @@ function Summary({ hist, score, timed, title, mode }) {
 function LiveTest() {
   const s = useStore();
   const [queue] = useState(() => shuffle(CLIPS).slice(0, 10));
-  return <Drill queue={queue} timed title="Canlı okuma" kicker={`Rekor ${lab(s).best || 0}`} mode="live" />;
+  return <Drill queue={queue} timed title="Live reading" kicker={`Record ${lab(s).best || 0}`} mode="live" />;
 }
 function Review({ topic }) {
   const s = useStore();
   const [queue] = useState(() => reviewQueue(s, 12, topic && CLIPS.some((c) => c.t === topic) ? topic : undefined));
-  return <Drill queue={queue} title="Akıllı tekrar" kicker={topic && CLIPS.some((c) => c.t === topic) ? topicOf(topic)[1] : `${dueClips(s).length} klip vakti gelmiş · zayıf alanlar`} mode="review" />;
+  return <Drill queue={queue} title="Smart review" kicker={topic && CLIPS.some((c) => c.t === topic) ? topicOf(topic)[1] : `${dueClips(s).length} clips due · weak areas`} mode="review" />;
 }
 
 // ---------- case files ----------
 // transparent 8-point rubric for the case report (each point: met / not met, with the rule)
 const RUBRIC = [
-  ['facts', 'Olgular yazıldı ve yorum sözcüğü içermiyor', (r) => r.facts.length > 10 && !/(çünkü|demek|gösteriyor|yalan|kızgın|ilgileniyor)/i.test(r.facts)],
-  ['inf', 'Çıkarım bir olguya bağlandı (“çünkü”)', (r) => /çünkü|because|zira/i.test(r.inf)],
-  ['pro', 'Lehte kanıt yazıldı', (r) => r.pro.length > 8],
-  ['con', 'Aleyhte kanıt ya da eksik bilgi yazıldı', (r) => r.con.length > 8],
-  ['alt', 'En az bir rakip açıklama', (r) => r.alt.length > 5],
-  ['probs', 'Olasılıklar toplamı 100', (r, sum) => sum === 100],
-  ['flip', 'Fikri değiştirecek gözlem/soru yazıldı', (r) => r.flip.length > 5],
-  ['concl', 'Sonuç temkinli: kesinlik iddiası yok', (r) => r.concl.length > 8 && !/\bkesin(likle)?\b|kanıtlıyor|şüphesiz/i.test(r.concl)],
+  ['facts', 'Facts written, with no interpretive words', (r) => r.facts.length > 10 && !/(çünkü|demek|gösteriyor|yalan|kızgın|ilgileniyor|because|means|shows|lying|angry|interested|nervous)/i.test(r.facts)],
+  ['inf', 'Inference tied to a fact (“because”)', (r) => /çünkü|because|zira/i.test(r.inf)],
+  ['pro', 'Evidence for written', (r) => r.pro.length > 8],
+  ['con', 'Evidence against or missing information written', (r) => r.con.length > 8],
+  ['alt', 'At least one competing explanation', (r) => r.alt.length > 5],
+  ['probs', 'Probabilities add up to 100', (r, sum) => sum === 100],
+  ['flip', 'An observation or question that would change your mind', (r) => r.flip.length > 5],
+  ['concl', 'Cautious conclusion: no claim of certainty', (r) => r.concl.length > 8 && !/\bkesin(likle)?\b|kanıtlıyor|şüphesiz|\bcertainly\b|\bdefinitely\b|\bproves?\b|without (a )?doubt/i.test(r.concl)],
 ];
 export function caseRubric(r, sum) { return RUBRIC.map(([k, l, f]) => ({ k, l, ok: !!f(r, sum) })); }
 
@@ -293,7 +294,7 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
   const live = caseRubric({ facts: facts.trim(), inf: inf.trim(), pro: pro.trim(), con: con.trim(), alt: alt.trim(), flip: flip.trim(), concl: concl.trim() }, sum);
   const set = (k, v) => setP((q) => q.map((x, j) => (j === k ? Math.max(0, Math.min(100, v)) : x)));
   const submit = () => {
-    if (sum !== 100) return toast('Olasılıkların toplamı 100 olmalı.');
+    if (sum !== 100) return toast('The probabilities must add up to 100.');
     const top = p.indexOf(Math.max(...p));
     const v = vopts[top].k, ok = v === cs.theme;
     const probs = p.map((x) => x / 100), idx = vopts.findIndex((o) => o.k === cs.theme);
@@ -306,20 +307,20 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
   };
   return (
     <div class="screen lab case-ws-screen">
-      <Header back title={cs.title} kicker="Hipotezler → hüküm" />
+      <Header back title={cs.title} kicker="Hypotheses → verdict" />
       <div class="case-ws">
-      <aside class="cw-side cw-file" aria-label="Dosya">
-        <details open class="cw-box"><summary><b>Dosya</b><span class="mono small muted">#{String(cs.no).padStart(2, '0')}</span></summary>
+      <aside class="cw-side cw-file" aria-label="Case file">
+        <details open class="cw-box"><summary><b>Case file</b><span class="mono small muted">#{String(cs.no).padStart(2, '0')}</span></summary>
           <div class="mono small muted">{cs.place}</div>
           <p class="small">{cs.brief}</p>
         </details>
       </aside>
       <div class="cw-main">
       <section class="dossier">
-        <div class="mono small muted">Toplanan kanıtlar</div>
+        <div class="mono small muted">Evidence collected</div>
         {ev.map((e) => <div class={`ev-line ${e.ok ? 'ok' : 'no'}`}><span>{e.ok ? '✓' : '✗'}</span>{e.n}</div>)}
       </section>
-      <p class="dr-q">Tek bir hüküm seçmek yerine 100 puanı açıklamalar arasında dağıt. En yüksek puan hükmün olur.</p>
+      <p class="dr-q">Instead of picking one verdict, spread 100 points across the explanations. The highest becomes your verdict.</p>
       <div class="hyp-grid">
         {vopts.map((o, k) => (
           <label class="hyp-row"><span>{o.label}</span>
@@ -328,30 +329,30 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
           </label>
         ))}
       </div>
-      <p class={`small ${sum === 100 ? 'muted' : 'warn'}`} data-notr>Toplam: {sum}%{sum !== 100 ? ' — 100 olmalı' : ''}</p>
-      <h3 class="sec-h">8 maddelik vaka raporu</h3>
-      <p class="small muted">Puanlama şeffaf: her maddenin ölçütü yanında yazıyor; kaydettikten sonra hangilerinin tamam olduğunu görürsün.</p>
-      <label class="small"><b>1. Olgular</b> — yalnızca gördüğün davranışlar, yorum yok
+      <p class={`small ${sum === 100 ? 'muted' : 'warn'}`}>{sum === 100 ? `Total: ${sum}%` : `Total: ${sum}% — must be 100`}</p>
+      <h3 class="sec-h">8-point case report</h3>
+      <p class="small muted">Scoring is transparent: each point shows its rule, and after saving you see which ones were met.</p>
+      <label class="small"><b>1. Facts</b> <span>— only the behaviour you saw, no interpretation</span>
         <textarea rows="3" value={facts} onInput={(e) => setFacts(e.target.value)} /></label>
-      <label class="small"><b>2. Çıkarımlar</b> — her çıkarım hangi olguya dayanıyor? (“X, çünkü Y”)
+      <label class="small"><b>2. Inferences</b> <span>— which fact does each inference rest on? (“X, because Y”)</span>
         <textarea rows="2" value={inf} onInput={(e) => setInf(e.target.value)} /></label>
-      <label class="small"><b>3. Lehte kanıt</b> — öndeki açıklamayı en çok destekleyen gözlem
+      <label class="small"><b>3. Evidence for</b> <span>— the observation that best supports the leading explanation</span>
         <textarea rows="2" value={pro} onInput={(e) => setPro(e.target.value)} /></label>
-      <label class="small"><b>4. Aleyhte kanıt</b> — uymayan ya da eksik olan ne?
+      <label class="small"><b>4. Evidence against</b> <span>— what does not fit, or is missing?</span>
         <textarea rows="2" value={con} onInput={(e) => setCon(e.target.value)} /></label>
-      <label class="small"><b>5. Rakip açıklamalar</b> — aynı görüntüyü başka ne açıklar? (bağlam, yorgunluk, soğuk, alışkanlık…)
+      <label class="small"><b>5. Competing explanations</b> <span>— what else explains the same picture? (context, tiredness, cold, habit…)</span>
         <textarea rows="2" value={alt} onInput={(e) => setAlt(e.target.value)} /></label>
-      <p class="small"><b>6. Olasılıklar</b> — yukarıdaki dağılım (toplam 100).</p>
-      <label class="small"><b>7. Fikrini ne değiştirirdi?</b> — hangi soru ya da gözlem
+      <p class="small"><b>6. Probabilities</b> <span>— the split above (total 100).</span></p>
+      <label class="small"><b>7. What would change your mind?</b> <span>— which question or observation</span>
         <textarea rows="2" value={flip} onInput={(e) => setFlip(e.target.value)} /></label>
-      <label class="small"><b>8. Sonuç</b> — ne kadar eminsin ve neyi kanıtlamış sayılmazsın?
+      <label class="small"><b>8. Conclusion</b> <span>— how sure are you, and what have you not proven?</span>
         <textarea rows="2" value={concl} onInput={(e) => setConcl(e.target.value)} /></label>
-      <button class="btn primary block" data-primary disabled={sum !== 100} onClick={submit}>Hükmü kaydet</button>
+      <button class="btn primary block" data-primary disabled={sum !== 100} onClick={submit}>Save verdict</button>
       </div>
       <CaseNotes id={cs.id}>
-        <div class="cw-box cw-rubric" aria-live="polite"><b class="small">{`Rapor kontrolü · ${live.filter((x) => x.ok).length}/8`}</b>
+        <div class="cw-box cw-rubric" aria-live="polite"><b class="small">{`Report check · ${live.filter((x) => x.ok).length}/8`}</b>
           <ul>{live.map((x, k) => <li class={x.ok ? 'ok' : ''}><span aria-hidden="true">{x.ok ? '✓' : '○'}</span> {k + 1}. {x.l}</li>)}</ul>
-          <p class="small muted">Olgu = gördüğün davranış. Çıkarım = olgudan vardığın yorum. Sonuç = olasılık ve sınırları.</p>
+          <p class="small muted">Fact = the behaviour you saw. Inference = what you conclude from it. Conclusion = a probability and its limits.</p>
         </div>
       </CaseNotes>
       </div>
@@ -363,15 +364,15 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
 // live report checklist. Below that width the side panels fold into collapsible sections.
 function CaseFile({ cs, clips, ev, cur, fig }) {
   return (
-    <aside class="cw-side cw-file" aria-label="Dosya">
-      <details open class="cw-box"><summary><b>Dosya</b><span class="mono small muted">#{String(cs.no).padStart(2, '0')}</span></summary>
+    <aside class="cw-side cw-file" aria-label="Case file">
+      <details open class="cw-box"><summary><b>Case file</b><span class="mono small muted">#{String(cs.no).padStart(2, '0')}</span></summary>
         <div class="mono small muted">{cs.place}</div>
         <p class="small">{cs.brief}</p>
-        <p class="small muted">Kişi: {fig} · Kanıt: {clips.length} klip</p>
-        <p class="small cw-rule">Kural: tek bir işaret kanıt değildir. Kümeye, bağlama ve kişinin olağan haline bak.</p>
+        <p class="small muted"><span>Person:</span> {fig} · <span>{`Evidence: ${clips.length} clips`}</span></p>
+        <p class="small cw-rule">Rule: a single sign is not evidence. Look at the cluster, the context and the person’s baseline.</p>
       </details>
-      <div class="cw-box"><b class="small">Kanıt panosu</b>
-        <ol class="cw-ev">{clips.map((x, j) => <li class={j < ev.length ? (ev[j].ok ? 'ok' : 'no') : j === cur ? 'cur' : ''}><span class="cw-n">{j < ev.length ? (ev[j].ok ? '✓' : '✗') : j + 1}</span><span>{j < ev.length ? ev[j].n : j === cur ? 'İnceleniyor' : 'Henüz açılmadı'}</span></li>)}</ol>
+      <div class="cw-box"><b class="small">Evidence board</b>
+        <ol class="cw-ev">{clips.map((x, j) => <li class={j < ev.length ? (ev[j].ok ? 'ok' : 'no') : j === cur ? 'cur' : ''}><span class="cw-n">{j < ev.length ? (ev[j].ok ? '✓' : '✗') : j + 1}</span><span>{j < ev.length ? ev[j].n : j === cur ? 'Under examination' : 'Not opened yet'}</span></li>)}</ol>
       </div>
     </aside>
   );
@@ -380,9 +381,9 @@ function CaseNotes({ id, children }) {
   const s = useStore();
   const val = ((s.caseNotes || {})[id]) || '';
   return (
-    <aside class="cw-side cw-notes" aria-label="Notlar">
-      <details open class="cw-box"><summary><b>Notlarım</b><span class="small muted">otomatik kaydedilir</span></summary>
-        <textarea rows="7" aria-label="Vaka notları" placeholder="Olgu mu, yorum mu? Gördüğünü yaz; çıkarımı ayrı satıra koy." value={val} onInput={(e) => { const v = e.currentTarget.value; update((st) => { st.caseNotes = { ...(st.caseNotes || {}), [id]: v }; }); }} />
+    <aside class="cw-side cw-notes" aria-label="Notes">
+      <details open class="cw-box"><summary><b>My notes</b><span class="small muted">saved automatically</span></summary>
+        <textarea rows="7" aria-label="Case notes" placeholder="Fact or interpretation? Write what you saw; put inferences on a separate line." value={val} onInput={(e) => { const v = e.currentTarget.value; update((st) => { st.caseNotes = { ...(st.caseNotes || {}), [id]: v }; }); }} />
       </details>
       {children}
     </aside>
@@ -395,18 +396,18 @@ function CaseList() {
   const s = useStore();
   return (
     <div class="screen lab">
-      <Header back title="Vaka dosyaları" kicker={`${CASES.filter((c) => (caseRec(s, c.id) || {}).stars >= 1).length}/${CASES.length} çözüldü`} />
-      <p class="small muted">Her dosyada dört kanıt klibi var. Önce her hareketi tanı, sonra kümeye bakıp hükmünü ver. Bir dosyayı çözünce sıradaki açılır.</p>
+      <Header back title="Case files" kicker={`${CASES.filter((c) => (caseRec(s, c.id) || {}).stars >= 1).length}/${CASES.length} solved`} />
+      <p class="small muted">Each file has four evidence clips. Recognise each movement first, then weigh the cluster and give your verdict. Solving a file opens the next one.</p>
       <div class="case-grid">
         {CASES.map((c, i) => {
           const r = caseRec(s, c.id), open = caseOpen(s, i);
           return (
-            <button class={`folder ${open ? '' : 'locked'} ${r && r.stars >= 1 ? 'solved' : ''}`} onClick={() => open ? go('/lab/case/' + c.id) : toast('Önce bir önceki dosyayı çöz.')}>
+            <button class={`folder ${open ? '' : 'locked'} ${r && r.stars >= 1 ? 'solved' : ''}`} onClick={() => open ? go('/lab/case/' + c.id) : toast(tr('Solve the previous file first.'))}>
               <span class="f-tab mono">#{String(c.no).padStart(2, '0')}</span>
-              {r && r.stars >= 1 && <span class="stamp sm">ÇÖZÜLDÜ</span>}
-              {!open && <span class="stamp sm red">MÜHÜRLÜ</span>}
+              {r && r.stars >= 1 && <span class="stamp sm">SOLVED</span>}
+              {!open && <span class="stamp sm red">SEALED</span>}
               <b class="f-t">{open ? c.title : '— — —'}</b>
-              <small class="mono">{open ? c.place : 'Erişim yok'}</small>
+              <small class="mono">{open ? c.place : 'No access'}</small>
               {r && <Stars n={r.stars} />}
             </button>
           );
@@ -428,24 +429,24 @@ function Case({ id }) {
   const [pick, setPick] = useState(null);
   const [verdict, setVerdict] = useState(null);
   const i = ev.length - (pick ? 1 : 0);
-  if (!caseOpen(s, idx)) return <div class="screen"><Header back title="Mühürlü dosya" /><div class="empty">Önce bir önceki dosyayı çöz.</div></div>;
+  if (!caseOpen(s, idx)) return <div class="screen"><Header back title="Sealed file" /><div class="empty">Solve the previous file first.</div></div>;
   const fig = FIG10[clips[0] && clips[0].g] || '';
 
   if (stage === 'brief') return (
     <div class="screen lab">
       <Header back title={cs.title} kicker={`Vaka #${String(cs.no).padStart(2, '0')}`} />
       <section class="dossier brief">
-        <span class="stamp red">GİZLİ</span>
+        <span class="stamp red">CONFIDENTIAL</span>
         <div class="mono small muted">{cs.place}</div>
         <p class="br-text">{cs.brief}</p>
         <div class="br-meta mono small">
-          <span>Kişi: {fig}</span>
-          <span>Kanıt: {clips.length} klip</span>
+          <span><span>Person:</span> {fig}</span>
+          <span>{`Evidence: ${clips.length} clips`}</span>
         </div>
-        <p class="small muted">Kural: tek bir işaret kanıt değildir. Kümeye, bağlama ve kişinin olağan haline bak.</p>
+        <p class="small muted">Rule: a single sign is not evidence. Look at the cluster, the context and the person’s baseline.</p>
       </section>
-      {caseRec(s, cs.id) && <p class="small muted">Önceki en iyi: <Stars n={caseRec(s, cs.id).stars} /></p>}
-      <button class="btn primary block" data-primary onClick={() => setStage('ev')}>Dosyayı aç</button>
+      {caseRec(s, cs.id) && <p class="small muted"><span>Previous best:</span> <Stars n={caseRec(s, cs.id).stars} /></p>}
+      <button class="btn primary block" data-primary onClick={() => setStage('ev')}>Open the file</button>
     </div>
   );
 
@@ -462,25 +463,25 @@ function Case({ id }) {
     const card = c.c.map((x) => CARD[x]).find(Boolean);
     return (
       <div class="screen lab drill case-ws-screen">
-        <Header back title={cs.title} kicker={`Kanıt ${i + 1} / ${clips.length}`} />
+        <Header back title={cs.title} kicker={`Evidence ${i + 1} / ${clips.length}`} />
         <div class="case-ws">
         <CaseFile cs={cs} clips={clips} ev={ev} cur={i} fig={fig} />
         <div class="cw-main">
         <div class="evidence-board">{clips.map((x, j) => <span class={`ev-pin ${j < ev.length ? (ev[j].ok ? 'ok' : 'no') : j === i ? 'cur' : ''}`}>{j < ev.length ? (ev[j].ok ? '✓' : '✗') : j + 1}</span>)}</div>
         <Player clip={c} hideTitle />
-        <p class="dr-q">Kanıt #{i + 1}: Ne görüyorsun?</p>
+        <p class="dr-q">{`Evidence #${i + 1}: what do you see?`}</p>
         <div class="case-opts">
           {opts[i].map((o, k) => {
             const st = pick ? (o.k === c.k ? 'ok' : o.k === pick ? 'no' : '') : '';
             return <button class={`btn ghost case-opt ${st}`} onClick={() => answer(o.k)}><kbd>{k + 1}</kbd>{o.n}</button>;
           })}
         </div>
-        {!pick && <button class="btn ghost block" onClick={() => answer(null)}>Emin değilim — göster</button>}
+        {!pick && <button class="btn ghost block" onClick={() => answer(null)}>Not sure — show me</button>}
         {pick && (
           <div class="reveal">
-            <div class={`sr-head ${pick === c.k ? 'ok' : 'no'}`}><span>{pick === c.k ? 'Kanıt doğru' : 'Kanıt'}</span><b>{c.n}</b></div>
+            <div class={`sr-head ${pick === c.k ? 'ok' : 'no'}`}><span>{pick === c.k ? 'Evidence correct' : 'Evidence'}</span><b>{c.n}</b></div>
             {card && <p class="small rv-card"><b>{card.title}:</b> {card.back}</p>}
-            <button class="btn primary block" data-primary onClick={nextEv}>{i + 1 < clips.length ? 'Sonraki kanıt' : 'Hükme geç'}</button>
+            <button class="btn primary block" data-primary onClick={nextEv}>{i + 1 < clips.length ? 'Next evidence' : 'Go to the verdict'}</button>
           </div>
         )}
         </div>
@@ -498,24 +499,24 @@ function Case({ id }) {
   const nxt = CASES[idx + 1];
   return (
     <div class="screen lab">
-      <Header back title={cs.title} kicker="Dosya raporu" />
+      <Header back title={cs.title} kicker="Case report" />
       <section class="dossier report">
-        <span class={`stamp ${stars >= 1 ? '' : 'red'}`}>{stars >= 1 ? 'ÇÖZÜLDÜ' : 'DOSYA AÇIK'}</span>
+        <span class={`stamp ${stars >= 1 ? '' : 'red'}`}>{stars >= 1 ? 'SOLVED' : 'FILE OPEN'}</span>
         <Stars n={stars} />
-        <div class="kpis"><div><b>{evOk}/{clips.length}</b><span>Kanıt</span></div><div><b>{ok ? 'Doğru' : 'Yanlış'}</b><span>Hüküm</span></div></div>
-        <p><b>Kitapların kümesine göre en olası okuma:</b> {cs.verdict}.</p>
+        <div class="kpis"><div><b>{evOk}/{clips.length}</b><span>Evidence</span></div><div><b>{ok ? 'Correct' : 'Wrong'}</b><span>Verdict</span></div></div>
+        <p><b>Most likely reading by the books’ cluster:</b> {cs.verdict}.</p>
         {(caseRec(s, cs.id) || {}).rubric && (
-          <div class="case-rubric"><b>Vaka raporu: {caseRec(s, cs.id).rubric.filter((x) => x.ok).length}/8</b>
+          <div class="case-rubric"><b>{`Case report: ${caseRec(s, cs.id).rubric.filter((x) => x.ok).length}/8`}</b>
             <ul>{caseRec(s, cs.id).rubric.map((x, k) => <li class={x.ok ? 'ok' : 'no'}>{x.ok ? '✓' : '○'} {k + 1}. {x.l}</li>)}</ul></div>
         )}
-        {(caseRec(s, cs.id) || {}).brier != null && <p class="small" data-notr>Olasılık dağılımın · Brier skoru: <b>{caseRec(s, cs.id).brier.toFixed(3)}</b> (0 kusursuz, 0,75 tek seçeneğe rastgele %100 vermek gibi; düşük daha iyi).</p>}
-        {(caseRec(s, cs.id) || {}).alt && <p class="small"><b>Senin alternatif açıklaman:</b> {caseRec(s, cs.id).alt}</p>}
-        <p class="small muted">Bu bir eğitim dosyası: kitaplardaki işaret kümelerini tanıma pratiği. Gerçek bir kişide görünen davranış, saklı bir niyetin ya da duygunun kanıtı sayılmaz; baz çizgisi, bağlam ve sormak gerekir.</p>
-        <p class="small">Bu dosyadaki kanıtların hepsi aynı kümeden geliyordu: {[...new Set(clips.map((c) => topicOf(c.t)[1]))].join(', ')}. Tek tek hiçbiri kanıt sayılmaz; birlikte, aynı anda ve bağlama uygun göründüklerinde anlam kazanırlar.</p>
+        {(caseRec(s, cs.id) || {}).brier != null && <p class="small"><span>Your probability split · Brier score:</span> <b data-notr>{caseRec(s, cs.id).brier.toFixed(3)}</b> <span>(0 is perfect; 0.75 is like giving 100% to a random option; lower is better).</span></p>}
+        {(caseRec(s, cs.id) || {}).alt && <p class="small"><b>Your alternative explanation:</b> {caseRec(s, cs.id).alt}</p>}
+        <p class="small muted">This is a training file: practice in recognising the sign clusters from the books. Behaviour seen in a real person is not proof of a hidden intention or feeling; you need a baseline, context and asking.</p>
+        <p class="small"><span>All the evidence in this file came from the same cluster:</span> <span data-notr>{[...new Set(clips.map((c) => topicOf(c.t)[1]))].join(', ')}</span>. <span>None counts as evidence alone; together, at the same time and in a fitting context, they gain meaning.</span></p>
       </section>
       <div class="btn-row2">
         <button class="btn ghost" onClick={() => { location.hash = '#/lab/case/' + cs.id + '/' + Date.now(); }}>Tekrar oyna</button>
-        {nxt && caseOpen(s, idx + 1) ? <button class="btn primary" onClick={() => go('/lab/case/' + nxt.id)}>Sıradaki vaka</button> : <button class="btn primary" onClick={() => go('/lab/cases')}>Dosyalar</button>}
+        {nxt && caseOpen(s, idx + 1) ? <button class="btn primary" onClick={() => go('/lab/case/' + nxt.id)}>Next case</button> : <button class="btn primary" onClick={() => go('/lab/cases')}>Case files</button>}
       </div>
     </div>
   );
@@ -528,14 +529,14 @@ function Tree() {
   const xp = xpBreakdown(s).total, rank = rankOf(xp);
   return (
     <div class="screen lab">
-      <Header back title="Yetenek ağacı" kicker={`${rankTR(rank.name)} · ${xp} XP`} />
+      <Header back title="Skill tree" kicker={`${rankTR(rank.name)} · ${xp} XP`} />
       <section class="dossier ranks">
-        <div class="mono small muted">Rütbe merdiveni</div>
+        <div class="mono small muted">Rank ladder</div>
         <div class="rank-ladder" tabIndex={0} role="group" aria-label="Rank ladder">
           {RANKS.map(([need, name, ic], i) => <div class={`rl ${i < rank.i ? 'past' : i === rank.i ? 'cur' : ''}`}><Seal text={ic} size={34} /><span>{rankTR(name)}</span><small class="mono">{need}</small></div>)}
         </div>
       </section>
-      <p class="small muted">Ustalık = öğrenilen kitap kartları + klip okuma doğruluğu. "Usta" rozeti yalnızca açık kriterlerin hepsi tutunca verilir: kartların %80'i, en az 10 klip yanıtı, son 10 yanıtta %80 isabet ve son 14 gün içinde pratik. Bir beceri %20'yi geçince dalın bir sonraki becerisi açılır. Bir beceriye dokun, o beceriden tekrar başlasın.</p>
+      <p class="small muted">Mastery = learned book cards + clip-reading accuracy. The "Expert" badge is given only when every explicit criterion holds: 80% of the cards, at least 10 clip answers, 80% hits in the last 10 answers and practice within the last 14 days. When a skill passes 20%, the next skill in its branch opens. Tap a skill to practise it again.</p>
       {br.map((b) => (
         <section class="branch">
           <div class="br-h"><span class="br-ic">{b.ic}</span><div><b>{b.name}</b><small>{b.blurb}</small></div><span class="br-tier mono">{tierOf(b.m).name} · {b.m}</span></div>
@@ -544,12 +545,12 @@ function Tree() {
               const cr = topicCriteria(s, n.t);
               return (
                 <div class="node-wrap">
-                  <button class={`node ${n.open ? '' : 'locked'} t${tierOf(n.m).i} ${cr.mastered ? 'mastered' : ''}`} onClick={() => n.open ? go('/lab/review/' + n.t) : toast(`Önce "${b.nodes[i - 1].name}" becerisini %20'ye çıkar.`)}>
+                  <button class={`node ${n.open ? '' : 'locked'} t${tierOf(n.m).i} ${cr.mastered ? 'mastered' : ''}`} onClick={() => n.open ? go('/lab/review/' + n.t) : toast(tr(`First raise "${b.nodes[i - 1].name}" to 20%.`))}>
                     <span class="nd-ring" style={{ '--p': n.m }}><span>{n.open ? n.ic : '🔒'}</span></span>
-                    <span class="nd-t"><b>{n.name}</b><small>{cr.mastered ? 'Ustalık kriterleri tamam' : `${tierOf(n.m).name} · %${n.m}`}</small></span>
+                    <span class="nd-t"><b>{n.name}</b><small>{cr.mastered ? 'Mastery criteria met' : `${tierOf(n.m).name} · ${n.m}%`}</small></span>
                   </button>
-                  <details class="crit"><summary class="small" data-notr>Kriterler {cr.met}/{cr.list.length}</summary>
-                    <ul>{cr.list.map((c) => <li class={c.ok ? 'ok' : ''} data-notr><span>{c.ok ? '✓' : '○'}</span>{c.label}<small>{c.val}</small></li>)}</ul>
+                  <details class="crit"><summary class="small">{`Criteria ${cr.met}/${cr.list.length}`}</summary>
+                    <ul>{cr.list.map((c) => <li class={c.ok ? 'ok' : ''}><span aria-hidden="true">{c.ok ? '✓' : '○'}</span><span>{c.label}</span><small>{c.val}</small></li>)}</ul>
                   </details>
                 </div>
               );
@@ -573,15 +574,15 @@ function Stats() {
   const dueC = dueCards(s, CARDS).length;
   return (
     <div class="screen lab">
-      <Header back title="Analitik" kicker="Okuma performansı" />
+      <Header back title="Analytics" kicker="Reading performance" />
       <section class="dossier">
         <div class="kpis">
           <div><b>{all.length}</b><span>Okuma</span></div>
-          <div><b>{all.length ? Math.round((all.filter((r) => r.ok).length / all.length) * 100) + '%' : '—'}</b><span>Doğruluk</span></div>
-          <div><b>{ms.length ? (ms.reduce((a, r) => a + r.ms, 0) / ms.length / 1000).toFixed(1) + ' sn' : '—'}</b><span>Ort. süre</span></div>
+          <div><b>{all.length ? Math.round((all.filter((r) => r.ok).length / all.length) * 100) + '%' : '—'}</b><span>Accuracy</span></div>
+          <div><b>{ms.length ? (ms.reduce((a, r) => a + r.ms, 0) / ms.length / 1000).toFixed(1) + ' s' : '—'}</b><span>Avg. time</span></div>
           <div><b>{dueClips(s).length}</b><span>Tekrar</span></div>
         </div>
-        <div class="mono small muted" style={{ marginTop: 14 }}>Son 14 gün</div>
+        <div class="mono small muted" style={{ marginTop: 14 }}>Last 14 days</div>
         <svg class="bars" viewBox="0 0 280 90" width="100%">
           {days.map((d, i) => {
             const h = (d.n / maxN) * 70, x = i * 20 + 3;
@@ -589,14 +590,14 @@ function Stats() {
             return <g><rect x={x} y={78 - h} width="14" height={Math.max(h, 1.5)} rx="3" class={d.n ? (acc >= 0.75 ? 'hi' : acc >= 0.5 ? 'mid' : 'lo') : 'none'} /><text x={x + 7} y="89" text-anchor="middle">{+d.iso.slice(8)}</text></g>;
           })}
         </svg>
-        <div class="legend small muted"><i class="hi" /> %75+ <i class="mid" /> %50–74 <i class="lo" /> %50 altı</div>
+        <div class="legend small muted"><i class="hi" /> <span>75%+</span> <i class="mid" /> <span>50–74%</span> <i class="lo" /> <span>below 50%</span></div>
       </section>
       <button class="continue" data-primary onClick={() => go('/lab/review')}>
-        <span class="c-l"><span class="c-k">Akıllı tekrar</span><span class="c-t">{dueClips(s).length} vadesi gelen + en zayıf alanların</span></span>
+        <span class="c-l"><span class="c-k">Smart review</span><span class="c-t">{`${dueClips(s).length} due + your weakest areas`}</span></span>
         <span class="c-go"><Icon name="chevron" size={22} /></span>
       </button>
-      {dueC > 0 && <button class="row-link" onClick={() => go('/okuma/study/all/all')}><span>Kitap kartları</span><small>{dueC} kart tekrar bekliyor</small><Icon name="chevron" size={18} /></button>}
-      <h3 class="sec-h mono">Beceri tablosu · zayıftan güçlüye</h3>
+      {dueC > 0 && <button class="row-link" onClick={() => go('/okuma/study/all/all')}><span>Book cards</span><small>{`${dueC} cards waiting for review`}</small><Icon name="chevron" size={18} /></button>}
+      <h3 class="sec-h mono">Skill table · weakest to strongest</h3>
       <div class="ttable">
         {topics.map(({ t, p, m }) => (
           <button class="tt-row" onClick={() => go('/lab/review/' + t)}>

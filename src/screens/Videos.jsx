@@ -12,7 +12,7 @@ import { useViewerKeys } from '../components/MediaView.jsx';
 
 export const CARD = Object.fromEntries(CARDS.map((c) => [c.id, c]));
 // the 10 Meshy figures used as references on Higgsfield
-export const FIG10 = { 1: 'Erkek · lacivert takım', 2: 'Kadın · çiçekli bluz', 3: 'Kadın · kot ceket', 4: 'Erkek · yeşil kazak', 5: 'Kadın · deve tüyü palto', 6: 'Erkek · gri tişört', 7: 'Erkek · açık mavi gömlek', 8: 'Kadın · siyah bomber', 9: 'Erkek · siyah ceket', 10: 'Kadın · yeşil blazer', 11: 'Erkek · tüvit ceket (60\'lar)', 12: 'Kadın · lacivert trençkot (50\'ler)', 13: 'Erkek · beyaz hoodie (20\'ler)', 14: 'Kadın · krem kazak (20\'ler)', 15: 'Erkek · bordo polo (40\'lar)', 16: 'Kadın · kırmızı elbise (30\'lar)', 17: 'Erkek · beyaz gömlek (30\'lar)', 18: 'Kadın · gri takım (40\'lar)', 19: 'Erkek · yelek ve kravat (50\'ler)', 20: 'Kadın · yeşil eşofman (20\'ler)', 21: 'Kadın · siyah elbise (20\'ler)', 22: 'Kadın · bej blazer (40\'lar)', 23: 'Kadın · bordo elbise (40\'lar)', 24: 'Kadın · beyaz bluz ve jean (30\'lar)', 25: 'Kadın · lacivert kazak, gümüş saç (50\'ler)' };
+export const FIG10 = { 1: 'Man · navy suit', 2: 'Woman · floral blouse', 3: 'Woman · denim jacket', 4: 'Man · green sweater', 5: 'Woman · camel coat', 6: 'Man · grey T-shirt', 7: 'Man · light blue shirt', 8: 'Woman · black bomber', 9: 'Man · black jacket', 10: 'Woman · green blazer', 11: 'Man · tweed jacket (60s)', 12: 'Woman · navy trench coat (50s)', 13: 'Man · white hoodie (20s)', 14: 'Woman · cream sweater (20s)', 15: 'Man · burgundy polo (40s)', 16: 'Woman · red dress (30s)', 17: 'Man · white shirt (30s)', 18: 'Woman · grey suit (40s)', 19: 'Man · waistcoat and tie (50s)', 20: 'Woman · green tracksuit (20s)', 21: 'Woman · black dress (20s)', 22: 'Woman · beige blazer (40s)', 23: 'Woman · burgundy dress (40s)', 24: 'Woman · white blouse and jeans (30s)', 25: 'Woman · navy sweater, silver hair (50s)' };
 const figName = (c) => FIG10[c.g] || '';
 export const FRAME = { full: 'Full body', upper: 'Upper body', face: 'Close-up face', seated: 'Seated', two: 'Two people', cu: 'Close-up', med: 'Medium shot', group: 'Group', grp: 'Group', bar: 'At the bar' };
 export const urlOf = (c) => VBASE + c.p + '.mp4';
@@ -137,14 +137,14 @@ export function ABCompare({ a, b }) {
         <button class="chip" aria-label="Restart" onClick={() => { seek(0); play(); }}><Icon name="rotate" size={16} /></button>
       </div>
       {dur > 0 && <input type="range" class="vid-scrub" min="0" max={dur} step="0.04" value={t} onInput={(e) => seek(+e.currentTarget.value)} />}
-      <p class="small muted">İki klip aynı saatle oynar: aynı hız, aynı kare. Önce farkı kendi kelimelerinle yaz, sonra kartlara bak.</p>
+      <p class="small muted">Both clips play on one clock: same speed, same frame. Describe the difference in your own words first, then check the cards.</p>
     </div>
   );
 }
 
 export function ABScreen({ k1, k2 }) {
   const a = byK[k1], b = byK[k2];
-  if (!a || !b) return <div class="screen"><Header back title="A/B karşılaştırma" /><div class="empty">Klip bulunamadı.</div></div>;
+  if (!a || !b) return <div class="screen"><Header back title="A/B comparison" /><div class="empty">Clip not found.</div></div>;
   const cards = (c) => c.c.map((x) => CARD[x]).filter(Boolean);
   return (
     <div class="screen">

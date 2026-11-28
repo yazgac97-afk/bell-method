@@ -215,9 +215,9 @@ export function xpBreakdown(s) {
     ['Reading people: right answers', okumaXP(s).right, okumaXP(s).right * 2, '×2'],
     ['Resolved reads', reads, reads * 3, '×3'],
     ['Museum details caught', caught, caught * 2, '×2'],
-    ['Saha: doğru okumalar', labXP(s).right, labXP(s).right * 3, '×3'],
-    ['Bakış egzersizleri', gazeXP(s).right, gazeXP(s).xp, '×2'],
-    ['Vaka dosyaları: yıldızlar', labXP(s).stars, labXP(s).stars * 15, '×15'],
+    ['Field: correct readings', labXP(s).right, labXP(s).right * 3, '×3'],
+    ['Gaze exercises', gazeXP(s).right, gazeXP(s).xp, '×2'],
+    ['Case files: stars', labXP(s).stars, labXP(s).stars * 15, '×15'],
   ];
   return { parts, total: parts.reduce((a, p) => a + p[2], 0) };
 }

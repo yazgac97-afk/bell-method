@@ -75,7 +75,7 @@ function Hub() {
   const last = tests[tests.length - 1];
   const qq = q.trim().toLocaleLowerCase('tr');
   const hits = qq.length > 1 ? list.filter((c) => (c.title + ' ' + c.front + ' ' + c.back).toLocaleLowerCase('tr').includes(qq)).length : 0;
-  const topicHits = qq.length > 1 ? TOPICS.filter(([k, title, , desc]) => `${title} ${desc}`.toLocaleLowerCase('tr').includes(qq)).map((t) => t[0]) : null;
+  const topicHits = qq.length > 1 ? TOPICS.filter(([k, title, , desc]) => `${title} ${desc} ${topicOf(k)[1]} ${topicOf(k)[3]}`.toLocaleLowerCase('tr').includes(qq)).map((t) => t[0]) : null;
   const openSearch = () => { try { sessionStorage.setItem(QK, q.trim()); } catch (e) {} go('/okuma/browse/all'); };
   return (
     <div class="screen">
@@ -111,7 +111,7 @@ function Hub() {
       <h2 class="ok-gh">Topics</h2>
       <BookChips book={book} setBook={setBook} />
       <div class="agenda">
-        {TOPICS.map(([k, title, ic, desc]) => {
+        {TOPICS.map(([k]) => topicOf(k)).map(([k, title, ic, desc]) => {
           const st = topicStats(s, k, book);
           if (!st.total || (topicHits && !topicHits.includes(k))) return null;
           const pct = Math.round((st.learned / st.total) * 100);

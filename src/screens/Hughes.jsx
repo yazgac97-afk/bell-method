@@ -5,7 +5,7 @@ import QuizRun from '../qa/QuizRun.jsx';
 // and the 25-week training plan.
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { useStore, update } from '../store.js';
-import { Header, buzz } from '../components/ui.jsx';
+import { Header, Icon, buzz } from '../components/ui.jsx';
 import { sfx } from '../components/fx.js';
 import { CARDS, QUIZ, SCEN, srsOf, isLearned, rate, saveTest, shuffle } from '../okuma.js';
 import { CLIPS } from '../videos.js';
@@ -70,22 +70,22 @@ function Learn({ ch, startAt, onExit }) {
   const mark = (v) => { rate(c.id, v); buzz(8); if (i < ch.cards.length - 1) go(1); else onExit(); };
   return (
     <div class="hx-learn">
-      <div class="pt-top"><button class="btn ghost" onClick={onExit}>← Bölüm</button><span class="small muted">{i + 1} / {ch.cards.length}</span></div>
+      <div class="pt-top"><button class="btn ghost" onClick={onExit}><Icon name="back" size={16} /> Chapter</button><span class="small muted">{i + 1} / {ch.cards.length}</span></div>
       <div class="hx-bar"><span style={{ width: `${((i + 1) / ch.cards.length) * 100}%` }} /></div>
       {c._sec && <div class="small muted">{c._sec}</div>}
-      <h3 class="hx-title">{c.title}{isLearned(r) && <span class="chip on" style={{ marginLeft: 8 }}>öğrenildi</span>}</h3>
+      <h3 class="hx-title">{c.title}{isLearned(r) && <span class="chip on" style={{ marginLeft: 8 }}>learned</span>}</h3>
       <p class="hx-q">{c.front}</p>
       <p class="hx-a">{c.back}</p>
       {c.context && <p class="small muted hx-ctx">{c.context}</p>}
       <CardClips card={c} />
       {!(CLIPS_OF[c.id] || []).length && <Explainer card={c} />}
       <div class="btn-row three">
-        <button class="btn ghost" onClick={() => mark(0)}>Tekrar göster</button>
+        <button class="btn ghost" onClick={() => mark(0)}>Show again</button>
         <button class="btn ghost" onClick={() => mark(1)}>Zor</button>
-        <button class="btn primary" data-primary onClick={() => mark(2)}>Öğrendim</button>
+        <button class="btn primary" data-primary onClick={() => mark(2)}>Learned it</button>
       </div>
       <div class="vid-nav">
-        <button class="btn ghost" disabled={i === 0} onClick={() => go(-1)}>← Önceki</button>
+        <button class="btn ghost" disabled={i === 0} onClick={() => go(-1)}><Icon name="left" size={16} /> Previous</button>
         <button class="btn ghost" disabled={i === ch.cards.length - 1} onClick={() => go(1)}>Sonraki →</button>
       </div>
     </div>
@@ -108,11 +108,11 @@ function Chapter({ ch, onBack }) {
   const firstNew = Math.max(0, ch.cards.findIndex((c) => !isLearned(srsOf(s, c.id))));
   return (
     <div>
-      <div class="pt-top"><button class="btn ghost" onClick={onBack}>← Bölümler</button><span class="small muted">{learned}/{ch.cards.length} öğrenildi · {vids} videolu kart</span></div>
-      <h3 class="hx-title">{ch.ch ? `Bölüm ${ch.ch} — ` : ''}{ch.title}</h3>
+      <div class="pt-top"><button class="btn ghost" onClick={onBack}><Icon name="back" size={16} /> Chapters</button><span class="small muted">{`${learned}/${ch.cards.length} learned · ${vids} cards with clips`}</span></div>
+      <h3 class="hx-title">{ch.ch ? <span>{`Chapter ${ch.ch} —`}</span> : ''} <span data-notr>{ch.title}</span></h3>
       <div class="btn-row">
-        <button class="btn primary" data-primary onClick={() => { setStart(firstNew); setMode('learn'); }}>{learned ? 'Kaldığın yerden öğren' : 'Öğrenmeye başla'}</button>
-        <button class="btn ghost" disabled={!qs.length} onClick={() => setMode('quiz')}>Bölüm testi ({qs.length})</button>
+        <button class="btn primary" data-primary onClick={() => { setStart(firstNew); setMode('learn'); }}>{learned ? 'Continue where you left off' : 'Start learning'}</button>
+        <button class="btn ghost" disabled={!qs.length} onClick={() => setMode('quiz')}>{`Chapter test (${qs.length})`}</button>
       </div>
       {ch.secs.map((sec) => {
         const cs = ch.cards.filter((c) => c._sec === sec);
@@ -158,7 +158,7 @@ function Drill() {
   };
   return (
     <div>
-      <p class="small muted">Kitaptaki görsel davranışlardan biri. Hangisi? ({score.r}/{score.n})</p>
+      <p class="small muted">{`One of the visual behaviours from the book. Which one? (${score.r}/${score.n})`}</p>
       <Player clip={q.clip} hideTitle />
       <div class="case-opts">
         {q.opts.map((o, j) => {
@@ -166,7 +166,7 @@ function Drill() {
           return <button class={`btn ghost case-opt ${st}`} onClick={() => answer(o.id)}><kbd>{j + 1}</kbd>{o.title}</button>;
         })}
       </div>
-      {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>Bilmiyorum — göster</button>}
+      {!pick && <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => answer(null)}>I don't know — show me</button>}
       {pick && <DrillReveal q={q} pick={pick} />}
       {pick && <button class="btn primary block" data-primary onClick={next}>Sonraki</button>}
     </div>
@@ -198,16 +198,16 @@ function Compass() {
     return (
       <div>
         <div class="pt-top"><button class="btn ghost" onClick={() => setCur(null)}>← Pusulalar</button></div>
-        <input class="hx-input" value={cur.name} placeholder="Kişinin adı" onInput={txt('name')} />
+        <input class="hx-input" value={cur.name} placeholder="Person’s name" aria-label="Person’s name" onInput={txt('name')} />
         {COMPASS.map(([k, label, opts, max]) => (
           <div class="hx-sec">
             <h4 class="sr-h">{label}</h4>
             <div class="chip-row">{opts.map((o) => <button class={`chip ${(cur[k] || []).includes(o) ? 'on' : ''}`} onClick={() => set(k, o, max)}>{o}</button>)}</div>
           </div>
         ))}
-        <h4 class="sr-h">Olumlu tepki konuları (parmak açılması, kırpma azalması…)</h4>
+        <h4 class="sr-h">Topics with a positive reaction (fingers spreading, fewer blinks…)</h4>
         <textarea rows={2} value={cur.pos || ''} onInput={txt('pos')} />
-        <h4 class="sr-h">Olumsuz tepki konuları (dudak sıkıştırma, bükülme, tek omuz…)</h4>
+        <h4 class="sr-h">Topics with a negative reaction (lip compression, twisting, one shoulder…)</h4>
         <textarea rows={2} value={cur.neg || ''} onInput={txt('neg')} />
         <h4 class="sr-h">Notlar</h4>
         <textarea rows={3} value={cur.note || ''} onInput={txt('note')} />
@@ -217,14 +217,14 @@ function Compass() {
   const ex = SIX.filter((c) => /pusulası$/i.test(c.title));
   return (
     <div>
-      <p class="small muted">Kitabın 16. bölümündeki Davranış Pusulası. Konuştuğun her kişi için bir pusula doldur; kitaba göre birkaç alan bile çok şey kazandırır.</p>
+      <p class="small muted">The Behaviour Compass from chapter 16. Fill in one compass for each person you talk to; according to the book even a few fields help a lot.</p>
       <button class="btn primary block" data-primary onClick={() => setCur({ id: Date.now(), name: '', t: new Date().toISOString() })}>+ Yeni pusula</button>
       {list.slice().reverse().map((c) => (
         <button class="hx-row" onClick={() => setCur(c)}>
-          <span class="hx-row-t"><b>{c.name || 'İsimsiz'}</b> <span class="small muted">{[...(c.needs || []), ...(c.dec || [])].join(' · ')}</span></span>
+          <span class="hx-row-t"><b>{c.name || 'Unnamed'}</b> <span class="small muted">{[...(c.needs || []), ...(c.dec || [])].join(' · ')}</span></span>
         </button>
       ))}
-      <h4 class="sr-h">Kitaptaki örnek pusulalar</h4>
+      <h4 class="sr-h">Example compasses from the book</h4>
       {ex.map((c) => <div class="hx-ex"><b>{c.title}</b><p class="small">{c.back}</p></div>)}
     </div>
   );
@@ -243,8 +243,8 @@ function Plan() {
   const n = Object.values(done).filter(Boolean).length;
   return (
     <div>
-      <p class="small muted">Kitabın 18. bölümündeki 25 haftalık eğitim planı. Her hafta tek bir beceriye odaklan; bitirince işaretle. {n}/25 hafta tamam.</p>
-      <details class="hx-ex"><summary><b>Planın mantığı (dört aşama)</b></summary>{intro.map((c) => <p class="small"><b>{c.title}:</b> {c.back}</p>)}</details>
+      <p class="small muted"><span>The 25-week training plan from chapter 18. Focus on one skill each week and tick it off when done.</span> <span>{`${n}/25 weeks done.`}</span></p>
+      <details class="hx-ex"><summary><b>How the plan works (four stages)</b></summary>{intro.map((c) => <p class="small"><b>{c.title}:</b> {c.back}</p>)}</details>
       {Object.keys(byW).map((w) => (
         <div class={`hx-week ${done[w] ? 'done' : ''}`}>
           <button class="hx-check" onClick={() => toggle(w)}>{done[w] ? '✓' : ''}</button>
@@ -264,14 +264,14 @@ export default function Hughes() {
   const [tab, setTab] = useState('ch');
   const [open, setOpen] = useState(null);
   const learned = SIX.filter((c) => isLearned(srsOf(s, c.id))).length;
-  const tabs = [['ch', 'Bölümler'], ['drill', 'Video drill'], ['compass', 'Pusula'], ['plan', '25 hafta'], ['test', 'Kitap testi'], ['ai', 'AI’ye sor']];
+  const tabs = [['ch', 'Chapters'], ['drill', 'Video drill'], ['compass', 'Compass'], ['plan', '25 weeks'], ['test', 'Book test'], ['ai', 'Ask AI']];
   return (
     <div class="screen">
-      <Header back title="Chase Hughes · 6MX" kicker={`${SIX.length} kart · ${learned} öğrenildi · ${VIS.length} davranış videolu`} />
+      <Header back title="Chase Hughes · 6MX" kicker={`${SIX.length} cards · ${learned} learned · ${VIS.length} behaviours with clips`} />
       {!open && <div class="chip-row">{tabs.map(([k, l]) => <button class={`chip ${tab === k ? 'on' : ''}`} onClick={() => setTab(k)}>{l}</button>)}</div>}
       {tab === 'ch' && (open ? <Chapter ch={open} onBack={() => setOpen(null)} /> : (
         <div>
-          <p class="small muted">Six-Minute X-Ray'in her bölümü kitaptaki sırasıyla: kartlar, davranışların gerçek insan videoları ve bölüm testleri.</p>
+          <p class="small muted">Every chapter of Six-Minute X-Ray in book order: cards, clips of the behaviours and chapter tests.</p>
           {CH.map((ch) => {
             const l = ch.cards.filter((c) => isLearned(srsOf(s, c.id))).length;
             const v = ch.cards.filter((c) => CLIPS_OF[c.id]).length;

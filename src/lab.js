@@ -12,15 +12,15 @@ export const lab = (s) => s.lab || { log: [], srs: {}, cases: {}, best: 0 };
 
 // ---------- skill tree ----------
 export const BRANCHES = [
-  { id: 'yuz', name: 'Yüz Okuma', ic: '☺', topics: ['yuz', 'duygu', 'dudak', 'gozler', 'nlp'], blurb: 'Mimik, mikro ifade, bakış' },
-  { id: 'beden', name: 'Beden Dili', ic: '✋', topics: ['eller', 'yuze-el', 'bas', 'kollar', 'bacak'], blurb: 'Eller, kollar, bacaklar, baş' },
-  { id: 'statu', name: 'Statü ve Alan', ic: '♜', topics: ['durus', 'bolge', 'oturma', 'nesneler'], blurb: 'Duruş, mesafe, masa, eşyalar' },
-  { id: 'stres', name: 'Yalan ve Stres', ic: '⚠', topics: ['temel', 'yalan', 'dil'], blurb: 'Baz çizgisi, sapmalar, sözler' },
-  { id: 'cekim', name: 'Çekim ve Uyum', ic: '♡', topics: ['flort', 'ayna'], blurb: 'İlgi, kur, aynalama' },
-  { id: 'etki', name: 'Profil ve Etki', ic: '⌘', topics: ['profil', 'ihtiyac', 'elicit'], blurb: 'İhtiyaçlar, profil, bilgi alma' },
+  { id: 'yuz', name: 'Face reading', ic: '☺', topics: ['yuz', 'duygu', 'dudak', 'gozler', 'nlp'], blurb: 'Expressions, micro-expressions, gaze' },
+  { id: 'beden', name: 'Body language', ic: '✋', topics: ['eller', 'yuze-el', 'bas', 'kollar', 'bacak'], blurb: 'Hands, arms, legs, head' },
+  { id: 'statu', name: 'Status and space', ic: '♜', topics: ['durus', 'bolge', 'oturma', 'nesneler'], blurb: 'Posture, distance, table, objects' },
+  { id: 'stres', name: 'Lies and stress', ic: '⚠', topics: ['temel', 'yalan', 'dil'], blurb: 'Baseline, deviations, words' },
+  { id: 'cekim', name: 'Attraction and rapport', ic: '♡', topics: ['flort', 'ayna'], blurb: 'Interest, courtship, mirroring' },
+  { id: 'etki', name: 'Profile and influence', ic: '⌘', topics: ['profil', 'ihtiyac', 'elicit'], blurb: 'Needs, profile, elicitation' },
 ];
 export const branchOfTopic = (t) => BRANCHES.find((b) => b.topics.includes(t)) || BRANCHES[1];
-export const TIERS = [[0, 'Acemi'], [20, 'Çırak'], [45, 'Kalfa'], [70, 'Usta'], [90, 'Üstat']];
+export const TIERS = [[0, 'Novice'], [20, 'Apprentice'], [45, 'Journeyman'], [70, 'Expert'], [90, 'Master']];
 export const tierOf = (m) => { let i = 0; while (i + 1 < TIERS.length && m >= TIERS[i + 1][0]) i++; return { i, name: TIERS[i][1], next: TIERS[i + 1] ? TIERS[i + 1][0] : null }; };
 
 // every answered clip: the lab log plus the older video-test log
@@ -64,11 +64,11 @@ export function topicCriteria(s, t, now = Date.now()) {
   const lastT = rows.length ? new Date(rows[rows.length - 1].t).getTime() : 0;
   const days = lastT ? Math.floor((now - lastT) / 86400000) : null;
   const out = [];
-  if (cards.length) out.push({ id: 'cards', label: `Kitap kartları öğrenildi ≥ %${CRITERIA.cards * 100}`, val: `${learned}/${cards.length}`, ok: learned / cards.length >= CRITERIA.cards });
+  if (cards.length) out.push({ id: 'cards', label: `Book cards learned ≥ ${CRITERIA.cards * 100}%`, val: `${learned}/${cards.length}`, ok: learned / cards.length >= CRITERIA.cards });
   if (hasClips) {
-    out.push({ id: 'n', label: `En az ${CRITERIA.minN} klip yanıtı`, val: String(rows.length), ok: rows.length >= CRITERIA.minN });
-    out.push({ id: 'acc', label: `Son ${CRITERIA.last} yanıtta isabet ≥ %${CRITERIA.acc * 100}`, val: last.length ? `%${Math.round(acc * 100)}` : '—', ok: last.length >= CRITERIA.last && acc >= CRITERIA.acc });
-    out.push({ id: 'fresh', label: `Son ${CRITERIA.fresh} gün içinde çalışıldı`, val: days == null ? '—' : `${days} gün önce`, ok: days != null && days <= CRITERIA.fresh });
+    out.push({ id: 'n', label: `At least ${CRITERIA.minN} clip answers`, val: String(rows.length), ok: rows.length >= CRITERIA.minN });
+    out.push({ id: 'acc', label: `Hits in the last ${CRITERIA.last} answers ≥ ${CRITERIA.acc * 100}%`, val: last.length ? `${Math.round(acc * 100)}%` : '—', ok: last.length >= CRITERIA.last && acc >= CRITERIA.acc });
+    out.push({ id: 'fresh', label: `Practised within the last ${CRITERIA.fresh} days`, val: days == null ? '—' : `${days} days ago`, ok: days != null && days <= CRITERIA.fresh });
   }
   return { list: out, mastered: out.length > 0 && out.every((c) => c.ok), met: out.filter((c) => c.ok).length };
 }

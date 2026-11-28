@@ -38,7 +38,38 @@ export const TOPICS = [
   ['profil', 'Profilleme', '⊞', 'Kontrol odağı, duyusal tercih, çeyrek, pusula'],
   ['elicit', 'Bilgi alma', '?', 'Soru sormadan bilgi almak'],
 ];
-export const topicOf = (k) => TOPICS.find((t) => t[0] === k) || [k, k, '·', ''];
+// 11.0: English names for the 22 topics (the book content stays Turkish); used in English mode.
+export const TOPIC_EN = {
+  temel: ['Basic principles', 'Baseline, clusters, context and congruence'],
+  yuz: ['Face and expressions', 'Expressions, micro-expressions, eyebrows'],
+  dudak: ['Lips and smiles', 'Lip movements, mouth, kinds of smile'],
+  gozler: ['Eyes and gaze', 'Eye contact, kinds of gaze, blinking'],
+  nlp: ['NLP eye movements', 'Eye-accessing cues, eye home, the claim and its scientific status'],
+  bas: ['Head and neck', 'Head tilts, nods, neck'],
+  eller: ['Hands and palms', 'Palms, hand gestures, fingers'],
+  'yuze-el': ['Hand to face', 'Touching the mouth, nose, eyes, ears, neck'],
+  kollar: ['Arms and barriers', 'Crossed arms and arm barriers'],
+  bacak: ['Legs and feet', 'Crossed legs, foot direction'],
+  durus: ['Posture and status', 'Body orientation, leaning, status'],
+  bolge: ['Zones and distance', 'Personal space, territory'],
+  oturma: ['Table and seating', 'Seating arrangements, power plays'],
+  ayna: ['Mirroring and rapport', 'Imitation, building rapport'],
+  flort: ['Flirting and interest', 'Signals of interest and courtship'],
+  nesneler: ['Objects and props', 'Cigarettes, glasses, belongings'],
+  duygu: ['Emotions', 'Experiencing, triggering and managing emotions (Ekman)'],
+  yalan: ['Lies and stress', 'Signs of deception, stress and discomfort'],
+  dil: ['Words and language', 'Words, pronouns, adjectives, voice'],
+  ihtiyac: ['Needs and decision map', 'Motivation and decision-making'],
+  profil: ['Profiling', 'Locus of control, sensory preference, quadrant, compass'],
+  elicit: ['Elicitation', 'Getting information without asking questions'],
+};
+let _lang = () => 'tr';
+export function setTopicLang(f) { _lang = f; }
+export const topicOf = (k) => {
+  const t = TOPICS.find((x) => x[0] === k) || [k, k, '·', ''];
+  const en = _lang() === 'en' && TOPIC_EN[k];
+  return en ? [t[0], en[0], t[2], en[1]] : t;
+};
 
 const DAY = 864e5;
 const INTERVALS = [0, 1, 2, 4, 8, 16, 35]; // days per box

@@ -59,53 +59,53 @@ export default function Scene() {
 
   return (
     <div class="screen scene-screen">
-      <Header back kicker={`${CLIPS.length} hareket · gerçek insanlar · ${right}/${log.length} doğru`} title="Sahne" />
+      <Header back kicker={`${CLIPS.length} movements · real people · ${right}/${log.length} correct`} title="Scene" />
       <div class="scene-top">
-        <select class="scene-part" value={fig} onChange={(e) => setFig(e.currentTarget.value)} aria-label="Figüran">
-          <option value="all">Tüm figüranlar</option>
+        <select class="scene-part" value={fig} onChange={(e) => setFig(e.currentTarget.value)} aria-label="Actor">
+          <option value="all">All actors</option>
           {Object.entries(FIG10).map(([k, l]) => <option value={k}>{k}. {l}</option>)}
         </select>
-        <select class="scene-part" value={topic} onChange={(e) => setTopic(e.currentTarget.value)} aria-label="Bölge">
-          <option value="all">Tüm bölgeler</option>
+        <select class="scene-part" value={topic} onChange={(e) => setTopic(e.currentTarget.value)} aria-label="Region">
+          <option value="all">All regions</option>
           {topics.map((t) => <option value={t}>{topicOf(t)[1]}</option>)}
         </select>
       </div>
       {c && <Player clip={c} hideTitle />}
-      {c && <p class="small muted" style={{ margin: '0 4px 12px' }}>{FIG10[c.g]} · videoya dokunarak durdur/oynat, “Yavaş” ile ağır çekim izle.</p>}
+      {c && <p class="small muted" style={{ margin: '0 4px 12px' }}>{FIG10[c.g]} · <span>tap the video to pause or play; use “Slow” for slow motion.</span></p>}
 
       {c && phase !== 'reveal' && (
         <div class="scene-form">
-          <label class="lbl">Ne gördün? (sadece gözlem)</label>
-          <textarea rows={2} value={obs} placeholder="ör. sağ el yüze kalkıyor, işaret parmağı burna kısa dokunuyor…" onInput={(e) => setObs(e.currentTarget.value)} />
-          <label class="lbl">Yorumun: ne anlama gelebilir, başka ne açıklayabilir?</label>
-          <textarea rows={2} value={guess} placeholder="Varsayımlar, alternatifler, sonra neyi kontrol ederdin…" onInput={(e) => setGuess(e.currentTarget.value)} />
+          <label class="lbl">What did you see? (observation only)</label>
+          <textarea rows={2} value={obs} placeholder="e.g. the right hand rises to the face, the index finger briefly touches the nose…" onInput={(e) => setObs(e.currentTarget.value)} />
+          <label class="lbl">Your interpretation: what could it mean, what else could explain it?</label>
+          <textarea rows={2} value={guess} placeholder="Assumptions, alternatives, then what you would check…" onInput={(e) => setGuess(e.currentTarget.value)} />
           <label class="lbl">Hangi hareketti?</label>
           <div class="case-opts">
             {opts.map((o, i) => <button class="btn ghost case-opt" onClick={() => reveal(o.k)}><kbd>{i + 1}</kbd>{o.n}</button>)}
           </div>
-          <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => reveal(null)}>Bilmiyorum — göster</button>
+          <button class="btn ghost block" style={{ marginTop: 8 }} onClick={() => reveal(null)}>I don't know — show me</button>
         </div>
       )}
 
       {c && phase === 'reveal' && (
         <div class="scene-reveal">
           <div class={`sr-head ${pick === c.k ? 'ok' : 'no'}`}>
-            <span>{pick === c.k ? 'Doğru' : pick ? 'Tam değil' : 'Cevap'}</span>
+            <span>{pick === c.k ? 'Correct' : pick ? 'Not quite' : 'Answer'}</span>
             <b>{c.n}</b>
           </div>
           {(obs || guess) && (
             <div class="sr-mine">
-              {obs && <p><b>Gördüğün:</b> {obs}</p>}
-              {guess && <p><b>Yorumun:</b> {guess}</p>}
+              {obs && <p><b>What you saw:</b> {obs}</p>}
+              {guess && <p><b>Your interpretation:</b> {guess}</p>}
             </div>
           )}
-          <h4 class="sr-h">Kitaplar ne diyor</h4>
+          <h4 class="sr-h">What the books say</h4>
           <Cards clip={c} />
-          <label class="lbl">Yorumun ne kadar yakındı?</label>
+          <label class="lbl">How close was your interpretation?</label>
           <div class="btn-row three">
-            <button class="btn ghost" onClick={() => selfRate(0)}>Kaçırdım</button>
-            <button class="btn ghost" onClick={() => selfRate(1)}>Kısmen</button>
-            <button class="btn primary" data-primary onClick={() => selfRate(2)}>Tam isabet</button>
+            <button class="btn ghost" onClick={() => selfRate(0)}>Missed it</button>
+            <button class="btn ghost" onClick={() => selfRate(1)}>Partly</button>
+            <button class="btn primary" data-primary onClick={() => selfRate(2)}>Spot on</button>
           </div>
         </div>
       )}

@@ -19,7 +19,7 @@ export function Nlp() {
 export function AskAll() {
   return (
     <div class="screen">
-      <Header back title="AI’ye sor · tüm kitaplar" kicker={`${CARDS.length} kart`} />
+      <Header back title="Ask AI · all books" kicker={`${CARDS.length} cards`} />
       <AskAI cards={CARDS} title="Sherlock Gym: tüm kitaplar (Pease, Etkili, Hughes, Ekman, Pandora, NLP)" />
     </div>
   );

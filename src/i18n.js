@@ -24,7 +24,7 @@ function build() {
   patterns = Object.keys(TR).filter((k) => k.includes('{s}')).map((k) => {
     const types = [];
     const re = esc(k).replace(/\\?\{(n|s)\\?\}/g, (m, t) => { types.push(t); return t === 'n' ? '(\\d+(?:[.,]\\d+)?)' : '(.+?)'; });
-    return { re: new RegExp('^' + re + '$'), types, tr: TR[k], len: k.length };
+    return { re: new RegExp('^' + re + '$'), types, tr: TR[k], len: k.length, joiner: TR[k] === k };
   }).sort((a, b) => b.len - a.len);
 }
 function fill(tpl, vals) {
@@ -49,6 +49,9 @@ export function t(core, depth = 0) {
     for (const p of patterns) {
       const m = core.match(p.re);
       if (!m) continue;
+      // a joiner such as "{s} · {s}" only counts when every text part translates;
+      // otherwise the caller falls back to translating the pieces one by one
+      if (p.joiner && m.slice(1).some((v, i) => p.types[i] === 's' && /[A-Za-z]{2}/.test(v) && t(v.trim(), depth + 1) == null)) continue;
       const vals = m.slice(1).map((v, i) => (p.types[i] === 's' ? (t(v.trim(), depth + 1) ?? v) : v));
       const r = fill(p.tr, vals);
       if (r === core) continue; // a generic joiner that translated nothing: keep looking

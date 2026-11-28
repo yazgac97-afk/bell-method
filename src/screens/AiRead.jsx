@@ -5,6 +5,7 @@ import { bestModel, fastModel , getKey, openAiSettings, explainError } from '../
 import { useEffect, useState } from 'preact/hooks';
 import { useStore, update } from '../store.js';
 import { Header, Icon, toast } from '../components/ui.jsx';
+import { tr, getLang } from '../i18n.js';
 import { TOPICS, topicOf, shuffle } from '../okuma.js';
 import { CLIPS } from '../videos.js';
 import { Player, Cards, CARD, FIG10, FRAME, urlOf } from './Videos.jsx';
@@ -13,7 +14,7 @@ import { putImg, getImg } from '../idb.js';
 const KEY_STORE = 'bell-lexicon-key';
 const PREF = 'bell-ai-read';
 const TORDER = TOPICS.map((t) => t[0]);
-const MODELS = [[bestModel(), 'En iyi'], [fastModel(), 'Hızlı']];
+const MODELS = [[bestModel(), 'Best'], [fastModel(), 'Fast']];
 const TIMES = [0.4, 1.2, 2.0, 2.8, 3.6];
 const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 
@@ -55,7 +56,7 @@ Kurallar:
 - Sonra okumanı yap: kitaplardaki ilkelere uy — tek harekete değil hareket kümesine bak, bağlamı ve kişinin olağan halini (baz çizgisini) bilmediğimizi hatırlat, en az iki alternatif açıklama ver.
 - Öğrencinin okumasını değerlendir: neyi doğru gördü, neyi kaçırdı, nerede aşırı yorum yaptı. Nazik ama dürüst ol. Öğrenci okuma yazmadıysa bunu belirt ve puan verme (null).
 - Kitap kartlarını yalnızca verilen metinlere dayanarak kullan; kartlarda olmayan bir şeyi kitaba mal etme.
-Yalnızca tek bir JSON nesnesi döndür, başka metin yazma. Şekil:
+${getLang() === 'en' ? 'Write every text value in English (the JSON keys stay as given).\n' : ''}Yalnızca tek bir JSON nesnesi döndür, başka metin yazma. Şekil:
 {"gozlem": [{"kare": 1-5, "not": string}], "kume": string (görülen hareket kümesinin kısa özeti), "okuma": string, "alternatifler": [string] (2-4), "dikkat": [string] (bu harekette neye bakmalı, 2-4 ipucu), "ogrenci": {"puan": 0-10 veya null, "dogru": [string], "eksik": [string], "asiri": [string]}, "kitap": string (kartlarla bağlantı, 1-3 cümle)}`;
 }
 
@@ -82,7 +83,7 @@ async function analyse({ key, model, clip, frames, mine }) {
   return parseJSON((data.content || []).filter((b) => b.type === 'text').map((b) => b.text).join(''));
 }
 
-const List = ({ title, items }) => (items && items.length ? <><h4 class="sr-h">{title}</h4><ul class="ai-list">{items.map((x) => <li>{x}</li>)}</ul></> : null);
+const List = ({ title, items }) => (items && items.length ? <><h4 class="sr-h">{title}</h4><ul class="ai-list" data-notr>{items.map((x) => <li>{x}</li>)}</ul></> : null);
 
 export default function AiRead() {
   const s = useStore();
@@ -107,7 +108,7 @@ export default function AiRead() {
     if (!key) { openAiSettings(); return; }
     setErr(''); setRes(null);
     try {
-      setBusy('Videodan kareler alınıyor…');
+      setBusy(tr('Taking frames from the clip…'));
       const frames = await framesOf(clip);
       setBusy('Claude izliyor ve okuyor…');
       const r = await analyse({ key, model, clip, frames, mine });
@@ -123,29 +124,29 @@ export default function AiRead() {
 
   return (
     <div class="screen scene-screen">
-      <Header back title="AI okuma" kicker={`Claude ile beden dili analizi · ${log.length} analiz${avg ? ` · ortalama puanın ${avg}/10` : ''}`} />
-      <p class="small muted">Videoyu izle, kendi okumanı yaz. Sonra Claude videodan 5 kare alıp sadece görüneni anlatır, okumasını alternatifleriyle yapar ve senin okumanı kitaplara göre değerlendirir.</p>
+      <Header back title="AI reading" kicker={`Body-language analysis with Claude · ${log.length} analyses${avg ? ` · your average ${avg}/10` : ''}`} />
+      <p class="small muted">Watch the clip and write your reading. Claude then takes 5 frames, describes only what is visible, gives its reading with alternatives and grades yours against the books.</p>
       <div class="scene-top">
-        <select class="scene-part" value={fig} onChange={(e) => setFig(e.currentTarget.value)} aria-label="Figüran">
-          <option value="all">Tüm figüranlar</option>
+        <select class="scene-part" value={fig} onChange={(e) => setFig(e.currentTarget.value)} aria-label="Actor">
+          <option value="all">All actors</option>
           {Object.entries(FIG10).map(([k, l]) => <option value={k}>{k}. {l}</option>)}
         </select>
-        <select class="scene-part" value={topic} onChange={(e) => setTopic(e.currentTarget.value)} aria-label="Bölge">
-          <option value="all">Tüm bölgeler</option>
+        <select class="scene-part" value={topic} onChange={(e) => setTopic(e.currentTarget.value)} aria-label="Region">
+          <option value="all">All regions</option>
           {topics.map((t) => <option value={t}>{topicOf(t)[1]}</option>)}
         </select>
       </div>
       {clip && <Player clip={clip} hideTitle />}
       {clip && (
         <div class="scene-form">
-          <label class="lbl">Senin okuman: ne görüyorsun, ne anlama gelebilir, başka ne açıklayabilir?</label>
-          <textarea rows={3} value={mine} disabled={!!busy} placeholder="Önce gözlem, sonra yorum ve alternatifler…" onInput={(e) => setMine(e.currentTarget.value)} />
+          <label class="lbl">Your reading: what do you see, what could it mean, what else could explain it?</label>
+          <textarea rows={3} value={mine} disabled={!!busy} placeholder="Observation first, then interpretation and alternatives…" onInput={(e) => setMine(e.currentTarget.value)} />
           <div class="chip-row">
             {MODELS.map(([m, l]) => <button class={`chip ${model === m ? 'on' : ''}`} onClick={() => setModel(m)}>{l}</button>)}
           </div>
           <div class="btn-row">
-            <button class="btn ghost" disabled={!!busy} onClick={pickNew}>Başka video</button>
-            <button class="btn primary" data-primary disabled={!!busy || !key} onClick={run}>{busy || 'Claude ile analiz et'}</button>
+            <button class="btn ghost" disabled={!!busy} onClick={pickNew}>Another clip</button>
+            <button class="btn primary" data-primary disabled={!!busy || !key} onClick={run}>{busy || 'Analyse with Claude'}</button>
           </div>
           {key ? <p class="small muted ai-disclose"><Icon name="shield" size={14} /> When you press analyse, 5 small still frames from this clip (JPEG, 384 px wide), your reading, the movement name and its book cards are sent to Anthropic with your key. Nothing else from the app is sent.</p>
             : <div class="sg-state"><Icon name="key" size={18} /><b>Add a Claude API key to use AI reading</b><p>The key stays on this device. You can still watch the clip and write your reading.</p><div class="row"><button class="btn primary sm" onClick={openAiSettings}><Icon name="gear" size={14} /> Open AI settings</button></div></div>}
@@ -156,19 +157,19 @@ export default function AiRead() {
         <div class="scene-reveal">
           <div class="sr-head ok"><span>Hareket</span><b>{clip.n}</b></div>
           {res.ogrenci && res.ogrenci.puan != null && <div class="ai-score"><b>{res.ogrenci.puan}</b>/10 <span class="small muted">senin okuman</span></div>}
-          <h4 class="sr-h">Görünenler (kare kare)</h4>
-          <ol class="ai-list">{(res.gozlem || []).map((g) => <li><b>Kare {g.kare}:</b> {g.not}</li>)}</ol>
-          {res.kume && <p><b>Küme:</b> {res.kume}</p>}
-          <h4 class="sr-h">Claude'un okuması</h4>
-          <p>{res.okuma}</p>
-          <List title="Başka açıklamalar" items={res.alternatifler} />
-          <List title="Bu harekette neye bakmalı" items={res.dikkat} />
+          <h4 class="sr-h">What is visible (frame by frame)</h4>
+          <ol class="ai-list">{(res.gozlem || []).map((g) => <li><b>{`Frame ${g.kare}:`}</b> <span data-notr>{g.not}</span></li>)}</ol>
+          {res.kume && <p><b>Cluster:</b> <span data-notr>{res.kume}</span></p>}
+          <h4 class="sr-h">Claude’s reading</h4>
+          <p data-notr>{res.okuma}</p>
+          <List title="Other explanations" items={res.alternatifler} />
+          <List title="What to look for in this movement" items={res.dikkat} />
           {res.ogrenci && <>
-            <List title="Doğru gördüklerin" items={res.ogrenci.dogru} />
-            <List title="Kaçırdıkların" items={res.ogrenci.eksik} />
-            <List title="Aşırı yorum" items={res.ogrenci.asiri} />
+            <List title="What you saw correctly" items={res.ogrenci.dogru} />
+            <List title="What you missed" items={res.ogrenci.eksik} />
+            <List title="Over-interpretation" items={res.ogrenci.asiri} />
           </>}
-          {res.kitap && <><h4 class="sr-h">Kitaplarla bağlantı</h4><p>{res.kitap}</p></>}
+          {res.kitap && <><h4 class="sr-h">Link to the books</h4><p data-notr>{res.kitap}</p></>}
           <h4 class="sr-h">Kitaplar ne diyor</h4>
           <Cards clip={clip} />
           <button class="btn primary block" data-primary onClick={pickNew}>Sonraki video</button>

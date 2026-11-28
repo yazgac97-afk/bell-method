@@ -1,3 +1,4 @@
+import { tr } from '../i18n.js';
 import { useStore, dayNumber, dayRec, allReads, brier, hitRate, streak, fmtDate, dateForDay } from '../store.js';
 import { MODULES, CORE, getModule } from '../modules/index.js';
 import { Card, Header, Icon, Ring, go } from '../components/ui.jsx';
@@ -45,7 +46,7 @@ function Row({ n, done, title, meta, onClick, accent }) {
 
 function greet() {
   const h = new Date().getHours();
-  return h < 5 ? 'İyi geceler, dedektif' : h < 12 ? 'Günaydın, dedektif' : h < 18 ? 'İyi günler, dedektif' : 'İyi akşamlar, dedektif';
+  return h < 5 ? 'Good night, detective' : h < 12 ? 'Good morning, detective' : h < 18 ? 'Good afternoon, detective' : 'Good evening, detective';
 }
 
 function Dash({ s, xp, rank, st }) {
@@ -65,10 +66,10 @@ function Dash({ s, xp, rank, st }) {
           <div class="hd-row">
             <span class="seal" style={{ width: 70, height: 70, fontSize: 22 }}><span>{rank.icon}</span></span>
             <div class="hd-mid">
-              <span class="kicker mono">Rütbe</span>
+              <span class="kicker mono">Rank</span>
               <b class="hd-rank">{rankTR(rank.name)}</b>
               <span class="mbar gold"><i style={{ width: `${Math.round(rank.frac * 100)}%` }} /></span>
-              <span class="small muted">{xp} XP{rank.next ? ` · ${rankTR(rank.nextName)} için ${rank.next - xp}` : ''}</span>
+              <span class="small muted">{xp} XP{rank.next ? <> · <span>{`${rank.next - xp} to ${rankTR(rank.nextName)}`}</span></> : ''}</span>
             </div>
           </div>
           <div class="kpis">
@@ -78,39 +79,39 @@ function Dash({ s, xp, rank, st }) {
             <div><b>{lab(s).best || 0}</b><span>Rekor</span></div>
           </div>
         </div>
-        <button class="dh-r" onClick={() => go("/lab/tree")} title="Skill tree"><Radar data={br.map((b) => ({ ...b, short: b.name.split(' ')[0] }))} size={230} /></button>
+        <button class="dh-r" onClick={() => go("/lab/tree")} title="Skill tree"><Radar data={br.map((b) => ({ ...b, short: tr(b.name).split(' ')[0] }))} size={230} /></button>
       </div>
       <div class="lab-grid">
         <button class="mission m-case" onClick={() => go('/lab/case/' + nc.id)}>
           <span class="ms-ic">✉</span>
-          <span class="ms-k mono">Bugünün vakası · #{String(nc.no).padStart(2, '0')}</span>
+          <span class="ms-k mono"><span>Today’s case</span> · #{String(nc.no).padStart(2, '0')}</span>
           <b>{nc.title}</b>
           <small>{nc.place}</small>
         </button>
         <button class="mission m-live" onClick={() => go('/lab/test')}>
           <span class="ms-ic">◉</span>
-          <span class="ms-k mono">Canlı okuma</span>
-          <b>10 klip · 15 sn</b>
-          <small>Rekor {lab(s).best || 0}</small>
+          <span class="ms-k mono">Live reading</span>
+          <b>10 clips · 15 s</b>
+          <small>{`Record ${lab(s).best || 0}`}</small>
         </button>
         <button class="mission m-rev" onClick={() => go('/lab/review')}>
           <span class="ms-ic">↻</span>
-          <span class="ms-k mono">Akıllı tekrar</span>
-          <b>{due ? `${due} klip bekliyor` : 'Tekrar turu'}</b>
-          <small>Vadesi gelen + zayıf alanlar</small>
+          <span class="ms-k mono">Smart review</span>
+          <b>{due ? `${due} clips waiting` : 'Review round'}</b>
+          <small>Due + weak areas</small>
         </button>
         <button class="mission m-tree" onClick={() => go(weak ? '/lab/review/' + weak.t : '/lab/tree')}>
           <span class="ms-ic">⚑</span>
-          <span class="ms-k mono">Zayıf nokta</span>
+          <span class="ms-k mono">Weak spot</span>
           <b>{weak ? topicOf(weak.t)[1] : '—'}</b>
-          <small>Ustalık %{weak ? weak.m : 0} · çalış</small>
+          <small>{`Mastery ${weak ? weak.m : 0}% · practise`}</small>
         </button>
       </div>
       <button class="continue gz-cta" data-primary onClick={() => go('/bakis')}>
-        <span class="c-l"><span class="c-k">Bakış laboratuvarı</span><span class="c-t">Gözleri okuyabiliyor musun? Etkileniyor mu?</span></span>
+        <span class="c-l"><span class="c-k">Gaze lab</span><span class="c-t">Can you read the eyes? Is she attracted?</span></span>
         <span class="c-go"><Icon name="eye" size={22} /></span>
       </button>
-      <div class="ag-h"><h3>Arşive yeni girenler</h3><button class="link-btn" onClick={() => go('/videos')}>{CLIPS.length} klip →</button></div>
+      <div class="ag-h"><h3>New in the archive</h3><button class="link-btn" onClick={() => go('/videos')}>{`${CLIPS.length} clips →`}</button></div>
       <div class="fresh">
         {fresh.map((c) => <button class="fr-tile" onClick={() => go('/videos')}><Still clip={c} /><span>{c.n}</span></button>)}
       </div>

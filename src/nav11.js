@@ -10,6 +10,7 @@ export const GROUPS = [
     { id: 'progress', label: 'Overview & progress', icon: 'chart', path: 'cc', match: ['cc', 'today', 'stats', 'analytics', 'lab/stats', 'lab/tree', 'trophies'], desc: 'Reviews due, rank, statistics, skill tree, trophies' },
   ] },
   { id: 'labs', label: 'Training labs', items: [
+    { id: 'obs', label: 'Observation Lab', icon: 'lens', path: 'obs', match: ['obs'], desc: 'Endless generated scenes and tables with full answer review' },
     { id: 'gym', label: 'Observation Gym', icon: 'gym', path: 'gym', match: ['gym'], desc: '23 games for attention, speed, memory and judgment' },
     { id: 'art', label: 'Art Observation Studio', icon: 'frame', path: 'studio', match: ['studio'], desc: 'Seven-stage painting observation sessions' },
     { id: 'people', label: 'Human Behaviour', icon: 'person', path: 'okuma', match: ['okuma', 'lab/test', 'scene', 'lab/review', 'review', 'bakis', 'ekman', 'nlp'], desc: 'Cards, live reading, gaze, Ekman faces' },
@@ -46,4 +47,4 @@ export const BOTTOM_CHOICES = [
   { id: 'labs', label: 'Labs', icon: 'lab', desc: 'All training labs' },
   ...ALL_ITEMS.filter((i) => i.id !== 'settings' && i.id !== 'help'),
 ];
-export const SHORT = { cc: 'Today', field: 'Notebook', train: 'Train', labs: 'Labs', library: 'Library', people: 'People', gym: 'Gym', art: 'Art', ai: 'AI', progress: 'Progress', cases: 'Cases', bayes: 'Bayes', calib: 'Predict', journal: 'Journal', logs: 'Logs', analytics: 'Stats', tree: 'Skills', rewards: 'Rewards' };
+export const SHORT = { cc: 'Today', obs: 'Observe', field: 'Notebook', train: 'Train', labs: 'Labs', library: 'Library', people: 'People', gym: 'Gym', art: 'Art', ai: 'AI', progress: 'Progress', cases: 'Cases', bayes: 'Bayes', calib: 'Predict', journal: 'Journal', logs: 'Logs', analytics: 'Stats', tree: 'Skills', rewards: 'Rewards' };

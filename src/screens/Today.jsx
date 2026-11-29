@@ -153,6 +153,7 @@ export default function Today() {
       <section class="td-extra" aria-label="Optional extras">
         <h3 class="td-extra-h">Optional extras</h3>
         <div class="td-tiles">
+          <button class="td-tile" onClick={() => go('/obs')}><Icon name="lens" size={18} /><b>Observation Lab</b><small>{(s.obs && s.obs.history && s.obs.history.length) ? `Level ${(s.obs.settings && s.obs.settings.level) || 3} · ${s.obs.history.length} done` : 'Endless scenes and tables'}</small></button>
           <button class="td-tile" onClick={() => go('/gym')}><Icon name="gym" size={18} /><b>Gym workout</b><small>{wo.length ? wo.map((d) => d.name).join(' · ') : 'Three short games'}</small></button>
           <button class="td-tile" onClick={() => go(nc ? `/lab/case/${nc.id}` : '/lab/cases')}><Icon name="folder" size={18} /><b>{nc ? `Case #${String(nc.no).padStart(2, '0')}` : 'Case files'}</b><small>{nc ? nc.title : `${CASES.length} cases`}</small></button>
           <button class="td-tile" onClick={() => go('/lab/test')}><Icon name="video" size={18} /><b>Live reading</b><small>{`10 clips · record ${lab(s).best || 0}`}</small></button>

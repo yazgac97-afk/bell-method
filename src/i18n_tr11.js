@@ -1248,4 +1248,13 @@ export const TR11 = {
   "Surroundings": "Mekân",
   // 11.1 due
   "Due — cards {n} · clips {n} · predictions {n}": "Vadesi gelen — kart {1} · klip {2} · tahmin {3}",
+  // 11.2 nav
+  "Observation Lab": "Gözlem Laboratuvarı",
+  "Endless observation": "Sonsuz gözlem",
+  "Mistake notebook": "Hata defteri",
+  "Observe": "Gözlem",
+  "Endless generated scenes and tables with full answer review": "Tam cevap incelemeli, sonsuz üretilen sahneler ve tablolar",
+  // 11.2 today
+  "Level {n} · {n} done": "Seviye {1} · {2} bitti",
+  "Endless scenes and tables": "Sonsuz sahneler ve tablolar",
 };

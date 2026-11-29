@@ -3,6 +3,7 @@ import { createPortal } from 'preact/compat';
 import { Icon } from './ui.jsx';
 import { useStore } from '../store.js';
 import { AnnoLayer, annoOf } from './Annotator.jsx';
+import { InspectImage } from './Inspector.jsx';
 
 export function paintingUrl(p) {
   const f = encodeURIComponent(p.file);
@@ -27,13 +28,16 @@ export function preloadPaintings(list, onProgress) {
   ).then(() => ({ ok, total: list.length }));
 }
 
+// 11.2: full-screen inspection with the Inspector — pointer-centred zoom, pinch, minimap, 100 % view,
+// and progressive resolution (the high-resolution Commons file loads only when you zoom in).
+export function hiresUrl(p) {
+  const f = encodeURIComponent(p.file);
+  return `https://commons.wikimedia.org/wiki/Special:FilePath/${f}?width=3840`;
+}
 function Viewer({ p, onClose }) {
   const st = useStore();
   const anno = annoOf(st, p);
   const [showA, setShowA] = useState(true);
-  const [z, setZ] = useState(1);
-  const box = useRef(null);
-  const pinch = useRef(null);
   useEffect(() => {
     const onKey = () => onClose();
     window.addEventListener('hashchange', onKey);
@@ -41,64 +45,22 @@ function Viewer({ p, onClose }) {
     document.body.style.overflow = 'hidden';
     return () => { window.removeEventListener('hashchange', onKey); window.removeEventListener('bm:close', onKey); document.body.style.overflow = ''; };
   }, []);
-  const setZoom = (nz, cx, cy) => {
-    const el = box.current;
-    nz = Math.max(1, Math.min(5, nz));
-    if (!el) return setZ(nz);
-    const r = el.getBoundingClientRect();
-    const px = (cx ?? r.width / 2), py = (cy ?? r.height / 2);
-    const fx = (el.scrollLeft + px) / z, fy = (el.scrollTop + py) / z;
-    setZ(nz);
-    requestAnimationFrame(() => {
-      el.scrollLeft = fx * nz - px;
-      el.scrollTop = fy * nz - py;
-    });
-  };
-  const onTouchStart = (e) => {
-    if (e.touches.length === 2) {
-      const [a, b] = e.touches;
-      pinch.current = { d: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), z };
-    }
-  };
-  const onTouchMove = (e) => {
-    if (e.touches.length === 2 && pinch.current) {
-      e.preventDefault();
-      const [a, b] = e.touches;
-      const d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
-      const r = box.current.getBoundingClientRect();
-      setZoom(pinch.current.z * (d / pinch.current.d), (a.clientX + b.clientX) / 2 - r.left, (a.clientY + b.clientY) / 2 - r.top);
-    }
-  };
-  const lastTap = useRef(0);
-  const onTap = (e) => {
-    const t = Date.now();
-    if (t - lastTap.current < 300) {
-      const r = box.current.getBoundingClientRect();
-      setZoom(z > 1 ? 1 : 2.5, e.clientX - r.left, e.clientY - r.top);
-    }
-    lastTap.current = t;
-  };
   return (
-    <div class="viewer">
+    <div class="viewer viewer2">
       <div class="viewer-top">
         <div class="viewer-t">
           <b>{p.title}</b>
-          <span>{p.artist}, {p.year}</span>
+          <span>{p.artist}, {p.year} · {p.museum}</span>
         </div>
+        {anno && <button class="btn ghost sm" style={{ width: 'auto' }} onClick={() => setShowA(!showA)}>{showA ? 'Hide marks' : 'Show marks'}</button>}
         <button class="icon-btn" aria-label="Close" onClick={onClose}><Icon name="x" /></button>
       </div>
-      <div class="viewer-box" ref={box} onTouchStart={onTouchStart} onTouchMove={onTouchMove} onTouchEnd={() => (pinch.current = null)} onClick={onTap}>
-        <div class="pv-wrap viewer-wrap" style={{ width: `${z * 100}%` }}>
-          <img src={paintingUrl(p)} alt={p.title} draggable={false} />
+      <div class="viewer-ins">
+        <InspectImage preview={paintingUrl(p)} hires={p.width ? hiresUrl(p) : null} alt={p.title} stateKey={`pv:${p.file}`}>
           {showA && <AnnoLayer anno={anno} />}
-        </div>
+        </InspectImage>
       </div>
-      <div class="viewer-bar">
-        <button class="btn ghost sm" onClick={() => setZoom(z - 0.5)}>−</button>
-        <span class="muted small">{Math.round(z * 100)}% · pinch or double-tap</span>
-        {anno && <button class="btn ghost sm" style={{ width: 'auto', fontSize: '13px' }} onClick={(e) => { e.stopPropagation(); setShowA(!showA); }}>{showA ? 'Hide marks' : 'Show marks'}</button>}
-        <button class="btn ghost sm" onClick={() => setZoom(z + 0.5)}>+</button>
-      </div>
+      <div class="viewer-cap small"><a href={paintingPage(p)} target="_blank" rel="noopener">Public domain · Wikimedia Commons — source file and resolution</a></div>
     </div>
   );
 }

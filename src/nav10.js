@@ -6,6 +6,7 @@ export const DESTS = [
   { id: 'dash', icon: 'home', label: 'Today', path: '', subs: [['', 'Today'], ['week', 'Weeks & days'], ['train', 'Training plan'], ['guide', 'Why it works']] },
   { id: 'train', icon: 'notebook', label: 'Notebook', path: 'field', subs: [['field', 'Field notebook'], ['journal', 'Journal'], ['logs', 'Logs']] },
   { id: 'gym', icon: 'gym', label: 'Observation Gym', path: 'gym', subs: [['gym', 'All games']] },
+  { id: 'obs', icon: 'lens', label: 'Observation Lab', path: 'obs', subs: [['obs', 'Endless observation'], ['obs/stats', 'Analytics'], ['obs/mistakes', 'Mistake notebook']] },
   { id: 'art', icon: 'frame', label: 'Art Observation', path: 'studio', subs: [['studio', 'Art Observation Studio']] },
   { id: 'people', icon: 'person', label: 'Human Behaviour', path: 'okuma', subs: [['okuma', 'Cards & tests'], ['lab/test', 'Live reading'], ['scene', 'Scene'], ['lab/review', 'Smart review'], ['review', 'Mistake review'], ['bakis', 'Gaze lab'], ['ekman', 'Ekman · Faces'], ['nlp', 'Eye-movement claims']] },
   { id: 'cases', icon: 'folder', label: 'Sherlock Cases', path: 'lab/cases', subs: [['lab/cases', 'Case files']] },

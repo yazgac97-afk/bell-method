@@ -33,6 +33,7 @@ import Photos from './screens/Photos.jsx';
 import Videos, { ABScreen } from './screens/Videos.jsx';
 import Lab from './screens/Lab.jsx';
 import Gaze from './screens/Gaze.jsx';
+import Obs from './screens/Obs.jsx';
 import CommandCenter, { TrainPage } from './screens/Command.jsx';
 import Today from './screens/Today.jsx';
 import Bayes from './screens/Bayes.jsx';
@@ -89,6 +90,7 @@ function Route({ parts }) {
     if (b === 'predict') return <Predict {...p} />;
     if (b === 'review') return <Review {...p} />;
   }
+  if (a === 'obs') return <Obs a={b} />;
   if (a === 'gym') return <Gym drill={b} workout={c} />;
   if (a === 'logs') return <Logs tab={b} />;
   if (a === 'stats') return <Stats />;

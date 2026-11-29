@@ -143,9 +143,9 @@ export function SideResize() {
   };
   const key = (e) => {
     const w = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-w'), 10) || 248;
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); setUi({ navW: apply(w + (e.key === 'ArrowRight' ? 16 : -16)) }); }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); setUi({ navW: apply(w + (e.key === 'ArrowRight' ? 16 : -16)) }); setOn((x) => x); }
   };
-  return <button class={`sg-resize ${on ? 'on' : ''}`} onPointerDown={down} onKeyDown={key} onDblClick={() => { document.documentElement.style.removeProperty('--nav-w'); setUi({ navW: null }); }} aria-label="Resize sidebar (arrow keys, double-click to reset)" title="Drag to resize · double-click to reset" />;
+  return <div class={`sg-resize ${on ? 'on' : ''}`} role="separator" aria-orientation="vertical" aria-valuemin={200} aria-valuemax={360} aria-valuenow={ui().navW || 248} tabIndex={0} onPointerDown={down} onKeyDown={key} onDblClick={() => { document.documentElement.style.removeProperty('--nav-w'); setUi({ navW: null }); }} aria-label="Resize sidebar (arrow keys, double-click to reset)" title="Drag to resize · double-click to reset" />;
 }
 
 // quick light/dark switch that remembers your preferred theme of each kind

@@ -3,8 +3,8 @@
 // Labels are English keys; render through t() for Turkish.
 
 export const DESTS = [
-  { id: 'dash', icon: 'home', label: 'Dashboard', path: '', subs: [['', 'Command Center'], ['today', 'Daily program']] },
-  { id: 'train', icon: 'calendar', label: 'Daily Training', path: 'train', subs: [['train', 'Training plan'], ['week', 'Weeks & days'], ['field', 'Field notebook'], ['journal', 'Journal'], ['logs', 'Logs'], ['guide', 'Why it works']] },
+  { id: 'dash', icon: 'home', label: 'Today', path: '', subs: [['', 'Today'], ['week', 'Weeks & days'], ['train', 'Training plan'], ['guide', 'Why it works']] },
+  { id: 'train', icon: 'notebook', label: 'Notebook', path: 'field', subs: [['field', 'Field notebook'], ['journal', 'Journal'], ['logs', 'Logs']] },
   { id: 'gym', icon: 'gym', label: 'Observation Gym', path: 'gym', subs: [['gym', 'All games']] },
   { id: 'art', icon: 'frame', label: 'Art Observation', path: 'studio', subs: [['studio', 'Art Observation Studio']] },
   { id: 'people', icon: 'person', label: 'Human Behaviour', path: 'okuma', subs: [['okuma', 'Cards & tests'], ['lab/test', 'Live reading'], ['scene', 'Scene'], ['lab/review', 'Smart review'], ['review', 'Mistake review'], ['bakis', 'Gaze lab'], ['ekman', 'Ekman · Faces'], ['nlp', 'Eye-movement claims']] },
@@ -13,15 +13,15 @@ export const DESTS = [
   { id: 'calib', icon: 'trend', label: 'Predictions', path: 'calib', subs: [['calib', 'Queue'], ['calib/new', 'New prediction'], ['calib/stats', 'Calibration']] },
   { id: 'ai', icon: 'spark', label: 'AI Coach', path: 'mentor', subs: [['mentor', 'Mentor modes'], ['ai', 'AI reading'], ['sor', 'Ask the books']] },
   { id: 'library', icon: 'book', label: 'Library', path: 'pease', subs: [['pease', 'Pease · Body Language'], ['etkili', 'Etkili Beden Dili'], ['6mx', 'Chase Hughes · 6MX'], ['pandora', "Pandora's Box"], ['videos', 'Clip library'], ['photos', 'Photo album'], ['board', 'Photo board']] },
-  { id: 'progress', icon: 'chart', label: 'Progress', path: 'stats', subs: [['stats', 'Stats'], ['analytics', 'Analytics'], ['lab/stats', 'Lab analytics'], ['lab/tree', 'Skill tree'], ['trophies', 'Trophies']] },
+  { id: 'progress', icon: 'chart', label: 'Overview & progress', path: 'cc', subs: [['cc', 'Overview'], ['today', 'Detective file'], ['stats', 'Stats'], ['analytics', 'Analytics'], ['lab/stats', 'Lab analytics'], ['lab/tree', 'Skill tree'], ['trophies', 'Trophies']] },
   { id: 'settings', icon: 'gear', label: 'Settings', path: 'settings', subs: [['settings', 'Settings'], ['settings/keys', 'Keyboard shortcuts']] },
 ];
 
 // Bottom navigation for the folded phone: 4 destinations + "More" sheet.
-export const BOTTOM = ['dash', 'train', 'art', 'people'];
+export const BOTTOM = ['dash', 'people', 'art', 'train'];
 
 // route prefixes that belong to a destination without being one of its listed subs
-const EXTRA = { day: 'train', drill: 'train', 'videos/ab': 'library', 'lab/case': 'cases', lab: 'people', help: 'settings' };
+const EXTRA = { day: 'dash', drill: 'dash', 'videos/ab': 'library', 'lab/case': 'cases', lab: 'people', help: 'settings' };
 
 export function destOf(parts) {
   const full = parts.join('/');

@@ -5,14 +5,16 @@
 const P = (en, tr, skill, mins, next, sources) => ({ en, tr, skill, mins, next, sources });
 
 export const PAGES = {
-  '': P(['Command Center', 'Today’s training, pending reviews and your measured weak spot in one place.', 'Start the first unfinished task; widgets can be reordered, collapsed or hidden.'],
-        ['Komuta Merkezi', 'Bugünün antrenmanı, bekleyen tekrarlar ve ölçülen zayıf alanın tek yerde.', 'İlk bitmemiş görevi başlat; kartlar taşınabilir, daraltılabilir ya da gizlenebilir.'], 'overview', null, 'train'),
-  today: P(['Daily programme', 'Your detective file: rank, streak, today’s case and the Bell Method day.', 'Open the day’s required drills, then optional extras.'],
-           ['Günlük program', 'Dedektif dosyan: rütbe, seri, bugünün vakası ve Bell Metodu günü.', 'Günün zorunlu tatbikatlarını, sonra isteğe bağlı ekstraları aç.'], 'overview', null, 'train'),
+  '': P(['Today', 'The Bell Method day: today’s painting, today’s assignment and the four daily drills.', 'Start with the painting drill, then the people log, predictions and the evening review.'],
+        ['Bugün', 'Bell Metodu günü: bugünün tablosu, bugünün ödevi ve dört günlük tatbikat.', 'Tablo tatbikatıyla başla; sonra insan kaydı, tahminler ve akşam değerlendirmesi.'], 'observation', 40, 'week'),
+  cc: P(['Overview', 'Your training plan, pending reviews and measured weak spot in one place.', 'Start the first unfinished task; widgets can be reordered, collapsed or hidden.'],
+        ['Genel bakış', 'Antrenman planın, bekleyen tekrarlar ve ölçülen zayıf alanın tek yerde.', 'İlk bitmemiş görevi başlat; kartlar taşınabilir, daraltılabilir ya da gizlenebilir.'], 'overview', null, ''),
+  today: P(['Detective file', 'Your detective file: rank, streak, today’s case and the Bell Method day.', 'Open the day’s required drills, then optional extras.'],
+           ['Dedektif dosyası', 'Dedektif dosyan: rütbe, seri, bugünün vakası ve Bell Metodu günü.', 'Günün zorunlu tatbikatlarını, sonra isteğe bağlı ekstraları aç.'], 'overview', null, 'train'),
   train: P(['Training plan', 'A daily plan built around four core skills; choose 5–60 minutes and reorder, swap or skip tasks.', 'Press “Start next” — each task opens its exercise.'],
            ['Antrenman planı', 'Dört çekirdek beceri etrafında günlük plan; 5–60 dakika seç, görevleri sırala, değiştir ya da atla.', '“Sıradakini başlat”a bas; her görev kendi alıştırmasını açar.'], 'observation · memory · reasoning · calibration', 20, 'gym'),
-  week: P(['Weeks & days', 'The Bell Method curriculum: Week 1 “Foundations — facts before stories”, seven days.', 'Open today’s day page for the assignment and the four drills.'],
-          ['Haftalar ve günler', 'Bell Metodu müfredatı: Hafta 1 “Temeller — önce gerçekler, sonra hikâyeler”, yedi gün.', 'Ödev ve dört tatbikat için bugünün gün sayfasını aç.'], 'observation', 40, 'train'),
+  week: P(['Weeks & days', 'The Bell Method curriculum: three weeks of seven days — Foundations, Reading the scene, People in context — each day with its own painting.', 'Open today’s day; the programme waits for you if you miss a day.'],
+          ['Haftalar ve günler', 'Bell Metodu müfredatı: yedişer günlük üç hafta — Temeller, Sahneyi okumak, Bağlam içinde insanlar — her günün kendi tablosu var.', 'Bugünün gününü aç; bir gün kaçırırsan program seni bekler.'], 'observation', 40, 'train'),
   field: P(['Field notebook', 'Real-world observations, kept apart as objective facts and impressions with evidence and an alternative.', 'Add a note (Ctrl N); set a follow-up date to verify it later.'],
            ['Saha defteri', 'Gerçek hayattaki gözlemler; nesnel olgular ve kanıtı ile alternatifi yazılı izlenimler olarak ayrı tutulur.', 'Not ekle (Ctrl N); sonradan doğrulamak için takip tarihi koy.'], 'observation', 5, 'journal'),
   journal: P(['Journal', 'Evening reflection: what you noticed, which assumption was wrong, what to look for tomorrow.', 'Write a few lines and save (Ctrl Enter).'],

@@ -1,6 +1,7 @@
 import { tr } from '../i18n.js';
-import { useStore, dayNumber, dayRec, allReads, brier, hitRate, streak, fmtDate, dateForDay } from '../store.js';
-import { MODULES, CORE, getModule } from '../modules/index.js';
+import { positionOf } from '../programme.js';
+import { useStore, dayNumber, dayRec, todayISO, allReads, brier, hitRate, streak, fmtDate, dateForDay } from '../store.js';
+import { MODULES, CORE, getModule, tagLabel } from '../modules/index.js';
 import { Card, Header, Icon, Ring, go } from '../components/ui.jsx';
 import { nextUp } from '../components/Palette.jsx';
 import { DRILLS, drillStats, Spark, workoutFor } from './Gym.jsx';
@@ -16,18 +17,14 @@ import { topicOf } from '../okuma.js';
 import { branchMastery, nextCase, dueClips, weakTopics, answers, lab, CASES, caseRec } from '../lab.js';
 
 export function currentPosition(s) {
-  const d = dayNumber(s.settings.startDate);
-  const maxWeek = MODULES[MODULES.length - 1].week;
-  if (d < 1) return { week: 1, n: 1, before: true };
-  const week = Math.min(Math.ceil(d / 7), maxWeek);
-  const n = week < Math.ceil(d / 7) ? 7 : ((d - 1) % 7) + 1;
-  return { week, n, after: Math.ceil(d / 7) > maxWeek };
+  // one programme day at a time with the user — see src/programme.js
+  return positionOf(s, MODULES[MODULES.length - 1].week, todayISO());
 }
 
 function specialLabel(sp) {
   if (!sp) return 'Day special';
   if (sp.type === 'test') return sp.kind === 'pre' ? 'Pre-test' : 'Post-test and week report';
-  if (sp.type === 'focusRule') return `Focus rule: ${sp.tag}`;
+  if (sp.type === 'focusRule') return `Focus rule: ${tagLabel(sp.tag)}`;
   if (sp.type === 'baseline') return 'Baseline profile';
   if (sp.type === 'space') return 'Space survey';
   return 'Day special';
@@ -167,7 +164,7 @@ export default function Home() {
 
       <div class="home-cols"><div class="col-a">
       <section class="today" onClick={() => go(dayPath)}>
-        <div class="today-date">Day {pos.n} · {fmtDate(dateForDay(s.settings.startDate, pos.week, pos.n))}</div>
+        <div class="today-date">Week {pos.week} · Day {pos.n} · {fmtDate(todayISO())}</div>
         <h2 class="today-title">{day.title}</h2>
         <p class="today-task clamp2">{day.assignment}</p>
         <div class="seg-rail" role="img" aria-label={`${done} of ${total} required done`}>

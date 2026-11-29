@@ -58,7 +58,8 @@ export default function Stats() {
   const cal = calibration(reads);
   const ps = [...s.paintings].sort((a, b) => (a.date < b.date ? -1 : 1));
   const pre = s.tests.find((t) => t.kind === 'pre');
-  const post = s.tests.find((t) => t.kind === 'post');
+  // latest post-test of any week (post, post2, post3 …)
+  const post = ['post3', 'post2', 'post'].map((k) => s.tests.find((t) => t.kind === k)).find(Boolean);
   const preds = reads.filter((r) => r.kind === 'prediction');
   const hyps = reads.filter((r) => r.kind === 'hypothesis');
 

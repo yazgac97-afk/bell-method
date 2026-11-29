@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { useStore, update, uid, setCore, dateForDay } from '../store.js';
+import { useStore, update, uid, setCore, workDate } from '../store.js';
 import { getModule, TAGS } from '../modules/index.js';
 import { Card, Header, Icon, FactList, Hypotheses, toast } from '../components/ui.jsx';
 
@@ -8,8 +8,8 @@ const blank = () => ({ descriptor: '', facts: [], hypotheses: [] });
 export default function People({ week, n }) {
   const s = useStore();
   const day = getModule(week).days[n - 1];
-  const date = dateForDay(s.settings.startDate, week, n);
-  const todays = s.people.filter((p) => p.date === date);
+  const date = workDate(s, week, n);
+  const todays = s.people.filter((p) => p.week === week && p.day === n);
   const [draft, setDraft] = useState(null);
 
   const save = () => {
@@ -27,7 +27,7 @@ export default function People({ week, n }) {
   if (draft)
     return (
       <div class="screen">
-        <Header back kicker={`Day ${n} · person ${todays.length + (draft.id ? 0 : 1)}`} title="People log" />
+        <Header back kicker={`Week ${week} · Day ${n} · person ${todays.length + (draft.id ? 0 : 1)}`} title="People log" />
         <Card>
           <label class="lbl">Descriptor</label>
           <input
@@ -64,7 +64,7 @@ export default function People({ week, n }) {
 
   return (
     <div class="screen">
-      <Header back kicker={`Day ${n} · 2 people · 10 min`} title="People log" />
+      <Header back kicker={`Week ${week} · Day ${n} · 2 people · 10 min`} title="People log" />
       <Card class="note small">
         Choose people whose answers can come up in normal conversation: a taxi driver, a waiter, a new contact at a meeting.
       </Card>

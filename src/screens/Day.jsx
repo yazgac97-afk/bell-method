@@ -1,8 +1,8 @@
 import { useState } from 'preact/hooks';
 import {
-  useStore, update, uid, dayRec, setSpecial, fmtDate, dateForDay, allReads, brier, hitRate,
+  useStore, update, uid, dayRec, setSpecial, fmtDate, workDate, allReads, brier, hitRate,
 } from '../store.js';
-import { getModule, CORE, TAGS } from '../modules/index.js';
+import { getModule, CORE, TAGS, tagLabel } from '../modules/index.js';
 import { Card, Header, Icon, Timer, FactList, Hypotheses, go, toast } from '../components/ui.jsx';
 import PaintingView from '../components/PaintingView.jsx';
 import { ExtrasCard } from '../components/Extras.jsx';
@@ -13,11 +13,11 @@ export default function Day({ week, n }) {
   if (!mod) return <div class="screen"><Header back title="Not found" /></div>;
   const day = mod.days[n - 1];
   const rec = dayRec(s, week, n);
-  const date = dateForDay(s.settings.startDate, week, n);
+  const date = workDate(s, week, n);
 
   return (
     <div class="screen">
-      <Header back kicker={`Week ${week} · Day ${n} · ${fmtDate(date)}`} title={day.title} />
+      <Header back kicker={`Week ${week} · Day ${n}` + (rec.doneOn || rec.at ? ` · ${fmtDate(rec.doneOn || rec.at)}` : '')} title={day.title} />
 
       <Card class="assign">
         <div class="kicker brass">Today's assignment</div>
@@ -32,7 +32,7 @@ export default function Day({ week, n }) {
         )}
         {day.focus && day.focus !== 'Other' && (
           <div class="muted small">
-            Focus tag: <span class="tag">{day.focus}</span>
+            Focus tag: <span class="tag">{tagLabel(day.focus)}</span>
           </div>
         )}
       </Card>
@@ -118,9 +118,9 @@ function TestCard({ sp, week, n, rec, s, date }) {
   };
   return (
     <Card>
-      <div class="kicker brass">{sp.kind === 'pre' ? 'Pre-test' : 'Post-test'} · {sp.minutes} minutes</div>
+      <div class="kicker brass">{sp.kind === 'pre' ? 'Pre-test' : sp.kind === 'post' ? 'Post-test' : `Week ${sp.kind.slice(4)} test`} · {sp.minutes} minutes</div>
       <p class="small muted">
-        Pick a photo of a stranger in a street scene ({sp.kind === 'post' ? 'a new one, not Day 1’s' : 'any news or street photo'}). Start the timer and write every observation on paper or in the notes box. Then enter your count.
+        Pick a photo of a stranger in a street scene ({sp.kind !== 'pre' ? 'a new one, not Day 1’s' : 'any news or street photo'}). Start the timer and write every observation on paper or in the notes box. Then enter your count.
       </p>
       <Timer seconds={sp.minutes * 60} label="Observation window" />
       <label class="lbl">Observations written</label>
@@ -193,12 +193,12 @@ function WeekReport({ s, week, n, rec, pre, post }) {
 }
 
 function FocusRule({ sp, week, n, rec, s, date }) {
-  const todays = s.people.filter((p) => p.date === date);
+  const todays = s.people.filter((p) => p.week === week && p.day === n);
   return (
     <Card>
-      <div class="kicker brass">Focus rule · {sp.tag}</div>
+      <div class="kicker brass">Focus rule · {tagLabel(sp.tag)}</div>
       <p class="small muted">
-        In today's people log, tag at least {sp.min} facts per person as <span class="tag">{sp.tag}</span>. The People log pre-selects this tag for you today.
+        In today's people log, tag at least {sp.min} facts per person as <span class="tag">{tagLabel(sp.tag)}</span>. The People log pre-selects this tag for you today.
       </p>
       {todays.length === 0 ? (
         <div class="empty small">No people logged today yet.</div>

@@ -1,12 +1,12 @@
 import { useState } from 'preact/hooks';
-import { useStore, update, setCore, dateForDay } from '../store.js';
+import { useStore, update, setCore, workDate } from '../store.js';
 import { Card, Header, Icon, toast } from '../components/ui.jsx';
 import { PredRow } from './Predict.jsx';
 import { HypRow } from './Logs.jsx';
 
 export default function Review({ week, n }) {
   const s = useStore();
-  const date = dateForDay(s.settings.startDate, week, n);
+  const date = workDate(s, week, n);
   const [txt, setTxt] = useState(s.reviews[date] || '');
   const duePreds = s.predictions.filter((p) => p.outcome == null && p.resolveBy <= date);
   const openHyps = [];
@@ -16,7 +16,7 @@ export default function Review({ week, n }) {
 
   return (
     <div class="screen">
-      <Header back kicker={`Day ${n} · 10 min`} title="Evening review" />
+      <Header back kicker={`Week ${week} · Day ${n} · 10 min`} title="Evening review" />
       <div class="sec-h">
         <span class="kicker">Resolve what you can</span>
       </div>

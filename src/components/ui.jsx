@@ -1,3 +1,4 @@
+import { tagLabel } from '../modules/index.js';
 import * as L from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
@@ -9,7 +10,7 @@ export function go(path) {
 
 // 11.0: one icon family (Lucide, ISC licence) behind the original <Icon name> API.
 const ICONS = {
-  lens: L.Search, frame: L.Images, person: L.Users, target: L.Sigma, moon: L.Moon, home: L.LayoutDashboard,
+  lens: L.Search, frame: L.Images, person: L.Users, target: L.Crosshair, moon: L.Moon, home: L.LayoutDashboard,
   calendar: L.CalendarDays, book: L.LibraryBig, chart: L.ChartLine, gear: L.Settings, back: L.ArrowLeft, check: L.Check,
   eye: L.Eye, plus: L.Plus, x: L.X, chevron: L.ChevronRight, play: L.Play, pause: L.Pause, list: L.List, flame: L.Flame,
   bolt: L.Zap, sun: L.Sun, gym: L.ScanEye, search: L.Search, download: L.Download, folder: L.FolderSearch,
@@ -229,7 +230,7 @@ export function FactList({ items, onChange, placeholder = 'Add a plain fact…',
           <div class="chips">
             {tags.map((t) => (
               <button class={`chip ${t === tag ? 'on' : ''}`} onClick={() => setTag(t)}>
-                {t}
+                {tagLabel(t)}
               </button>
             ))}
           </div>
@@ -240,7 +241,7 @@ export function FactList({ items, onChange, placeholder = 'Add a plain fact…',
           <li>
             <span class="fi-n">{i + 1}</span>
             <span class="fi-t">{it.text}</span>
-            {it.tag && <span class="tag">{it.tag}</span>}
+            {it.tag && <span class="tag">{tagLabel(it.tag)}</span>}
             <button class="x" aria-label="Remove" onClick={() => onChange(items.filter((_, j) => j !== i))}>
               <Icon name="x" size={14} />
             </button>

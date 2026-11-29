@@ -7,6 +7,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icon, go } from './ui.jsx';
 import { DESTS, destOf, subOf, navState, toggleFav, labelOf } from '../nav10.js';
+import { useStore } from '../store.js';
 import { GROUPS, ALL_ITEMS, activeItem, BOTTOM_DEFAULT, SHORT } from '../nav11.js';
 import { pageInfo, PAGES, GLOSSARY, SKILLS_TR } from '../pageinfo11.js';
 import { update, getState } from '../store.js';
@@ -113,8 +114,8 @@ export function SideNav({ parts }) {
             {g.id === 'knowledge' && recent.length > 0 && !collapsed && (
               <>
                 <div class="sg-group-h" style={{ marginTop: 10 }}><span>Recent</span>
-                  <button onClick={() => grp('recent')} aria-expanded={!closed.recent} aria-label="Toggle recent pages"><Icon name={closed.recent ? 'chevron' : 'down'} size={14} /></button></div>
-                {!closed.recent && recent.map((p) => (
+                  <button onClick={() => setUi({ groups: { ...closed, recent: closed.recent === false } })} aria-expanded={closed.recent === false} aria-label="Toggle recent pages"><Icon name={closed.recent === false ? 'down' : 'chevron'} size={14} /></button></div>
+                {closed.recent === false && recent.map((p) => (
                   <button class="sg-item" onClick={() => nav(p)} title={labelOf(p)}><Icon name="history" size={16} /><span class="sg-l">{labelOf(p)}</span></button>
                 ))}
               </>
@@ -212,6 +213,8 @@ export function SubNav({ parts }) {
 
 // one-line answer to "what is this page, what does it train, how long" (documented pages only)
 export function PageStrip({ parts, openCtx }) {
+  const st = useStore();
+  if (!(st.settings && st.settings.pageStrip)) return null; // 11.1: off by default; "About this page" stays in the context panel (I)
   const path = parts.join('/');
   const info = PAGES[path] ? pageInfo(path) : null;
   if (!info) return null;

@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { useStore, update, uid, setCore, dateForDay } from '../store.js';
+import { useStore, update, uid, setCore, workDate } from '../store.js';
 import { getModule } from '../modules/index.js';
 import { Card, Header, Icon, Timer, FactList, toast } from '../components/ui.jsx';
 import PaintingView from '../components/PaintingView.jsx';
@@ -11,7 +11,7 @@ const GAC = 'https://artsandculture.google.com/';
 export default function Painting({ week, n }) {
   const s = useStore();
   const day = getModule(week).days[n - 1];
-  const date = dateForDay(s.settings.startDate, week, n);
+  const date = workDate(s, week, n);
   const ex = s.paintings.find((p) => p.week === week && p.day === n);
   const [title, setTitle] = useState(ex ? ex.title : day.painting ? `${day.painting.artist} — ${day.painting.title}` : '');
   const [facts, setFacts] = useState(ex ? ex.facts : []);
@@ -32,7 +32,7 @@ export default function Painting({ week, n }) {
 
   return (
     <div class="screen">
-      <Header back kicker={`Day ${n} · 15 min`} title="Painting drill" />
+      <Header back kicker={`Week ${week} · Day ${n} · 15 min`} title="Painting drill" />
       <div class="drill-cols"><div class="dc-a">
       <Card>
         {day.painting ? (

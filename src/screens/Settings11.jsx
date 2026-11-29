@@ -222,7 +222,7 @@ export default function Settings11() {
     if (!shown(id)) return null;
     return <section class="set-sec" id={`set-${id}`} aria-labelledby={`set-h-${id}`}><h2 id={`set-h-${id}`}><Icon name={c[2]} size={18} /> {c[1]}</h2>{children}</section>;
   };
-  const navIds = (st.nav || {}).bottom || BOTTOM_DEFAULT;
+  const navIds = ((st.nav || {}).bottom || BOTTOM_DEFAULT).filter((id) => BOTTOM_CHOICES.some((c) => c.id === id));
   return (
     <div class="screen settings11">
       <header class="sg-intro">
@@ -292,6 +292,8 @@ export default function Settings11() {
           <button class="btn sm ghost" onClick={() => { try { localStorage.removeItem('sg-ui11'); } catch (e) {} document.documentElement.style.removeProperty('--nav-w'); document.documentElement.style.removeProperty('--ctx-w'); document.body.classList.remove('side-collapsed'); try { localStorage.setItem('sg-side-collapsed', '0'); } catch (e) {} window.dispatchEvent(new Event('sg-ui')); toast('Sidebar and panels reset'); }}>Reset sidebar & panel sizes</button>
         </div>
         <p class="muted small">Pin any page to the sidebar with the star in the top bar; drag pinned pages (or Alt+↑/↓) to reorder.</p>
+        <h3 style={{ marginTop: 14 }}>Page description line</h3>
+        <Seg value={!!st.pageStrip} label="Page description line" onPick={(k) => setS('pageStrip', k)} options={[[false, 'Hidden (use “About this page”, key I)'], [true, 'Show under the tabs']]} />
       </>)}
 
       {sec('training', <>

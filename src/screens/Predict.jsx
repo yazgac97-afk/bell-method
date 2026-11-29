@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { useStore, update, uid, setCore, dateForDay, addDays, fmtDate } from '../store.js';
+import { useStore, update, uid, setCore, workDate, addDays, fmtDate } from '../store.js';
 import { Card, Header, Icon, ProbSlider, toast } from '../components/ui.jsx';
 
 export function PredRow({ p }) {
@@ -35,8 +35,8 @@ export function PredRow({ p }) {
 
 export default function Predict({ week, n }) {
   const s = useStore();
-  const date = dateForDay(s.settings.startDate, week, n);
-  const todays = s.predictions.filter((p) => p.made === date);
+  const date = workDate(s, week, n);
+  const todays = s.predictions.filter((p) => p.week === week && p.day === n);
   const [text, setText] = useState('');
   const [p, setP] = useState(70);
   const [by, setBy] = useState(addDays(date, 3));
@@ -55,7 +55,7 @@ export default function Predict({ week, n }) {
 
   return (
     <div class="screen">
-      <Header back kicker={`Day ${n} · 3 predictions · 5 min`} title="Predictions" />
+      <Header back kicker={`Week ${week} · Day ${n} · 3 predictions · 5 min`} title="Predictions" />
       <Card>
         <label class="lbl">Prediction about a person in your week</label>
         <textarea rows="2" value={text} placeholder="e.g. Counterparty replies by Tuesday" onInput={(e) => setText(e.currentTarget.value)} />

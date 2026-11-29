@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { migrate, SCHEMA } from './migrate.js';
+import { streakOf } from './programme.js';
 
 const KEY = 'bell-method-v1';
 
@@ -115,6 +116,15 @@ export function dateForDay(startISO, week, n) {
   return addDays(startISO, (week - 1) * 7 + (n - 1));
 }
 
+// The date that a programme day's entries are filed under: the date the day was first worked on.
+// Older records (made before 11.1, calendar-paced) keep their calendar date; an untouched day uses today.
+export function workDate(s, week, n) {
+  const r = s.days[dayKey(week, n)];
+  if (r && r.at) return r.at;
+  if (r && r.core && Object.values(r.core).some(Boolean)) return dateForDay(s.settings.startDate, week, n);
+  return todayISO();
+}
+
 export function dayRec(s, week, n) {
   return s.days[dayKey(week, n)] || { core: {}, special: {} };
 }
@@ -124,6 +134,11 @@ export function setCore(week, n, key, val = true) {
     const k = dayKey(week, n);
     s.days[k] = s.days[k] || { core: {}, special: {} };
     s.days[k].core[key] = val;
+    // additive stamps: first activity date and the date all four drills were done.
+    // The programme position and the streak read these (older records fall back to the calendar date).
+    if (val && !s.days[k].at) s.days[k].at = todayISO();
+    const c = s.days[k].core;
+    if (['painting', 'people', 'predict', 'review'].every((x) => c[x])) s.days[k].doneOn = s.days[k].doneOn || todayISO();
   });
 }
 
@@ -186,17 +201,7 @@ export function calibration(reads) {
   });
 }
 
-export function streak(s, week) {
-  // consecutive completed days ending today (or yesterday)
-  let count = 0;
-  const today = dayNumber(s.settings.startDate);
-  for (let d = today; d >= 1; d--) {
-    const w = Math.ceil(d / 7);
-    const n = ((d - 1) % 7) + 1;
-    const rec = s.days[dayKey(w, n)];
-    const done = rec && ['painting', 'people', 'predict', 'review'].every((k) => rec.core && rec.core[k]);
-    if (done) count++;
-    else if (d !== today) break;
-  }
-  return count;
+export function streak(s) {
+  // consecutive dates on which a whole programme day was finished — see src/programme.js
+  return streakOf(s, todayISO());
 }

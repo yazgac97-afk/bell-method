@@ -34,6 +34,7 @@ import Videos, { ABScreen } from './screens/Videos.jsx';
 import Lab from './screens/Lab.jsx';
 import Gaze from './screens/Gaze.jsx';
 import CommandCenter, { TrainPage } from './screens/Command.jsx';
+import Today from './screens/Today.jsx';
 import Bayes from './screens/Bayes.jsx';
 import Calib from './screens/Calib.jsx';
 import Studio from './screens/Studio.jsx';
@@ -67,7 +68,8 @@ function parse() {
 function Route({ parts }) {
   const [a, b, c, d] = parts;
   const num = (x) => parseInt(x, 10) || 1;
-  if (!a) return <CommandCenter />;
+  if (!a) return <Today />;
+  if (a === 'cc') return <CommandCenter />;
   if (a === 'today') return <Home />;
   if (a === 'train') return <TrainPage />;
   if (a === 'bayes') return <Bayes a={b} />;

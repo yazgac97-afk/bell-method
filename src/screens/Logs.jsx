@@ -1,3 +1,4 @@
+import { tagLabel } from '../modules/index.js';
 import { useState } from 'preact/hooks';
 import { useStore, update, fmtDate } from '../store.js';
 import { Card, Header, Icon, Resolve, toast } from '../components/ui.jsx';
@@ -210,7 +211,7 @@ export default function Logs({ tab = 'timeline' }) {
               <ol class="plain small">
                 {pe.facts.map((f) => (
                   <li>
-                    {f.text} {f.tag && <span class="tag">{f.tag}</span>}
+                    {f.text} {f.tag && <span class="tag">{tagLabel(f.tag)}</span>}
                   </li>
                 ))}
               </ol>
@@ -266,7 +267,7 @@ export default function Logs({ tab = 'timeline' }) {
           {s.tests.map((x) => (
             <Card>
               <div class="kicker">
-                {x.kind === 'pre' ? 'Pre-test' : 'Post-test'} · {fmtDate(x.date)}
+                {x.kind === 'pre' ? 'Pre-test' : x.kind === 'post' ? 'Post-test' : `Week ${x.kind.slice(4)} test`} · {fmtDate(x.date)}
               </div>
               <h3>{x.count} observations</h3>
               {x.notes && <p class="small">{x.notes}</p>}

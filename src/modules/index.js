@@ -1,9 +1,14 @@
 import week1 from './week1.js';
+import week2 from './week2.js';
+import week3 from './week3.js';
 
-// Add next week's module here: import week2 from './week2.js'; then append it.
-export const MODULES = [week1];
+// Add the next week's module here (import it, then append it).
+export const MODULES = [week1, week2, week3];
 
-export const TAGS = ['Hands', 'Clothes', 'Posture', 'Speech', 'Face', 'Space', 'Other'];
+export const TAGS = ['Hands', 'Clothes', 'Posture', 'Speech', 'Face', 'Objects', 'Space', 'Other'];
+
+// Display label for a tag (stored keys never change). 'Space' means a room or place, not the key.
+export const tagLabel = (t) => (t === 'Space' ? 'Surroundings' : t);
 
 export const CORE = [
   { key: 'painting', label: 'Painting drill', mins: 15, route: 'painting', icon: 'frame' },

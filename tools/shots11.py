@@ -15,7 +15,7 @@ MODES = {
     'mobile': dict(w=360, h=800, tone='obsidian'),
     'unfolded': dict(w=820, h=1000, tone='obsidian'),
 }
-SEED = {"version": 1, "settings": {"startDate": "2026-11-07", "theme": "dark", "lang": "tr", "onboarded": True, "gamify": {"confetti": False, "toasts": False}},
+SEED = {"version": 1, "settings": {"startDate": "2026-11-07", "theme": "dark", "themeV113": True, "lang": "tr", "onboarded": True, "gamify": {"confetti": False, "toasts": False}},
         "days": {"w1d1": {"core": {"painting": True, "people": True}, "special": {}}},
         "paintings": [{"id": "p1"}], "people": [{"id": "x", "hypotheses": [{"p": 70, "result": True}, {"p": 30, "result": False}]}],
         "predictions": [{"id": "a", "made": "2026-11-10", "text": "Müşteri salıya kadar yanıt verir", "p": 80, "resolveBy": "2026-11-12", "outcome": 1},

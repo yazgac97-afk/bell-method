@@ -69,7 +69,8 @@ export default function ObsTable({ t, lang, hidden = [], highlight = [], focusCe
                   const isH = hk.has(k);
                   const h = hl.get(k);
                   const mk = marks[k];
-                  const cls = [c.type !== 'text' ? 'num' : '', isH ? 'hid' : '', h ? `hl-${h}` : '', tapMode ? 'tappable' : '', tp.has(k) ? 'tapped' : '', mk ? `mk-${mk}` : '', learn && hover && hover[1] === c.key ? 'focus-col' : ''].join(' ');
+                  const side = t.kind === 'orderbook' ? (c.key === 'bid' || c.key === 'bsz' ? 'side-bid' : c.key === 'ask' || c.key === 'asz' ? 'side-ask' : '') : t.kind === 'fx' ? (c.key === 'bid' ? 'side-bid' : c.key === 'ask' ? 'side-ask' : '') : '';
+                  const cls = [side, c.type !== 'text' ? 'num' : '', isH ? 'hid' : '', h ? `hl-${h}` : '', tapMode ? 'tappable' : '', tp.has(k) ? 'tapped' : '', mk ? `mk-${mk}` : '', learn && hover && hover[1] === c.key ? 'focus-col' : ''].join(' ');
                   const txt = isH ? '?' : typeof row[c.key] === 'object' ? tx(row[c.key], lang) : cellText(ri, c.key);
                   return tapMode ? (
                     <td class={cls} data-cell={k}><button class="otb-cell" aria-pressed={tp.has(k)} onClick={() => onTapCell && onTapCell(k)}>{txt}</button></td>

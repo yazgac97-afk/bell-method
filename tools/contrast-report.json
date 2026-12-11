@@ -2291,6 +2291,770 @@
    3
   ]
  ],
+ "spreader": [
+  [
+   "fg on canvas",
+   19.77,
+   4.5
+  ],
+  [
+   "fg2 on canvas",
+   11.67,
+   4.5
+  ],
+  [
+   "muted on canvas",
+   8.33,
+   4.5
+  ],
+  [
+   "fg on nav",
+   19.77,
+   4.5
+  ],
+  [
+   "fg2 on nav",
+   11.67,
+   4.5
+  ],
+  [
+   "muted on nav",
+   8.33,
+   4.5
+  ],
+  [
+   "fg on surface",
+   17.35,
+   4.5
+  ],
+  [
+   "fg2 on surface",
+   10.23,
+   4.5
+  ],
+  [
+   "muted on surface",
+   7.3,
+   4.5
+  ],
+  [
+   "fg on elevated",
+   15.16,
+   4.5
+  ],
+  [
+   "fg2 on elevated",
+   8.94,
+   4.5
+  ],
+  [
+   "muted on elevated",
+   6.38,
+   4.5
+  ],
+  [
+   "fg on hover",
+   13.52,
+   4.5
+  ],
+  [
+   "fg2 on hover",
+   7.97,
+   4.5
+  ],
+  [
+   "muted on hover",
+   5.69,
+   4.5
+  ],
+  [
+   "fg on selected",
+   10.85,
+   4.5
+  ],
+  [
+   "fg2 on selected",
+   6.4,
+   4.5
+  ],
+  [
+   "muted on selected",
+   4.57,
+   4.5
+  ],
+  [
+   "accent_text on canvas",
+   14.02,
+   4.5
+  ],
+  [
+   "accent_text on surface",
+   12.3,
+   4.5
+  ],
+  [
+   "accent_text on elevated",
+   10.75,
+   4.5
+  ],
+  [
+   "accent_text on selected",
+   7.69,
+   4.5
+  ],
+  [
+   "success on canvas",
+   10.28,
+   4.5
+  ],
+  [
+   "success on surface",
+   9.02,
+   4.5
+  ],
+  [
+   "success on elevated",
+   7.88,
+   4.5
+  ],
+  [
+   "success on selected",
+   5.64,
+   4.5
+  ],
+  [
+   "warning on canvas",
+   11.57,
+   4.5
+  ],
+  [
+   "warning on surface",
+   10.15,
+   4.5
+  ],
+  [
+   "warning on elevated",
+   8.87,
+   4.5
+  ],
+  [
+   "warning on selected",
+   6.35,
+   4.5
+  ],
+  [
+   "error on canvas",
+   8.23,
+   4.5
+  ],
+  [
+   "error on surface",
+   7.22,
+   4.5
+  ],
+  [
+   "error on elevated",
+   6.31,
+   4.5
+  ],
+  [
+   "error on selected",
+   4.52,
+   4.5
+  ],
+  [
+   "info on canvas",
+   9.89,
+   4.5
+  ],
+  [
+   "info on surface",
+   8.68,
+   4.5
+  ],
+  [
+   "info on elevated",
+   7.59,
+   4.5
+  ],
+  [
+   "info on selected",
+   5.43,
+   4.5
+  ],
+  [
+   "accent-ink on accent",
+   11.64,
+   4.5
+  ],
+  [
+   "border-strong vs surface (UI 3:1)",
+   3.46,
+   3
+  ],
+  [
+   "accent:blue text on canvas",
+   8.41,
+   4.5
+  ],
+  [
+   "accent:blue text on surface",
+   7.38,
+   4.5
+  ],
+  [
+   "accent:blue text on elevated",
+   6.45,
+   4.5
+  ],
+  [
+   "accent:blue text on selected",
+   4.61,
+   4.5
+  ],
+  [
+   "accent:blue ink on fill",
+   5.74,
+   4.5
+  ],
+  [
+   "accent:blue fill vs surface (UI 3:1)",
+   5.37,
+   3
+  ],
+  [
+   "accent:teal text on canvas",
+   10.72,
+   4.5
+  ],
+  [
+   "accent:teal text on surface",
+   9.41,
+   4.5
+  ],
+  [
+   "accent:teal text on elevated",
+   8.22,
+   4.5
+  ],
+  [
+   "accent:teal text on selected",
+   5.89,
+   4.5
+  ],
+  [
+   "accent:teal ink on fill",
+   6.73,
+   4.5
+  ],
+  [
+   "accent:teal fill vs surface (UI 3:1)",
+   6.29,
+   3
+  ],
+  [
+   "accent:violet text on canvas",
+   8.8,
+   4.5
+  ],
+  [
+   "accent:violet text on surface",
+   7.72,
+   4.5
+  ],
+  [
+   "accent:violet text on elevated",
+   6.75,
+   4.5
+  ],
+  [
+   "accent:violet text on selected",
+   4.83,
+   4.5
+  ],
+  [
+   "accent:violet ink on fill",
+   5.37,
+   4.5
+  ],
+  [
+   "accent:violet fill vs surface (UI 3:1)",
+   5.03,
+   3
+  ],
+  [
+   "accent:amber text on canvas",
+   10.99,
+   4.5
+  ],
+  [
+   "accent:amber text on surface",
+   9.64,
+   4.5
+  ],
+  [
+   "accent:amber text on elevated",
+   8.43,
+   4.5
+  ],
+  [
+   "accent:amber text on selected",
+   6.03,
+   4.5
+  ],
+  [
+   "accent:amber ink on fill",
+   7.98,
+   4.5
+  ],
+  [
+   "accent:amber fill vs surface (UI 3:1)",
+   7.46,
+   3
+  ],
+  [
+   "accent:rose text on canvas",
+   9.68,
+   4.5
+  ],
+  [
+   "accent:rose text on surface",
+   8.49,
+   4.5
+  ],
+  [
+   "accent:rose text on elevated",
+   7.42,
+   4.5
+  ],
+  [
+   "accent:rose text on selected",
+   5.31,
+   4.5
+  ],
+  [
+   "accent:rose ink on fill",
+   6.18,
+   4.5
+  ],
+  [
+   "accent:rose fill vs surface (UI 3:1)",
+   5.78,
+   3
+  ],
+  [
+   "accent:slate text on canvas",
+   10.95,
+   4.5
+  ],
+  [
+   "accent:slate text on surface",
+   9.61,
+   4.5
+  ],
+  [
+   "accent:slate text on elevated",
+   8.4,
+   4.5
+  ],
+  [
+   "accent:slate text on selected",
+   6.01,
+   4.5
+  ],
+  [
+   "accent:slate ink on fill",
+   6.83,
+   4.5
+  ],
+  [
+   "accent:slate fill vs surface (UI 3:1)",
+   6.39,
+   3
+  ]
+ ],
+ "spreader-light": [
+  [
+   "fg on canvas",
+   15.16,
+   4.5
+  ],
+  [
+   "fg2 on canvas",
+   8.34,
+   4.5
+  ],
+  [
+   "muted on canvas",
+   6.01,
+   4.5
+  ],
+  [
+   "fg on nav",
+   16.1,
+   4.5
+  ],
+  [
+   "fg2 on nav",
+   8.86,
+   4.5
+  ],
+  [
+   "muted on nav",
+   6.39,
+   4.5
+  ],
+  [
+   "fg on surface",
+   16.1,
+   4.5
+  ],
+  [
+   "fg2 on surface",
+   8.86,
+   4.5
+  ],
+  [
+   "muted on surface",
+   6.39,
+   4.5
+  ],
+  [
+   "fg on elevated",
+   16.1,
+   4.5
+  ],
+  [
+   "fg2 on elevated",
+   8.86,
+   4.5
+  ],
+  [
+   "muted on elevated",
+   6.39,
+   4.5
+  ],
+  [
+   "fg on hover",
+   15.08,
+   4.5
+  ],
+  [
+   "fg2 on hover",
+   8.3,
+   4.5
+  ],
+  [
+   "muted on hover",
+   5.98,
+   4.5
+  ],
+  [
+   "fg on selected",
+   14.43,
+   4.5
+  ],
+  [
+   "fg2 on selected",
+   7.94,
+   4.5
+  ],
+  [
+   "muted on selected",
+   5.72,
+   4.5
+  ],
+  [
+   "accent_text on canvas",
+   6.5,
+   4.5
+  ],
+  [
+   "accent_text on surface",
+   6.9,
+   4.5
+  ],
+  [
+   "accent_text on elevated",
+   6.9,
+   4.5
+  ],
+  [
+   "accent_text on selected",
+   6.18,
+   4.5
+  ],
+  [
+   "success on canvas",
+   4.83,
+   4.5
+  ],
+  [
+   "success on surface",
+   5.13,
+   4.5
+  ],
+  [
+   "success on elevated",
+   5.13,
+   4.5
+  ],
+  [
+   "success on selected",
+   4.59,
+   4.5
+  ],
+  [
+   "warning on canvas",
+   5.96,
+   4.5
+  ],
+  [
+   "warning on surface",
+   6.33,
+   4.5
+  ],
+  [
+   "warning on elevated",
+   6.33,
+   4.5
+  ],
+  [
+   "warning on selected",
+   5.67,
+   4.5
+  ],
+  [
+   "error on canvas",
+   5.29,
+   4.5
+  ],
+  [
+   "error on surface",
+   5.62,
+   4.5
+  ],
+  [
+   "error on elevated",
+   5.62,
+   4.5
+  ],
+  [
+   "error on selected",
+   5.04,
+   4.5
+  ],
+  [
+   "info on canvas",
+   6.06,
+   4.5
+  ],
+  [
+   "info on surface",
+   6.44,
+   4.5
+  ],
+  [
+   "info on elevated",
+   6.44,
+   4.5
+  ],
+  [
+   "info on selected",
+   5.77,
+   4.5
+  ],
+  [
+   "accent-ink on accent",
+   4.6,
+   4.5
+  ],
+  [
+   "border-strong vs surface (UI 3:1)",
+   3.45,
+   3
+  ],
+  [
+   "accent:blue text on canvas",
+   5.74,
+   4.5
+  ],
+  [
+   "accent:blue text on surface",
+   6.1,
+   4.5
+  ],
+  [
+   "accent:blue text on elevated",
+   6.1,
+   4.5
+  ],
+  [
+   "accent:blue text on selected",
+   5.47,
+   4.5
+  ],
+  [
+   "accent:blue ink on fill",
+   6.1,
+   4.5
+  ],
+  [
+   "accent:blue fill vs surface (UI 3:1)",
+   6.1,
+   3
+  ],
+  [
+   "accent:teal text on canvas",
+   5.92,
+   4.5
+  ],
+  [
+   "accent:teal text on surface",
+   6.29,
+   4.5
+  ],
+  [
+   "accent:teal text on elevated",
+   6.29,
+   4.5
+  ],
+  [
+   "accent:teal text on selected",
+   5.64,
+   4.5
+  ],
+  [
+   "accent:teal ink on fill",
+   6.29,
+   4.5
+  ],
+  [
+   "accent:teal fill vs surface (UI 3:1)",
+   6.29,
+   3
+  ],
+  [
+   "accent:violet text on canvas",
+   6.2,
+   4.5
+  ],
+  [
+   "accent:violet text on surface",
+   6.59,
+   4.5
+  ],
+  [
+   "accent:violet text on elevated",
+   6.59,
+   4.5
+  ],
+  [
+   "accent:violet text on selected",
+   5.9,
+   4.5
+  ],
+  [
+   "accent:violet ink on fill",
+   6.59,
+   4.5
+  ],
+  [
+   "accent:violet fill vs surface (UI 3:1)",
+   6.59,
+   3
+  ],
+  [
+   "accent:amber text on canvas",
+   5.8,
+   4.5
+  ],
+  [
+   "accent:amber text on surface",
+   6.16,
+   4.5
+  ],
+  [
+   "accent:amber text on elevated",
+   6.16,
+   4.5
+  ],
+  [
+   "accent:amber text on selected",
+   5.52,
+   4.5
+  ],
+  [
+   "accent:amber ink on fill",
+   6.16,
+   4.5
+  ],
+  [
+   "accent:amber fill vs surface (UI 3:1)",
+   6.16,
+   3
+  ],
+  [
+   "accent:rose text on canvas",
+   5.72,
+   4.5
+  ],
+  [
+   "accent:rose text on surface",
+   6.07,
+   4.5
+  ],
+  [
+   "accent:rose text on elevated",
+   6.07,
+   4.5
+  ],
+  [
+   "accent:rose text on selected",
+   5.44,
+   4.5
+  ],
+  [
+   "accent:rose ink on fill",
+   6.07,
+   4.5
+  ],
+  [
+   "accent:rose fill vs surface (UI 3:1)",
+   6.07,
+   3
+  ],
+  [
+   "accent:slate text on canvas",
+   7.18,
+   4.5
+  ],
+  [
+   "accent:slate text on surface",
+   7.62,
+   4.5
+  ],
+  [
+   "accent:slate text on elevated",
+   7.62,
+   4.5
+  ],
+  [
+   "accent:slate text on selected",
+   6.83,
+   4.5
+  ],
+  [
+   "accent:slate ink on fill",
+   7.62,
+   4.5
+  ],
+  [
+   "accent:slate fill vs surface (UI 3:1)",
+   7.62,
+   3
+  ]
+ ],
  "hc-dark": [
   [
    "fg on canvas",

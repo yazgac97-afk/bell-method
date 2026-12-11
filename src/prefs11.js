@@ -1,6 +1,8 @@
 // 11.0 appearance preferences: theme, accent, typography, density, motion.
 // Stored inside settings (no schema change); legacy tone values keep working.
 export const THEMES = [
+  { id: 'spreader', label: 'Spreader (TT Autospreader)', light: false, sw: ['#000000', '#141414', '#F8F8F8', '#51DADC'] },
+  { id: 'spreader-light', label: 'Spreader Light', light: true, sw: ['#FFFFFF', '#F8F8F8', '#212121', '#1A8284'] },
   { id: 'obsidian', label: 'Obsidian Dark', light: false, sw: ['#111318', '#181B21', '#F4F5F7', '#5686F5'] },
   { id: 'navy', label: 'Midnight Navy', light: false, sw: ['#0E1629', '#141E35', '#F2F5FA', '#6E9DFF'] },
   { id: 'graphite', label: 'Graphite', light: false, sw: ['#141414', '#222222', '#ECECEC', '#7EA6F7'] },
@@ -16,11 +18,11 @@ export const ACCENTS = [
 ];
 // 10.x tone values → 11 themes (keeps each user's look as close as possible)
 const LEGACY = { dark: 'obsidian', midnight: 'navy', graphite: 'graphite', light: 'hc-light', sepia: 'ivory' };
-export const themeId = (tone) => (THEMES.some((t) => t.id === tone) ? tone : LEGACY[tone] || 'obsidian');
+export const themeId = (tone) => (THEMES.some((t) => t.id === tone) ? tone : LEGACY[tone] || 'spreader');
 
 export function resolveTheme(tone) {
   let id = themeId(tone);
-  if (id === 'system') id = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'ivory' : 'obsidian';
+  if (id === 'system') id = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'spreader-light' : 'spreader';
   return THEMES.find((t) => t.id === id);
 }
 

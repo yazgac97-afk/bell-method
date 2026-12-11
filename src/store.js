@@ -7,7 +7,7 @@ const KEY = 'bell-method-v1';
 const empty = () => ({
   version: 1,
   schema: SCHEMA,
-  settings: { startDate: '2026-11-07', theme: 'dark', tone: 'midnight', keymap: {}, dash: { hidden: [], collapsed: [], order: [] }, train: { minutes: 20 }, gamify: { confetti: true, sound: true } },
+  settings: { startDate: '2026-11-07', theme: 'dark', tone: 'spreader', themeV113: true, keymap: {}, dash: { hidden: [], collapsed: [], order: [] }, train: { minutes: 20 }, gamify: { confetti: true, sound: true } },
   days: {}, // 'w1d1' -> { core: {painting,people,predict,review}, special: {...}, lessons }
   paintings: [],
   people: [],
@@ -33,6 +33,8 @@ function load() {
     const o = r.state;
     if (r.migrated) { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} }
     lastMigration = r;
+    // 11.3: switch once to the Spreader (TT Autospreader) theme; any later theme choice is kept
+    if (o.settings && !o.settings.themeV113) { o.settings.tone = 'spreader'; o.settings.theme = 'dark'; o.settings.themeV113 = true; try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} }
     return { ...empty(), ...o, settings: { ...empty().settings, ...(o.settings || {}) } };
   } catch (e) {
     return empty();

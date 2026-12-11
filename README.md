@@ -11,6 +11,12 @@ week modules, Brier-score stats. Data stays on the phone (WebView localStorage).
 
 `android/signing_seed.txt` derives the signing key. Keep it: without the same key,
 Android refuses to update and the old app must be uninstalled (losing data).
+
+**11.3 note:** the 11.2 seed was lost with the old build machine. From 11.3 the app uses a new
+package id (`com.erayyazgac.sherlockgym`) and a new key, so it installs next to the old
+`com.erayyazgac.bellmethod` app instead of failing as an update. Move your data with
+Settings → Data & backup (copy the backup in the old app, paste it in the new one).
+A private copy of the new seed was handed to the owner; later 11.x builds must use it.
 No Android SDK needed: dex, manifest, resources and v2 signature are generated in `android/`.
 
 ## Downloading updates on the phone

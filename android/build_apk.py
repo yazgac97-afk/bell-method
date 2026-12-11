@@ -28,7 +28,9 @@ sys.path.insert(0, HERE)
 from dexgen import build_dex  # noqa: E402
 from resgen import adaptive_icon, arsc, manifest, res_config  # noqa: E402
 
-PKG = 'com.erayyazgac.bellmethod'
+# 11.3: new package id — the 11.2 signing seed was lost with the old build machine, so the
+# app installs next to the old one instead of failing as an update; data moves via backup copy/paste.
+PKG = 'com.erayyazgac.sherlockgym'
 ROOT = os.path.dirname(HERE)
 
 

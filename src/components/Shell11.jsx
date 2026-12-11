@@ -153,7 +153,9 @@ function flipTheme() {
   const s = getState().settings;
   const cur = resolveTheme(s.tone);
   const u = ui();
-  const nxt = cur.light ? (u.lastDark || 'obsidian') : (u.lastLight || 'ivory');
+  // the Spreader pair flips to its own partner; other themes remember the last of each kind
+  const pair = { spreader: 'spreader-light', 'spreader-light': 'spreader' };
+  const nxt = pair[cur.id] || (cur.light ? (u.lastDark || 'spreader') : (u.lastLight || 'spreader-light'));
   setUi(cur.light ? { lastLight: cur.id } : { lastDark: cur.id });
   update((st) => { st.settings.tone = nxt; st.settings.theme = themeOfId(nxt); });
 }

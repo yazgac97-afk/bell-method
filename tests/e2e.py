@@ -1,7 +1,8 @@
 # End-to-end smoke test of the 9.0 slice on the built www/index.html (Playwright, Chromium).
 import asyncio, json, sys
 from playwright.async_api import async_playwright
-URL = 'file:///home/claude/bell-method/www/index.html'
+import pathlib
+URL = (pathlib.Path(__file__).resolve().parent.parent / 'www' / 'index.html').as_uri()
 V1 = {"version": 1, "settings": {"startDate": "2026-11-07", "theme": "dark", "lang": "en"},
       "days": {"w1d1": {"core": {"painting": True, "people": True}, "special": {}}},
       "paintings": [{"id": "p1"}], "people": [{"id": "x", "hypotheses": [{"p": 70, "result": True}, {"p": 30, "result": False}]}],

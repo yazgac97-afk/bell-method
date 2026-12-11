@@ -1,8 +1,8 @@
 // 11.0 appearance preferences: theme, accent, typography, density, motion.
 // Stored inside settings (no schema change); legacy tone values keep working.
 export const THEMES = [
-  { id: 'spreader', label: 'Spreader (TT Autospreader)', light: false, sw: ['#000000', '#141414', '#F8F8F8', '#51DADC'] },
-  { id: 'spreader-light', label: 'Spreader Light', light: true, sw: ['#FFFFFF', '#F8F8F8', '#212121', '#1A8284'] },
+  { id: 'spreader', label: 'Autospreader', light: false, sw: ['#101215', '#16191D', '#E8EDF2', '#73CDEB'] },
+  { id: 'spreader-light', label: 'Autospreader Light', light: true, sw: ['#EEF1F4', '#FFFFFF', '#101215', '#1A6F8F'] },
   { id: 'obsidian', label: 'Obsidian Dark', light: false, sw: ['#111318', '#181B21', '#F4F5F7', '#5686F5'] },
   { id: 'navy', label: 'Midnight Navy', light: false, sw: ['#0E1629', '#141E35', '#F2F5FA', '#6E9DFF'] },
   { id: 'graphite', label: 'Graphite', light: false, sw: ['#141414', '#222222', '#ECECEC', '#7EA6F7'] },

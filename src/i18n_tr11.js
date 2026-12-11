@@ -1421,6 +1421,5 @@ export const TR11 = {
   "Wikipedia — They Did Not Expect Him": "Wikipedia — They Did Not Expect Him",
   "Rollins College — Repin: They Did Not Expect Him": "Rollins College — Repin: Beklemiyorlardı",
   "Tretyakov Gallery Magazine — Repin as the Mirror of the “People’s Will”": "Tretyakov Gallery Magazine — Halkın İradesi’nin aynası olarak Repin",
-  "Spreader (TT Autospreader)": "Spreader (TT Autospreader)",
-  "Spreader Light": "Spreader Açık",
+  "Autospreader Light": "Autospreader Açık",
 };

@@ -881,21 +881,149 @@ html[data-ds] .gm-start:hover { background: color-mix(in srgb, var(--accent-prim
 .viewer-cap { padding: 6px 12px; text-align: center; background: #0b0c0e; }
 .viewer-cap a { color: #c9d3de; }
 
-/* ===== 24. Spreader theme (Trading Technologies Autospreader look) =====
-   Black / #212121 surfaces, teal accent, Roboto text, Roboto Condensed headings, square-ish corners,
-   blue bid / red ask tints on order-book style columns. Font choices in Settings still win. */
-html:root[data-ds][data-sg-theme^='spreader'] { --radius-sm: 2px; --radius-md: 3px; --radius-lg: 4px; --radius-xl: 6px; --bid-bg: #0E2A47; --ask-bg: #3B1512; }
-html:root[data-ds][data-sg-theme='spreader-light'] { --bid-bg: #E3EEFA; --ask-bg: #FBE7E4; }
-html:root[data-ds][data-sg-theme^='spreader']:not([data-sg-uifont]) { --font-ui: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; --font-numeric: 'Roboto', system-ui, sans-serif; }
-html:root[data-ds][data-sg-theme^='spreader'] body { font-variant-numeric: tabular-nums; }
-html[data-ds][data-sg-theme^='spreader'] :is(h1, h2, h3, .hdr h1, .kicker, .sg-group-h, .obs-sec h2, .td-head h1, thead th, .otb-title, .sg-brand b) { font-family: 'Roboto Condensed', 'Roboto', sans-serif; }
-html[data-ds][data-sg-theme^='spreader'] :is(h1, h2, .hdr h1) { letter-spacing: 0; font-weight: 700; }
-html[data-ds][data-sg-theme^='spreader'] :is(.kicker, thead th, .sg-group-h) { text-transform: uppercase; letter-spacing: .06em; }
-html[data-ds][data-sg-theme='spreader'] .sg-side { border-right: 1px solid var(--border-default); }
-html[data-ds][data-sg-theme='spreader'] .card, html[data-ds][data-sg-theme='spreader'] .obs-tile, html[data-ds][data-sg-theme='spreader'] .obs-panel { box-shadow: none; }
-html[data-ds][data-sg-theme^='spreader'] .btn.primary { font-weight: 700; letter-spacing: .02em; }
-html[data-ds][data-sg-theme^='spreader'] .otb thead th { background: var(--background-elevated); color: var(--foreground-secondary); font-size: .82em; }
-.otb td.side-bid { background: var(--bid-bg, rgba(58,111,216,.10)); }
-.otb td.side-ask { background: var(--ask-bg, rgba(214,69,69,.10)); }
-/* spreader-light: selected chips use the darker accent text (#136466) so they pass 4.5:1 on the soft tint */
-html[data-ds][data-sg-theme='spreader-light'] .chip.on { color: var(--accent-text) !important; }
+/* ===== 24. Autospreader workstation themes ('spreader' dark, 'spreader-light') =====
+   Dark values are the exact colours of the "Autospreader Trading Workstation" spec; the light variant is derived
+   from the same hues. Inter for interface text (tabular, lining numerals in grids), IBM Plex Mono for symbols and
+   IDs, a 4 px grid, 24 px rows / 28 px headers and controls (pointer devices), 1 px borders, 4 px panel corners,
+   6 px dialogs, 3 px status labels, solid fills, shadow only on overlays, 2 px cyan focus ring.
+   Font and size choices made in Settings → Typography still win (they set data-sg-uifont / --ui-scale). */
+html:root[data-ds][data-sg-theme='spreader'] {
+  --sp-inset: #121418; --sp-header: #1C2025; --sp-toolbar: #1B1E23; --sp-th: #20242A; --sp-row: #16191D; --sp-alt: #191C21;
+  --sp-hover: #242A31; --sp-pressed: #2B333D; --sp-sel: #182C37; --sp-sel-hover: #1E3745; --sp-float: #252A31; --sp-modal: #1E2228;
+  --sp-scrim: rgba(0, 0, 0, 0.60); --sp-divider: #23272D; --sp-strong: #4A5563; --sp-grid-minor: #242930; --sp-grid-major: #303842;
+  --sp-sb-track: #14171B; --sp-sb-thumb: #3D4652; --sp-sb-hover: #556171; --sp-placeholder: #858F9D; --sp-disabled: #697380; --sp-on-fill: #101215;
+  --sp-focus: #73CDEB; --sp-focus-bg: #182C37; --sp-focus-bd: #3A7C97;
+  --sp-bid: #73B8F0; --sp-bid-bg: #172A3D; --sp-bid-bd: #345F82;
+  --sp-ask: #F2AC77; --sp-ask-bg: #33251D; --sp-ask-bd: #82583B;
+  --sp-pos: #76D7A0; --sp-pos-bg: #173126; --sp-pos-bd: #38684C;
+  --sp-warn: #F1C56A; --sp-warn-bg: #342B1A; --sp-warn-bd: #795C2E;
+  --sp-err: #FF939B; --sp-err-bg: #391F26; --sp-err-bd: #82434D;
+  --sp-work: #B9AAFA; --sp-work-bg: #2B2440; --sp-work-bd: #64558C;
+  --sp-overlay-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+}
+html:root[data-ds][data-sg-theme='spreader-light'] {
+  --sp-inset: #F3F5F7; --sp-header: #F3F5F7; --sp-toolbar: #F7F8FA; --sp-th: #E8ECF0; --sp-row: #FFFFFF; --sp-alt: #F7F9FA;
+  --sp-hover: #E8EDF2; --sp-pressed: #DCE2E8; --sp-sel: #DCEFF7; --sp-sel-hover: #CDE7F2; --sp-float: #FFFFFF; --sp-modal: #FFFFFF;
+  --sp-scrim: rgba(16, 18, 21, 0.45); --sp-divider: #E3E8ED; --sp-strong: #9AA5B1; --sp-grid-minor: #EEF1F4; --sp-grid-major: #D9DFE5;
+  --sp-sb-track: #EEF1F4; --sp-sb-thumb: #B8C1CB; --sp-sb-hover: #8E99A6; --sp-placeholder: #6B7684; --sp-disabled: #8A949F; --sp-on-fill: #FFFFFF;
+  --sp-focus: #1A6F8F; --sp-focus-bg: #DCEFF7; --sp-focus-bd: #1A6F8F;
+  --sp-bid: #1F5C93; --sp-bid-bg: #E4EFFA; --sp-bid-bd: #7FA7CF;
+  --sp-ask: #8F4A12; --sp-ask-bg: #FBEDE2; --sp-ask-bd: #D9A47C;
+  --sp-pos: #1C6E40; --sp-pos-bg: #E2F4EA; --sp-pos-bd: #7DBF97;
+  --sp-warn: #7A5000; --sp-warn-bg: #FBF1DC; --sp-warn-bd: #D3AE62;
+  --sp-err: #B3261E; --sp-err-bg: #FBE6E8; --sp-err-bd: #DB8F96;
+  --sp-work: #5B45B8; --sp-work-bg: #EEEAFD; --sp-work-bd: #A99AE6;
+  --sp-overlay-shadow: 0 8px 24px rgba(16, 18, 21, 0.16);
+}
+html:root[data-ds][data-sg-theme^='spreader'] {
+  --radius-sm: 3px; --radius-md: 4px; --radius-lg: 4px; --radius-xl: 6px;
+  --fs-title: calc(20px * var(--ui-scale)); --fs-section: calc(15px * var(--ui-scale));
+  --fs-body: calc(12px * var(--ui-scale)); --fs-small: calc(12px * var(--ui-scale)); --fs-min: calc(11px * var(--ui-scale));
+  --lh-ui: 1.3334; --lh-body: 1.3334;
+  --shadow: transparent;
+}
+/* phones: keep body text readable and touch targets 44 px (the spec allows rows to grow for accessibility) */
+@media (max-width: 599px) { html:root[data-ds][data-sg-theme^='spreader'] { --fs-body: calc(14px * var(--ui-scale)); --fs-small: calc(13px * var(--ui-scale)); --lh-body: 1.43; } }
+html:root[data-ds][data-sg-theme^='spreader']:not([data-sg-uifont]) { --font-ui: 'Inter', 'Segoe UI', system-ui, sans-serif; --font-numeric: 'Inter', 'Segoe UI', system-ui, sans-serif; }
+html:root[data-ds][data-sg-theme^='spreader'] { --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace; --mono: var(--font-mono); }
+html[data-ds][data-sg-theme^='spreader'] body { font-variant-numeric: tabular-nums lining-nums; letter-spacing: 0; }
+html[data-ds][data-sg-theme^='spreader'] :is(h1, h2, h3, h4, .hdr h1, .sg-intro h1, .kicker, .sg-group-h, .sg-eyebrow, thead th) { letter-spacing: 0 !important; text-transform: none; }
+html[data-ds][data-sg-theme^='spreader'] :is(h1, .hdr h1, .sg-intro h1) { font-size: var(--fs-title) !important; line-height: 1.3; font-weight: 600; }
+html[data-ds][data-sg-theme^='spreader'] h2 { font-size: var(--fs-section); line-height: 1.33; font-weight: 600; }
+/* panel titles 13/18 semibold */
+html[data-ds][data-sg-theme^='spreader'] :is(h3, .widget-h h3, .card > h3, .obs-sec h2, .otb-title, .sg-ctx-b h3) { font-size: 13px; line-height: 18px; font-weight: 600; }
+html[data-ds][data-sg-theme^='spreader'] :is(.kicker, .sg-group-h, .sg-eyebrow, .sg-more-g h4) { font-size: 11px; line-height: 14px; font-weight: 600; }
+
+/* surfaces: solid fills, crisp 1 px edges, no decorative shadows or gradients */
+html[data-ds][data-sg-theme^='spreader'] :is(.card, .widget, .obs-tile, .obs-panel, .otb, .sg-state, .th-card, .wk-day, .td-day) { box-shadow: none; background-image: none; border-width: 1px; }
+html[data-ds][data-sg-theme^='spreader'] :is(.sg-top, .otb-tools, .widget-h) { background: var(--sp-toolbar); }
+html[data-ds][data-sg-theme^='spreader'] .widget-h { min-height: 36px; padding: 0 12px; display: flex; align-items: center; border-bottom: 1px solid var(--border-default); }
+html[data-ds][data-sg-theme^='spreader'] .sg-side { background: var(--sp-toolbar); border-right: 1px solid var(--border-default); }
+html[data-ds][data-sg-theme^='spreader'] :is(.sg-ctx, .sg-sheet, .xp-pop, .toast, .lx-sheet, [role='menu'], [role='dialog'], [role='tooltip'], .obs-reopen) { box-shadow: var(--sp-overlay-shadow); }
+html[data-ds][data-sg-theme^='spreader'] :is(.sg-sheet, [role='dialog']) { background: var(--sp-modal); border-radius: var(--radius-xl); }
+html[data-ds][data-sg-theme^='spreader'] :is(.xp-pop, .toast, [role='menu'], [role='tooltip']) { background: var(--sp-float); }
+html[data-ds][data-sg-theme^='spreader'] :is(.sg-ctx-bg, .sg-sheet-bg, .lx-sheet-bg) { background: var(--sp-scrim); }
+
+/* controls: inset inputs, 28 px on pointer devices, neutral pressed state, rectangular status labels */
+html[data-ds][data-sg-theme^='spreader'] :is(input:not([type='checkbox']):not([type='radio']):not([type='range']), select, textarea) { background: var(--sp-inset); border: 1px solid var(--border-default); border-radius: var(--radius-md); }
+html[data-ds][data-sg-theme^='spreader'] :is(input, textarea)::placeholder { color: var(--sp-placeholder); }
+html[data-ds][data-sg-theme^='spreader'] :is(button, .btn):disabled { color: var(--sp-disabled); }
+html[data-ds][data-sg-theme^='spreader'] .btn:active:not(.primary) { background: var(--sp-pressed); }
+html[data-ds][data-sg-theme^='spreader'] .btn.primary { color: var(--sp-on-fill); font-weight: 600; letter-spacing: 0; }
+html[data-ds][data-sg-theme^='spreader'] :is(.sg-badge, .chip, .tag) { border-radius: var(--radius-sm); }
+@media (pointer: fine) and (min-width: 900px) {
+  html[data-ds][data-sg-theme^='spreader'] :is(.btn, .chip, select, input:not([type='checkbox']):not([type='radio']):not([type='range'])) { min-height: 28px; }
+  html[data-ds][data-sg-theme^='spreader'] .sg-badge { padding: 1px 6px; }
+}
+/* keyboard focus: 2 px solid cyan, 2 px offset */
+html[data-ds][data-sg-theme^='spreader'] :focus-visible { outline: 2px solid var(--sp-focus) !important; outline-offset: 2px; }
+html[data-ds][data-sg-theme^='spreader'] .otb :focus-visible { outline-offset: -2px; }
+/* scrollbars */
+html[data-ds][data-sg-theme^='spreader'] * { scrollbar-color: var(--sp-sb-thumb) var(--sp-sb-track); }
+html[data-ds][data-sg-theme^='spreader'] ::-webkit-scrollbar { width: 10px; height: 10px; background: var(--sp-sb-track); }
+html[data-ds][data-sg-theme^='spreader'] ::-webkit-scrollbar-thumb { background: var(--sp-sb-thumb); border-radius: 0; border: 2px solid var(--sp-sb-track); }
+html[data-ds][data-sg-theme^='spreader'] ::-webkit-scrollbar-thumb:hover { background: var(--sp-sb-hover); }
+/* selection: selected nav items and rows get a 2 px cyan left edge */
+html[data-ds][data-sg-theme^='spreader'] :is(.sg-item[aria-current='page'], .sg-item.on, .wk-day.today) { background: var(--sp-sel); box-shadow: inset 2px 0 0 var(--sp-focus); }
+
+/* grids (Observation Lab tables): 28 px header, 24 px rows, zebra, 8 px cell padding, right-aligned numbers */
+html[data-ds][data-sg-theme^='spreader'] .otb { background: var(--sp-row); }
+html[data-ds][data-sg-theme^='spreader'] .otb th, html[data-ds][data-sg-theme^='spreader'] .otb td { padding: 0 8px; height: calc(24px * var(--ui-scale)); border-bottom: 1px solid var(--sp-divider); }
+html[data-ds][data-sg-theme^='spreader'] .otb thead th { height: 28px; background: var(--sp-th); color: var(--foreground-secondary); font-size: 11px; line-height: 14px; font-weight: 600; border-bottom: 1px solid var(--sp-strong); }
+html[data-ds][data-sg-theme^='spreader'] .otb tbody tr:nth-child(even) td { background: var(--sp-alt); }
+html[data-ds][data-sg-theme^='spreader'] .otb tbody tr:hover td { background: var(--sp-hover); }
+html[data-ds][data-sg-theme^='spreader'] .otb td.num { font-family: var(--font-numeric); font-variant-numeric: tabular-nums lining-nums; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.sym { font-family: var(--font-mono); }
+html[data-ds][data-sg-theme^='spreader'] .otb .otb-rn { background: var(--sp-th); font-family: var(--font-mono); }
+html[data-ds][data-sg-theme^='spreader'] .otb .focus-row td, html[data-ds][data-sg-theme^='spreader'] .otb td.focus-col { background: var(--sp-sel); }
+html[data-ds][data-sg-theme^='spreader'] .otb .focus-row td:first-of-type { box-shadow: inset 2px 0 0 var(--sp-focus); }
+html[data-ds][data-sg-theme^='spreader'] .otb-tools button { width: 28px; height: 28px; border-radius: var(--radius-md); background: var(--sp-inset); }
+@media (max-width: 599px) { html[data-ds][data-sg-theme^='spreader'] .otb-tools button { width: 40px; height: 40px; } }
+/* trade side: blue bid / orange ask (the column header carries the word, so colour is never the only cue) */
+html[data-ds][data-sg-theme^='spreader'] .otb td.side-bid { color: var(--sp-bid); background: var(--sp-bid-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.side-ask { color: var(--sp-ask); background: var(--sp-ask-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb th.side-bid { color: var(--sp-bid); box-shadow: inset 0 -2px 0 var(--sp-bid-bd); }
+html[data-ds][data-sg-theme^='spreader'] .otb th.side-ask { color: var(--sp-ask); box-shadow: inset 0 -2px 0 var(--sp-ask-bd); }
+/* signed change: green / red with the sign kept in the text */
+html[data-ds][data-sg-theme^='spreader'] .otb td.pos { color: var(--sp-pos); }
+html[data-ds][data-sg-theme^='spreader'] .otb td.neg { color: var(--sp-err); }
+/* answer review marks use the semantic set (labels stay in the review list) */
+html[data-ds][data-sg-theme^='spreader'] .otb td.hl-ok { box-shadow: inset 0 0 0 2px var(--sp-pos-bd); background: var(--sp-pos-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.hl-miss { box-shadow: inset 0 0 0 2px var(--sp-err-bd); background: var(--sp-err-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.hl-focus { box-shadow: inset 0 0 0 2px var(--sp-warn-bd); background: var(--sp-warn-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.mk-hit { background: var(--sp-pos-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.mk-false { background: var(--sp-err-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.tapped { background: var(--sp-sel) !important; box-shadow: inset 0 0 0 2px var(--sp-focus); }
+html[data-ds][data-sg-theme^='spreader'] .otb td.hid { background: var(--sp-inset) !important; color: var(--sp-focus); }
+/* SIM label on generated market tables */
+.otb-sim { display: inline-flex; align-items: center; height: 18px; padding: 0 6px; border-radius: 3px; font: 600 11px/14px var(--font-ui); letter-spacing: 0; border: 1px solid var(--border-strong); color: var(--foreground-secondary); }
+html[data-ds][data-sg-theme^='spreader'] .otb-sim { color: var(--sp-warn); background: var(--sp-warn-bg); border-color: var(--sp-warn-bd); }
+/* chips: selected chips use the theme's accent text so they pass 4.5:1 on the soft tint */
+html[data-ds][data-sg-theme^='spreader'] .chip.on { color: var(--accent-text) !important; }
+/* charts: plotting area, axis text, primary series */
+html[data-ds][data-sg-theme^='spreader'] :is(.chart, .calib-chart) { background: var(--sp-inset); }
+html[data-ds][data-sg-theme^='spreader'] :is(.chart, .calib-chart) :is(.tick text, .axis text) { fill: var(--foreground-muted); }
+/* workstation density on pointer desktops: 12/16 controls, 28 px buttons, 13 px navigation */
+@media (pointer: fine) and (min-width: 900px) {
+  html[data-ds][data-sg-theme^='spreader'] .sg-item { font-size: 13px; font-weight: 500; min-height: 28px; gap: 8px; padding: 0 8px; }
+  html[data-ds][data-sg-theme^='spreader'] .btn { font-size: 12px; line-height: 16px; min-height: 28px !important; padding: 6px 12px; }
+  html[data-ds][data-sg-theme^='spreader'] .btn.lg, html[data-ds][data-sg-theme^='spreader'] .btn.big { min-height: 32px !important; font-size: 13px; }
+  html[data-ds][data-sg-theme^='spreader'] :is(.sg-sub button, .sg-subnav button, .tabs button, [role='tab']) { font-size: 13px; }
+  html[data-ds][data-sg-theme^='spreader'] .sg-group-h { margin: 12px 8px 4px; }
+}
+@media (pointer: fine) and (min-width: 900px) {
+  html[data-ds][data-sg-theme^='spreader'] .chip { font-size: 12px; line-height: 16px; min-height: 24px; padding: 3px 8px; }
+  html[data-ds][data-sg-theme^='spreader'] .obs-go { min-height: 32px; font-size: 13px; padding: 0 14px; }
+}
+html[data-ds][data-sg-theme^='spreader'] .obs-stats-row b { font: 600 18px/22px var(--font-numeric); font-variant-numeric: tabular-nums lining-nums; }
+/* order book: best bid / best ask marked at their prices */
+html[data-ds][data-sg-theme^='spreader'] .otb td.best { font-weight: 600; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.best.side-bid { box-shadow: inset 0 0 0 1px var(--sp-bid-bd); }
+html[data-ds][data-sg-theme^='spreader'] .otb td.best.side-ask { box-shadow: inset 0 0 0 1px var(--sp-ask-bd); }
+/* math in the glossary: display formulas get their own line and scroll inside the panel instead of clipping */
+.sg-ctx dd .tex-block { margin: 6px 0; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.sg-ctx dd .tex:not(.tex-block) { white-space: nowrap; }
+/* compact text must not shrink pointer targets below 24 px (WCAG 2.5.8) */
+html[data-ds][data-sg-theme^='spreader'] :is(.link-btn, summary) { min-height: 24px; }
+html[data-ds][data-sg-theme^='spreader'] .link-btn { display: inline-flex; align-items: center; }
+html[data-ds][data-sg-theme^='spreader'] summary { line-height: 24px; }

@@ -13,6 +13,9 @@ import { pageInfo, PAGES, GLOSSARY, SKILLS_TR } from '../pageinfo11.js';
 import { update, getState } from '../store.js';
 import { getLang, tr } from '../i18n.js';
 import { THEMES, themeId, resolveTheme, themeOfId } from '../prefs11.js';
+import { Tex } from './Tex.jsx';
+// glossary text may hold inline TeX between $…$; render those parts as typeset math
+const withMath = (s) => String(s).split(/(\$\$[^$]+\$\$|\$[^$]+\$)/g).map((part) => (part.startsWith('$$') && part.endsWith('$$') && part.length > 4 ? <Tex block tex={part.slice(2, -2)} /> : part.length > 2 && part[0] === '$' && part[part.length - 1] === '$' ? <Tex tex={part.slice(1, -1)} /> : part));
 
 // ---------- small persisted UI state (separate key; never touches training data) ----------
 const UKEY = 'sg-ui11';
@@ -298,7 +301,7 @@ export function ContextPanel({ parts, open, onClose }) {
           {tab === 'glossary' && (
             <>
               <input type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder={tr_ ? 'Terim ara…' : 'Search terms…'} aria-label={tr_ ? 'Sözlükte ara' : 'Search glossary'} style={{ width: '100%', minHeight: 40, padding: '0 10px', marginBottom: 6 }} />
-              <dl>{gl.map((g) => (<><dt>{tr_ ? g[1] : g[0]}</dt><dd>{tr_ ? g[3] : g[2]}</dd></>))}</dl>
+              <dl>{gl.map((g) => (<><dt>{tr_ ? g[1] : g[0]}</dt><dd>{withMath(tr_ ? g[3] : g[2])}</dd></>))}</dl>
               {!gl.length && <p class="muted">{tr_ ? 'Eşleşen terim yok.' : 'No matching term.'}</p>}
             </>
           )}

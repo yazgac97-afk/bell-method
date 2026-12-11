@@ -43,11 +43,15 @@ export default function ObsTable({ t, lang, hidden = [], highlight = [], focusCe
     document.addEventListener('fullscreenchange', on);
     return () => document.removeEventListener('fullscreenchange', on);
   }, [full]);
-  const cellText = (ri, key) => t.fmt(ri, key);
+  const cellText = (ri, key) => { const v = t.rows[ri][key]; if (v == null || v === '') return '—'; const out = t.fmt(ri, key); return key === 'chg' && typeof v === 'number' && v > 0 ? '+' + out : out; };
+  // trade side (blue bid / orange ask) for market tables; header gets the same class so the word carries the meaning
+  const sideOf = (key) => (t.kind === 'orderbook' ? (key === 'bid' || key === 'bsz' ? 'side-bid' : key === 'ask' || key === 'asz' ? 'side-ask' : '') : t.kind === 'fx' ? (key === 'bid' ? 'side-bid' : key === 'ask' ? 'side-ask' : '') : '');
+  const SYM = new Set(['pair', 'train', 'sku', 'ref', 'id', 'code']);
   return (
     <div ref={root} class={`otb ${hc ? 'hc' : ''} ${full ? 'otb-full' : ''}`} data-notr>
       <div class="otb-tools" role="toolbar" aria-label={lang === 'tr' ? 'Tablo araçları' : 'Table tools'}>
         {title && <b class="otb-title">{title}</b>}
+        {(t.kind === 'fx' || t.kind === 'orderbook') && <span class="otb-sim" title={lang === 'tr' ? 'Üretilmiş, simüle edilmiş kotasyonlar' : 'Generated, simulated quotes'}>SIM</span>}
         <button onClick={() => setSize(Math.max(0, size - 1))} aria-label={lang === 'tr' ? 'Yazıyı küçült' : 'Smaller text'} title={lang === 'tr' ? 'Küçült' : 'Smaller'}><Icon name="zoomOut" size={17} /></button>
         <span class="otb-size">{SIZES[size]}px</span>
         <button onClick={() => setSize(Math.min(SIZES.length - 1, size + 1))} aria-label={lang === 'tr' ? 'Yazıyı büyüt' : 'Larger text'} title={lang === 'tr' ? 'Büyüt' : 'Larger'}><Icon name="zoomIn" size={17} /></button>
@@ -58,7 +62,7 @@ export default function ObsTable({ t, lang, hidden = [], highlight = [], focusCe
       <div class="otb-wrap" ref={wrap}>
         <table style={{ fontSize: SIZES[size] + 'px' }} onMouseLeave={() => setHover(null)}>
           <thead>
-            <tr><th class="otb-rn">#</th>{t.cols.map((c) => <th class={c.type !== 'text' ? 'num' : ''} scope="col">{tx(c.label, lang)}</th>)}</tr>
+            <tr><th class="otb-rn">#</th>{t.cols.map((c) => <th class={[c.type !== 'text' ? 'num' : '', sideOf(c.key)].join(' ')} scope="col">{tx(c.label, lang)}</th>)}</tr>
           </thead>
           <tbody>
             {t.rows.map((row, ri) => (
@@ -69,8 +73,11 @@ export default function ObsTable({ t, lang, hidden = [], highlight = [], focusCe
                   const isH = hk.has(k);
                   const h = hl.get(k);
                   const mk = marks[k];
-                  const side = t.kind === 'orderbook' ? (c.key === 'bid' || c.key === 'bsz' ? 'side-bid' : c.key === 'ask' || c.key === 'asz' ? 'side-ask' : '') : t.kind === 'fx' ? (c.key === 'bid' ? 'side-bid' : c.key === 'ask' ? 'side-ask' : '') : '';
-                  const cls = [side, c.type !== 'text' ? 'num' : '', isH ? 'hid' : '', h ? `hl-${h}` : '', tapMode ? 'tappable' : '', tp.has(k) ? 'tapped' : '', mk ? `mk-${mk}` : '', learn && hover && hover[1] === c.key ? 'focus-col' : ''].join(' ');
+                  const side = sideOf(c.key);
+                  const v = row[c.key];
+                  const sign = c.key === 'chg' && typeof v === 'number' ? (v > 0 ? 'pos' : v < 0 ? 'neg' : '') : '';
+                  const best = t.kind === 'orderbook' && ri === 0 && (c.key === 'bid' || c.key === 'ask') ? 'best' : '';
+                  const cls = [side, best, sign, SYM.has(c.key) ? 'sym' : '', c.type !== 'text' ? 'num' : '', isH ? 'hid' : '', h ? `hl-${h}` : '', tapMode ? 'tappable' : '', tp.has(k) ? 'tapped' : '', mk ? `mk-${mk}` : '', learn && hover && hover[1] === c.key ? 'focus-col' : ''].join(' ');
                   const txt = isH ? '?' : typeof row[c.key] === 'object' ? tx(row[c.key], lang) : cellText(ri, c.key);
                   return tapMode ? (
                     <td class={cls} data-cell={k}><button class="otb-cell" aria-pressed={tp.has(k)} onClick={() => onTapCell && onTapCell(k)}>{txt}</button></td>

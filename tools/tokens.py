@@ -36,19 +36,23 @@ THEMES = {
         border='#6B7280', border_strong='#111827', fg='#000000', fg2='#1F2937', muted='#374151',
         accent='#0A4BD1', accent_hover='#083BA6',
         success='#0B6B4C', warning='#7A4E00', error='#A1170D', info='#0A4BD1'),
-    # 11.3 'Spreader': Trading Technologies Autospreader look. Palette from tradingtechnologies.com's own theme CSS
-    # (black / #212121 surfaces, teal #51DADC accent, dark teal #1A8284, petrol #183D50, #C1C1C1 / #999 text, #333 lines),
-    # the same values used for the Spreader theme of the VERAY terminal. Light variant: white panels, dark-teal accent.
-    'spreader': dict(label='Spreader (TT)', scheme='dark',
-        canvas='#000000', nav='#000000', surface='#141414', elevated='#212121', hover='#2A2A2A', selected='#183D50',
-        border='#333333', border_strong='#6B6B6B', fg='#F8F8F8', fg2='#C1C1C1', muted='#A3A3A3',
-        accent='#51DADC', accent_hover='#7FE3E5',
-        success='#6CCB4A', warning='#F2B64C', error='#FF7A66', info='#6FB7FF'),
-    'spreader-light': dict(label='Spreader Light (TT)', scheme='light',
-        canvas='#F8F8F8', nav='#FFFFFF', surface='#FFFFFF', elevated='#FFFFFF', hover='#E5FCFC', selected='#E0F7F7',
-        border='#E0E0E0', border_strong='#8A8A8A', fg='#212121', fg2='#4A4A4A', muted='#5F5F5F',
-        accent='#1A8284', accent_hover='#146A6C', accent_text='#136466',
-        success='#2E7D32', warning='#8A5300', error='#C62828', info='#1F5FA8'),
+    # 11.3 'Spreader' (Autospreader workstation). Dark values are the exact sRGB colours of Eray's
+    # "Autospreader Trading Workstation" spec: workspace #101215, panel #16191D, panel header #1C2025,
+    # toolbar #1B1E23, hover #242A31, selected row #182C37, control border #353C46, text #E8EDF2/#BEC7D2/#99A4B2,
+    # focus cyan #73CDEB, success #76D7A0, warning #F1C56A, error #FF939B, bid blue #73B8F0.
+    # border_strong (used for control outlines) is #697380 from the same palette: #4A5563 would not reach the
+    # 3:1 non-text contrast the spec also requires. The light variant is derived (the spec has no light palette):
+    # same hues, darker so text and controls pass WCAG AA on white.
+    'spreader': dict(label='Autospreader', scheme='dark',
+        canvas='#101215', nav='#1B1E23', surface='#16191D', elevated='#1C2025', hover='#242A31', selected='#182C37',
+        border='#353C46', border_strong='#697380', fg='#E8EDF2', fg2='#BEC7D2', muted='#99A4B2',
+        accent='#73CDEB', accent_hover='#73CDEB', accent_text='#73CDEB',
+        success='#76D7A0', warning='#F1C56A', error='#FF939B', info='#73B8F0'),
+    'spreader-light': dict(label='Autospreader Light', scheme='light',
+        canvas='#EEF1F4', nav='#F7F8FA', surface='#FFFFFF', elevated='#F7F8FA', hover='#E8EDF2', selected='#DCEFF7',
+        border='#CED5DD', border_strong='#7A8694', fg='#101215', fg2='#3D4652', muted='#556171',
+        accent='#1A6F8F', accent_hover='#155C77', accent_text='#155C77',
+        success='#1C6E40', warning='#7A5000', error='#B3261E', info='#1F5C93'),
     'hc-dark': dict(label='High Contrast Dark', scheme='dark',
         canvas='#000000', nav='#0A0A0A', surface='#0A0A0A', elevated='#171717', hover='#1F1F1F', selected='#1E2A44',
         border='#8A8A8A', border_strong='#FFFFFF', fg='#FFFFFF', fg2='#EDEDED', muted='#D2D2D2',

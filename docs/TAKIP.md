@@ -1,4 +1,4 @@
-# Sherlock Gym 11.5 — takip dosyası
+# Sherlock Gym 11.5 / 11.6 — takip dosyası
 
 Referans: 11.4 tanıtım paketi (`SherlockGym-11.4-Tanitim.zip`, 64 ekran görüntüsü).
 Paket kimliği `com.erayyazgac.sherlockgym` korunuyor. 11.4'ün sürüm kodu 50'ydi, 11.5'in sürüm kodu 51.
@@ -121,13 +121,28 @@ Bu sürümde konumu değişen ekran yok; yalnızca içerik ve davranış değiş
 - Bozuk yedeğin mevcut veriyi ezmemesini sağlayan mevcut koruma değişmedi; `migrate.test.mjs` testleri geçiyor.
 - `obs.seen` anahtarları önceki 5 parçalı kimlik biçiminde kaldı. Beceri filtresi eklendiğinde ortaya çıkan 6. parça bu anahtara yazılmıyor.
 
-## 6. Sonraki fazlar (bu sürümde yapılmadı)
+## 6. 11.6'da tamamlananlar
+
+| Madde | Durum | Kanıt |
+|---|---|---|
+| Vakalarda her kanıttan önce ve sonra 100 puanlık dağılım, kanıt etkisi tablosu, dağılımın sessizce değiştirilmemesi | ✓ | `tests/cases116.py` (telefon TR + Windows EN) |
+| Hata defterinde ve analitikte kayıtlara dayalı tek beceri önerisi; sayıya dokununca dayandığı denemeler açılıyor; veri azsa öneri yapılmıyor | ✓ | `tests/advice116.test.mjs`, `tests/advice116.py` |
+| İlk deneme, aynı soruyu tekrar ve aynı beceride yeni tablo başarısının ayrı ölçülmesi (analitik) | ✓ | obs11 + elle kontrol |
+| Güvenilirlik diyagramında dilim başına n; dilime dokununca tahminlerin listelenmesi; az veri uyarısı; gruplama açıklaması | ✓ | e2e11 (ekran hatasız) |
+| Anahtar yokken "Yerel açıklama" etiketi ve Ayarlar bağlantısı | ✓ | kabul (accept115) |
+| 23 oyun × Kolay / Orta / Zor: aç, başlat, sonuca kadar oyna, "Tekrar oyna" ile yeniden başlat | ✓ 69/69 | `tests/games116.py`: rastgele cevap veren bot, hızlandırılmış saat. Puanlar oyuncu başarısını değil, akışın bittiğini gösterir |
+| Oyun sırasında rakam tuşlarının ekran değiştirmesi (bulunan hata) | düzeltildi | Testte 1 ve 2 tuşları oyundan çıkarıyordu. Artık oyun ve alıştırma sırasında düz tuşlar oyuna ait |
+| 360 px, %125 ve %150 ölçek: yana kayma ve kesilen düğme yok | ✓ 51 ekran × 5 koşul | `tests/layout116.py` |
+| 20+ ardışık alıştırmada dinleyici, zamanlayıcı ve medya birikmesi yok | ✓ | `tests/leak116.py` (21 tur: dinleyici 38→38, zamanlayıcı 0→0) |
+| Sayfa açıklamalarındaki sayıların içerikle tutarlılığı ("yedi tablo" düzeltildi, 35) | ✓ | `tests/pageinfo116.test.mjs` |
+
+## 7. Hâlâ açık olanlar
 
 | Madde | Durum |
 |---|---|
-| Her oyun için 3 zorluk seviyesi (23 oyun) | Ertelendi |
-| Vakalarda yeni kanıt türleri ve rapor puanlaması | Ertelendi |
-| AI koçun cevap açıklamalarına bağlanması (veriyle sınırlı istem) | Ertelendi; mevcut "AI hocaya sor" yerinde |
-| Medya (tablo görselleri, klipler) için çevrimdışı önbellek | Ertelendi; korumalı alandan Commons ve CDN'e erişilemediği için burada denenemedi |
-| Fiziksel Galaxy Z Fold testi | **Denenmedi.** Yalnızca 390↔820 ekran simülasyonu yapıldı |
-| Gerçek Windows makinede (Edge uygulama kipi) test | **Denenmedi.** Yalnızca Chromium'da 1440×900 simülasyonu yapıldı |
+| Medya için çevrimdışı indirme yöneticisi (boyut, ilerleme, durdur/devam, doğrulama, kaldırma) | Yapılmadı. Bu ortamdan Commons'a ve klip sunucusuna erişilemediği için gerçek indirmeler sınanamıyor |
+| AI koçun alttan/yandan açılan panel olarak her modüle yerleşmesi ("Karşı kanıt bul", "Bu adımı sadeleştir" vb.) | Kısmen var: Gözlem Laboratuvarı'nda "AI hocaya sor" var. Diğer modüller bu sürümde yok |
+| Esnek 5–60 dakikalık plan ile Bell gününün ayrı ilerlemesi | Değişmedi (mevcut Antrenman planı ekranı duruyor) |
+| İkili sorularda Y/N tuşları | Gözlem Laboratuvarı'nda evet/hayır sorusu yok; uygulanacak yer kalmadı |
+| Fiziksel Galaxy Z Fold testi | **Denenmedi.** Yalnızca ekran simülasyonu yapıldı |
+| Gerçek Windows bilgisayarda (Edge uygulama kipi) test | **Denenmedi.** Yalnızca Chromium simülasyonu yapıldı |

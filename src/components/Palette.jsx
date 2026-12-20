@@ -204,6 +204,9 @@ export function handleKey(e, { openPalette, openHelp, closeAll, anyOpen }) {
   const km = keymapOf(getState().settings);
   const a = actionFor(km, combo);
   const withMod = combo.startsWith('ctrl+') || combo.startsWith('alt+');
+  // 11.6: while a game or exercise is on screen, plain keys belong to it (digits answer, letters act) —
+  // they never switch screens, change the theme or open other tools; Ctrl/Alt combos and ? still work
+  if (!withMod && combo !== '?' && document.querySelector('.xs, .obs-run')) return;
   // plain keys never fire while typing; Ctrl/Alt combos do (they cannot collide with text input)
   if (!a) {
     if (typing || withMod) return;

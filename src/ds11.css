@@ -290,7 +290,7 @@ html[data-ds][data-sg-theme] .sg-tb.on-ctx { color: var(--accent-text); backgrou
 .set-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
 .set-row input[type=password], .set-row input[type=text] { min-height: 40px; padding: 0 10px; }
 .row-actions { display: inline-flex; gap: 6px; flex-wrap: wrap; }
-.set-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4px 24px; }
+.set-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 4px 24px; }
 .set-grid label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14px; }
 .set-grid select { min-height: 40px; padding: 0 10px; }
 .set-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 12px; }
@@ -1053,3 +1053,62 @@ html[data-ds][data-sg-theme^='spreader'] summary { line-height: 24px; }
 /* 11.5: action text on the big "continue" buttons wraps instead of being cut off ("0 vadesi gelen + en zayıf ala…") */
 .continue .c-l { min-width: 0; }
 .continue .c-t { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; line-height: 1.25; }
+
+/* 11.6 case hypothesis board: 100 points before and after each piece of evidence */
+.hyp-board { margin: 12px 0; padding: 10px 12px; border: 1px solid var(--border-default); border-radius: var(--radius-md, 8px); }
+.hyp-board .hyp-row { grid-template-columns: minmax(0, 1fr) minmax(90px, 1.2fr) 64px auto auto; }
+.hyp-d { font-family: var(--font-mono); min-width: 3.2em; text-align: right; color: var(--foreground-secondary); }
+.hyp-d.up, .hyp-tbl td.up { color: var(--status-success, #2fb36a); } .hyp-d.down, .hyp-tbl td.down { color: var(--status-error, #ff6b3d); }
+.hyp-tbl { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.hyp-tbl th, .hyp-tbl td { padding: 4px 8px; border-bottom: 1px solid var(--border-default); text-align: left; white-space: nowrap; }
+.hyp-tbl td.num { text-align: right; }
+.hyp-moves { margin: 8px 0 0; padding-left: 1.2em; }
+@media (max-width: 599px) { .hyp-board .hyp-row { grid-template-columns: minmax(0, 1fr) 64px auto auto; } .hyp-board .hyp-row input[type=range] { grid-column: 1 / -1; order: 5; } }
+
+/* 11.6 suggestion from the records (mistake notebook) */
+.obs-advice { margin: 8px 0 14px; padding: 12px 14px; border: 1px solid var(--border-default); border-left: 3px solid var(--accent-text, #73cdeb); border-radius: var(--radius-md, 8px); }
+.obs-advice p { margin: 6px 0 10px; }
+.adv-n { font: inherit; font-weight: 700; text-decoration: underline dotted; padding: 0 1px; min-height: 0; }
+.obs-basis { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; }
+.obs-basis li { display: grid; grid-template-columns: 1.4em auto 1fr; gap: 8px; align-items: baseline; }
+.obs-basis li.ok > span:first-child { color: var(--status-success); } .obs-basis li.bad > span:first-child { color: var(--status-error); }
+@media (max-width: 599px) { .obs-basis li { grid-template-columns: 1.4em 1fr; } .obs-basis li > span:last-child { grid-column: 2; } }
+
+/* 11.6 calibration: bins can be opened */
+.rel-svg .pt-n { font-size: 8px; fill: var(--foreground-secondary); }
+.rel-svg .pt-g { cursor: pointer; } .rel-svg .pt-g:focus-visible circle { stroke: var(--accent-text, #73cdeb); stroke-width: 2; }
+.cal-row { cursor: pointer; } .cal-row.on td { background: var(--background-hover); }
+.cal-bin { margin: 10px 0; padding: 10px 12px; border: 1px solid var(--border-default); border-radius: var(--radius-md, 8px); }
+.cal-bin ul { list-style: none; padding: 0; margin: 6px 0; display: grid; gap: 4px; }
+.cal-bin li.ok > span:first-child { color: var(--status-success); } .cal-bin li.no > span:first-child { color: var(--status-error); }
+.obs-local { display: inline-block; margin-right: 6px; padding: 0 6px; border: 1px solid var(--border-default); border-radius: 3px; font-size: 11px; line-height: 18px; color: var(--foreground-secondary); vertical-align: 1px; }
+
+/* 11.6 narrow screens and large display scaling (260–320 CSS px wide, 960 px at 150 %) */
+.sg-bottom { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+.sg-bottom button { min-width: 0; overflow: hidden; }
+.sg-bottom button > span, .sg-bottom button > small { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.td-tiles { grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr)) !important; }
+.td-tile { min-width: 0; }
+.screen:not(.home) > .agenda > .ag-row { min-width: 0; }
+.screen select, .screen input:not([type=checkbox]):not([type=radio]):not([type=range]) { max-width: 100%; }
+.screen:not(.home) > .agenda { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 340px) {
+  .screen:not(.home) > .agenda { grid-template-columns: minmax(0, 1fr); }
+  .sg-bottom button { font-size: 10px !important; }
+  .sg-top .sg-hide-xs { display: none; }
+}
+@media (max-width: 340px) {
+  .gm-grid, .st-gallery, .obs-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .gm-grid > *, .st-gallery > *, .obs-grid > *, .gm-filters > *, .gm-card, .st-card, .obs-grid label { min-width: 0; }
+  .gm-filters, .lesson-nav, .widget-h, .keymap-row { flex-wrap: wrap; }
+  .lesson-nav .chip { white-space: normal; text-align: left; max-width: 100%; }
+  .widget-h .w-tools { margin-left: auto; }
+  .keymap-row > span { flex-wrap: wrap; }
+  .screen label > select, .screen label > input { width: 100%; min-width: 0; }
+}
+.set-row select, .set-ai select { max-width: 100%; min-width: 0; }
+.keymap-row { grid-template-columns: minmax(0, 1fr) auto auto !important; }
+@media (max-width: 420px) { .keymap-row { grid-template-columns: minmax(0, 1fr) auto !important; } .keymap-row > span:last-child { grid-column: 1 / -1; justify-content: flex-end; } }
+.fresh { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.fresh > * { min-width: 0; }
+@media (max-width: 340px) { .fresh { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dash-hero > * { min-width: 0; } .dh-r { max-width: 100% !important; } }

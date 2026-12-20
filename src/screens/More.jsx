@@ -64,7 +64,7 @@ export function KeySettings() {
           <span>{l}</span>
           <kbd>{listen === a ? 'press a key…' : pretty(km[a])}</kbd>
           <span style={{ display: 'flex', gap: 4 }}>
-            <button class="btn ghost sm" onClick={() => setListen(a)}>Change</button>
+            <button class="btn ghost sm" onClick={() => setListen(a)}>Change key</button>
             {km[a] !== DEFAULTS[a] && <button class="btn ghost sm" title="Reset" onClick={() => update((st) => { const m = { ...(st.settings.keymap || {}) }; delete m[a]; st.settings.keymap = m; })}>↺</button>}
           </span>
         </div>

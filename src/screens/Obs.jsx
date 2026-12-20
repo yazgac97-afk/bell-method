@@ -14,11 +14,14 @@ import { TABLE_KINDS, TABLE_NAMES } from '../obs/tables.js';
 import { check, parseNum } from '../obs/score.js';
 import { fmtN } from '../obs/numfmt.js';
 import { missOf } from '../obs/explain.js';
+import { skillAdvice } from '../obs/advice.js';
+import { startQuick } from './Today.jsx';
 import {
   settingsOf, setSettings, build, startSession, getSession, saveSession, nextExercise, observeSeconds, recordResult,
   exId, parseId, baseId, drillExercise, OBS_TIMES, SCENE_MODES, TABLE_MODES, CATS,
 } from '../obs/session.js';
 import { ACTIONS, askProfessor, hasKey } from '../obs/ai.js';
+import { openAiSettings } from '../ai11.js';
 
 const U = (en, trs) => (isTR() ? trs : en);
 const trainLang = (st) => (st.lang === 'ui' ? (isTR() ? 'tr' : 'en') : st.lang);
@@ -111,7 +114,7 @@ function Hub() {
         <div class="obs-grid">
           <label>{U('Difficulty level', 'Zorluk seviyesi')} <b>{st.level}</b>
             <input type="range" min="1" max="20" value={st.level} onInput={(e) => setSettings({ level: +e.currentTarget.value })} />
-            <small class="muted">{`${levelParams(st.level).objects} ${U('objects', 'nesne')} · ${levelParams(st.level).rows} ${U('table rows', 'tablo satırı')} · ${levelParams(st.level).questions} ${U('questions', 'soru')}${levelParams(st.level).lookalike ? U(' · look-alike colours', ' · benzer renkler') : ''}${levelParams(st.level).distract ? U(' · interference task', ' · araya giren görev') : ''}`}</small>
+            <small class="muted">{`${levelParams(st.level).objects} ${U('objects', 'nesne')} · ${levelParams(st.level).rows} ${U('table rows', 'tablo satırı')} · ${levelParams(st.level).questions} ${U('questions', 'soru')} · ${levelParams(st.level).observe} ${U('s to observe', 'sn gözlem')}${levelParams(st.level).lookalike ? U(' · look-alike colours', ' · benzer renkler') : ''}${levelParams(st.level).distract ? U(' · interference task', ' · araya giren görev') : ''}`}</small>
           </label>
           <label class="obs-check"><input type="checkbox" checked={st.adaptive} onChange={(e) => setSettings({ adaptive: e.currentTarget.checked })} /> {U('Adaptive level (≥ 85 % → up, < 50 % → down)', 'Uyarlanan seviye (≥ %85 → yukarı, < %50 → aşağı)')}</label>
           <label>{U('Observation time', 'Gözlem süresi')}
@@ -548,12 +551,13 @@ function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat
         <label class="obs-check"><input type="checkbox" checked={sess.showAll !== false && !sess.focusQ} onChange={(e) => patch({ showAll: e.currentTarget.checked, focusQ: null })} /> {U('Show all missed details on the picture', 'Kaçırılan tüm ayrıntıları resimde göster')}</label>
         {sess.focusQ && <button class="link-btn" onClick={onFull}>{U('Back to the full view', 'Tam görünüme dön')}</button>}
       </div>
+      {!hasKey() && !embedded && <p class="small muted">{U('Explanations are worked out on this device from the exercise data. ', 'Açıklamalar bu cihazda alıştırma verisinden çıkarılır. ')}<button class="link-btn" onClick={openAiSettings}>{U('Add a Claude API key for the AI coach', 'AI koç için Claude API anahtarı ekle')}</button></p>}
       <ol class="obs-sol-list">
         {qs.map((q, i) => (
           <li class={res[i].ok ? 'ok' : 'bad'}>
             <div class="obs-sol-q"><span class="obs-k">{i + 1}</span><span>{tx(q.q, lang)}</span><span class={`obs-badge ${res[i].ok ? 'ok' : 'bad'}`}>{res[i].ok ? '✓' : res[i].score > 0 ? `${P(res[i].score)}` : '✗'}</span></div>
             <div class="obs-sol-a"><span>{U('Your answer', 'Cevabın')}: <b>{STATE[flags[q.id]] && (sess.answers[q.id] == null || sess.answers[q.id] === '') ? `— ${STATE[flags[q.id]]}` : fmtAnswer(q, sess.answers[q.id], lang)}</b></span><span>{U('Correct', 'Doğrusu')}: <b>{fmtCorrect(q, lang)}</b></span></div>
-            <p class="obs-sol-e">{capF(tx(miss[i] ? miss[i].text : q.explain, lang))}</p>
+            <p class="obs-sol-e">{!hasKey() && <span class="obs-local">{U('Local explanation', 'Yerel açıklama')}</span>}{capF(tx(miss[i] ? miss[i].text : q.explain, lang))}</p>
             {q.type === 'tap' && q.changes && <ul class="obs-chg">{q.changes.filter((c) => !c.d.en.startsWith('(')).map((c) => <li class={(sess.answers[q.id] || []).includes(c.id) ? 'hit' : 'miss'}>{tx(c.d, lang)}</li>)}</ul>}
             <div class="obs-row">
               {((q.evidence || []).length || (q.cells || []).length) ? <button class="btn ghost sm" onClick={() => onWhere(q)}><Icon name="target" size={15} /> {U('Show me where', 'Nerede olduğunu göster')}</button> : null}
@@ -653,6 +657,7 @@ function Mistakes() {
   return (
     <div class="screen obs-mist" data-notr>
       <Header back kicker={U('Observation Lab', 'Gözlem Laboratuvarı')} title={U('Mistake notebook', 'Hata defteri')} />
+      <Advice s={s} lang={lang} />
       <p class="muted small">{U('Every wrong answer is kept with its exercise, so it can be rebuilt exactly. The category describes the kind of error; the cause is only a hypothesis.', 'Her yanlış cevap alıştırmasıyla birlikte saklanır; böylece birebir yeniden kurulabilir. Kategori hatanın türünü anlatır; nedeni yalnızca bir hipotezdir.')}</p>
       <div class="obs-chips">
         <button class={`chip sm ${cat === 'all' ? 'on' : ''}`} onClick={() => setCat('all')}>{`${U('All', 'Tümü')} · ${list.length}`}</button>
@@ -680,6 +685,53 @@ function Mistakes() {
   );
 }
 
+// ------------------------------------------------------------------ one skill suggestion from the records
+export function Advice({ s, lang }) {
+  const a = skillAdvice(s.obs);
+  const [open, setOpen] = useState(null); // which number's records are listed
+  const noAns = (xs) => xs.filter((x) => x.state && x.state !== 'answered').length;
+  const Num = ({ k, n }) => <button class="link-btn adv-n" aria-expanded={open === k} onClick={() => setOpen(open === k ? null : k)}>{n}</button>;
+  const drill = () => { if (startSession({ drill: { from: a.from, tpl: a.tpl, n: 3 }, minutes: 3 })) go('/obs/run'); else toast(U('No exercise with this skill could be built.', 'Bu beceriyle alıştırma kurulamadı.')); };
+  const example = () => { try { const q = build(parseId(a.from)).questions.find((x) => x.tpl === a.tpl); return q ? tx(q.q, lang) : ''; } catch (e) { return ''; } };
+  const list = open === 'n' ? a.basis : open === 'w' ? a.wrong : open === 'c' ? a.hits : null;
+  let body, act;
+  if (a.kind === 'start') {
+    body = U(`A suggestion needs at least 8 first-attempt questions; you have ${a.n} so far. A short starter round:`, `Öneri için en az 8 yeni soru gerekiyor; şimdilik ${a.n} tane var. Kısa bir başlangıç turu:`);
+    act = <button class="btn primary sm" onClick={() => startQuick('ob5')}>{U('Order book · 5 min', 'Emir defteri · 5 dk')}</button>;
+  } else if (a.kind === 'clean') {
+    body = <>{U('All of your last ', 'Son ')}<Num k="n" n={a.n} />{U(' new questions were right. Try a harder level in a 5-minute session.', ' yeni sorunun hepsi doğru. 5 dakikalık bir oturumda daha zor bir seviye dene.')}</>;
+    act = <button class="btn primary sm" onClick={() => startQuick('ob5')}>{U('Order book · 5 min', 'Emir defteri · 5 dk')}</button>;
+  } else {
+    const na = noAns(a.wrong);
+    const lead = <>{U('In your last ', 'Son ')}<Num k="n" n={a.n} />{U(' new questions you made ', ' yeni soruda ')}<Num k="w" n={a.wrong.length} />{U(` mistakes${na ? ` (${na} without an answer)` : ''}.`, ` hata yaptın${na ? ` (${na} tanesi cevapsız)` : ''}.`)}</>;
+    if (a.kind === 'conf') {
+      body = <>{lead} {U('In ', '')}<Num k="c" n={a.hits.length} />{U(` of them ${a.info.what.en}.`, ` tanesinde ${a.info.what.tr}.`)}</>;
+      act = <button class="btn primary sm" onClick={drill}>{U(`Start 3 minutes of ${a.info.drill.en}`, `3 dakikalık ${a.info.drill.tr} çalışmasını başlat`)}</button>;
+    } else if (a.kind === 'tpl') {
+      body = <>{lead} <Num k="c" n={a.hits.length} />{U(' of them were the same kind of question: ', ' tanesi aynı soru türündeydi: ')}<i>{`“${example()}”`}</i></>;
+      act = <button class="btn primary sm" onClick={drill}>{U('Practise this kind of question for 3 minutes', 'Bu soru türünü 3 dakika çalış')}</button>;
+    } else {
+      body = <>{lead} {U('No single kind of mistake stands out yet; a mixed 5-minute session keeps the data coming.', 'Henüz öne çıkan tek bir hata türü yok; karışık 5 dakikalık bir oturum daha fazla veri sağlar.')}</>;
+      act = <button class="btn primary sm" onClick={() => startQuick('ob5')}>{U('Order book · 5 min', 'Emir defteri · 5 dk')}</button>;
+    }
+  }
+  return (
+    <section class="obs-advice" aria-label={U('Suggestion from your records', 'Kayıtlarına göre öneri')}>
+      <b class="small">{U('Suggestion from your records', 'Kayıtlarına göre öneri')}</b>
+      <p>{body}</p>
+      {act}
+      {list && (
+        <ul class="obs-basis small">
+          {list.map((x) => (
+            <li class={x.ok ? 'ok' : 'bad'}><span>{x.ok ? '✓' : '✗'}</span><span>{`${new Date(x.t).toLocaleDateString(lang === 'tr' ? 'tr-TR' : 'en-GB')} · ${kindName(parseId(x.id), lang)} · ${U('level', 'seviye')} ${x.level}`}</span>
+              <span class="muted">{(() => { try { const q = build(parseId(x.id)).questions.find((y) => y.id === x.qid); return q ? tx(q.q, lang) : ''; } catch (e) { return ''; } })()}</span></li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}
+
 // ------------------------------------------------------------------ analytics
 function Bars({ rows }) {
   return (
@@ -700,19 +752,23 @@ function ObsStats() {
     items.forEach((x) => { const k = keyf(x); if (k == null) return; if (!m.has(k)) m.set(k, []); m.get(k).push(x); });
     return [...m.entries()].map(([k, arr]) => [labelf(k), avg(arr.map((x) => x.score)), arr.length]);
   };
-  const first = h.filter((x) => x.first && !x.review), rep = h.filter((x) => !x.first || x.review);
+  // first attempts measure observation; exact replays measure memory of that table; transfer = new tables, same skill
+  const attOf = (x) => x.att || (x.first && !x.review ? 'first' : 'replay');
+  const first = h.filter((x) => attOf(x) === 'first'), rep = h.filter((x) => attOf(x) === 'replay' || attOf(x) === 'review'), tra = h.filter((x) => attOf(x) === 'transfer');
   const ms = per.filter((p) => p.ms > 0).map((p) => p.ms);
   return (
     <div class="screen obs-statsp" data-notr>
       <Header back kicker={U('Observation Lab', 'Gözlem Laboratuvarı')} title={U('Analytics', 'Analitik')} />
+      <Advice s={s} lang={lang} />
       {!h.length ? <p class="muted">{U('No exercises yet. Your accuracy will appear here by question type, scene type, level and observation time.', 'Henüz alıştırma yok. Doğruluğun burada soru türüne, sahne türüne, seviyeye ve gözlem süresine göre görünecek.')}</p> : (
         <>
           <div class="obs-stats-row">
             <div><b>{h.length}</b><small>{U('exercises', 'alıştırma')}</small></div>
             <div><b>{P(avg(first.map((x) => x.score)))}</b><small>{`${U('first-time exercises', 'ilk kez görülen')} (${first.length})`}</small></div>
             <div><b>{rep.length ? P(avg(rep.map((x) => x.score))) : '—'}</b><small>{`${U('repeated / revision', 'tekrar / revizyon')} (${rep.length})`}</small></div>
-            <div><b>{ms.length ? `${(avg(ms) / 1000).toFixed(1)} s` : '—'}</b><small>{U('average answer time', 'ortalama cevap süresi')}</small></div>
+            <div><b>{tra.length ? P(avg(tra.map((x) => x.score))) : '—'}</b><small>{`${U('new tables, same skill', 'aynı beceride yeni tablolar')} (${tra.length})`}</small></div>
           </div>
+          <p class="small muted">{`${U('Average answer time', 'Ortalama cevap süresi')}: ${ms.length ? `${(avg(ms) / 1000).toFixed(1).replace('.', lang === 'tr' ? ',' : '.')} s` : '—'}`}</p>
           <p class="small muted">{U('Progress in observation ability is measured on first-time exercises only; repeats measure memory of that picture.', 'Gözlem becerisindeki ilerleme yalnızca ilk kez görülen alıştırmalarla ölçülür; tekrarlar o resmin hatırlanmasını ölçer.')}</p>
           <h2>{U('By question type', 'Soru türüne göre')}</h2>
           <Bars rows={group((p) => p.fam, per, (k) => nm(FAM_N[k]) || k).sort((a, b) => a[1] - b[1])} />

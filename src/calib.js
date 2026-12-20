@@ -23,10 +23,10 @@ export function decompose(reads, bins = 10) {
   reads.forEach((r) => groups[Math.min(bins - 1, Math.floor(r.p * bins))].push(r));
   let rel = 0, res = 0;
   const table = groups.map((g, k) => {
-    if (!g.length) return { k, n: 0, f: null, o: null };
+    if (!g.length) return { k, n: 0, f: null, o: null, items: [] };
     const f = g.reduce((a, r) => a + r.p, 0) / g.length, o = g.reduce((a, r) => a + r.o, 0) / g.length;
     rel += g.length * (f - o) ** 2; res += g.length * (o - obar) ** 2;
-    return { k, n: g.length, f, o };
+    return { k, n: g.length, f, o, items: g };
   });
   const bs = reads.reduce((a, r) => a + (r.p - r.o) ** 2, 0) / N;
   return { n: N, brier: bs, reliability: rel / N, resolution: res / N, uncertainty: obar * (1 - obar), base: obar, table };

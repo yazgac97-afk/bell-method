@@ -166,16 +166,16 @@ export function setSpecial(week, n, patch) {
 export function allReads(s) {
   const reads = [];
   s.predictions.forEach((p) => {
-    if (p.outcome === 0 || p.outcome === 1) reads.push({ p: p.p / 100, o: p.outcome, kind: 'prediction' });
+    if (p.outcome === 0 || p.outcome === 1) reads.push({ p: p.p / 100, o: p.outcome, kind: 'prediction', label: p.text, id: p.id });
   });
   s.people.forEach((pe) =>
     (pe.hypotheses || []).forEach((h) => {
-      if (h.result === true || h.result === false) reads.push({ p: h.p / 100, o: h.result ? 1 : 0, kind: 'hypothesis' });
+      if (h.result === true || h.result === false) reads.push({ p: h.p / 100, o: h.result ? 1 : 0, kind: 'hypothesis', label: h.text });
     })
   );
   s.spaces.forEach((sp) =>
     (sp.inferences || []).forEach((h) => {
-      if (h.result === true || h.result === false) reads.push({ p: h.p / 100, o: h.result ? 1 : 0, kind: 'hypothesis' });
+      if (h.result === true || h.result === false) reads.push({ p: h.p / 100, o: h.result ? 1 : 0, kind: 'hypothesis', label: h.text });
     })
   );
   return reads;

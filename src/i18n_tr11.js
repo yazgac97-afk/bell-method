@@ -1,11 +1,23 @@
 // 11.0 Turkish strings (shell, navigation, settings, shared states). English source = key.
 export const TR11 = {
+  // 11.6 calibration bins
+  'Dots on the dashed line = perfectly calibrated. Above the line: things happened more often than you said. Tap a dot or a row to see the predictions in it.': 'Kesikli çizgi üzerindeki noktalar = mükemmel kalibrasyon. Çizginin üstü: olaylar söylediğinden daha sık gerçekleşti. İçindeki tahminleri görmek için bir noktaya veya satıra dokun.',
+  'Only {n} resolved reads: too few to read a trend into the diagram. Each dot shows its n.': 'Yalnızca {n} sonuçlanmış okuma var: diyagramdan eğilim çıkarmak için çok az. Her nokta kendi n değerini gösteriyor.',
+  prediction: 'tahmin', hypothesis: 'hipotez',
+  "Grouping: forecasts are put into ten 10%-wide bins by the number you gave (a 100% forecast goes into the 90–100% bin); each bin's average forecast and observed frequency feed the reliability and resolution terms.": 'Gruplama: tahminler verdiğin sayıya göre %10 genişliğinde on dilime konur (%100 tahmin %90–100 dilimine girer); her dilimin ortalama tahmini ve gözlenen sıklığı güvenilirlik ve ayırma gücü terimlerine girer.',
+  // 11.6 case hypothesis board
+  'Starting split': 'Başlangıç dağılımı', 'Final split': 'Son dağılım', 'Your split after evidence {n}': '{n}. kanıttan sonraki dağılımın',
+  'Total: {n}% — {n} points left to place': 'Toplam: %{1} — dağıtılacak {2} puan kaldı', 'Total: {n}% — {n} points too many': 'Toplam: %{1} — {2} puan fazla',
+  'Before any evidence: how likely is each explanation? Spread 100 points. You will update the split after every piece of evidence.': 'Hiç kanıt görmeden: her açıklama ne kadar olası? 100 puanı dağıt. Her kanıttan sonra dağılımı güncelleyeceksin.',
+  'How each piece of evidence moved your split': 'Her kanıt dağılımını nasıl değiştirdi', 'At the start': 'Başta', 'Explanation': 'Açıklama', 'Ev. {n}': 'K{n}',
+  'Evidence {n} ({s}) did not change your split.': '{1}. kanıt ({2}) dağılımını değiştirmedi.',
+  'Evidence {n} ({s}) moved “{s}” by {s} points.': '{1}. kanıt ({2}) “{3}” açıklamasını {4} puan değiştirdi.',
   // 11.5 Today start bar and quick sessions
   'Continue the observation session': 'Gözlem oturumuna devam et', 'Your answers so far are kept': 'Şimdiye kadarki cevapların duruyor',
   'Start: painting drill': 'Başla: tablo tatbikatı', "{n} min · today's painting": '{n} dk · bugünün tablosu', 'Start: {s}': 'Başla: {s}',
   'Start: Order book · {n} min': 'Başla: Emir defteri · {n} dk', 'All daily drills are done — a short extra session': 'Günlük tatbikatlar bitti — kısa bir ek oturum',
   'Order book · {n} min': 'Emir defteri · {n} dk', 'FX quotes · {n} min': 'Döviz kotasyonları · {n} dk', 'Scene · {n} min': 'Sahne · {n} dk',
-  'Quick sessions': 'Kısa oturumlar', 'AI mentor': 'AI koç', '{n} · AI mentor': '{n} · AI koç', 'Quick session': 'Kısa oturum', 'My mistakes — observation notebook': 'Yanlışlarım — gözlem hata defteri', '{n} min · {s}': '{n} dk · {s}',
+  'Quick sessions': 'Kısa oturumlar', 'Change key': 'Değiştir', 'AI mentor': 'AI koç', '{n} · AI mentor': '{n} · AI koç', 'Quick session': 'Kısa oturum', 'My mistakes — observation notebook': 'Yanlışlarım — gözlem hata defteri', '{n} min · {s}': '{n} dk · {s}',
   // groups & navigation
   Workspace: 'Çalışma alanı', 'Training labs': 'Laboratuvarlar', Knowledge: 'Bilgi', Development: 'Gelişim', System: 'Sistem',
   'Command Center': 'Komuta Merkezi', 'Daily Training': 'Günlük Antrenman', 'Field Notebook': 'Saha Defteri', Journal: 'Günlük', Logs: 'Kayıtlar',

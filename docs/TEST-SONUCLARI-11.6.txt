@@ -1,0 +1,428 @@
+Sherlock Gym 11.6 — test çıktıları (2026-12-20T08:46Z, Chromium/Playwright simülasyonu; fiziksel cihaz yok)
+
+## npm test
+# (node:9105) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/obs/advice.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: fewer than 8 new questions → a starter round, no claim
+# Subtest: "5 mistakes in the last 20, 3 of them the neighbouring row" is reported exactly
+# Subtest: no dominant confusion and no repeated question type → no specific claim
+# Subtest: all right → clean
+# Subtest: old records without att count as new unless they were reviews
+# (node:9112) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/bayes.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: posterior matches the textbook example (1%, 90%, 5%)
+# Subtest: odds form equals Bayes rule
+# Subtest: LR 1 leaves the prior unchanged
+# Subtest: scenarios are deterministic and in range
+# Subtest: natural frequencies add up
+# Subtest: diagnose spots base-rate neglect
+# Subtest: sequential cases do not double-count duplicated clues
+# Subtest: 10.0: every generated scenario verifies three independent ways
+# Subtest: 10.0: verify rejects a wrong posterior
+# (node:9119) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/calib.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Brier scores
+# Subtest: Murphy decomposition is exact when every forecast in a bin is identical
+# Subtest: unresolved and void predictions are not scored, due list works
+# Subtest: confidence gap needs 10 reads and detects overconfidence
+# Subtest: predictions must be checkable
+# (node:9126) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/bayes.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: probability tree leaves partition the population
+# Subtest: tree estimate approximates the exact posterior
+# Subtest: odds form equals Bayes formula; textbook example
+# Subtest: sequential cases: repeated-source clues never move the posterior
+# Subtest: correlated witnesses: n independent LRs multiply odds
+# Subtest: verify() accepts generated scenarios
+# Subtest: vagueness flags fuzzy words and unmeasurable outcomes
+# Subtest: brierTrend: cumulative and rolling windows
+# Subtest: predictionsCSV quotes commas, quotes and newlines
+# (node:9133) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/migrate.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: v1 -> v2 keeps every record and unknown keys
+# Subtest: snapshot is written once and can be read back (rollback)
+# Subtest: idempotent on current schema
+# Subtest: refuses to migrate corrupt state
+# (node:9140) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/modules/index.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: five weeks of seven days, numbered in order
+# Subtest: every day has a Commons file, a known focus tag and sourced notes
+# Subtest: day 7 of each week is that week’s test
+# (node:9147) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/obs/scene.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: scenes are reproducible from their seed
+# Subtest: different seeds give different scenes
+# Subtest: every scene question is answerable from the manifest and lists visible evidence
+# Subtest: shelf objects never overlap and stay inside the case
+# Subtest: comparison scenes list each change with an object that exists
+# Subtest: tables: answers recomputed independently from the rows
+# Subtest: table change and missing modes
+# Subtest: difficulty changes the task itself
+# Subtest: scoring rules
+# (node:9154) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/pageinfo11.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: studio: one public-domain painting per programme day
+# Subtest: cards & tests: cards, questions and topics
+# Subtest: ask the books: card count
+# Subtest: Ekman card count
+# Subtest: book pages: cards and book-test questions
+# Subtest: gym: games
+# Subtest: stats: games
+# (node:9161) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/programme.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a new user starts at Week 1 · Day 1 even if the start date is weeks ago
+# Subtest: before the start date
+# Subtest: a day started today stays today; tomorrow moves on by one
+# Subtest: finishing Week 1 (old records, no stamp) leads to Week 2 · Day 1
+# Subtest: after the last day of the last week
+# Subtest: streak counts the dates days were actually finished, today optional
+# Subtest: streak falls back to calendar dates for older records
+# (node:9168) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/okuma_data.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: every question has 4 distinct options and exactly one correct answer
+# Subtest: the correct option is never a length giveaway (> 1.8x the longest wrong option)
+# Subtest: no "all/none of the above" style options
+# Subtest: a wrong-option reason is never attached to the correct option
+# Subtest: rewritten items explain every wrong option
+# Subtest: every one of the 5 difficulty levels has questions
+# Subtest: open-answer rubric: calibrated answer scores, over-claiming answer does not
+# Subtest: every multiple-choice item explains each wrong option
+# (node:9175) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/bm/src/bayes.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/bm/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Bayes: prior 10 %, LR 4, one observation → 30,77 %
+# Subtest: Bayes: the same evidence relayed three times is still 30,77 %
+# Subtest: Bayes: three conditionally independent observations → 87,67 %
+# Subtest: Brier: forecast 80 % → 0,04 if it happens, 0,64 if not
+# Subtest: numbers: Turkish and English formats parse and print both ways
+# Subtest: order book seed 1002: wrong answer 1.200 is explained from the table itself
+# Subtest: answer states are kept apart: blank, invalid, answered, and flags win
+# Subtest: explanations never invent: an answer that is nowhere in the table says exactly that
+# tests 74
+# suites 0
+# pass 74
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 982.908497
+
+## tests/accept115.py
+PASS phone: the main start button is visible without scrolling (337 ≤ 860)
+PASS phone: Today has exactly one primary button on screen
+PASS phone: Tab reaches the quick session "Emir defteri · 5 dk"
+PASS phone: a 5-minute order-book session started (seed 1002)
+PASS phone: the reference table is on screen in Turkish number format
+PASS phone: unfolding keeps the observation and its clock
+PASS phone: Tab reaches "Hazırım — sorular"
+PASS phone: first question “98,30 fiyatında kaç lot satışta bekliyordu?”
+PASS phone: the answer box has focus
+PASS phone: typing does not submit by itself
+PASS phone: Enter submits once — a quick second Enter is ignored (now on question 2)
+PASS phone: Tab reaches "Bilmiyorum"
+PASS phone: Tab reaches "Bitir ve cevapları göster"
+PASS phone: the review opens
+PASS phone: without an API key the explanation is labelled “Yerel açıklama”
+PASS phone: explanation “Doğru cevap 600 lot. 1.200 lot bir üst satırdaki 98,25 fiyatına aitti.”
+PASS phone: 98,30 and 600 are marked together as the answer {'0:bid': 'hl-miss', '0:ask': 'hl-miss', '2:ask': 'hl-near', '2:asz': 'hl-near', '3:bsz': 'hl-miss', '3:ask': 'hl-miss', '3:asz': 'hl-miss'}
+PASS phone: 98,25 / 1.200 one row up get the thin mark
+PASS phone: the thin mark is announced to screen readers (1.200 · senin cevabın buradaydı)
+PASS phone: first attempt recorded with answer states ['answered', 'answered', 'unknown', 'skipped']
+PASS phone: Tab reaches "Aynı beceriyi çalış"
+PASS phone: drill 1/3 is a new table (seed 1003) with the same skill
+PASS phone: Tab reaches the next drill exercise
+PASS phone: drill 2/3 is a new table (seed 1004) with the same skill
+PASS phone: unfolding mid-drill keeps the exercise
+PASS phone: Tab reaches the next drill exercise
+PASS phone: drill 3/3 is a new table (seed 1005) with the same skill
+PASS phone: Tab reaches "Sıradaki" after the third drill
+PASS phone: drill summary after 3 new questions
+PASS phone: Tab reaches "Oturuma dön"
+PASS phone: back on the first review
+PASS phone: Tab reaches "İlk soruyu incele"
+PASS phone: the replay shows exactly the original table
+PASS phone: the replay asks the same question
+PASS phone: attempts recorded separately ['first', 'transfer', 'transfer', 'transfer', 'replay']
+PASS phone: the replay answer 600 is correct
+PASS phone: only the first attempt moved the level (3 → 2)
+PASS phone: no page errors []
+PASS windows: the main start button is visible without scrolling (305 ≤ 900)
+PASS windows: Today has exactly one primary button on screen
+PASS windows: Tab reaches the quick session "Emir defteri · 5 dk"
+PASS windows: a 5-minute order-book session started (seed 1002)
+PASS windows: the reference table is on screen in Turkish number format
+PASS windows: Tab reaches "Hazırım — sorular"
+PASS windows: first question “98,30 fiyatında kaç lot satışta bekliyordu?”
+PASS windows: the answer box has focus
+PASS windows: typing does not submit by itself
+PASS windows: Enter submits once — a quick second Enter is ignored (now on question 2)
+PASS windows: Tab reaches "Bilmiyorum"
+PASS windows: Tab reaches "Bitir ve cevapları göster"
+PASS windows: the review opens
+PASS windows: without an API key the explanation is labelled “Yerel açıklama”
+PASS windows: explanation “Doğru cevap 600 lot. 1.200 lot bir üst satırdaki 98,25 fiyatına aitti.”
+PASS windows: 98,30 and 600 are marked together as the answer {'0:bid': 'hl-miss', '0:ask': 'hl-miss', '2:ask': 'hl-near', '2:asz': 'hl-near', '3:bsz': 'hl-miss', '3:ask': 'hl-miss', '3:asz': 'hl-miss'}
+PASS windows: 98,25 / 1.200 one row up get the thin mark
+PASS windows: the thin mark is announced to screen readers (1.200 · senin cevabın buradaydı)
+PASS windows: first attempt recorded with answer states ['answered', 'answered', 'unknown', 'skipped']
+PASS windows: Tab reaches "Aynı beceriyi çalış"
+PASS windows: drill 1/3 is a new table (seed 1003) with the same skill
+PASS windows: Tab reaches the next drill exercise
+PASS windows: drill 2/3 is a new table (seed 1004) with the same skill
+PASS windows: Tab reaches the next drill exercise
+PASS windows: drill 3/3 is a new table (seed 1005) with the same skill
+PASS windows: Tab reaches "Sıradaki" after the third drill
+PASS windows: drill summary after 3 new questions
+PASS windows: Tab reaches "Oturuma dön"
+PASS windows: back on the first review
+PASS windows: Tab reaches "İlk soruyu incele"
+PASS windows: the replay shows exactly the original table
+PASS windows: the replay asks the same question
+PASS windows: attempts recorded separately ['first', 'transfer', 'transfer', 'transfer', 'replay']
+PASS windows: the replay answer 600 is correct
+PASS windows: only the first attempt moved the level (3 → 2)
+PASS windows: no page errors []
+PASS palette: “emir defteri 5 dk” → first result “Emir defteri · 5 dk”
+PASS palette: “yanlislarim” → first result “Yanlışlarım — gözlem hata defteri”
+PASS palette: “yeni tahmin” → first result “Yeni tahmin”
+PASS palette: Enter starts the 5-minute order-book session offline
+FAILS: 0
+
+## tests/cases116.py
+PASS phone TR: the brief asks for a starting split
+PASS phone TR: 110 points cannot be committed
+PASS phone TR: the board says how many points are too many (Toplam: %110 — 10 puan fazla)
+PASS phone TR: the split was not changed silently [40, 30, 20, 20]
+PASS phone TR: evidence 1 is followed by a split update
+PASS phone TR: evidence 2 is followed by a split update
+PASS phone TR: evidence 3 is followed by a split update
+PASS phone TR: evidence 4 is followed by a split update
+PASS phone TR: the verdict starts from the last split [80, 10, 5, 5]
+PASS phone TR: shift table has 4 explanations × start + 4 evidence
+PASS phone TR: each evidence states what it moved ['1. kanıt (Hayali pamukçuk toplamak) “Stres altında — bir şey saklıyor” açıklamasını +10 puan değiştirdi.', '2. kanıt (Niteleme: öfkeye eklenen gülümseme) dağılımını değiştirmedi.', '3. kanıt (Beden diliyle yalan söylenebilir mi?) “Stres altında — bir şey saklıyor” açıklamasını +20 puan değiştirdi.', '4. kanıt (“Hatırlamıyorum” stratejisi) “Stres altında — bir şey saklıyor” açıklamasını +10 puan değiştirdi.']
+PASS phone TR: an evidence that changed nothing says so
+PASS phone TR: all splits are saved with the case
+PASS phone TR: probabilities saved sum to 1
+PASS phone TR: the case report shows the shift table
+PASS phone TR: no page errors []
+PASS windows EN: the brief asks for a starting split
+PASS windows EN: 110 points cannot be committed
+PASS windows EN: the board says how many points are too many (Total: 110% — 10 points too many)
+PASS windows EN: the split was not changed silently [40, 30, 20, 20]
+PASS windows EN: evidence 1 is followed by a split update
+PASS windows EN: evidence 2 is followed by a split update
+PASS windows EN: evidence 3 is followed by a split update
+PASS windows EN: evidence 4 is followed by a split update
+PASS windows EN: the verdict starts from the last split [80, 10, 5, 5]
+PASS windows EN: shift table has 4 explanations × start + 4 evidence
+PASS windows EN: each evidence states what it moved ['Evidence 1 (Hayali pamukçuk toplamak) moved “Stres altında — bir şey saklıyor” by +10 points.', 'Evidence 2 (Niteleme: öfkeye eklenen gülümseme) did not change your split.', 'Evidence 3 (Beden diliyle yalan söylenebilir mi?) moved “Stres altında — bir şey saklıyor” by +20 points.', 'Evidence 4 (“Hatırlamıyorum” stratejisi) moved “Stres altında — bir şey saklıyor” by +10 points.']
+PASS windows EN: an evidence that changed nothing says so
+PASS windows EN: all splits are saved with the case
+PASS windows EN: probabilities saved sum to 1
+PASS windows EN: the case report shows the shift table
+PASS windows EN: no page errors []
+FAILS: 0
+
+## tests/advice116.py
+PASS suggestion text “Son 20 yeni soruda 5 hata yaptın (1 tanesi cevapsız). 3 tanesinde komşu satırdaki değeri yazdın.”
+PASS tapping 3 lists the three records it rests on
+PASS tapping 5 lists the five mistakes
+PASS the button starts a 3-minute same-skill drill
+PASS no page errors []
+FAILS: 0
+
+## tests/leak116.py
+PASS 21 exercises recorded in a row
+PASS window/document listeners after exercise 2: 38, after 21: 38
+PASS running intervals after exercise 2: 0, after 21: 0
+PASS media elements after exercise 2: 0, after 21: 0
+PASS no page errors []
+FAILS: 0
+
+## tests/layout116.py
+PASS 360 px TR: 51 screens without sideways scrolling or cut-off controls
+PASS 360 px TR: no page errors []
+PASS 360 px EN: 51 screens without sideways scrolling or cut-off controls
+PASS 360 px EN: no page errors []
+PASS 390 px TR at 125 %: 51 screens without sideways scrolling or cut-off controls
+PASS 390 px TR at 125 %: no page errors []
+PASS 390 px TR at 150 %: 51 screens without sideways scrolling or cut-off controls
+PASS 390 px TR at 150 %: no page errors []
+PASS 1440 px EN at 150 %: 51 screens without sideways scrolling or cut-off controls
+PASS 1440 px EN at 150 %: no page errors []
+FAILS: 0
+
+## tests/obs11.py
+PASS hub lists 4 scene and 6 table types
+PASS observation phase with a running clock
+PASS unfolding keeps the exercise and the timer
+PASS zoom kept after resize (81%)
+PASS leaving and returning keeps the session
+PASS ready → questions
+PASS picture hidden while answering from memory
+PASS selected answer kept when unfolding
+PASS answer review opens automatically after the last question
+PASS every question shown with your answer and the correct one (5)
+PASS evidence highlighted on the picture
+PASS result recorded
+PASS show me where focuses one question
+PASS focused evidence highlighted
+PASS next exercise is a new, unseen seed
+PASS continues automatically after the configured delay
+PASS switching the training language keeps the exercise and timer
+PASS batch mode stores the result and moves straight on
+PASS end-of-session review shows the full answers
+PASS mistake notebook lists wrong answers
+PASS analytics tables render
+PASS no page errors []
+FAILS: 0
+
+## tests/fold11.py
+PASS unsent answer kept across 4 viewport changes
+PASS same question after fold/unfold (exercise not restarted)
+PASS no scoring event created by layout change
+PASS journal draft kept when unfolding
+PASS language switch keeps input
+PASS no horizontal overflow at 320px on #/ (0px)
+PASS no horizontal overflow at 320px on #/gym (0px)
+PASS no horizontal overflow at 320px on #/settings (0px)
+PASS no horizontal overflow at 320px on #/okuma (0px)
+PASS no horizontal overflow at 320px on #/bayes (0px)
+PASS no horizontal overflow at 320px on #/calib/stats (0px)
+PASS no horizontal overflow at 320px on #/lab/cases (0px)
+PASS no horizontal overflow at 320px on #/videos (0px)
+PASS no page errors []
+FAILS: 0
+
+## tests/e2e11.py
+PASS Bayes lesson typesets formulas with KaTeX
+PASS typed 35% moves the prior slider to 0.35
+PASS probability tree leaves partition 1000 people [280, 70, 65, 585]
+PASS sequential updating draws the update chart after the first estimate
+PASS vague prediction shows a warning
+PASS precise prediction shows no warning
+PASS queue has Due / Open / Resolved / Void tabs
+PASS predictions export to CSV
+PASS clip library renders progressively (224 tiles at first)
+PASS star saves a favourite clip
+PASS favourites filter shows only the starred clip
+PASS search with no match shows an empty state
+PASS → moves to the next photo (1 / 757 · ← → · Esc → 2 / 757 · ← → · Esc)
+PASS + zooms the photo
+PASS Esc closes the viewer
+PASS book search finds cards (80)
+PASS bookmark and note saved
+PASS reading position remembered
+PASS book home lists bookmarks and offers Continue reading
+PASS mentor without a key links to AI settings
+PASS mentor shows what is sent before sending
+PASS JSON-encoded legacy key is read correctly
+PASS API error is explained
+PASS retry succeeds
+PASS answer saved to the journal
+PASS case workspace has three columns on desktop (3)
+PASS case notes autosave
+PASS no page errors []
+FAILS: 0
+
+## tests/routes11.py
+FAILS: 0
+
+## tests/games116.py
+PASS schulte · Easy: Play again restarts · result screen reached in 27 steps (try 1), score 21.8s
+PASS schulte · Medium: Play again restarts · result screen reached in 113 steps (try 1), score 81.6s
+PASS schulte · Hard: Play again restarts · result screen reached in 327 steps (try 1), score 226.1s
+PASS odd · Easy: Play again restarts · result screen reached in 10 steps (try 1), score 3.3s
+PASS odd · Medium: Play again restarts · result screen reached in 10 steps (try 1), score 3.6s
+PASS odd · Hard: Play again restarts · result screen reached in 10 steps (try 1), score 3.6s
+PASS targets · Easy: Play again restarts · result screen reached in 4 steps (try 1), score 0%
+PASS targets · Medium: Play again restarts · result screen reached in 4 steps (try 1), score 0%
+PASS targets · Hard: Play again restarts · result screen reached in 5 steps (try 1), score 0%
+PASS stroop · Easy: Play again restarts · result screen reached in 76 steps (try 1), score -41
+PASS stroop · Medium: Play again restarts · result screen reached in 76 steps (try 1), score -28
+PASS stroop · Hard: Play again restarts · result screen reached in 76 steps (try 1), score -43
+PASS flash · Easy: Play again restarts · result screen reached in 26 steps (try 1), score 0%
+PASS flash · Medium: Play again restarts · result screen reached in 25 steps (try 1), score 0%
+PASS flash · Hard: Play again restarts · result screen reached in 25 steps (try 1), score 20%
+PASS peripheral · Easy: Play again restarts · result screen reached in 57 steps (try 1), score 8.3%
+PASS peripheral · Medium: Play again restarts · result screen reached in 57 steps (try 1), score 33.3%
+PASS peripheral · Hard: Play again restarts · result screen reached in 22 steps (try 1), score 8.3%
+PASS plate · Easy: Play again restarts · result screen reached in 37 steps (try 1), score 0%
+PASS plate · Medium: Play again restarts · result screen reached in 37 steps (try 1), score 0%
+PASS plate · Hard: Play again restarts · result screen reached in 21 steps (try 1), score 0%
+PASS kim · Easy: Play again restarts · result screen reached in 3 steps (try 1), score 12.5%
+PASS kim · Medium: Play again restarts · result screen reached in 7 steps (try 1), score 41.7%
+PASS kim · Hard: Play again restarts · result screen reached in 2 steps (try 1), score 0%
+PASS missing · Easy: Play again restarts · result screen reached in 10 steps (try 1), score 60%
+PASS missing · Medium: Play again restarts · result screen reached in 10 steps (try 1), score 0%
+PASS missing · Hard: Play again restarts · result screen reached in 10 steps (try 1), score 80%
+PASS corsi · Easy: Play again restarts · result screen reached in 5 steps (try 1), score 0
+PASS corsi · Medium: Play again restarts · result screen reached in 5 steps (try 1), score 0
+PASS corsi · Hard: Play again restarts · result screen reached in 4 steps (try 1), score 0
+PASS sequence · Easy: Play again restarts · result screen reached in 85 steps (try 1), score 5%
+PASS sequence · Medium: Play again restarts · result screen reached in 113 steps (try 1), score 20%
+PASS sequence · Hard: Play again restarts · result screen reached in 153 steps (try 1), score 15%
+PASS witness · Easy: Play again restarts · result screen reached in 20 steps (try 1), score 33.3%
+PASS witness · Medium: Play again restarts · result screen reached in 25 steps (try 1), score 27.8%
+PASS witness · Hard: Play again restarts · result screen reached in 24 steps (try 1), score 27.8%
+PASS change · Easy: Play again restarts · result screen reached in 5 steps (try 1), score 5.7s
+PASS change · Medium: Play again restarts · result screen reached in 5 steps (try 1), score 5.7s
+PASS change · Hard: Play again restarts · result screen reached in 5 steps (try 1), score 5.7s
+PASS mirror · Easy: Play again restarts · result screen reached in 17 steps (try 1), score 75%
+PASS mirror · Medium: Play again restarts · result screen reached in 19 steps (try 1), score 50%
+PASS mirror · Hard: Play again restarts · result screen reached in 21 steps (try 1), score 33.3%
+PASS gonogo · Easy: Play again restarts · result screen reached in 66 steps (try 1), score 67.5%
+PASS gonogo · Medium: Play again restarts · result screen reached in 51 steps (try 1), score 65%
+PASS gonogo · Hard: Play again restarts · result screen reached in 40 steps (try 1), score 60%
+PASS shadow · Easy: Play again restarts · result screen reached in 16 steps (try 1), score 12.5%
+PASS shadow · Medium: Play again restarts · result screen reached in 19 steps (try 1), score 12.5%
+PASS shadow · Hard: Play again restarts · result screen reached in 16 steps (try 1), score 25%
+PASS clock · Easy: Play again restarts · result screen reached in 46 steps (try 1), score 37.5%
+PASS clock · Medium: Play again restarts · result screen reached in 40 steps (try 1), score 12.5%
+PASS clock · Hard: Play again restarts · result screen reached in 30 steps (try 1), score 25%
+PASS count · Easy: Play again restarts · result screen reached in 55 steps (try 1), score 0%
+PASS count · Medium: Play again restarts · result screen reached in 40 steps (try 1), score 0%
+PASS count · Hard: Play again restarts · result screen reached in 30 steps (try 1), score 0%
+PASS nback · Easy: Play again restarts · result screen reached in 86 steps (try 1), score 25%
+PASS nback · Medium: Play again restarts · result screen reached in 90 steps (try 1), score 15%
+PASS nback · Hard: Play again restarts · result screen reached in 94 steps (try 1), score 45%
+PASS faces · Easy: Play again restarts · result screen reached in 25 steps (try 1), score 0%
+PASS faces · Medium: Play again restarts · result screen reached in 31 steps (try 1), score 30%
+PASS faces · Hard: Play again restarts · result screen reached in 55 steps (try 1), score 21.4%
+PASS emotions · Easy: Play again restarts · result screen reached in 48 steps (try 1), score 30%
+PASS emotions · Medium: Play again restarts · result screen reached in 48 steps (try 1), score 30%
+PASS emotions · Hard: Play again restarts · result screen reached in 41 steps (try 1), score 30%
+PASS cases · Easy: Play again restarts · result screen reached in 12 steps (try 1), score 40%
+PASS cases · Medium: Play again restarts · result screen reached in 16 steps (try 1), score 20%
+PASS cases · Hard: Play again restarts · result screen reached in 16 steps (try 1), score 20%
+PASS estimate · Easy: Play again restarts · result screen reached in 47 steps (try 1), score 70%
+PASS estimate · Medium: Play again restarts · result screen reached in 47 steps (try 1), score 100%
+PASS estimate · Hard: Play again restarts · result screen reached in 47 steps (try 1), score 30%
+finished 69/69
+FAILS: 0
+
+## a11y (390 px, obsidian + ivory)
+routes checked: 96 violations: 0
+## a11y (1440 px, spreader-dark + spreader-light)
+routes checked: 96 violations: 0

@@ -280,8 +280,52 @@ const RUBRIC = [
 ];
 export function caseRubric(r, sum) { return RUBRIC.map(([k, l, f]) => ({ k, l, ok: !!f(r, sum) })); }
 
-function CaseVerdict({ cs, ev, vopts, total, onDone }) {
-  const [p, setP] = useState(() => vopts.map(() => 25));
+// 11.5: 100 points spread over the explanations — before the first evidence and again after each one.
+// The split is only ever changed by the user; the total must be 100 to go on.
+function HypBoard({ vopts, value, onChange, prev, title }) {
+  const sum = value.reduce((a, b) => a + b, 0);
+  const set = (k, v) => onChange(value.map((x, j) => (j === k ? Math.max(0, Math.min(100, Math.round(v) || 0)) : x)));
+  return (
+    <section class="hyp-board" aria-label={title}>
+      <b class="small">{title}</b>
+      <div class="hyp-grid">
+        {vopts.map((o, k) => (
+          <label class="hyp-row"><span>{o.label}</span>
+            <input type="range" min="0" max="100" step="5" value={value[k]} aria-label={o.label} onInput={(e) => set(k, +e.currentTarget.value)} />
+            <input type="number" min="0" max="100" value={value[k]} aria-label={o.label} onInput={(e) => set(k, +e.currentTarget.value)} /><small>%</small>
+            {prev && <small class={`hyp-d ${value[k] > prev[k] ? 'up' : value[k] < prev[k] ? 'down' : ''}`} data-notr>{value[k] === prev[k] ? '±0' : `${value[k] > prev[k] ? '+' : '−'}${Math.abs(value[k] - prev[k])}`}</small>}
+          </label>
+        ))}
+      </div>
+      <p class={`small ${sum === 100 ? 'muted' : 'warn'}`} aria-live="polite">{sum === 100 ? `Total: ${sum}%` : sum < 100 ? `Total: ${sum}% — ${100 - sum} points left to place` : `Total: ${sum}% — ${sum - 100} points too many`}</p>
+    </section>
+  );
+}
+// which evidence moved which explanation, and by how much (from the user's own splits)
+export function shiftsOf(dists) {
+  const out = [];
+  for (let i = 1; i < dists.length; i++) {
+    const d = dists[i].map((v, k) => v - dists[i - 1][k]);
+    let k = 0; d.forEach((v, j) => { if (Math.abs(v) > Math.abs(d[k])) k = j; });
+    out.push({ ev: i, deltas: d, top: k, move: d[k] });
+  }
+  return out;
+}
+function ShiftTable({ vopts, dists, ev }) {
+  if (!dists || dists.length < 2) return null;
+  const sh = shiftsOf(dists);
+  return (
+    <section class="dossier hyp-shift">
+      <div class="mono small muted">How each piece of evidence moved your split</div>
+      <div class="tbl-wrap"><table class="hyp-tbl"><thead><tr><th scope="col">Explanation</th><th scope="col">At the start</th>{sh.map((x) => <th scope="col">{`Ev. ${x.ev}`}</th>)}</tr></thead>
+        <tbody>{vopts.map((o, k) => <tr><th scope="row">{o.label}</th><td class="num">{dists[0][k]}</td>{sh.map((x, i) => <td class={`num ${x.deltas[k] > 0 ? 'up' : x.deltas[k] < 0 ? 'down' : ''}`} data-notr>{dists[i + 1][k]}{x.deltas[k] ? ` (${x.deltas[k] > 0 ? '+' : '−'}${Math.abs(x.deltas[k])})` : ''}</td>)}</tr>)}</tbody></table></div>
+      <ul class="small hyp-moves">{sh.map((x) => <li>{x.move === 0 ? <span>{`Evidence ${x.ev} (${(ev[x.ev - 1] || {}).n || ''}) did not change your split.`}</span> : <span>{`Evidence ${x.ev} (${(ev[x.ev - 1] || {}).n || ''}) moved “${vopts[x.top].label}” by ${x.move > 0 ? '+' : '−'}${Math.abs(x.move)} points.`}</span>}</li>)}</ul>
+    </section>
+  );
+}
+
+function CaseVerdict({ cs, ev, vopts, total, dists = [], onDone }) {
+  const [p, setP] = useState(() => (dists.length ? [...dists[dists.length - 1]] : vopts.map(() => 25)));
   const [alt, setAlt] = useState('');
   const [flip, setFlip] = useState('');
   const [facts, setFacts] = useState(() => ev.map((e) => e.n).join('\n'));
@@ -292,7 +336,6 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
   const sum = p.reduce((a, b) => a + b, 0);
   const evOk = ev.filter((e) => e.ok).length;
   const live = caseRubric({ facts: facts.trim(), inf: inf.trim(), pro: pro.trim(), con: con.trim(), alt: alt.trim(), flip: flip.trim(), concl: concl.trim() }, sum);
-  const set = (k, v) => setP((q) => q.map((x, j) => (j === k ? Math.max(0, Math.min(100, v)) : x)));
   const submit = () => {
     if (sum !== 100) return toast('The probabilities must add up to 100.');
     const top = p.indexOf(Math.max(...p));
@@ -301,7 +344,7 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
     const brier = probs.reduce((a, q, k) => a + (q - (k === idx ? 1 : 0)) ** 2, 0);
     const stars = ok ? (evOk >= total ? 3 : evOk >= 2 ? 2 : 1) : 0;
     const report = { facts: facts.trim(), inf: inf.trim(), pro: pro.trim(), con: con.trim(), alt: alt.trim(), flip: flip.trim(), concl: concl.trim() };
-    saveCase(cs.id, stars, evOk, ok, { probs, brier, alt: alt.trim(), flip: flip.trim(), report, rubric: caseRubric(report, sum) });
+    saveCase(cs.id, stars, evOk, ok, { probs, brier, alt: alt.trim(), flip: flip.trim(), report, rubric: caseRubric(report, sum), dists: [...dists, p] });
     if (stars >= 1) setTimeout(() => { confetti(stars * 60); sfx('fanfare'); }, 250);
     onDone(v);
   };
@@ -320,16 +363,9 @@ function CaseVerdict({ cs, ev, vopts, total, onDone }) {
         <div class="mono small muted">Evidence collected</div>
         {ev.map((e) => <div class={`ev-line ${e.ok ? 'ok' : 'no'}`}><span>{e.ok ? '✓' : '✗'}</span>{e.n}</div>)}
       </section>
+      <ShiftTable vopts={vopts} dists={dists} ev={ev} />
       <p class="dr-q">Instead of picking one verdict, spread 100 points across the explanations. The highest becomes your verdict.</p>
-      <div class="hyp-grid">
-        {vopts.map((o, k) => (
-          <label class="hyp-row"><span>{o.label}</span>
-            <input type="range" min="0" max="100" step="5" value={p[k]} onInput={(e) => set(k, +e.target.value)} />
-            <input type="number" min="0" max="100" value={p[k]} onInput={(e) => set(k, +e.target.value || 0)} /><small>%</small>
-          </label>
-        ))}
-      </div>
-      <p class={`small ${sum === 100 ? 'muted' : 'warn'}`}>{sum === 100 ? `Total: ${sum}%` : `Total: ${sum}% — must be 100`}</p>
+      <HypBoard vopts={vopts} value={p} onChange={setP} prev={dists.length ? dists[dists.length - 1] : null} title="Final split" />
       <h3 class="sec-h">8-point case report</h3>
       <p class="small muted">Scoring is transparent: each point shows its rule, and after saving you see which ones were met.</p>
       <label class="small"><b>1. Facts</b> <span>— only the behaviour you saw, no interpretation</span>
@@ -428,6 +464,9 @@ function Case({ id }) {
   const [ev, setEv] = useState([]); // {k, pick, ok}
   const [pick, setPick] = useState(null);
   const [verdict, setVerdict] = useState(null);
+  const [dists, setDists] = useState([]); // committed splits: before evidence 1, after each evidence
+  const [draft, setDraft] = useState(() => vopts.map(() => 25));
+  const draftSum = draft.reduce((a, b) => a + b, 0);
   const i = ev.length - (pick ? 1 : 0);
   if (!caseOpen(s, idx)) return <div class="screen"><Header back title="Sealed file" /><div class="empty">Solve the previous file first.</div></div>;
   const fig = FIG10[clips[0] && clips[0].g] || '';
@@ -446,7 +485,9 @@ function Case({ id }) {
         <p class="small muted">Rule: a single sign is not evidence. Look at the cluster, the context and the person’s baseline.</p>
       </section>
       {caseRec(s, cs.id) && <p class="small muted"><span>Previous best:</span> <Stars n={caseRec(s, cs.id).stars} /></p>}
-      <button class="btn primary block" data-primary onClick={() => setStage('ev')}>Open the file</button>
+      <p class="small">Before any evidence: how likely is each explanation? Spread 100 points. You will update the split after every piece of evidence.</p>
+      <HypBoard vopts={vopts} value={draft} onChange={setDraft} title="Starting split" />
+      <button class="btn primary block" data-primary disabled={draftSum !== 100} onClick={() => { setDists([[...draft]]); setStage('ev'); }}>Open the file</button>
     </div>
   );
 
@@ -459,7 +500,7 @@ function Case({ id }) {
       setEv((e) => [...e, { k: c.k, n: c.n, ok }]);
       logAnswer(c.k, ok, 0, 'case');
     };
-    const nextEv = () => { setPick(null); if (i + 1 >= clips.length) setStage('verdict'); };
+    const nextEv = () => { if (draftSum !== 100) return; setDists((d) => [...d, [...draft]]); setPick(null); if (i + 1 >= clips.length) setStage('verdict'); };
     const card = c.c.map((x) => CARD[x]).find(Boolean);
     return (
       <div class="screen lab drill case-ws-screen">
@@ -481,7 +522,8 @@ function Case({ id }) {
           <div class="reveal">
             <div class={`sr-head ${pick === c.k ? 'ok' : 'no'}`}><span>{pick === c.k ? 'Evidence correct' : 'Evidence'}</span><b>{c.n}</b></div>
             {card && <p class="small rv-card"><b>{card.title}:</b> {card.back}</p>}
-            <button class="btn primary block" data-primary onClick={nextEv}>{i + 1 < clips.length ? 'Next evidence' : 'Go to the verdict'}</button>
+            <HypBoard vopts={vopts} value={draft} onChange={setDraft} prev={dists[dists.length - 1]} title={`Your split after evidence ${i + 1}`} />
+            <button class="btn primary block" data-primary disabled={draftSum !== 100} onClick={nextEv}>{i + 1 < clips.length ? 'Next evidence' : 'Go to the verdict'}</button>
           </div>
         )}
         </div>
@@ -492,7 +534,7 @@ function Case({ id }) {
   }
 
   const evOk = ev.filter((e) => e.ok).length;
-  if (stage === 'verdict') return <CaseVerdict cs={cs} ev={ev} vopts={vopts} total={clips.length} onDone={(v) => { setVerdict(v); setStage('result'); }} />;
+  if (stage === 'verdict') return <CaseVerdict cs={cs} ev={ev} vopts={vopts} total={clips.length} dists={dists} onDone={(v) => { setVerdict(v); setStage('result'); }} />;
 
   const ok = verdict === cs.theme;
   const stars = (caseRec(s, cs.id) || {}).last || 0;
@@ -509,6 +551,7 @@ function Case({ id }) {
           <div class="case-rubric"><b>{`Case report: ${caseRec(s, cs.id).rubric.filter((x) => x.ok).length}/8`}</b>
             <ul>{caseRec(s, cs.id).rubric.map((x, k) => <li class={x.ok ? 'ok' : 'no'}>{x.ok ? '✓' : '○'} {k + 1}. {x.l}</li>)}</ul></div>
         )}
+        {(caseRec(s, cs.id) || {}).dists && <ShiftTable vopts={vopts} dists={caseRec(s, cs.id).dists} ev={ev} />}
         {(caseRec(s, cs.id) || {}).brier != null && <p class="small"><span>Your probability split · Brier score:</span> <b data-notr>{caseRec(s, cs.id).brier.toFixed(3)}</b> <span>(0 is perfect; 0.75 is like giving 100% to a random option; lower is better).</span></p>}
         {(caseRec(s, cs.id) || {}).alt && <p class="small"><b>Your alternative explanation:</b> {caseRec(s, cs.id).alt}</p>}
         <p class="small muted">This is a training file: practice in recognising the sign clusters from the books. Behaviour seen in a real person is not proof of a hidden intention or feeling; you need a baseline, context and asking.</p>

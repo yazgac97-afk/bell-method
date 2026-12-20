@@ -153,7 +153,7 @@ function NewPrediction() {
   );
 }
 
-function Reliability({ table }) {
+function Reliability({ table, onPick }) {
   const W = 240, P = 26;
   const sx = (v) => P + v * (W - 2 * P), sy = (v) => W - P - v * (W - 2 * P);
   const pts = table.filter((r) => r.n);
@@ -164,7 +164,9 @@ function Reliability({ table }) {
       {[0, 0.5, 1].map((v) => <><text x={sx(v) - 6} y={W - 10}>{v * 100}%</text><text x={4} y={sy(v) + 3}>{v * 100}%</text></>)}
       <text x={W / 2 - 40} y={W - 1}>what you said</text>
       {pts.length > 1 && <path class="ln" d={pts.map((r, i) => `${i ? 'L' : 'M'}${sx(r.f)},${sy(r.o)}`).join(' ')} />}
-      {pts.map((r) => <circle class="pt" cx={sx(r.f)} cy={sy(r.o)} r={2.5 + Math.min(6, Math.sqrt(r.n))} opacity=".85"><title>{`${Math.round(r.f * 100)}% said · ${Math.round(r.o * 100)}% happened · n=${r.n}`}</title></circle>)}
+      {pts.map((r) => <g class="pt-g" role="button" tabIndex={0} aria-label={`${r.k * 10}–${r.k * 10 + 10}%: n=${r.n}`} onClick={() => onPick && onPick(r.k)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick && onPick(r.k); } }}>
+        <circle class="pt" cx={sx(r.f)} cy={sy(r.o)} r={2.5 + Math.min(6, Math.sqrt(r.n))} opacity=".85"><title>{`${Math.round(r.f * 100)}% said · ${Math.round(r.o * 100)}% happened · n=${r.n}`}</title></circle>
+        <text class="pt-n" x={sx(r.f) + 7} y={sy(r.o) - 6}>{`n=${r.n}`}</text></g>)}
     </svg>
   );
 }
@@ -198,6 +200,8 @@ function Stats() {
   const mr = multiReads(s);
   const tr3 = getState().settings.lang === 'tr' ? ['güvenilirlik', 'ayırma gücü', 'belirsizlik'] : ['reliability', 'resolution', 'uncertainty'];
   const trend = brierTrend(s.predictions || [], 10);
+  const [bin, setBin] = useState(null);
+  const binRow = dc && bin != null ? dc.table[bin] : null;
   return (
     <div>
       {!dc ? <p class="muted">No resolved predictions yet. Make a few, resolve them when due, and your calibration appears here.</p> : (
@@ -207,8 +211,9 @@ function Stats() {
             <div><span class="big-num">{dc.n}</span><small>resolved reads</small></div>
             <div><span class="big-num">{Math.round(dc.base * 100)}%</span><small>base rate of YES</small></div>
           </div>
-          <Reliability table={dc.table} />
-          <p class="small muted" style={{ textAlign: 'center' }}>Dots on the dashed line = perfectly calibrated. Above the line: things happened more often than you said.</p>
+          <Reliability table={dc.table} onPick={setBin} />
+          <p class="small muted" style={{ textAlign: 'center' }}>Dots on the dashed line = perfectly calibrated. Above the line: things happened more often than you said. Tap a dot or a row to see the predictions in it.</p>
+          {dc.n < 20 && <p class="small sg-state">{`Only ${dc.n} resolved reads: too few to read a trend into the diagram. Each dot shows its n.`}</p>}
           <h3 class="kicker brass">Calibration over time</h3>
           {trend.length >= 3 ? <TrendChart pts={trend} /> : <p class="small muted">{`Resolve at least 3 yes/no predictions to see a trend (now ${trend.length}).`}</p>}
           <h3 class="kicker brass">Murphy decomposition</h3>
@@ -222,9 +227,17 @@ function Stats() {
           <h3 class="kicker brass">Confidence buckets</h3>
           <table class="tbl" style={{ width: '100%', fontSize: 13 }}>
             <thead><tr><th style={{ textAlign: 'left' }}>said</th><th>n</th><th>avg said</th><th>happened</th></tr></thead>
-            <tbody>{dc.table.filter((r) => r.n).map((r) => <tr><td>{r.k * 10}–{r.k * 10 + 10}%</td><td style={{ textAlign: 'center' }}>{r.n}</td><td style={{ textAlign: 'center' }}>{Math.round(r.f * 100)}%</td><td style={{ textAlign: 'center' }}>{Math.round(r.o * 100)}%</td></tr>)}</tbody>
+            <tbody>{dc.table.filter((r) => r.n).map((r) => <tr class={`cal-row ${bin === r.k ? 'on' : ''}`} tabIndex={0} onClick={() => setBin(bin === r.k ? null : r.k)} onKeyDown={(e) => { if (e.key === 'Enter') setBin(bin === r.k ? null : r.k); }}><td>{r.k * 10}–{r.k * 10 + 10}%</td><td style={{ textAlign: 'center' }}>{r.n}</td><td style={{ textAlign: 'center' }}>{Math.round(r.f * 100)}%</td><td style={{ textAlign: 'center' }}>{Math.round(r.o * 100)}%</td></tr>)}</tbody>
           </table>
+          {binRow && binRow.n > 0 && (
+            <section class="cal-bin" aria-live="polite">
+              <b class="small">{`${binRow.k * 10}–${binRow.k * 10 + 10}% · n=${binRow.n}`}</b>
+              <ul class="small">{binRow.items.map((r) => <li class={r.o ? 'ok' : 'no'}><span>{r.o ? '✓' : '✗'}</span> <span data-notr>{`${Math.round(r.p * 100)}%`}</span> · <span data-notr>{r.label || '—'}</span> <small class="muted">{r.kind === 'prediction' ? 'prediction' : 'hypothesis'}</small></li>)}</ul>
+              <button class="btn ghost sm" onClick={() => setBin(null)}>Close</button>
+            </section>
+          )}
           <p class="small muted">Includes predictions plus resolved people and space hypotheses from your logs.</p>
+          <p class="small muted">Grouping: forecasts are put into ten 10%-wide bins by the number you gave (a 100% forecast goes into the 90–100% bin); each bin's average forecast and observed frequency feed the reliability and resolution terms.</p>
         </>
       )}
       {mr.length > 0 && (

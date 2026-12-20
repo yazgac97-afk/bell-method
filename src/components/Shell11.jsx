@@ -184,8 +184,8 @@ export function TopBar({ parts, lang, ctx, setCtx }) {
       <button class="sg-search" onClick={() => window.dispatchEvent(new Event('bm:palette'))} aria-keyshortcuts="Control+K">
         <Icon name="search" size={16} /><span>Search everything</span><kbd>Ctrl K</kbd>
       </button>
-      <button class={`sg-tb ${fav ? 'on' : ''}`} onClick={() => toggleFav(favPath)} title={fav ? 'Unpin from sidebar' : 'Pin to sidebar'} aria-pressed={fav} aria-label="Pin to sidebar"><Icon name={fav ? 'starOn' : 'star'} size={18} /></button>
-      <button class={`sg-tb ${ctx ? 'on-ctx' : ''}`} onClick={() => setCtx(!ctx)} title="Page info, glossary and notes (I)" aria-pressed={!!ctx} aria-label="Context panel"><Icon name="panelRight" size={18} /></button>
+      <button class={`sg-tb sg-hide-xs ${fav ? 'on' : ''}`} onClick={() => toggleFav(favPath)} title={fav ? 'Unpin from sidebar' : 'Pin to sidebar'} aria-pressed={fav} aria-label="Pin to sidebar"><Icon name={fav ? 'starOn' : 'star'} size={18} /></button>
+      <button class={`sg-tb sg-hide-xs ${ctx ? 'on-ctx' : ''}`} onClick={() => setCtx(!ctx)} title="Page info, glossary and notes (I)" aria-pressed={!!ctx} aria-label="Context panel"><Icon name="panelRight" size={18} /></button>
       <button class="sg-tb sg-hide-s" onClick={() => document.body.classList.toggle('focus-mode')} title="Focus mode (F)" aria-label="Focus mode"><Icon name="focus" size={18} /></button>
       <button class="sg-tb sg-hide-s" onClick={flipTheme} title={light ? 'Switch to dark theme (D)' : 'Switch to light theme (D)'} aria-label="Switch theme"><Icon name={light ? 'moon' : 'sun'} size={18} /></button>
       <button class="sg-tb sg-lang" data-notr onClick={() => update((s) => { s.settings.lang = lang === 'tr' ? 'en' : 'tr'; })} title={lang === 'tr' ? 'Switch to English' : 'Türkçe’ye geç'} aria-label={lang === 'tr' ? 'TR — Switch to English' : 'EN — Türkçe’ye geç'}>{lang === 'tr' ? 'TR' : 'EN'}</button>

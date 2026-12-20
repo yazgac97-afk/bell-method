@@ -1,5 +1,11 @@
 // 11.0 Turkish strings (shell, navigation, settings, shared states). English source = key.
 export const TR11 = {
+  // 11.5 Today start bar and quick sessions
+  'Continue the observation session': 'Gözlem oturumuna devam et', 'Your answers so far are kept': 'Şimdiye kadarki cevapların duruyor',
+  'Start: painting drill': 'Başla: tablo tatbikatı', "{n} min · today's painting": '{n} dk · bugünün tablosu', 'Start: {s}': 'Başla: {s}',
+  'Start: Order book · {n} min': 'Başla: Emir defteri · {n} dk', 'All daily drills are done — a short extra session': 'Günlük tatbikatlar bitti — kısa bir ek oturum',
+  'Order book · {n} min': 'Emir defteri · {n} dk', 'FX quotes · {n} min': 'Döviz kotasyonları · {n} dk', 'Scene · {n} min': 'Sahne · {n} dk',
+  'Quick sessions': 'Kısa oturumlar', 'AI mentor': 'AI koç', '{n} · AI mentor': '{n} · AI koç', 'Quick session': 'Kısa oturum', 'My mistakes — observation notebook': 'Yanlışlarım — gözlem hata defteri', '{n} min · {s}': '{n} dk · {s}',
   // groups & navigation
   Workspace: 'Çalışma alanı', 'Training labs': 'Laboratuvarlar', Knowledge: 'Bilgi', Development: 'Gelişim', System: 'Sistem',
   'Command Center': 'Komuta Merkezi', 'Daily Training': 'Günlük Antrenman', 'Field Notebook': 'Saha Defteri', Journal: 'Günlük', Logs: 'Kayıtlar',

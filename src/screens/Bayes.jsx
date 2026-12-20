@@ -5,7 +5,7 @@ import { Header, go } from '../components/ui.jsx';
 import { ExerciseShell } from '../components/Shell.jsx';
 import { Tex } from '../components/Tex.jsx';
 import { ProbInput, ProbTree, SeqChart, DepCompare } from '../components/BayesViz.jsx';
-import { posterior, odds, prob, lr, scenario, frequencies, diagnose, seqCase, caseCount, verify } from '../bayes.js';
+import { posterior, odds, prob, lr, scenario, frequencies, diagnose, seqCase, caseCount, verify, combineLR } from '../bayes.js';
 
 const pct = (x, d = 0) => `${(x * 100).toFixed(d)}%`;
 const isTR = () => (getState().settings || {}).lang === 'tr';
@@ -244,8 +244,8 @@ function Correlated() {
   const [n, setN] = useState(3);
   const [dep, setDep] = useState(true);
   const pEH = 0.8, pEnH = 0.2;
-  const indep = [...Array(n)].reduce((p) => posterior(p, pEH, pEnH), prior);
-  const once = posterior(prior, pEH, pEnH);
+  const indep = combineLR(prior, lr(pEH, pEnH), n, false);
+  const once = combineLR(prior, lr(pEH, pEnH), n, true);
   return (
     <div>
       <p data-notr>{isTR() ? `${n} tanık şüphelinin istasyonda olduğunu söylüyor. Her ifadenin tek başına LR'si ${lr(pEH, pEnH)} (%80'e karşı %20). Ama ifade vermeden önce birbirleriyle konuştular mı?` : `${n} witnesses each say the suspect was at the station. Each statement alone has LR ${lr(pEH, pEnH)} (80% vs 20%). But did they speak to each other before giving statements?`}</p>

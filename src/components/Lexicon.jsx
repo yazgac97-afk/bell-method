@@ -328,13 +328,43 @@ export default function Lexicon() {
     if (!moved) setOpen(true);
   };
 
+  // the floating button must never sit on a control: when it would cover one (e.g. "Save entry" above
+  // the phone's bottom bar) it moves to the other side, and steps aside completely if both sides are taken
+  const fabRef = useRef(null);
+  const [dodge, setDodge] = useState('');
+  useEffect(() => {
+    if (open) return;
+    let raf = 0;
+    const covered = (r) => [...document.querySelectorAll('button, a[href], input, textarea, select, [role="button"]')].some((el) => {
+      if (el === fabRef.current || el.closest('.lx-fab, .sg-bottom, .sg-tabbar') || !el.offsetParent) return false;
+      const b = el.getBoundingClientRect();
+      return b.width > 0 && b.right > r.left + 4 && b.left < r.right - 4 && b.bottom > r.top + 4 && b.top < r.bottom - 4;
+    });
+    const check = () => {
+      raf = 0;
+      const f = fabRef.current; if (!f) return;
+      const prev = f.className; f.className = 'lx-fab';
+      const r = f.getBoundingClientRect();
+      f.className = prev;
+      if (!covered(r)) { setDodge(''); return; }
+      const w = r.width, l = { left: 16, right: 16 + w, top: r.top, bottom: r.bottom };
+      setDodge(pos || covered(l) ? 'lx-away' : 'lx-left');
+    };
+    const later = () => { if (!raf) raf = requestAnimationFrame(check); };
+    later();
+    const mo = new MutationObserver(later);
+    mo.observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('scroll', later, { passive: true }); window.addEventListener('resize', later); window.addEventListener('hashchange', later);
+    return () => { mo.disconnect(); cancelAnimationFrame(raf); window.removeEventListener('scroll', later); window.removeEventListener('resize', later); window.removeEventListener('hashchange', later); };
+  }, [open, pos]);
   const fabStyle = pos ? { left: pos.x + 'px', top: pos.y + 'px', right: 'auto', bottom: 'auto' } : {};
 
   return (
     <>
       {!open && (
         <button
-          class="lx-fab"
+          ref={fabRef}
+          class={`lx-fab ${dodge}`}
           style={fabStyle}
           aria-label="Aa → Open translator"
           onMouseDown={onDown}

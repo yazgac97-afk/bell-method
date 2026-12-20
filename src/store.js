@@ -110,6 +110,16 @@ export function fmtDate(iso) {
   return d.toLocaleDateString(tr ? 'tr-TR' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 }
 
+// a calendar date with its year, in the app language: "26 Ara 2026 Cmt" / "Sat 26 Dec 2026"
+export function fmtDateLong(iso) {
+  if (!iso) return '—';
+  const d = new Date(String(iso).slice(0, 10) + 'T12:00:00');
+  if (isNaN(d)) return String(iso);
+  const tr = state && state.settings && state.settings.lang === 'tr';
+  return d.toLocaleDateString(tr ? 'tr-TR' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+}
+export const uiLocale = () => (state && state.settings && state.settings.lang === 'tr' ? 'tr-TR' : 'en-GB');
+
 export function dayKey(week, n) {
   return `w${week}d${n}`;
 }

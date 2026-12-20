@@ -88,7 +88,7 @@ export function TopBar({ parts, lang }) {
       </button>
       <button class={`sg-tb ${fav ? 'on' : ''}`} onClick={() => toggleFav(favPath)} title={fav ? 'Remove from favourites' : 'Add to favourites'} aria-pressed={fav} aria-label="Favourite"><Icon name={fav ? 'starOn' : 'star'} size={20} /></button>
       <button class="sg-tb sg-hide-s" onClick={() => document.body.classList.toggle('focus-mode')} title="Focus mode (F)" aria-label="Focus mode"><Icon name="focus" size={20} /></button>
-      <button class="sg-tb sg-lang" data-notr onClick={() => update((s) => { s.settings.lang = lang === 'tr' ? 'en' : 'tr'; })} title={lang === 'tr' ? 'Switch to English' : 'Türkçe’ye geç'} aria-label="Language">{lang === 'tr' ? 'TR' : 'EN'}</button>
+      <button class="sg-tb sg-lang" data-notr onClick={() => update((s) => { s.settings.lang = lang === 'tr' ? 'en' : 'tr'; })} title={lang === 'tr' ? 'Switch to English' : 'Türkçe’ye geç'} aria-label={lang === 'tr' ? 'Dil' : 'Language'}>{lang === 'tr' ? 'TR' : 'EN'}</button>
     </header>
   );
 }

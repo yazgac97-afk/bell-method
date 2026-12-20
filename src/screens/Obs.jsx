@@ -12,9 +12,11 @@ import { tx, rng, levelParams, COLORS } from '../obs/core.js';
 import { SCENE_KINDS, SCENE_NAMES, rectsOf } from '../obs/scene.js';
 import { TABLE_KINDS, TABLE_NAMES } from '../obs/tables.js';
 import { check, parseNum } from '../obs/score.js';
+import { fmtN } from '../obs/numfmt.js';
+import { missOf } from '../obs/explain.js';
 import {
   settingsOf, setSettings, build, startSession, getSession, saveSession, nextExercise, observeSeconds, recordResult,
-  exId, parseId, OBS_TIMES, SCENE_MODES, TABLE_MODES, CATS,
+  exId, parseId, baseId, drillExercise, OBS_TIMES, SCENE_MODES, TABLE_MODES, CATS,
 } from '../obs/session.js';
 import { ACTIONS, askProfessor, hasKey } from '../obs/ai.js';
 
@@ -41,6 +43,8 @@ function useSession() {
   return getSession();
 }
 const patch = (p) => saveSession({ ...getSession(), ...p });
+// a share as a percentage, written the way the language writes it ("%75" in Turkish)
+const P = (v) => U(`${Math.round(v * 100)}%`, `%${Math.round(v * 100)}`);
 
 export default function Obs({ a }) {
   if (a === 'run') return <Run />;
@@ -204,7 +208,7 @@ function AnswerInput({ q, lang, value, onChange, onSubmit, disabled }) {
   );
   if (q.type === 'num' || q.type === 'text') return (
     <form class="obs-num" onSubmit={(e) => { e.preventDefault(); onSubmit(); }}>
-      <input ref={ref} inputMode={q.type === 'num' ? 'decimal' : 'text'} value={value ?? ''} disabled={disabled} onInput={(e) => onChange(e.currentTarget.value)} placeholder={q.type === 'text' ? '07:45' : U('Type a number', 'Sayı yaz')} aria-label={U('Your answer', 'Cevabın')} />
+      <input ref={ref} inputMode={q.type === 'num' ? 'decimal' : 'text'} enterKeyHint="send" value={value ?? ''} disabled={disabled} onKeyDown={(e) => { if (e.key === 'Enter' && e.repeat) e.preventDefault(); }} onInput={(e) => onChange(e.currentTarget.value)} placeholder={q.type === 'text' ? '07:45' : U('Type a number', 'Sayı yaz')} aria-label={U('Your answer', 'Cevabın')} />
     </form>
   );
   if (q.type === 'order') {
@@ -233,7 +237,7 @@ export function fmtAnswer(q, v, lang) {
   if (q.type === 'tap' || q.type === 'cells') { const c = check(q, v); return `${c.detail.hits}/${c.detail.of} ${U('found', 'bulundu')}${c.detail.wrong ? ` · ${c.detail.wrong} ${U('wrong taps', 'yanlış dokunuş')}` : ''}`; }
   return String(v);
 }
-const fmtCorrect = (q, lang) => (q.type === 'mc' ? tx(q.choices.find((x) => x.key === q.answer).label, lang) : q.type === 'order' ? q.items.map((i) => tx(i.label, lang)).join(' → ') : q.type === 'tap' || q.type === 'cells' ? `${q.answer.length} ${q.answer.length === 1 ? U('change', 'değişiklik') : U('changes', 'değişiklik')}` : String(q.answer));
+const fmtCorrect = (q, lang) => (q.type === 'num' ? fmtN(q.answer, q.dp ?? 0, lang) : q.type === 'mc' ? tx(q.choices.find((x) => x.key === q.answer).label, lang) : q.type === 'order' ? q.items.map((i) => tx(i.label, lang)).join(' → ') : q.type === 'tap' || q.type === 'cells' ? `${q.answer.length} ${q.answer.length === 1 ? U('change', 'değişiklik') : U('changes', 'değişiklik')}` : String(q.answer));
 
 // ------------------------------------------------------------------ timer
 function Countdown({ end, onDone, paused, left }) {
@@ -276,7 +280,18 @@ function Run() {
   const [focus, setFocus] = useState(null);
   const [focusCell, setFocusCell] = useState(null);
   const matRef = useRef(null);
+  const lastSubmit = useRef({ t: 0 });
+  // exercise keys come before the app's global shortcuts (digits there switch screens)
+  const keyRef = useRef(null);
+  useEffect(() => { const k = (e) => keyRef.current && keyRef.current(e); window.addEventListener('keydown', k, true); return () => window.removeEventListener('keydown', k, true); }, []);
   useEffect(() => { if (!sess) go('/obs'); }, [sess]);
+  // on a narrow screen the answer cell may sit off to the right: bring the first missed answer into view
+  useEffect(() => {
+    if (!sess || sess.phase !== 'solution' || sess.ex.fam !== 'table') return;
+    const m = build(sess.ex);
+    const x = m.questions.find((q) => !check(q, sess.answers[q.id]).ok && (q.cells || []).length);
+    if (x) setFocusCell({ cell: x.cells[x.cells.length - 1], nonce: Date.now() });
+  }, [sess && sess.phase, sess && exId(sess.ex)]);
   // move from 'start' into the first phase (the observation clock starts only once the material is on screen)
   useEffect(() => {
     if (!sess || sess.phase !== 'start') return;
@@ -301,33 +316,72 @@ function Run() {
     const dis = ex.mode !== 'direct' && ex.mode !== 'missing' && (st.distract === 'on' || (st.distract === 'auto' && lp.distract));
     patch({ phase: dis ? 'distract' : 'answer', obsUsed: used, qi: 0, qStart: Date.now(), obsEnd: null, ansEnd: !dis && st.recall ? Date.now() + st.recall * 1000 : null });
   };
-  const setAns = (v) => patch({ answers: { ...sess.answers, [q.id]: v } });
+  const setAns = (v) => { const flags = { ...(sess.flags || {}) }; delete flags[q.id]; patch({ answers: { ...sess.answers, [q.id]: v }, flags }); };
+  const flagOpen = (flag, from = 0) => { const cur = getSession(); const flags = { ...(cur.flags || {}) }; qs.slice(from).forEach((x) => { const a = cur.answers[x.id]; if (a == null || a === '') flags[x.id] = flags[x.id] || flag; }); return flags; };
   const stamp = () => ({ ...sess.times, [q.id]: (sess.times[q.id] || 0) + (Date.now() - (sess.qStart || Date.now())) });
   const finish = () => {
     const cur = getSession();
+    if (cur.phase !== 'answer' || cur.rec) return;
     const rec = recordResult(cur, model);
+    const results = [...(cur.results || []), { id: exId(cur.ex), score: rec.score, ok: rec.ok, n: rec.n, att: rec.att }];
+    patch({ results });
     if (st.cont === 'batch') {
       const log = [...(cur.log || []), { id: exId(cur.ex), answers: cur.answers, score: rec.score }];
-      toast(`${Math.round(rec.score * 100)}% · ${U('saved for the end-of-session review', 'oturum sonu incelemesine kaydedildi')}`);
+      toast(`${P(rec.score)} · ${U('saved for the end-of-session review', 'oturum sonu incelemesine kaydedildi')}`);
       advance({ log });
     } else patch({ phase: 'solution', rec, times: cur.times, focusQ: null });
   };
-  const submitQ = () => {
+  // one press = one answer: a second submit within 300 ms (double tap, key repeat, an Enter that lands
+  // in the next question's box) is ignored
+  const submitQ = (flag) => {
+    if (Date.now() - lastSubmit.current.t < 300) return;
+    lastSubmit.current = { t: Date.now() };
+    const a = sess.answers[q.id];
+    if (typeof flag === 'string') patch({ flags: { ...(sess.flags || {}), [q.id]: flag }, answers: { ...sess.answers, [q.id]: null } });
+    else if ((a == null || a === '') && !(sess.flags || {})[q.id]) patch({ flags: { ...(sess.flags || {}), [q.id]: 'skipped' } });
     const times = stamp();
     if (each && !sess.checked[q.id]) { patch({ times, checked: { ...sess.checked, [q.id]: true }, qStart: Date.now() }); return; }
     if (qi + 1 < qs.length) patch({ times, qi: qi + 1, qStart: Date.now() });
     else { patch({ times }); finish(); }
   };
   const advance = (extra = {}) => {
-    const cur = getSession();
-    let nx;
+    const cur = { ...getSession(), ...extra };
+    const c = cur.cfg || {};
     const queue = cur.queue ? [...cur.queue] : null;
-    if (queue) { if (!queue.length) { saveSession({ ...cur, ...extra, phase: 'done' }); return; } nx = parseId(queue.shift()); }
-    else nx = nextExercise(cur.cfg);
+    const timeUp = c.minutes && Date.now() - cur.started >= c.minutes * 60000;
+    let nx = null;
+    if (!timeUp) {
+      if (c.drill) nx = cur.drillLeft > 0 ? drillExercise(parseId(c.drill.from), c.drill.tpl) : null;
+      else if (queue) nx = queue.length ? parseId(queue.shift()) : null;
+      else nx = nextExercise(c);
+    }
     setFocus(null); setFocusCell(null);
-    saveSession({ ...cur, ...extra, queue, ex: nx, phase: 'start', answers: {}, checked: {}, times: {}, qi: 0, rec: null, n: (cur.n || 1) + 1, obsUsed: 0, paused: false });
+    if (!nx) { saveSession({ ...cur, queue, phase: c.review ? 'done' : 'summary' }); return; }
+    saveSession({ ...cur, queue, ex: nx, phase: 'start', answers: {}, flags: {}, checked: {}, times: {}, qi: 0, rec: null, n: (cur.n || 1) + 1, obsUsed: 0, paused: false, drillLeft: c.drill ? cur.drillLeft - 1 : null });
   };
-  const repeat = () => { setFocus(null); patch({ phase: 'start', answers: {}, checked: {}, times: {}, qi: 0, rec: null, paused: false }); };
+  const repeat = () => { setFocus(null); patch({ phase: 'start', answers: {}, flags: {}, checked: {}, times: {}, qi: 0, rec: null, paused: false }); };
+  // a short side session (same skill, or the same table again); its summary leads back here
+  const sub = (cfg) => {
+    const { parent, ...here } = getSession();
+    if (!startSession(cfg)) { toast(U('No new exercise with this skill could be built at this level.', 'Bu seviyede bu beceriyle yeni alıştırma kurulamadı.')); return; }
+    patch({ parent: here });
+    setFocus(null); setFocusCell(null);
+  };
+  const drill = (x) => sub({ drill: { from: exId(ex), tpl: x.tpl, n: 3 } });
+  const replay = (x) => sub({ replay: `${baseId(exId(ex))}:${x.tpl}` });
+  const back = () => { const p = getSession().parent; setFocus(null); setFocusCell(null); saveSession(p); };
+  keyRef.current = (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('.pal-bg, [role="dialog"]')) return;
+    const tg = e.target; const typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.tagName === 'SELECT' || tg.isContentEditable);
+    const cur = getSession(); if (!cur) return;
+    const stop = () => { e.preventDefault(); e.stopImmediatePropagation(); };
+    if (cur.phase === 'answer' && q && !(each && cur.checked[q.id])) {
+      if (q.type === 'mc' && !typing && /^[1-9]$/.test(e.key)) { const c = q.choices[+e.key - 1]; stop(); if (c) setAns(c.key); return; }
+      if (e.key === 'Enter' && !typing && tg && tg.tagName !== 'BUTTON' && tg.tagName !== 'A') { stop(); if (!e.repeat) submitQ(); return; }
+    } else if (cur.phase === 'answer' && each && q && cur.checked[q.id] && e.key === 'Enter' && !typing && tg && tg.tagName !== 'BUTTON') { stop(); if (!e.repeat) submitQ(); return; }
+    if (cur.phase === 'observe' && e.key === 'Enter' && !typing && tg && tg.tagName !== 'BUTTON') { stop(); if (!e.repeat) endObserve(); return; }
+    if ((cur.phase === 'answer' || cur.phase === 'observe') && /^[0-9]$/.test(e.key) && !typing) stop();
+  };
   const end = () => { if (st.cont === 'batch' && (sess.log || []).length) go('/obs/review'); else { saveSession(null); go('/obs'); } };
 
   // splitter (desktop)
@@ -361,7 +415,11 @@ function Run() {
     show.forEach((x) => {
       const n = qs.indexOf(x) + 1;
       if (sc) rectsOf(sc, x.evidence || []).forEach((r) => highlights.push({ ...r, kind: sess.focusQ ? 'focus' : res[x.id].ok ? 'ok' : 'miss', n }));
-      else (x.cells || []).forEach((c) => cellHl.push({ cell: c, kind: sess.focusQ ? 'focus' : res[x.id].ok ? 'ok' : 'miss' }));
+      else {
+        (x.cells || []).forEach((c) => cellHl.push({ cell: c, kind: sess.focusQ ? 'focus' : res[x.id].ok ? 'ok' : 'miss' }));
+        const m = !res[x.id].ok && missOf(model, x, sess.answers[x.id]);
+        if (m) m.near.forEach((c) => { if (!(x.cells || []).some((d) => d[0] === c[0] && d[1] === c[1])) cellHl.push({ cell: c, kind: 'near' }); });
+      }
     });
     if (ex.fam === 'table' && ex.mode === 'change' && view === 'B') {
       const want = new Set(qs[0].answer);
@@ -386,7 +444,7 @@ function Run() {
         <button class="icon-btn" onClick={() => go('/obs')} aria-label={U('Back to the Observation Lab', 'Gözlem Laboratuvarı\'na dön')}><Icon name="back" size={18} /></button>
         <div class="obs-top-t"><b>{kindName(ex, lang)}</b><small>{`${nm(MODE_N[ex.mode])} · ${U('level', 'seviye')} ${ex.level} · #${sess.n || 1}${sess.queue ? ` · ${U('revision', 'tekrar')}` : ''}`}</small></div>
         {phase === 'observe' && sess.obsEnd && <Countdown end={sess.obsEnd} paused={sess.paused} left={sess.left} onDone={endObserve} />}
-        {phase === 'answer' && sess.ansEnd && <Countdown end={sess.ansEnd} onDone={() => { patch({ times: stamp() }); finish(); }} />}
+        {phase === 'answer' && sess.ansEnd && <Countdown end={sess.ansEnd} onDone={() => { patch({ times: stamp(), flags: flagOpen('timeout', qi) }); finish(); }} />}
         <button class="btn ghost sm obs-panel-tg" onClick={() => setPanelOpen(!panelOpen)} aria-pressed={!panelOpen}>{panelOpen ? U('Hide panel', 'Paneli gizle') : U('Show panel', 'Paneli göster')}</button>
         <button class="btn ghost sm" onClick={end}>{U('End session', 'Oturumu bitir')}</button>
       </div>
@@ -421,17 +479,19 @@ function Run() {
               <div class="obs-ph">
                 <div class="obs-qhead"><span>{`${U('Question', 'Soru')} ${qi + 1}/${qs.length}`}</span><span class="obs-dots">{qs.map((x, i) => <i class={i === qi ? 'cur' : sess.answers[x.id] != null ? 'done' : ''} />)}</span></div>
                 <p class="obs-q">{tx(q.q, lang)}</p>
-                <AnswerInput q={q} lang={lang} value={sess.answers[q.id]} onChange={setAns} onSubmit={submitQ} disabled={each && sess.checked[q.id]} />
+                <AnswerInput q={q} lang={lang} value={sess.answers[q.id]} onChange={setAns} onSubmit={() => submitQ()} disabled={each && sess.checked[q.id]} />
                 {each && sess.checked[q.id] && (() => { const c = check(q, sess.answers[q.id]); return (
-                  <div class={`obs-fb ${c.ok ? 'ok' : 'bad'}`}><b>{c.ok ? U('Correct', 'Doğru') : U('Not quite', 'Tam değil')}</b> — {U('answer', 'cevap')}: {fmtCorrect(q, lang)}<p>{capF(tx(q.explain, lang))}</p></div>
+                  <div class={`obs-fb ${c.ok ? 'ok' : 'bad'}`}><b>{c.ok ? U('Correct', 'Doğru') : U('Not quite', 'Tam değil')}</b> — {U('answer', 'cevap')}: {fmtCorrect(q, lang)}<p>{capF(tx((!c.ok && (missOf(model, q, sess.answers[q.id]) || {}).text) || q.explain, lang))}</p></div>
                 ); })()}
                 <div class="obs-row">
                   {!exam && qi > 0 && !each && <button class="btn ghost" onClick={() => patch({ times: stamp(), qi: qi - 1, qStart: Date.now() })}>{U('Previous', 'Önceki')}</button>}
-                  <button class="btn primary" onClick={submitQ}>{each && !sess.checked[q.id] ? U('Check', 'Kontrol et') : qi + 1 < qs.length ? U('Next question', 'Sonraki soru') : U('Finish and show the answers', 'Bitir ve cevapları göster')}</button>
+                  {!(each && sess.checked[q.id]) && <button class="btn ghost" onClick={() => submitQ('unknown')}>{U("I don't know", 'Bilmiyorum')}</button>}
+                  <button class="btn primary" onClick={() => submitQ()}>{each && !sess.checked[q.id] ? U('Check', 'Kontrol et') : qi + 1 < qs.length ? U('Next question', 'Sonraki soru') : U('Finish and show the answers', 'Bitir ve cevapları göster')}</button>
                 </div>
               </div>
             )}
-            {phase === 'solution' && <Solution ex={ex} model={model} sess={sess} lang={lang} st={st} onWhere={showWhere} onFull={backToFull} onNext={() => advance()} onRepeat={repeat} />}
+            {phase === 'solution' && <Solution ex={ex} model={model} sess={sess} lang={lang} st={st} onWhere={showWhere} onFull={backToFull} onNext={() => advance()} onRepeat={repeat} onDrill={drill} onReplay={replay} />}
+            {phase === 'summary' && <Summary sess={sess} lang={lang} onBack={sess.parent ? back : null} onEnd={() => { saveSession(null); go('/obs'); }} />}
             {phase === 'done' && <div class="obs-ph"><button class="btn primary" onClick={() => { saveSession(null); go('/obs/mistakes'); }}>{U('Back to the mistake notebook', 'Hata defterine dön')}</button></div>}
           </aside>
         )}
@@ -442,7 +502,7 @@ function Run() {
 }
 
 // ------------------------------------------------------------------ answer review
-function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat, embedded = false }) {
+function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat, onDrill, onReplay, embedded = false }) {
   const qs = model.questions;
   const rec = sess.rec;
   const [left, setLeft] = useState(st.cont === 'auto' && !embedded ? st.autoDelay : null);
@@ -455,6 +515,9 @@ function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat
   }, [left, paused]);
   const res = qs.map((q) => check(q, sess.answers[q.id]));
   const score = res.reduce((a, b) => a + b.score, 0) / Math.max(1, qs.length);
+  const flags = sess.flags || {};
+  const miss = qs.map((q, i) => (res[i].ok ? null : missOf(model, q, sess.answers[q.id])));
+  const STATE = { unknown: U("you said you didn't know", 'bilmiyorum dedin'), skipped: U('skipped', 'boş geçildi'), timeout: U('time ran out', 'süre doldu'), blank: U('no answer', 'cevap yok') };
   const [ai, setAi] = useState({});
   const ask = async (q, action) => {
     setPaused(true);
@@ -465,9 +528,9 @@ function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat
     } catch (e) { setAi((x) => ({ ...x, [q.id]: { err: e.message === 'no-key' ? U('Add a Claude API key in Settings to use the AI professor.', 'AI hocayı kullanmak için Ayarlar\'dan Claude API anahtarı ekle.') : e.message } })); }
   };
   return (
-    <div class="obs-sol" onPointerDown={() => left != null && setPaused(true)}>
+    <div class="obs-sol" onPointerDown={() => left != null && setPaused(true)} onFocusCapture={() => left != null && setPaused(true)}>
       <div class="obs-sol-h">
-        <div class={`obs-score ${score >= 0.85 ? 'ok' : score < 0.5 ? 'bad' : ''}`}><b>{Math.round(score * 100)}%</b><small>{`${res.filter((r) => r.ok).length}/${qs.length} ${U('correct', 'doğru')}`}</small></div>
+        <div class={`obs-score ${score >= 0.85 ? 'ok' : score < 0.5 ? 'bad' : ''}`}><b>{P(score)}</b><small>{`${res.filter((r) => r.ok).length}/${qs.length} ${U('correct', 'doğru')}`}</small></div>
         <div class="obs-sol-meta small muted">
           {rec && rec.first === false && <span>{U('Seen before — counted separately from first attempts.', 'Daha önce görüldü — ilk denemelerden ayrı sayılır.')}</span>}
           {sess.obsUsed ? <span>{`${U('Observed for', 'Gözlem süresi')} ${sess.obsUsed} s`}</span> : null}
@@ -488,12 +551,14 @@ function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat
       <ol class="obs-sol-list">
         {qs.map((q, i) => (
           <li class={res[i].ok ? 'ok' : 'bad'}>
-            <div class="obs-sol-q"><span class="obs-k">{i + 1}</span><span>{tx(q.q, lang)}</span><span class={`obs-badge ${res[i].ok ? 'ok' : 'bad'}`}>{res[i].ok ? '✓' : res[i].score > 0 ? `${Math.round(res[i].score * 100)}%` : '✗'}</span></div>
-            <div class="obs-sol-a"><span>{U('Your answer', 'Cevabın')}: <b>{fmtAnswer(q, sess.answers[q.id], lang)}</b></span><span>{U('Correct', 'Doğrusu')}: <b>{fmtCorrect(q, lang)}</b></span></div>
-            <p class="obs-sol-e">{capF(tx(q.explain, lang))}</p>
+            <div class="obs-sol-q"><span class="obs-k">{i + 1}</span><span>{tx(q.q, lang)}</span><span class={`obs-badge ${res[i].ok ? 'ok' : 'bad'}`}>{res[i].ok ? '✓' : res[i].score > 0 ? `${P(res[i].score)}` : '✗'}</span></div>
+            <div class="obs-sol-a"><span>{U('Your answer', 'Cevabın')}: <b>{STATE[flags[q.id]] && (sess.answers[q.id] == null || sess.answers[q.id] === '') ? `— ${STATE[flags[q.id]]}` : fmtAnswer(q, sess.answers[q.id], lang)}</b></span><span>{U('Correct', 'Doğrusu')}: <b>{fmtCorrect(q, lang)}</b></span></div>
+            <p class="obs-sol-e">{capF(tx(miss[i] ? miss[i].text : q.explain, lang))}</p>
             {q.type === 'tap' && q.changes && <ul class="obs-chg">{q.changes.filter((c) => !c.d.en.startsWith('(')).map((c) => <li class={(sess.answers[q.id] || []).includes(c.id) ? 'hit' : 'miss'}>{tx(c.d, lang)}</li>)}</ul>}
             <div class="obs-row">
               {((q.evidence || []).length || (q.cells || []).length) ? <button class="btn ghost sm" onClick={() => onWhere(q)}><Icon name="target" size={15} /> {U('Show me where', 'Nerede olduğunu göster')}</button> : null}
+              {!embedded && !res[i].ok && onDrill && q.tpl && !(sess.cfg && sess.cfg.drill) && <button class="btn ghost sm" onClick={() => onDrill(q)}><Icon name="refresh" size={15} /> {U('Practise the same skill', 'Aynı beceriyi çalış')}</button>}
+              {!embedded && !res[i].ok && onReplay && q.tpl && !(sess.cfg && (sess.cfg.replay || sess.cfg.drill)) && <button class="btn ghost sm" onClick={() => onReplay(q)}><Icon name="eye" size={15} /> {U('Review the first question', 'İlk soruyu incele')}</button>}
               {hasKey() && <select class="obs-ai" value="" onChange={(e) => { const v = e.currentTarget.value; e.currentTarget.value = ''; v && ask(q, v); }} aria-label={U('Ask the AI professor', 'AI hocaya sor')}>
                 <option value="">{U('Ask the AI professor…', 'AI hocaya sor…')}</option>
                 {ACTIONS.map(([k, en, trs]) => <option value={k}>{U(en, trs)}</option>)}
@@ -503,6 +568,35 @@ function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat
           </li>
         ))}
       </ol>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------------ end of a timed session, a drill or a replay
+function Summary({ sess, lang, onBack, onEnd }) {
+  const r = sess.results || [];
+  const by = (att) => r.filter((x) => x.att === att);
+  const sum = (xs) => xs.reduce((a, x) => ({ ok: a.ok + x.ok, n: a.n + x.n }), { ok: 0, n: 0 });
+  const all = sum(r);
+  const c = sess.cfg || {};
+  const title = c.drill ? U('Same skill — done', 'Aynı beceri — bitti') : c.replay ? U('Review — done', 'İnceleme — bitti') : c.minutes ? U(`${c.minutes}-minute session — done`, `${c.minutes} dakikalık oturum — bitti`) : U('Session — done', 'Oturum — bitti');
+  const NAMES = { first: U('First attempts', 'İlk denemeler'), replay: U('Exact replays', 'Aynı soruyu tekrar'), transfer: U('New questions, same skill', 'Aynı beceride yeni sorular'), review: U('Mistake revision', 'Hata tekrarı') };
+  const mins = Math.max(1, Math.round((Date.now() - (sess.started || Date.now())) / 60000));
+  const head = useRef(null);
+  useEffect(() => { head.current && head.current.focus({ preventScroll: true }); }, []);
+  return (
+    <div class="obs-ph obs-summary">
+      <h2 tabIndex={-1} ref={head}>{title}</h2>
+      <p class="obs-q">{`${all.ok}/${all.n} ${U('correct', 'doğru')} · ${r.length} ${U(r.length === 1 ? 'exercise' : 'exercises', 'alıştırma')} · ${mins} ${U('min', 'dk')}`}</p>
+      <ul class="obs-sumlist">
+        {['first', 'replay', 'transfer', 'review'].filter((k) => by(k).length).map((k) => { const x = sum(by(k)); return <li><span>{NAMES[k]}</span><b>{`${x.ok}/${x.n}`}</b></li>; })}
+      </ul>
+      <p class="small muted">{U('First attempts, exact replays and new questions are counted separately; only first attempts move your level.', 'İlk denemeler, aynı sorunun tekrarı ve yeni sorular ayrı sayılır; seviyeni yalnızca ilk denemeler değiştirir.')}</p>
+      <div class="obs-row">
+        {onBack && <button class="btn primary" onClick={onBack}><Icon name="back" size={16} /> {U('Back to the session', 'Oturuma dön')}</button>}
+        <button class={`btn ${onBack ? 'ghost' : 'primary'}`} onClick={onEnd}>{U('Finish', 'Bitir')}</button>
+        <button class="btn ghost" onClick={() => { saveSession(null); go('/obs/mistakes'); }}>{U('My mistakes', 'Yanlışlarım')}</button>
+      </div>
     </div>
   );
 }
@@ -530,8 +624,8 @@ function SessionReview() {
     <div class="screen obs-run" data-notr>
       <div class="obs-top">
         <button class="icon-btn" onClick={() => { saveSession(null); go('/obs'); }} aria-label={U('Close', 'Kapat')}><Icon name="x" size={18} /></button>
-        <div class="obs-top-t"><b>{U('Session review', 'Oturum incelemesi')}</b><small>{`${log.length} ${U('exercises', 'alıştırma')} · ${Math.round((log.reduce((a, b) => a + b.score, 0) / log.length) * 100)}%`}</small></div>
-        <div class="obs-row">{log.map((x, k) => <button class={`chip sm ${k === i ? 'on' : ''}`} onClick={() => setI(k)}>{`${k + 1} · ${Math.round(x.score * 100)}%`}</button>)}</div>
+        <div class="obs-top-t"><b>{U('Session review', 'Oturum incelemesi')}</b><small>{`${log.length} ${U('exercises', 'alıştırma')} · ${P((log.reduce((a, b) => a + b.score, 0) / log.length))}`}</small></div>
+        <div class="obs-row">{log.map((x, k) => <button class={`chip sm ${k === i ? 'on' : ''}`} onClick={() => setI(k)}>{`${k + 1} · ${P(x.score)}`}</button>)}</div>
       </div>
       <div class="obs-body">
         <div class="obs-mat"><Material ex={ex} model={model} view={view} lang={lang} highlights={highlights} cellHl={cellHl} focus={focus} focusCell={fc} stateKey={`rev:${item.id}`} /></div>
@@ -590,7 +684,7 @@ function Mistakes() {
 function Bars({ rows }) {
   return (
     <table class="obs-bars"><tbody>
-      {rows.map(([label, v, n]) => <tr><th scope="row">{label}</th><td><span class="obs-bar"><i style={{ width: `${Math.round(v * 100)}%` }} /></span></td><td class="num">{n ? `${Math.round(v * 100)}%` : '—'}</td><td class="num muted">{n}</td></tr>)}
+      {rows.map(([label, v, n]) => <tr><th scope="row">{label}</th><td><span class="obs-bar"><i style={{ width: `${P(v)}` }} /></span></td><td class="num">{n ? `${P(v)}` : '—'}</td><td class="num muted">{n}</td></tr>)}
     </tbody></table>
   );
 }
@@ -615,8 +709,8 @@ function ObsStats() {
         <>
           <div class="obs-stats-row">
             <div><b>{h.length}</b><small>{U('exercises', 'alıştırma')}</small></div>
-            <div><b>{`${Math.round(avg(first.map((x) => x.score)) * 100)}%`}</b><small>{`${U('first-time exercises', 'ilk kez görülen')} (${first.length})`}</small></div>
-            <div><b>{rep.length ? `${Math.round(avg(rep.map((x) => x.score)) * 100)}%` : '—'}</b><small>{`${U('repeated / revision', 'tekrar / revizyon')} (${rep.length})`}</small></div>
+            <div><b>{P(avg(first.map((x) => x.score)))}</b><small>{`${U('first-time exercises', 'ilk kez görülen')} (${first.length})`}</small></div>
+            <div><b>{rep.length ? P(avg(rep.map((x) => x.score))) : '—'}</b><small>{`${U('repeated / revision', 'tekrar / revizyon')} (${rep.length})`}</small></div>
             <div><b>{ms.length ? `${(avg(ms) / 1000).toFixed(1)} s` : '—'}</b><small>{U('average answer time', 'ortalama cevap süresi')}</small></div>
           </div>
           <p class="small muted">{U('Progress in observation ability is measured on first-time exercises only; repeats measure memory of that picture.', 'Gözlem becerisindeki ilerleme yalnızca ilk kez görülen alıştırmalarla ölçülür; tekrarlar o resmin hatırlanmasını ölçer.')}</p>

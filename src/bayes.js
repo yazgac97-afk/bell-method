@@ -10,6 +10,9 @@ export const odds = (p) => p / (1 - p);
 export const prob = (o) => o / (1 + o);
 export const lr = (pEH, pEnH) => pEH / pEnH;
 export function updateOdds(prior, LR) { return prob(odds(prior) * LR); }
+// n reports with the same likelihood ratio: independent ones multiply the odds n times; reports that all
+// relay one shared source carry that source's information once, however often it is repeated
+export function combineLR(prior, LR, n, shared) { return updateOdds(prior, shared ? LR : LR ** n); }
 
 // mulberry32 — deterministic rounds so a scenario can be replayed / reviewed
 export function rng(seed) {

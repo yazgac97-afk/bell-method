@@ -1,7 +1,7 @@
 // 11.0 Help: how the app is organised, daily rhythm, offline vs. internet, data, shortcuts.
 import { go, Icon } from '../components/ui.jsx';
 import { GROUPS } from '../nav11.js';
-import { getLang } from '../i18n.js';
+import { getLang, t as trText } from '../i18n.js';
 import { update } from '../store.js';
 
 export default function Help11() {
@@ -20,10 +20,10 @@ export default function Help11() {
       <h2>{T('Where things are', 'Neler nerede')}</h2>
       {GROUPS.map((g) => (
         <section class="help-g">
-          <h3 class="sg-eyebrow">{T(g.label, { Workspace: 'Çalışma alanı', 'Training labs': 'Antrenman laboratuvarları', Knowledge: 'Bilgi', Development: 'Gelişim', System: 'Sistem' }[g.label])}</h3>
+          <h3 class="sg-eyebrow">{T(g.label, { Workspace: 'Çalışma alanı', 'Training labs': 'Antrenman laboratuvarları', Knowledge: 'Bilgi', Development: 'Gelişim', System: 'Sistem' }[g.label] || trText(g.label) || g.label)}</h3>
           <ul class="help-list">
             {g.items.map((it) => (
-              <li><button class="linkish" onClick={() => go('/' + it.path)}><Icon name={it.icon} size={18} /><b>{T(it.label, TR_LABEL[it.label] || it.label)}</b></button><span>{T(it.desc, TR_DESC[it.id] || it.desc)}</span></li>
+              <li><button class="linkish" onClick={() => go('/' + it.path)}><Icon name={it.icon} size={18} /><b>{T(it.label, TR_LABEL[it.label] || trText(it.label) || it.label)}</b></button><span>{T(it.desc, TR_DESC[it.id] || trText(it.desc) || it.desc)}</span></li>
             ))}
           </ul>
         </section>

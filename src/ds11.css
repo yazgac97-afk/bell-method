@@ -499,6 +499,10 @@ html[data-ds] .toast { transform: translateX(-50%); animation-name: sg-toast-in;
 @keyframes sg-toast-in { from { opacity: 0; } to { opacity: 1; } }
 html[data-ds] body .lx-fab { width: 44px; height: 44px; border-radius: 12px; opacity: .88; }
 html[data-ds] body .lx-fab:hover, html[data-ds] body .lx-fab:focus-visible { opacity: 1; }
+/* 11.5: never on top of a control — move left, or step aside (still on the L key and in the command palette) */
+html[data-ds] body .lx-fab.lx-left { right: auto !important; left: 16px !important; }
+html[data-ds] body .lx-fab.lx-away { opacity: 0 !important; pointer-events: none; transform: translateX(72px); }
+html[data-ds] body .lx-fab.lx-away:focus-visible { opacity: 1 !important; transform: none; pointer-events: auto; }
 .chk-row { display: flex !important; align-items: center; gap: 8px; margin-top: 6px; min-height: 36px; cursor: pointer; }
 .chk-row input[type=checkbox] { width: 20px; height: 20px; flex: none; margin: 0; }
 /* video player (11.0) */
@@ -645,6 +649,12 @@ html[data-ds] .gm-start:hover { background: color-mix(in srgb, var(--accent-prim
 .td-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 4px 0 16px; }
 .td-head h1 { font: 700 clamp(24px, 3.2vw, 32px)/1.15 var(--font-ui); margin: 4px 0; letter-spacing: -0.01em; }
 .td-head p { margin: 0; }
+/* 11.5: one dominant start button, reachable without scrolling on a 390×860 phone */
+.td-start { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 16px; }
+.td-main { flex: 1 1 320px; display: flex; align-items: center; justify-content: flex-start; gap: 12px; min-height: 56px; padding: 10px 16px; text-align: left; }
+.td-main span { display: flex; flex-direction: column; min-width: 0; }
+.td-main b { font-size: 16px; } .td-main small { opacity: .85; font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.td-quick { display: flex; flex-wrap: wrap; gap: 6px; }
 .td-streak { color: var(--status-warning); font-weight: 600; }
 .td-ring { position: relative; width: 64px; height: 64px; flex: none; }
 .td-ring svg { position: absolute; inset: 0; }
@@ -851,6 +861,8 @@ html[data-ds] .gm-start:hover { background: color-mix(in srgb, var(--accent-prim
 .otb thead .otb-rn { z-index: 3; }
 .otb td.hid { background: repeating-linear-gradient(45deg, var(--background-elevated), var(--background-elevated) 6px, transparent 6px, transparent 12px); color: var(--accent-text); font-weight: 700; text-align: center; }
 .otb td.hl-ok { box-shadow: inset 0 0 0 3px #2fb36a; } .otb td.hl-miss { box-shadow: inset 0 0 0 3px #ff6b3d; background: rgba(255,107,61,.12); } .otb td.hl-focus { box-shadow: inset 0 0 0 3px #ffd166; background: rgba(255,209,102,.16); }
+/* where the wrong answer actually was: a thin dashed outline, weaker than the answer cell */
+.otb td.hl-near { outline: 1.5px dashed #ff6b3d; outline-offset: -4px; }
 .otb td.mk-hit { background: rgba(47,179,106,.18); } .otb td.mk-false { background: rgba(255,107,61,.18); }
 .otb .focus-row td, .otb td.focus-col { background: var(--background-hover); }
 .otb td.tappable { padding: 0; }
@@ -991,6 +1003,7 @@ html[data-ds][data-sg-theme^='spreader'] .otb td.neg { color: var(--sp-err); }
 html[data-ds][data-sg-theme^='spreader'] .otb td.hl-ok { box-shadow: inset 0 0 0 2px var(--sp-pos-bd); background: var(--sp-pos-bg) !important; }
 html[data-ds][data-sg-theme^='spreader'] .otb td.hl-miss { box-shadow: inset 0 0 0 2px var(--sp-err-bd); background: var(--sp-err-bg) !important; }
 html[data-ds][data-sg-theme^='spreader'] .otb td.hl-focus { box-shadow: inset 0 0 0 2px var(--sp-warn-bd); background: var(--sp-warn-bg) !important; }
+html[data-ds][data-sg-theme^='spreader'] .otb td.hl-near { outline: 1px dashed var(--sp-err-bd); outline-offset: -3px; }
 html[data-ds][data-sg-theme^='spreader'] .otb td.mk-hit { background: var(--sp-pos-bg) !important; }
 html[data-ds][data-sg-theme^='spreader'] .otb td.mk-false { background: var(--sp-err-bg) !important; }
 html[data-ds][data-sg-theme^='spreader'] .otb td.tapped { background: var(--sp-sel) !important; box-shadow: inset 0 0 0 2px var(--sp-focus); }
@@ -1027,3 +1040,16 @@ html[data-ds][data-sg-theme^='spreader'] .otb td.best.side-ask { box-shadow: ins
 html[data-ds][data-sg-theme^='spreader'] :is(.link-btn, summary) { min-height: 24px; }
 html[data-ds][data-sg-theme^='spreader'] .link-btn { display: inline-flex; align-items: center; }
 html[data-ds][data-sg-theme^='spreader'] summary { line-height: 24px; }
+
+/* end of a timed session / drill / replay */
+.obs-summary h2 { margin: 0 0 .3rem; font-size: 1.15rem; }
+.obs-summary h2:focus { outline: none; }
+.obs-sumlist { list-style: none; margin: .6rem 0; padding: 0; display: grid; gap: .25rem; }
+.obs-sumlist li { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem .6rem; border: 1px solid var(--border-default); border-radius: 6px; font-variant-numeric: tabular-nums; }
+
+/* a date field with its readout in the app language (the native picker follows the phone's locale) */
+.date-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.date-row input[type=date] { flex: 1 1 180px; }
+/* 11.5: action text on the big "continue" buttons wraps instead of being cut off ("0 vadesi gelen + en zayıf ala…") */
+.continue .c-l { min-width: 0; }
+.continue .c-t { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; line-height: 1.25; }

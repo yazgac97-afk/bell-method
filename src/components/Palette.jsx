@@ -9,6 +9,7 @@ import { keyOf, keymapOf, actionFor, ACTIONS, pretty } from '../keymap.js';
 import { THEMES, resolveTheme, themeOfId } from '../prefs11.js';
 import { ALL_PAGES, navState, labelOf, DESTS } from '../nav10.js';
 import { tr } from '../i18n.js';
+import { QUICK, startQuick } from '../screens/Today.jsx';
 
 export function nextUp() {
   const s = getState();
@@ -47,6 +48,8 @@ function actions() {
     { label: 'Bayes practice (unlimited)', run: () => go('/bayes/practice') },
     { label: 'Bayes: sequential updating case', run: () => go('/bayes/sequence') },
     { label: 'Bayes: correlated evidence', run: () => go('/bayes/correlated') },
+    ...QUICK.map((x) => ({ label: x.label, tag: 'Quick session', run: () => startQuick(x.id) })),
+    { label: 'My mistakes — observation notebook', run: () => go('/obs/mistakes') },
     { label: 'Prediction queue', run: () => go('/calib') },
     { label: 'New prediction', run: () => go('/calib/new') },
     { label: 'Calibration: Brier, reliability diagram', run: () => go('/calib/stats') },

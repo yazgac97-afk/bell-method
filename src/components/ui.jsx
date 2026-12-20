@@ -45,7 +45,7 @@ export function Header({ title, kicker, back, actions }) {
     <>
       <div class={`topbar ${mini ? 'show' : ''}`} aria-hidden={!mini}>
         {back ? (
-          <button class="icon-btn flat" aria-label="Back" onClick={() => history.back()}><Icon name="back" /></button>
+          <button class="icon-btn flat" aria-label={document.documentElement.lang === 'tr' ? 'Geri' : 'Back'} onClick={() => history.back()}><Icon name="back" /></button>
         ) : <span class="topbar-sp" />}
         <b class="topbar-t">{title}</b>
         <div class="hdr-actions">{actions}</div>

@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { useStore, update } from '../store.js';
 import { Header, Icon, go, toast, buzz } from '../components/ui.jsx';
-import { tr, getLang } from '../i18n.js';
+import { tr, getLang, isTR } from '../i18n.js';
 import { sfx, confetti } from '../components/fx.js';
 import { Player, FIG10, FRAME } from './Videos.jsx';
 import { CARD } from './Videos.jsx';
@@ -590,7 +590,7 @@ function Stats() {
             return <g><rect x={x} y={78 - h} width="14" height={Math.max(h, 1.5)} rx="3" class={d.n ? (acc >= 0.75 ? 'hi' : acc >= 0.5 ? 'mid' : 'lo') : 'none'} /><text x={x + 7} y="89" text-anchor="middle">{+d.iso.slice(8)}</text></g>;
           })}
         </svg>
-        <div class="legend small muted"><i class="hi" /> <span>75%+</span> <i class="mid" /> <span>50–74%</span> <i class="lo" /> <span>below 50%</span></div>
+        <div class="legend small muted"><i class="hi" /> <span>{isTR() ? "%75+" : "75%+"}</span> <i class="mid" /> <span>{isTR() ? "%50–74" : "50–74%"}</span> <i class="lo" /> <span>below 50%</span></div>
       </section>
       <button class="continue" data-primary onClick={() => go('/lab/review')}>
         <span class="c-l"><span class="c-k">Smart review</span><span class="c-t">{`${dueClips(s).length} due + your weakest areas`}</span></span>

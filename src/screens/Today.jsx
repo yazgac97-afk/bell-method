@@ -11,6 +11,15 @@ import { dueCards } from '../okuma.js';
 import { CARDS } from '../okuma_data.js';
 import { dueClips, nextCase, CASES, lab } from '../lab.js';
 import { duePredictions } from '../calib.js';
+import { getSession, startSession } from '../obs/session.js';
+
+// short timed Observation Lab sessions offered on Today (the same list feeds the command palette)
+export const QUICK = [
+  { id: 'ob5', label: 'Order book · 5 min', cfg: { fam: 'table', kind: 'orderbook', mode: 'recall', minutes: 5 } },
+  { id: 'fx5', label: 'FX quotes · 5 min', cfg: { fam: 'table', kind: 'fx', mode: 'recall', minutes: 5 } },
+  { id: 'sc5', label: 'Scene · 5 min', cfg: { fam: 'scene', mode: 'recall', minutes: 5 } },
+];
+export const startQuick = (id) => { const x = QUICK.find((q) => q.id === id); if (!x) return; startSession(x.cfg); go('/obs/run'); };
 
 const ICON = { painting: 'frame', people: 'person', predict: 'target', review: 'moon' };
 const WHY = {
@@ -65,6 +74,12 @@ export default function Today() {
   const nc = nextCase(s);
   const next = CORE.find((c) => !rec.core[c.key]);
   const goDrill = (c) => go(`/drill/${c.route}/${week}/${n}`);
+  // the one main action: an unfinished lab session, then the painting, then the next daily drill
+  const run = getSession();
+  const main = run && run.phase !== 'done' && run.phase !== 'summary' ? { label: 'Continue the observation session', sub: 'Your answers so far are kept', icon: 'play', act: () => go('/obs/run') }
+    : day.painting && !pRec ? { label: 'Start: painting drill', sub: '15 min · today\'s painting', icon: 'play', act: () => go(`/drill/painting/${week}/${n}`) }
+    : next ? { label: `Start: ${next.label}`, sub: `${next.mins} min · ${WHY[next.key]}`, icon: 'play', act: () => goDrill(next) }
+    : { label: 'Start: Order book · 5 min', sub: 'All daily drills are done — a short extra session', icon: 'play', act: () => startQuick('ob5') };
 
   return (
     <div class="screen td">
@@ -76,6 +91,15 @@ export default function Today() {
         </div>
         <Ring done={done} total={CORE.length} />
       </header>
+
+      <section class="td-start" aria-label="Start">
+        <button class="btn primary td-main" data-primary="true" onClick={main.act}>
+          <Icon name={main.icon} size={18} /><span><b>{main.label}</b><small>{main.sub}</small></span>
+        </button>
+        <div class="td-quick" role="group" aria-label="Quick sessions">
+          {QUICK.map((x) => <button class="btn ghost sm" onClick={() => startQuick(x.id)}><Icon name="timer" size={14} /> {x.label}</button>)}
+        </div>
+      </section>
 
       {pos.before && <p class="sg-state small">The programme starts on your start date; until then you can try Day 1. You can change the date in Settings → Training.</p>}
       {pos.behind > 0 && !pos.after && <p class="small muted td-behind"><Icon name="info" size={14} /> {`You are ${pos.behind} day${pos.behind === 1 ? '' : 's'} behind the calendar — that is fine: the programme waits for you and no day is skipped.`}</p>}
@@ -97,7 +121,7 @@ export default function Today() {
                 <span class="small muted">{`${pRec.facts.length} facts · ${(pRec.caught || []).length}/${pRec.notesTotal || 0} museum details caught`}</span>
               </div>
             ) : null}
-            <button class={`btn ${pRec ? 'ghost' : 'primary'} td-cta`} data-primary={!pRec} onClick={() => go(`/drill/painting/${week}/${n}`)}>
+            <button class="btn ghost td-cta" onClick={() => go(`/drill/painting/${week}/${n}`)}>
               <Icon name={pRec ? 'edit' : 'play'} size={16} /> {pRec ? 'Open the drill again' : 'Start the painting drill · 15 min'}
             </button>
           </div>
@@ -120,7 +144,7 @@ export default function Today() {
               );
             })}
           </div>
-          {next ? <button class="btn primary block" onClick={() => goDrill(next)}>{`Next: ${next.label}`}</button>
+          {next ? <button class="btn ghost block" onClick={() => goDrill(next)}>{`Next: ${next.label}`}</button>
             : <p class="small td-alldone"><Icon name="check" size={14} /> All four drills are done today. Well observed.</p>}
         </section>
 

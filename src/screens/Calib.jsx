@@ -1,6 +1,6 @@
 // 11 Prediction & Calibration — queue, due list, resolution workflow, Brier, Murphy decomposition, reliability diagram.
 import { useState } from 'preact/hooks';
-import { useStore, update, uid, allReads, addDays, todayISO, getState } from '../store.js';
+import { useStore, update, uid, allReads, addDays, todayISO, getState, fmtDateLong, uiLocale } from '../store.js';
 import { Header, go, toast, Icon } from '../components/ui.jsx';
 import { Tex } from '../components/Tex.jsx';
 import { exportText } from '../exportfile.js';
@@ -23,7 +23,7 @@ function Item({ p, today }) {
       <div>
         <div>{p.text}</div>
         {p.outcomeDef && <div class="small muted"><span>YES means:</span> {p.outcomeDef}</div>}
-        <div class="meta"><span>made</span> {String(p.made || '').slice(0, 10)} · <span>resolve by</span> {p.resolveBy || '—'}{p.source ? <> · <span>source:</span> {p.source}</> : ''}</div>
+        <div class="meta"><span>made</span> <time dateTime={String(p.made || '').slice(0, 10)}>{fmtDateLong(p.made)}</time> · <span>resolve by</span> <time dateTime={p.resolveBy || ''}>{fmtDateLong(p.resolveBy)}</time>{p.source ? <> · <span>source:</span> {p.source}</> : ''}</div>
         {due && <span class="sg-badge warn">{overdue(p.resolveBy, today) > 0 ? `Overdue ${overdue(p.resolveBy, today)} d` : 'Due today'}</span>}
         {!resolved && !due && p.resolveBy && <span class="sg-badge">{`In ${-overdue(p.resolveBy, today)} d`}</span>}
         {resolved && <span class={`sg-badge ${p.void ? '' : 'ok'}`}>{p.void ? 'Void' : 'Resolved'}</span>}
@@ -128,7 +128,8 @@ function NewPrediction() {
         </div>
       )}
       <label class="lbl">Resolve by</label>
-      <input type="date" aria-label="Resolve by" value={d.resolveBy} onInput={(e) => set('resolveBy', e.currentTarget.value)} />
+      <div class="date-row"><input type="date" lang={uiLocale()} aria-label="Resolve by" aria-describedby="rb-read" value={d.resolveBy} onInput={(e) => set('resolveBy', e.currentTarget.value)} />
+        <span id="rb-read" class="small muted" data-notr>{fmtDateLong(d.resolveBy)}</span></div>
       <label class="lbl">Evidence for your number</label>
       <textarea rows="2" aria-label="Evidence for your number" value={d.evidence} onInput={(e) => set('evidence', e.currentTarget.value)} />
       <label class="lbl">Alternative explanations / what would change your mind</label>

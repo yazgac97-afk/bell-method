@@ -7,6 +7,8 @@ import { Icon } from './ui.jsx';
 import { tx } from '../obs/core.js';
 
 const SIZES = [12, 14, 16, 18, 21, 24, 28, 34];
+// spoken names of the review marks (the colour alone is not the message)
+const HL_LABEL = { ok: ['correct cell', 'doğru hücre'], miss: ['the answer was here', 'doğru cevap burada'], focus: ['question cell', 'soru hücresi'], near: ['your answer was here', 'senin cevabın buradaydı'] };
 
 export default function ObsTable({ t, lang, hidden = [], highlight = [], focusCell, tapMode = false, tapped = [], onTapCell, marks = {}, learn = false, title, stateKey }) {
   const [size, setSize] = useState(() => { try { return +sessionStorage.getItem('obs-tsize') || 2; } catch (e) { return 2; } });
@@ -43,7 +45,7 @@ export default function ObsTable({ t, lang, hidden = [], highlight = [], focusCe
     document.addEventListener('fullscreenchange', on);
     return () => document.removeEventListener('fullscreenchange', on);
   }, [full]);
-  const cellText = (ri, key) => { const v = t.rows[ri][key]; if (v == null || v === '') return '—'; const out = t.fmt(ri, key); return key === 'chg' && typeof v === 'number' && v > 0 ? '+' + out : out; };
+  const cellText = (ri, key) => { const v = t.rows[ri][key]; if (v == null || v === '') return '—'; const out = t.fmt(ri, key, lang); return key === 'chg' && typeof v === 'number' && v > 0 ? '+' + out : out; };
   // trade side (blue bid / orange ask) for market tables; header gets the same class so the word carries the meaning
   const sideOf = (key) => (t.kind === 'orderbook' ? (key === 'bid' || key === 'bsz' ? 'side-bid' : key === 'ask' || key === 'asz' ? 'side-ask' : '') : t.kind === 'fx' ? (key === 'bid' ? 'side-bid' : key === 'ask' ? 'side-ask' : '') : '');
   const SYM = new Set(['pair', 'train', 'sku', 'ref', 'id', 'code']);
@@ -82,7 +84,7 @@ export default function ObsTable({ t, lang, hidden = [], highlight = [], focusCe
                   return tapMode ? (
                     <td class={cls} data-cell={k}><button class="otb-cell" aria-pressed={tp.has(k)} onClick={() => onTapCell && onTapCell(k)}>{txt}</button></td>
                   ) : (
-                    <td class={cls} data-cell={k} onMouseEnter={() => learn && setHover([ri, c.key])}>{txt}</td>
+                    <td class={cls} data-cell={k} aria-label={h ? `${txt} · ${HL_LABEL[h] ? HL_LABEL[h][lang === 'tr' ? 1 : 0] : ''}` : undefined} onMouseEnter={() => learn && setHover([ri, c.key])}>{txt}</td>
                   );
                 })}
               </tr>

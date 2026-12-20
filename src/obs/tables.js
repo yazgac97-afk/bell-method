@@ -3,6 +3,11 @@
 // generated data — each question also lists the exact cells that prove it.
 // All financial figures are simulated training data, not market data.
 import { rng, L, tx, levelParams } from './core.js';
+import { fmtN, tn } from './numfmt.js';
+
+// numbers in generated sentences follow the training language (TR 1.200 / 98,30 · EN 1,200 / 98.30)
+const E = tn('en'), T = tn('tr');
+const fE = (v, dp) => fmtN(v, dp, 'en'), fT = (v, dp) => fmtN(v, dp, 'tr');
 
 export const TABLE_KINDS = ['fx', 'orderbook', 'timetable', 'inventory', 'statement', 'ledger'];
 export const TABLE_NAMES = {
@@ -18,7 +23,7 @@ const round = (v, dp) => Math.round(v * 10 ** dp) / 10 ** dp;
 const f = (v, dp) => (dp ? Number(v).toFixed(dp) : String(Math.round(v)));
 const hm = (m) => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
 const col = (key, en, tr, type = 'text', dp = 0) => ({ key, label: L(en, tr), type, dp });
-const cellText = (t, ri, key) => { const c = t.cols.find((x) => x.key === key); const v = t.rows[ri][key]; return c.type === 'num' ? f(v, c.dp) : c.type === 'time' ? hm(v) : String(v); };
+const cellText = (t, ri, key, lang = 'en') => { const c = t.cols.find((x) => x.key === key); const v = t.rows[ri][key]; return c.type === 'num' ? fmtN(v, c.dp, lang) : c.type === 'time' ? hm(v) : v && typeof v === 'object' ? tx(v, lang) : String(v); };
 export { cellText };
 
 // ------------------------------------------------------------- generators
@@ -116,72 +121,73 @@ const num = (fam, q, answer, explain, cells, tol = 0) => ({ type: 'num', fam, q,
 const where = (t, key, pred) => { const m = t.rows.map((x, k) => (pred(x) ? [k, key] : null)).filter(Boolean); return m.length ? m : t.rows.map((_, k) => [k, key]); };
 const strC = (arr) => arr.map((s) => ({ key: String(s), label: String(s) }));
 const lbl = (t, key) => t.cols.find((c) => c.key === key).label;
-const fmt = (t, ri, key) => (t.rowDp && ['bid', 'ask'].includes(key) ? f(t.rows[ri][key], t.rows[ri].dp) : cellText(t, ri, key));
+const fmt = (t, ri, key, lang = 'en') => (t.rowDp && ['bid', 'ask'].includes(key) ? fmtN(t.rows[ri][key], t.rows[ri].dp, lang) : cellText(t, ri, key, lang));
+export const colDp = (t, ri, key) => { const c = t.cols.find((x) => x.key === key); return t.rowDp && ['bid', 'ask'].includes(key) ? t.rows[ri].dp : (c && c.dp) || 0; };
 
 function qFx(t, r, p) {
   const out = [], R = t.rows;
   const i = r.int(0, R.length - 1);
-  out.push(num('cell', L(`What was the ask (selling) quote for ${R[i].pair}?`, `${R[i].pair} için satış kotasyonu neydi?`), R[i].ask, L(`${R[i].pair} ask = ${fmt(t, i, 'ask')}.`, `${R[i].pair} satış = ${fmt(t, i, 'ask')}.`), [[i, 'ask']], 10 ** -R[i].dp / 2));
+  out.push(num('cell', L(`What was the ask (selling) quote for ${E(R[i].pair)}?`, `${T(R[i].pair)} için satış kotasyonu neydi?`), R[i].ask, L(`${E(R[i].pair)} ask = ${fmt(t, i, 'ask')}.`, `${T(R[i].pair)} satış = ${fmt(t, i, 'ask', 'tr')}.`), [[i, 'ask']], 10 ** -R[i].dp / 2));
   const mx = R.reduce((a, b, k) => (b.chg > R[a].chg ? k : a), 0), mn = R.reduce((a, b, k) => (b.chg < R[a].chg ? k : a), 0);
-  out.push(mc('max', L('Which pair rose the most?', 'En çok yükselen parite hangisiydi?'), strC(r.shuffle([R[mx].pair, ...r.sample(R.filter((_, k) => k !== mx).map((x) => x.pair), Math.min(3, R.length - 1))])), R[mx].pair, L(`${R[mx].pair}: ${f(R[mx].chg, 2)} %, the highest in the change column.`, `${R[mx].pair}: %${f(R[mx].chg, 2)}, değişim sütunundaki en yüksek değer.`), [[mx, 'chg']]));
-  out.push(mc('min', L('Which pair fell the most?', 'En çok düşen parite hangisiydi?'), strC(r.shuffle([R[mn].pair, ...r.sample(R.filter((_, k) => k !== mn).map((x) => x.pair), Math.min(3, R.length - 1))])), R[mn].pair, L(`${R[mn].pair}: ${f(R[mn].chg, 2)} %.`, `${R[mn].pair}: %${f(R[mn].chg, 2)}.`), [[mn, 'chg']]));
+  out.push(mc('max', L('Which pair rose the most?', 'En çok yükselen parite hangisiydi?'), strC(r.shuffle([R[mx].pair, ...r.sample(R.filter((_, k) => k !== mx).map((x) => x.pair), Math.min(3, R.length - 1))])), R[mx].pair, L(`${E(R[mx].pair)}: ${fE(R[mx].chg, 2)} %, the highest in the change column.`, `${T(R[mx].pair)}: %${fT(R[mx].chg, 2)}, değişim sütunundaki en yüksek değer.`), [[mx, 'chg']]));
+  out.push(mc('min', L('Which pair fell the most?', 'En çok düşen parite hangisiydi?'), strC(r.shuffle([R[mn].pair, ...r.sample(R.filter((_, k) => k !== mn).map((x) => x.pair), Math.min(3, R.length - 1))])), R[mn].pair, L(`${E(R[mn].pair)}: ${fE(R[mn].chg, 2)} %.`, `${T(R[mn].pair)}: %${fT(R[mn].chg, 2)}.`), [[mn, 'chg']]));
   const neg = R.filter((x) => x.chg < 0).length;
-  out.push(num('count', L('How many pairs had a negative change?', 'Kaç paritenin değişimi negatifti?'), neg, L(`${neg} rows have a minus sign in the change column.`, `Değişim sütununda ${neg} satırda eksi işareti var.`), where(t, 'chg', (x) => x.chg < 0)));
+  out.push(num('count', L('How many pairs had a negative change?', 'Kaç paritenin değişimi negatifti?'), neg, L(`${E(neg)} rows have a minus sign in the change column.`, `Değişim sütununda ${T(neg)} satırda eksi işareti var.`), where(t, 'chg', (x) => x.chg < 0)));
   if (p.multistep) {
     const j = r.int(0, R.length - 1), sp = round(R[j].ask - R[j].bid, R[j].dp);
-    out.push(num('calc', L(`What was the spread (ask − bid) of ${R[j].pair}?`, `${R[j].pair} makası (satış − alış) neydi?`), sp, L(`${fmt(t, j, 'ask')} − ${fmt(t, j, 'bid')} = ${f(sp, R[j].dp)}.`, `${fmt(t, j, 'ask')} − ${fmt(t, j, 'bid')} = ${f(sp, R[j].dp)}.`), [[j, 'bid'], [j, 'ask']], 10 ** -R[j].dp / 2));
+    out.push(num('calc', L(`What was the spread (ask − bid) of ${E(R[j].pair)}?`, `${T(R[j].pair)} makası (satış − alış) neydi?`), sp, L(`${fmt(t, j, 'ask')} − ${fmt(t, j, 'bid')} = ${fE(sp, R[j].dp)}.`, `${fmt(t, j, 'ask', 'tr')} − ${fmt(t, j, 'bid', 'tr')} = ${fT(sp, R[j].dp)}.`), [[j, 'bid'], [j, 'ask']], 10 ** -R[j].dp / 2));
   }
   const k2 = r.int(0, R.length - 1);
-  out.push(mc('row', L(`Which pair was listed in row ${k2 + 1}?`, `${k2 + 1}. satırda hangi parite vardı?`), strC(r.shuffle([R[k2].pair, ...r.sample(R.filter((_, k) => k !== k2).map((x) => x.pair), Math.min(3, R.length - 1))])), R[k2].pair, L(`Row ${k2 + 1}: ${R[k2].pair}.`, `${k2 + 1}. satır: ${R[k2].pair}.`), [[k2, 'pair']]));
+  out.push(mc('row', L(`Which pair was listed in row ${E(k2 + 1)}?`, `${T(k2 + 1)}. satırda hangi parite vardı?`), strC(r.shuffle([R[k2].pair, ...r.sample(R.filter((_, k) => k !== k2).map((x) => x.pair), Math.min(3, R.length - 1))])), R[k2].pair, L(`Row ${E(k2 + 1)}: ${E(R[k2].pair)}.`, `${T(k2 + 1)}. satır: ${T(R[k2].pair)}.`), [[k2, 'pair']]));
   return out;
 }
 function qBook(t, r, p) {
   const out = [], R = t.rows;
-  out.push(num('cell', L('What was the best bid price?', 'En iyi alış fiyatı neydi?'), R[0].bid, L(`Level 1 bid = ${f(R[0].bid, 2)}.`, `1. kademe alış = ${f(R[0].bid, 2)}.`), [[0, 'bid']], 0.001));
-  out.push(num('calc', L('What was the spread between the best ask and the best bid?', 'En iyi satış ile en iyi alış arasındaki makas neydi?'), round(R[0].ask - R[0].bid, 2), L(`${f(R[0].ask, 2)} − ${f(R[0].bid, 2)} = ${f(R[0].ask - R[0].bid, 2)}.`, `${f(R[0].ask, 2)} − ${f(R[0].bid, 2)} = ${f(R[0].ask - R[0].bid, 2)}.`), [[0, 'bid'], [0, 'ask']], 0.001));
+  out.push(num('cell', L('What was the best bid price?', 'En iyi alış fiyatı neydi?'), R[0].bid, L(`Level 1 bid = ${fE(R[0].bid, 2)}.`, `1. kademe alış = ${fT(R[0].bid, 2)}.`), [[0, 'bid']], 0.001));
+  out.push(num('calc', L('What was the spread between the best ask and the best bid?', 'En iyi satış ile en iyi alış arasındaki makas neydi?'), round(R[0].ask - R[0].bid, 2), L(`${fE(R[0].ask, 2)} − ${fE(R[0].bid, 2)} = ${fE(R[0].ask - R[0].bid, 2)}.`, `${fT(R[0].ask, 2)} − ${fT(R[0].bid, 2)} = ${fT(R[0].ask - R[0].bid, 2)}.`), [[0, 'bid'], [0, 'ask']], 0.001));
   const i = r.int(0, R.length - 1);
-  out.push(num('cell', L(`What size was offered at ${f(R[i].ask, 2)}?`, `${f(R[i].ask, 2)} fiyatında kaç lot satışta bekliyordu?`), R[i].asz, L(`${R[i].asz} lots at level ${i + 1}.`, `${i + 1}. kademede ${R[i].asz} lot.`), [[i, 'ask'], [i, 'asz']]));
+  out.push(num('cell', L(`What size was offered at ${fE(R[i].ask, 2)}?`, `${fT(R[i].ask, 2)} fiyatında kaç lot satışta bekliyordu?`), R[i].asz, L(`${E(R[i].asz)} lots at level ${E(i + 1)}.`, `${T(i + 1)}. kademede ${T(R[i].asz)} lot.`), [[i, 'ask'], [i, 'asz']]));
   const mx = R.reduce((a, b, k) => (b.bsz > R[a].bsz ? k : a), 0);
-  if (R.filter((x) => x.bsz === R[mx].bsz).length === 1) out.push(num('max', L('At which level was the largest bid size?', 'En büyük alış lotu hangi kademedeydi?'), mx + 1, L(`Level ${mx + 1}: ${R[mx].bsz} lots.`, `${mx + 1}. kademe: ${R[mx].bsz} lot.`), [[mx, 'bsz']]));
+  if (R.filter((x) => x.bsz === R[mx].bsz).length === 1) out.push(num('max', L('At which level was the largest bid size?', 'En büyük alış lotu hangi kademedeydi?'), mx + 1, L(`Level ${E(mx + 1)}: ${E(R[mx].bsz)} lots.`, `${T(mx + 1)}. kademe: ${T(R[mx].bsz)} lot.`), [[mx, 'bsz']]));
   if (p.multistep) {
     const k = Math.min(3, R.length);
     const s = R.slice(0, k).reduce((a, b) => a + b.bsz, 0);
-    out.push(num('calc', L(`What was the total bid size on the top ${k} levels?`, `İlk ${k} kademedeki toplam alış lotu neydi?`), s, L(`${R.slice(0, k).map((x) => x.bsz).join(' + ')} = ${s}.`, `${R.slice(0, k).map((x) => x.bsz).join(' + ')} = ${s}.`), R.slice(0, k).map((_, j) => [j, 'bsz'])));
+    out.push(num('calc', L(`What was the total bid size on the top ${E(k)} levels?`, `İlk ${T(k)} kademedeki toplam alış lotu neydi?`), s, L(`${R.slice(0, k).map((x) => E(x.bsz)).join(' + ')} = ${E(s)}.`, `${R.slice(0, k).map((x) => T(x.bsz)).join(' + ')} = ${T(s)}.`), R.slice(0, k).map((_, j) => [j, 'bsz'])));
   }
   return out;
 }
 function qTime(t, r, p) {
   const out = [], R = t.rows;
   const i = r.int(0, R.length - 1);
-  out.push(mc('cell', L(`When did ${R[i].train} depart?`, `${R[i].train} kaçta kalktı?`), strC(r.shuffle([hm(R[i].dep), hm(R[i].dep + 10), hm(R[i].dep - 15), hm(R[i].arr)].filter((v, k, a) => a.indexOf(v) === k))), hm(R[i].dep), L(`${R[i].train} departed at ${hm(R[i].dep)}.`, `${R[i].train} ${hm(R[i].dep)}'de kalktı.`), [[i, 'train'], [i, 'dep']]));
+  out.push(mc('cell', L(`When did ${E(R[i].train)} depart?`, `${T(R[i].train)} kaçta kalktı?`), strC(r.shuffle([hm(R[i].dep), hm(R[i].dep + 10), hm(R[i].dep - 15), hm(R[i].arr)].filter((v, k, a) => a.indexOf(v) === k))), hm(R[i].dep), L(`${E(R[i].train)} departed at ${hm(R[i].dep)}.`, `${T(R[i].train)} ${hm(R[i].dep)}'de kalktı.`), [[i, 'train'], [i, 'dep']]));
   const j = r.int(0, R.length - 1);
-  out.push(num('cell', L(`From which platform did ${R[j].train} leave?`, `${R[j].train} hangi perondan kalktı?`), R[j].plat, L(`Platform ${R[j].plat}.`, `${R[j].plat}. peron.`), [[j, 'plat']]));
+  out.push(num('cell', L(`From which platform did ${E(R[j].train)} leave?`, `${T(R[j].train)} hangi perondan kalktı?`), R[j].plat, L(`Platform ${E(R[j].plat)}.`, `${T(R[j].plat)}. peron.`), [[j, 'plat']]));
   const dest = R.filter((x) => R.filter((y) => y.to === x.to).length === 1);
   if (dest.length) {
     const d = r.pick(dest), di = R.indexOf(d);
-    out.push(mc('row', L(`Which train went to ${d.to}?`, `${d.to} yönüne hangi tren gitti?`), strC(r.shuffle([d.train, ...r.sample(R.filter((x) => x !== d).map((x) => x.train), Math.min(3, R.length - 1))])), d.train, L(`${d.train} → ${d.to}.`, `${d.train} → ${d.to}.`), [[di, 'train'], [di, 'to']]));
+    out.push(mc('row', L(`Which train went to ${E(d.to)}?`, `${T(d.to)} yönüne hangi tren gitti?`), strC(r.shuffle([d.train, ...r.sample(R.filter((x) => x !== d).map((x) => x.train), Math.min(3, R.length - 1))])), d.train, L(`${E(d.train)} → ${E(d.to)}.`, `${T(d.train)} → ${T(d.to)}.`), [[di, 'train'], [di, 'to']]));
   }
   const k = r.int(0, R.length - 1);
-  out.push(num('calc', L(`How many minutes did the journey of ${R[k].train} take?`, `${R[k].train} yolculuğu kaç dakika sürdü?`), R[k].arr - R[k].dep, L(`${hm(R[k].arr)} − ${hm(R[k].dep)} = ${R[k].arr - R[k].dep} min.`, `${hm(R[k].arr)} − ${hm(R[k].dep)} = ${R[k].arr - R[k].dep} dk.`), [[k, 'dep'], [k, 'arr']]));
+  out.push(num('calc', L(`How many minutes did the journey of ${E(R[k].train)} take?`, `${T(R[k].train)} yolculuğu kaç dakika sürdü?`), R[k].arr - R[k].dep, L(`${hm(R[k].arr)} − ${hm(R[k].dep)} = ${E(R[k].arr - R[k].dep)} min.`, `${hm(R[k].arr)} − ${hm(R[k].dep)} = ${T(R[k].arr - R[k].dep)} dk.`), [[k, 'dep'], [k, 'arr']]));
   const longest = R.reduce((a, b, m) => (b.arr - b.dep > R[a].arr - R[a].dep ? m : a), 0);
-  if (p.multistep) out.push(mc('max', L('Which train had the longest journey?', 'En uzun yolculuk hangi trenindi?'), strC(r.shuffle([R[longest].train, ...r.sample(R.filter((_, m) => m !== longest).map((x) => x.train), Math.min(3, R.length - 1))])), R[longest].train, L(`${R[longest].train}: ${R[longest].arr - R[longest].dep} min.`, `${R[longest].train}: ${R[longest].arr - R[longest].dep} dk.`), [[longest, 'dep'], [longest, 'arr']]));
+  if (p.multistep) out.push(mc('max', L('Which train had the longest journey?', 'En uzun yolculuk hangi trenindi?'), strC(r.shuffle([R[longest].train, ...r.sample(R.filter((_, m) => m !== longest).map((x) => x.train), Math.min(3, R.length - 1))])), R[longest].train, L(`${E(R[longest].train)}: ${E(R[longest].arr - R[longest].dep)} min.`, `${T(R[longest].train)}: ${T(R[longest].arr - R[longest].dep)} dk.`), [[longest, 'dep'], [longest, 'arr']]));
   const pl = r.int(1, Math.max(...R.map((x) => x.plat)));
   const onP = R.filter((x) => x.plat === pl).length;
-  out.push(num('count', L(`How many trains left from platform ${pl}?`, `${pl}. perondan kaç tren kalktı?`), onP, L(`${onP}.`, `${onP}.`), where(t, 'plat', (x) => x.plat === pl)));
+  out.push(num('count', L(`How many trains left from platform ${E(pl)}?`, `${T(pl)}. perondan kaç tren kalktı?`), onP, L(`${E(onP)}.`, `${T(onP)}.`), where(t, 'plat', (x) => x.plat === pl)));
   return out;
 }
 function qInv(t, r, p) {
   const out = [], R = t.rows;
   const i = r.int(0, R.length - 1);
-  out.push(num('cell', L(`How many "${R[i].item}" were in stock?`, `Stokta kaç adet "${R[i].item}" vardı?`), R[i].qty, L(`${R[i].qty}.`, `${R[i].qty}.`), [[i, 'item'], [i, 'qty']]));
+  out.push(num('cell', L(`How many "${E(R[i].item)}" were in stock?`, `Stokta kaç adet "${T(R[i].item)}" vardı?`), R[i].qty, L(`${E(R[i].qty)}.`, `${T(R[i].qty)}.`), [[i, 'item'], [i, 'qty']]));
   const mn = R.reduce((a, b, k) => (b.qty < R[a].qty ? k : a), 0);
-  if (R.filter((x) => x.qty === R[mn].qty).length === 1) out.push(mc('min', L('Which item had the lowest stock?', 'Stoğu en düşük ürün hangisiydi?'), strC(r.shuffle([R[mn].item, ...r.sample(R.filter((_, k) => k !== mn).map((x) => x.item), Math.min(3, R.length - 1))])), R[mn].item, L(`${R[mn].item}: ${R[mn].qty}.`, `${R[mn].item}: ${R[mn].qty}.`), [[mn, 'qty']]));
+  if (R.filter((x) => x.qty === R[mn].qty).length === 1) out.push(mc('min', L('Which item had the lowest stock?', 'Stoğu en düşük ürün hangisiydi?'), strC(r.shuffle([R[mn].item, ...r.sample(R.filter((_, k) => k !== mn).map((x) => x.item), Math.min(3, R.length - 1))])), R[mn].item, L(`${E(R[mn].item)}: ${E(R[mn].qty)}.`, `${T(R[mn].item)}: ${T(R[mn].qty)}.`), [[mn, 'qty']]));
   const j = r.int(0, R.length - 1);
-  out.push(mc('cell', L(`In which bin was "${R[j].item}" stored?`, `"${R[j].item}" hangi raftaydı?`), strC(r.shuffle([R[j].loc, ...r.sample([...new Set(R.map((x) => x.loc))].filter((x) => x !== R[j].loc), 3)])), R[j].loc, L(`Bin ${R[j].loc}.`, `${R[j].loc} rafı.`), [[j, 'loc']]));
+  out.push(mc('cell', L(`In which bin was "${E(R[j].item)}" stored?`, `"${T(R[j].item)}" hangi raftaydı?`), strC(r.shuffle([R[j].loc, ...r.sample([...new Set(R.map((x) => x.loc))].filter((x) => x !== R[j].loc), 3)])), R[j].loc, L(`Bin ${E(R[j].loc)}.`, `${T(R[j].loc)} rafı.`), [[j, 'loc']]));
   const k = r.int(0, R.length - 1);
-  out.push(num('calc', L(`What was the stock value of "${R[k].item}" (qty × unit price)?`, `"${R[k].item}" stok değeri neydi (adet × birim fiyat)?`), round(R[k].qty * R[k].price, 2), L(`${R[k].qty} × ${f(R[k].price, 2)} = ${f(R[k].qty * R[k].price, 2)}.`, `${R[k].qty} × ${f(R[k].price, 2)} = ${f(R[k].qty * R[k].price, 2)}.`), [[k, 'qty'], [k, 'price']], 0.01));
+  out.push(num('calc', L(`What was the stock value of "${E(R[k].item)}" (qty × unit price)?`, `"${T(R[k].item)}" stok değeri neydi (adet × birim fiyat)?`), round(R[k].qty * R[k].price, 2), L(`${E(R[k].qty)} × ${fE(R[k].price, 2)} = ${fE(R[k].qty * R[k].price, 2)}.`, `${T(R[k].qty)} × ${fT(R[k].price, 2)} = ${fT(R[k].qty * R[k].price, 2)}.`), [[k, 'qty'], [k, 'price']], 0.01));
   const z = R.filter((x) => x.qty === 0).length;
-  if (p.level >= 6) out.push(num('count', L('How many items had more than 300 in stock?', 'Kaç üründe stok 300\'den fazlaydı?'), R.filter((x) => x.qty > 300).length, L(`${R.filter((x) => x.qty > 300).length}.`, `${R.filter((x) => x.qty > 300).length}.`), where(t, 'qty', (x) => x.qty > 300)));
+  if (p.level >= 6) out.push(num('count', L('How many items had more than 300 in stock?', 'Kaç üründe stok 300\'den fazlaydı?'), R.filter((x) => x.qty > 300).length, L(`${E(R.filter((x) => x.qty > 300).length)}.`, `${T(R.filter((x) => x.qty > 300).length)}.`), where(t, 'qty', (x) => x.qty > 300)));
   void z;
   return out;
 }
@@ -190,14 +196,14 @@ function qStat(t, r, p) {
   const row = (id) => R.findIndex((x) => x.id === id);
   const ri = row('rev');
   const best = qk.reduce((a, b) => (R[ri][b] > R[ri][a] ? b : a), qk[0]);
-  out.push(mc('max', L('In which quarter was revenue highest?', 'Hasılat hangi çeyrekte en yüksekti?'), qk.map((k, i) => ({ key: k, label: L(`Q${i + 1}`, `${i + 1}. Çeyrek`) })), best, L(`Q${qk.indexOf(best) + 1}: ${R[ri][best]}.`, `${qk.indexOf(best) + 1}. Çeyrek: ${R[ri][best]}.`), [[ri, best]]));
+  out.push(mc('max', L('In which quarter was revenue highest?', 'Hasılat hangi çeyrekte en yüksekti?'), qk.map((k, i) => ({ key: k, label: L(`Q${E(i + 1)}`, `${T(i + 1)}. Çeyrek`) })), best, L(`Q${E(qk.indexOf(best) + 1)}: ${E(R[ri][best])}.`, `${T(qk.indexOf(best) + 1)}. Çeyrek: ${T(R[ri][best])}.`), [[ri, best]]));
   const q = r.pick(qk), li = r.pick(['gp', 'ebit', 'net', 'opex']), lr = row(li);
-  out.push(num('cell', L(`What was ${tx(R[lr].line, 'en').toLowerCase()} in Q${qk.indexOf(q) + 1}?`, `${qk.indexOf(q) + 1}. çeyrekte ${tx(R[lr].line, 'tr').toLowerCase()} neydi?`), R[lr][q], L(`${R[lr][q]} thousand TL.`, `${R[lr][q]} bin TL.`), [[lr, q]]));
+  out.push(num('cell', L(`What was ${tx(R[lr].line, 'en').toLowerCase()} in Q${E(qk.indexOf(q) + 1)}?`, `${T(qk.indexOf(q) + 1)}. çeyrekte ${tx(R[lr].line, 'tr').toLowerCase()} neydi?`), R[lr][q], L(`${E(R[lr][q])} thousand TL.`, `${T(R[lr][q])} bin TL.`), [[lr, q]]));
   const a = qk[0], b = qk[qk.length - 1], nr = row('net');
-  out.push(num('calc', L(`By how much did net profit change from Q1 to Q${qk.length}?`, `Net kâr 1. çeyrekten ${qk.length}. çeyreğe ne kadar değişti?`), R[nr][b] - R[nr][a], L(`${R[nr][b]} − ${R[nr][a]} = ${R[nr][b] - R[nr][a]}.`, `${R[nr][b]} − ${R[nr][a]} = ${R[nr][b] - R[nr][a]}.`), [[nr, a], [nr, b]]));
+  out.push(num('calc', L(`By how much did net profit change from Q1 to Q${E(qk.length)}?`, `Net kâr 1. çeyrekten ${T(qk.length)}. çeyreğe ne kadar değişti?`), R[nr][b] - R[nr][a], L(`${E(R[nr][b])} − ${E(R[nr][a])} = ${E(R[nr][b] - R[nr][a])}.`, `${T(R[nr][b])} − ${T(R[nr][a])} = ${T(R[nr][b] - R[nr][a])}.`), [[nr, a], [nr, b]]));
   if (p.multistep) {
     const qq = r.pick(qk), gm = round((R[row('gp')][qq] / R[ri][qq]) * 100, 1);
-    out.push(num('calc', L(`What was the gross margin in Q${qk.indexOf(qq) + 1} (gross profit ÷ revenue, %, one decimal)?`, `${qk.indexOf(qq) + 1}. çeyrekte brüt marj neydi (brüt kâr ÷ hasılat, %, bir ondalık)?`), gm, L(`${R[row('gp')][qq]} ÷ ${R[ri][qq]} = ${f(gm, 1)} %.`, `${R[row('gp')][qq]} ÷ ${R[ri][qq]} = %${f(gm, 1)}.`), [[row('gp'), qq], [ri, qq]], 0.15));
+    out.push(num('calc', L(`What was the gross margin in Q${E(qk.indexOf(qq) + 1)} (gross profit ÷ revenue, %, one decimal)?`, `${T(qk.indexOf(qq) + 1)}. çeyrekte brüt marj neydi (brüt kâr ÷ hasılat, %, bir ondalık)?`), gm, L(`${E(R[row('gp')][qq])} ÷ ${E(R[ri][qq])} = ${fE(gm, 1)} %.`, `${T(R[row('gp')][qq])} ÷ ${T(R[ri][qq])} = %${fT(gm, 1)}.`), [[row('gp'), qq], [ri, qq]], 0.15));
   }
   return out;
 }
@@ -205,16 +211,16 @@ function qLedger(t, r, p) {
   const out = [], R = t.rows;
   const i = r.int(0, R.length - 1);
   const cA = t.cols.find((c) => c.key === 'amt');
-  out.push(num('cell', L(`What was the amount of ${R[i].ref}?`, `${R[i].ref} işleminin tutarı neydi?`), R[i].amt, L(`${f(R[i].amt, cA.dp)} ${R[i].ccy}.`, `${f(R[i].amt, cA.dp)} ${R[i].ccy}.`), [[i, 'ref'], [i, 'amt']], cA.dp ? 0.005 : 0));
+  out.push(num('cell', L(`What was the amount of ${E(R[i].ref)}?`, `${T(R[i].ref)} işleminin tutarı neydi?`), R[i].amt, L(`${fE(R[i].amt, cA.dp)} ${E(R[i].ccy)}.`, `${fT(R[i].amt, cA.dp)} ${T(R[i].ccy)}.`), [[i, 'ref'], [i, 'amt']], cA.dp ? 0.005 : 0));
   const cps = [...new Set(R.map((x) => x.cp))];
   const cp = r.pick(cps), n = R.filter((x) => x.cp === cp).length;
-  out.push(num('count', L(`How many transactions were with ${cp}?`, `${cp} ile kaç işlem vardı?`), n, L(`${n}.`, `${n}.`), where(t, 'cp', (x) => x.cp === cp)));
+  out.push(num('count', L(`How many transactions were with ${E(cp)}?`, `${T(cp)} ile kaç işlem vardı?`), n, L(`${E(n)}.`, `${T(n)}.`), where(t, 'cp', (x) => x.cp === cp)));
   const mx = R.reduce((a, b, k) => (b.amt > R[a].amt ? k : a), 0);
-  out.push(mc('max', L('Which reference had the largest positive amount?', 'En büyük pozitif tutar hangi referanstaydı?'), strC(r.shuffle([R[mx].ref, ...r.sample(R.filter((_, k) => k !== mx).map((x) => x.ref), Math.min(3, R.length - 1))])), R[mx].ref, L(`${R[mx].ref}: ${f(R[mx].amt, cA.dp)}.`, `${R[mx].ref}: ${f(R[mx].amt, cA.dp)}.`), [[mx, 'amt']]));
+  out.push(mc('max', L('Which reference had the largest positive amount?', 'En büyük pozitif tutar hangi referanstaydı?'), strC(r.shuffle([R[mx].ref, ...r.sample(R.filter((_, k) => k !== mx).map((x) => x.ref), Math.min(3, R.length - 1))])), R[mx].ref, L(`${E(R[mx].ref)}: ${fE(R[mx].amt, cA.dp)}.`, `${T(R[mx].ref)}: ${fT(R[mx].amt, cA.dp)}.`), [[mx, 'amt']]));
   const neg = R.filter((x) => x.amt < 0).length;
-  out.push(num('count', L('How many outgoing (negative) payments were there?', 'Kaç giden (negatif) ödeme vardı?'), neg, L(`${neg}.`, `${neg}.`), where(t, 'amt', (x) => x.amt < 0)));
+  out.push(num('count', L('How many outgoing (negative) payments were there?', 'Kaç giden (negatif) ödeme vardı?'), neg, L(`${E(neg)}.`, `${T(neg)}.`), where(t, 'amt', (x) => x.amt < 0)));
   const j = r.int(0, R.length - 1);
-  out.push(mc('cell', L(`Who was the counterparty of ${R[j].ref}?`, `${R[j].ref} işleminin karşı tarafı kimdi?`), strC(r.shuffle([R[j].cp, ...r.sample(cps.filter((c) => c !== R[j].cp), Math.min(3, cps.length - 1))])), R[j].cp, L(`${R[j].cp}.`, `${R[j].cp}.`), [[j, 'cp']]));
+  out.push(mc('cell', L(`Who was the counterparty of ${E(R[j].ref)}?`, `${T(R[j].ref)} işleminin karşı tarafı kimdi?`), strC(r.shuffle([R[j].cp, ...r.sample(cps.filter((c) => c !== R[j].cp), Math.min(3, cps.length - 1))])), R[j].cp, L(`${E(R[j].cp)}.`, `${T(R[j].cp)}.`), [[j, 'cp']]));
   return out;
 }
 const QG = { fx: qFx, orderbook: qBook, timetable: qTime, inventory: qInv, statement: qStat, ledger: qLedger };
@@ -230,7 +236,7 @@ function derivable(t) {
       out.push({ cell: [idx('net'), q], from: [[idx('ebit'), q], [idx('int'), q], [idx('tax'), q]], rule: L('Net profit = operating profit − interest − tax', 'Net kâr = faaliyet kârı − faiz − vergi') });
     });
   } else if (t.kind === 'orderbook') {
-    t.rows.forEach((_, i) => { if (i > 0) out.push({ cell: [i, 'bid'], from: [[i - 1, 'bid']], rule: L(`Each bid level is one tick (${t.tick}) below the level above`, `Her alış kademesi bir üstünden bir adım (${t.tick}) aşağıdadır`) }); });
+    t.rows.forEach((_, i) => { if (i > 0) out.push({ cell: [i, 'bid'], from: [[i - 1, 'bid']], rule: L(`Each bid level is one tick (${E(t.tick)}) below the level above`, `Her alış kademesi bir üstünden bir adım (${T(t.tick)}) aşağıdadır`) }); });
   } else if (t.kind === 'inventory' && t.cols.some((c) => c.key === 'value')) {
     t.rows.forEach((_, i) => out.push({ cell: [i, 'value'], from: [[i, 'qty'], [i, 'price']], rule: L('Value = qty × unit price', 'Değer = adet × birim fiyat') }));
   } else if (t.kind === 'timetable') {
@@ -246,7 +252,7 @@ export function makeTable(kind, seed, level, mode = 'recall') {
   const r = rng(seed);
   const base = GEN[kind](r, p);
   const t = { kind, seed, level, mode, ...base };
-  t.fmt = (ri, key) => fmt(t, ri, key);
+  t.fmt = (ri, key, lang = 'en') => fmt(t, ri, key, lang);
   if (mode === 'change') {
     const B = JSON.parse(JSON.stringify(base.rows));
     const numCols = t.cols.filter((c) => c.type === 'num' && c.key !== 'lvl');
@@ -265,9 +271,9 @@ export function makeTable(kind, seed, level, mode = 'recall') {
       changes.push({ cell: [ri, c.key], from: old, to: B[ri][c.key] });
     }
     const tb = { ...t, rows: B };
-    const q = { id: 'q0', type: 'cells', fam: 'change', q: L(`Table B differs from table A in ${changes.length} cell(s). Tap every changed cell in table B.`, `B tablosu A tablosundan ${changes.length} hücrede farklı. B tablosunda değişen her hücreye dokun.`), answer: changes.map((c) => `${c.cell[0]}:${c.cell[1]}`), cells: changes.map((c) => c.cell),
-      explain: L(changes.map((c) => `Row ${c.cell[0] + 1}, ${tx(lbl(t, c.cell[1]), 'en')}: ${fmt(t, c.cell[0], c.cell[1])} → ${fmt(tb, c.cell[0], c.cell[1])}.`).join(' '), changes.map((c) => `${c.cell[0] + 1}. satır, ${tx(lbl(t, c.cell[1]), 'tr')}: ${fmt(t, c.cell[0], c.cell[1])} → ${fmt(tb, c.cell[0], c.cell[1])}.`).join(' ')) };
-    tb.fmt = (ri, key) => fmt(tb, ri, key);
+    const q = { id: 'q0', type: 'cells', fam: 'change', q: L(`Table B differs from table A in ${E(changes.length)} cell(s). Tap every changed cell in table B.`, `B tablosu A tablosundan ${T(changes.length)} hücrede farklı. B tablosunda değişen her hücreye dokun.`), answer: changes.map((c) => `${c.cell[0]}:${c.cell[1]}`), cells: changes.map((c) => c.cell),
+      explain: L(changes.map((c) => `Row ${c.cell[0] + 1}, ${tx(lbl(t, c.cell[1]), 'en')}: ${fmt(t, c.cell[0], c.cell[1])} → ${fmt(tb, c.cell[0], c.cell[1])}.`).join(' '), changes.map((c) => `${c.cell[0] + 1}. satır, ${tx(lbl(t, c.cell[1]), 'tr')}: ${fmt(t, c.cell[0], c.cell[1], 'tr')} → ${fmt(tb, c.cell[0], c.cell[1], 'tr')}.`).join(' ')) };
+    tb.fmt = (ri, key, lang = 'en') => fmt(tb, ri, key, lang);
     return { ...t, B: tb, changes, questions: [q] };
   }
   if (mode === 'missing') {
@@ -281,17 +287,17 @@ export function makeTable(kind, seed, level, mode = 'recall') {
     const qs = ok.map((c, i) => {
       const [ri, key] = c.cell;
       const colD = t.cols.find((x) => x.key === key);
-      return { id: `q${i}`, type: 'num', fam: c.memory ? 'cell' : 'missing', q: L(`Row ${ri + 1} · ${tx(colD.label, 'en')}: what is the hidden value?`, `${ri + 1}. satır · ${tx(colD.label, 'tr')}: gizli değer nedir?`), answer: t.rows[ri][key], tol: colD.dp ? 10 ** -colD.dp : 0,
-        explain: L(`${tx(c.rule, 'en')}: ${fmt(t, ri, key)}.`, `${tx(c.rule, 'tr')}: ${fmt(t, ri, key)}.`), cells: [c.cell, ...c.from] };
+      return { id: `q${i}`, type: 'num', fam: c.memory ? 'cell' : 'missing', q: L(`Row ${E(ri + 1)} · ${tx(colD.label, 'en')}: what is the hidden value?`, `${T(ri + 1)}. satır · ${tx(colD.label, 'tr')}: gizli değer nedir?`), answer: t.rows[ri][key], tol: colD.dp ? 10 ** -colD.dp : 0,
+        explain: L(`${tx(c.rule, 'en')}: ${fmt(t, ri, key)}.`, `${tx(c.rule, 'tr')}: ${fmt(t, ri, key, 'tr')}.`), cells: [c.cell, ...c.from] };
     });
     return { ...t, hidden: ok.map((c) => c.cell), questions: qs };
   }
   if (mode === 'reconstruct') {
     const ri = r.int(0, t.rows.length - 1);
     const numC = t.cols.filter((c) => c.type === 'num' || c.type === 'time');
-    const qs = numC.map((c, i) => ({ id: `q${i}`, type: c.type === 'time' ? 'text' : 'num', fam: 'reconstruct', q: L(`Rebuild row ${ri + 1} (${fmt(t, ri, t.cols[0].key)}) — ${tx(c.label, 'en')}:`, `${ri + 1}. satırı yeniden kur (${fmt(t, ri, t.cols[0].key)}) — ${tx(c.label, 'tr')}:`),
+    const qs = numC.map((c, i) => ({ id: `q${i}`, type: c.type === 'time' ? 'text' : 'num', fam: 'reconstruct', q: L(`Rebuild row ${E(ri + 1)} (${fmt(t, ri, t.cols[0].key)}) — ${tx(c.label, 'en')}:`, `${T(ri + 1)}. satırı yeniden kur (${fmt(t, ri, t.cols[0].key, 'tr')}) — ${tx(c.label, 'tr')}:`),
       answer: c.type === 'time' ? hm(t.rows[ri][c.key]) : t.rows[ri][c.key], tol: c.dp ? 10 ** -(t.rowDp && ['bid', 'ask'].includes(c.key) ? t.rows[ri].dp : c.dp) / 2 : 0,
-      explain: L(`It was ${fmt(t, ri, c.key)}.`, `${fmt(t, ri, c.key)} idi.`), cells: [[ri, c.key]] }));
+      explain: L(`It was ${fmt(t, ri, c.key)}.`, `${fmt(t, ri, c.key, 'tr')} idi.`), cells: [[ri, c.key]] }));
     return { ...t, questions: qs.slice(0, 5) };
   }
   let qs = QG[kind](t, r, p);

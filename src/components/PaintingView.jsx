@@ -4,6 +4,7 @@ import { Icon } from './ui.jsx';
 import { useStore } from '../store.js';
 import { AnnoLayer, annoOf } from './Annotator.jsx';
 import { InspectImage } from './Inspector.jsx';
+import { usePaintingSrc } from '../media.js';
 
 export function paintingUrl(p) {
   const f = encodeURIComponent(p.file);
@@ -35,6 +36,7 @@ export function hiresUrl(p) {
   return `https://commons.wikimedia.org/wiki/Special:FilePath/${f}?width=3840`;
 }
 function Viewer({ p, onClose }) {
+  const pre = usePaintingSrc(p);
   const st = useStore();
   const anno = annoOf(st, p);
   const [showA, setShowA] = useState(true);
@@ -56,7 +58,7 @@ function Viewer({ p, onClose }) {
         <button class="icon-btn" aria-label="Close" onClick={onClose}><Icon name="x" /></button>
       </div>
       <div class="viewer-ins">
-        <InspectImage preview={paintingUrl(p)} hires={p.width ? hiresUrl(p) : null} alt={p.title} stateKey={`pv:${p.file}`}>
+        <InspectImage preview={pre || paintingUrl(p)} hires={p.width ? hiresUrl(p) : null} alt={p.title} stateKey={`pv:${p.file}`}>
           {showA && <AnnoLayer anno={anno} />}
         </InspectImage>
       </div>
@@ -70,15 +72,16 @@ export default function PaintingView({ p, compact = false }) {
   const anno = compact ? null : annoOf(st, p);
   const [state, setState] = useState('loading');
   const [key, setKey] = useState(0);
+  const src = usePaintingSrc(p);
   const [open, setOpen] = useState(false);
   return (
     <>
       <div class={`pv ${compact ? 'compact' : ''} ${state}`}>
-        {state !== 'error' && (
+        {state !== 'error' && src && (
           <div class="pv-wrap">
             <img
               key={key}
-              src={paintingUrl(p)}
+              src={src}
               alt={p.title}
               onLoad={() => setState('ok')}
               onError={() => setState('error')}

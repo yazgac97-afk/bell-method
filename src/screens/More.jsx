@@ -2,12 +2,12 @@ import { useState } from 'preact/hooks';
 import { useStore, update, replaceAll, resetAll, getState } from '../store.js';
 import { Card, Header, Icon, go, toast } from '../components/ui.jsx';
 import { MODULES } from '../modules/index.js';
-import { preloadPaintings } from '../components/PaintingView.jsx';
 import { TONES, themeOf } from '../nav9.js';
 import { listBackups, readBackup, census, SCHEMA } from '../migrate.js';
 import { lastMigration } from '../store.js';
 import { ACTIONS, DEFAULTS, keymapOf, keyOf, conflicts, pretty, RESERVED } from '../keymap.js';
 import { useEffect } from 'preact/hooks';
+import { OfflineMedia } from '../components/OfflineMedia.jsx';
 
 export function DataSafety() {
   const s = useStore();
@@ -182,7 +182,7 @@ export function Settings() {
   const [backup, setBackup] = useState('');
   const [imp, setImp] = useState('');
   const [armed, setArmed] = useState(false);
-  const [dl, setDl] = useState({ busy: false, msg: '' });
+
 
   return (
     <div class="screen">
@@ -321,26 +321,7 @@ export function Settings() {
         </button>
       </Card>
 
-      <Card>
-        <div class="kicker brass">Paintings</div>
-        <p class="small muted">
-          Paintings download the first time you open them and stay cached. On Wi-Fi, download the whole week now so the drills work offline.
-        </p>
-        <button
-          class="btn ghost block"
-          disabled={dl.busy}
-          onClick={() => {
-            const list = MODULES.flatMap((m) => m.days.map((d) => d.painting).filter(Boolean));
-            setDl({ busy: true, msg: `0 / ${list.length}` });
-            preloadPaintings(list, (done, ok) => setDl({ busy: true, msg: `${done} / ${list.length}` })).then(({ ok, total }) =>
-              setDl({ busy: false, msg: ok === total ? `All ${total} paintings saved` : `${ok} of ${total} saved — try again on a better connection` })
-            );
-          }}
-        >
-          {dl.busy ? `Downloading… ${dl.msg}` : 'Download all paintings'}
-        </button>
-        {!dl.busy && dl.msg && <p class="small muted">{dl.msg}</p>}
-      </Card>
+      <OfflineMedia />
 
       <Card>
         <div class="kicker">Modules installed</div>

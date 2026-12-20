@@ -6,6 +6,7 @@ import { ExerciseShell } from '../components/Shell.jsx';
 import { Tex } from '../components/Tex.jsx';
 import { ProbInput, ProbTree, SeqChart, DepCompare } from '../components/BayesViz.jsx';
 import { posterior, odds, prob, lr, scenario, frequencies, diagnose, seqCase, caseCount, verify, combineLR } from '../bayes.js';
+import { CoachButton } from '../components/CoachSheet.jsx';
 
 const pct = (x, d = 0) => `${(x * 100).toFixed(d)}%`;
 const isTR = () => (getState().settings || {}).lang === 'tr';
@@ -183,6 +184,17 @@ function Practice() {
           <ProbTree f={f} labels={treeLabels()} />
           <FreqGrid f={f} />
           <p class="small muted">One clue rarely settles it: a plausible explanation is not automatically the most probable one.</p>
+          <CoachButton ctx={{
+            module: 'bayes-practice', title: isTR() ? 'Bayes alıştırması' : 'Bayes practice',
+            data: { prior: sc.prior, true_positive_rate: sc.sens, false_positive_rate: sc.fpr, likelihood_ratio: sc.LR, user_estimate_percent: parseFloat(est), natural_frequencies: { N: f.N, withH: f.withH, tp: f.tp, fp: f.fp, clue: f.clue } },
+            key: { posterior: sc.post, diagnosis: d },
+            records: { last_rounds: recent.length, mean_abs_error_pts: mae != null ? Math.round(mae * 100) : null },
+            local: {
+              missed: { en: DIAG[d], tr: DIAG[d] },
+              simplify: { en: `Out of 1000: ${f.withH} have H and ${f.tp} of them show the clue; ${f.fp} without H show it too. So ${f.tp} of the ${f.clue} with the clue have H = ${pct(f.clue ? f.tp / f.clue : 0, 1)}.`, tr: `1000 kişide: ${f.withH} kişide H var, ${f.tp} tanesi ipucunu gösteriyor; H olmayanlardan ${f.fp} kişi de gösteriyor. İpucunu gösteren ${f.clue} kişiden ${f.tp} tanesinde H var = ${pct(f.clue ? f.tp / f.clue : 0, 1)}.` },
+              level: mae != null ? { en: `Mean error over your last ${recent.length} rounds: ±${Math.round(mae * 100)} points.`, tr: `Son ${recent.length} turdaki ortalama hatan: ±${Math.round(mae * 100)} puan.` } : null,
+            },
+          }} />
         </div>
       )}
     </ExerciseShell>

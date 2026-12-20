@@ -7,7 +7,14 @@ import { Header, Icon, go, toast } from '../components/ui.jsx';
 import ZoomPan from '../components/ZoomPan.jsx';
 import { tr } from '../i18n.js';
 import { MODULES } from '../modules/index.js';
-import { paintingUrl, paintingPage } from '../components/PaintingView.jsx';
+import { paintingPage } from '../components/PaintingView.jsx';
+import { usePaintingSrc } from '../media.js';
+
+// a gallery thumbnail: the stored copy when the paintings pack is on the device
+function Thumb({ p }) {
+  const src = usePaintingSrc(p);
+  return src ? <img src={src} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} /> : null;
+}
 
 export const WORKS = MODULES.flatMap((m) => m.days.map((d, i) => ({ ...d, key: `w${m.week || 1}d${i + 1}` }))).filter((d) => d.painting && d.notes);
 
@@ -168,6 +175,7 @@ function Session({ w }) {
   const facts = obs.filter((o) => o.kind === 'fact');
   const sum = hyp.reduce((a, h) => a + (+h.p || 0), 0);
   const p = w.painting;
+  const pimg = usePaintingSrc(p);
   let n = 0;
   const pins = obs.filter((o) => o.pin).map((o) => ({ id: o.id, x: o.pin.x, y: o.pin.y, n: ++n, kind: o.kind, note: o.t }));
   if (pend) pins.push({ id: 'pend', x: pend.x, y: pend.y, n: '+', kind: curKind, note: '' });
@@ -204,7 +212,7 @@ function Session({ w }) {
     <div class={`st-ws sheet-${sheet}`}>
       <div class="st-img">
         <ZoomPan
-          src={paintingUrl(p)} alt={p.title} hidden={hidden}
+          key={pimg ? 'img' : 'wait'} src={pimg || undefined} alt={p.title} hidden={hidden}
           hiddenLabel={ph === 2 ? 'Picture hidden — recall from memory' : 'Choose a viewing time, then start'}
           pins={ph >= 1 ? pins : []} pinMode={ph === 1 && pinMode}
           onPin={(x, y) => { setPend({ x, y }); setSheet('mid'); setTimeout(() => { const el = document.getElementById('st-add'); el && el.focus(); }, 30); }}
@@ -327,7 +335,7 @@ export default function Studio({ a }) {
           return (
             <article class="st-card">
               <button class="st-thumb" onClick={() => go('/studio/' + x.key)} aria-label={`Start a session: ${x.painting.title}`}>
-                <img src={paintingUrl(x.painting)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+                <Thumb p={x.painting} />
                 <span class="st-thumb-ph" aria-hidden="true"><Icon name="image" size={28} /></span>
               </button>
               <div class="st-card-b">

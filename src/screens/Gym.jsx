@@ -6,6 +6,7 @@ import { Missing, Corsi, Peripheral, OddOne, Targets, Stroop, Plate, Sequence, W
 import { Cases, FaceNames, Emotions, Mirror, Shadow, Clock, NBack, GoNoGo, Count } from './GymPlus.jsx';
 import { starsFor, bestStars, totalStars, registerDrills, starTargets } from '../game.js';
 import { sfx, confetti } from '../components/fx.js';
+import { CoachButton } from '../components/CoachSheet.jsx';
 
 // ---------------------------------------------------------------- helpers
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -338,6 +339,15 @@ function DrillShell({ d, workout: woFlag }) {
             <p class="small muted">Personal best: {result.prevBest}{d.unit}</p>
           )}
           {result.stars < 3 && <p class="small muted">{starHint(d, level, result.stars)}</p>}
+          <CoachButton ctx={{
+            module: 'observation-gym', title: `${d.name} · ${levels[level - 1]}`, only: ['simplify', 'example', 'level'],
+            data: { game: d.name, about: d.blurb, level: levels[level - 1], score: result.score, unit: d.unit, lower_is_better: !!d.lower, stars: result.stars, summary: result.summary || null, personal_best: result.prevBest },
+            records: { stars: result.stars, personal_best: result.prevBest, rounds_played: result.n },
+            local: {
+              simplify: { en: d.blurb, tr: d.blurb },
+              level: { en: `${result.stars}/3 stars at ${levels[level - 1]}.${result.stars < 3 ? ' ' + starHint(d, level, result.stars) : ''}`, tr: `${levels[level - 1]} seviyesinde 3 yıldızdan ${result.stars}.${result.stars < 3 ? ' ' + starHint(d, level, result.stars) : ''}` },
+            },
+          }} />
           {woNext ? (
             <div class="btn-row">
               <button class="btn ghost" onClick={() => { setPhase('play'); setRunKey(runKey + 1); }}>Again</button>

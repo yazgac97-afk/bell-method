@@ -1,4 +1,4 @@
-# Sherlock Gym 11.5 / 11.6 — takip dosyası
+# Sherlock Gym 11.5 – 11.7 — takip dosyası
 
 Referans: 11.4 tanıtım paketi (`SherlockGym-11.4-Tanitim.zip`, 64 ekran görüntüsü).
 Paket kimliği `com.erayyazgac.sherlockgym` korunuyor. 11.4'ün sürüm kodu 50'ydi, 11.5'in sürüm kodu 51.
@@ -136,13 +136,20 @@ Bu sürümde konumu değişen ekran yok; yalnızca içerik ve davranış değiş
 | 20+ ardışık alıştırmada dinleyici, zamanlayıcı ve medya birikmesi yok | ✓ | `tests/leak116.py` (21 tur: dinleyici 38→38, zamanlayıcı 0→0) |
 | Sayfa açıklamalarındaki sayıların içerikle tutarlılığı ("yedi tablo" düzeltildi, 35) | ✓ | `tests/pageinfo116.test.mjs` |
 
-## 7. Hâlâ açık olanlar
+## 7. 11.7'de tamamlananlar
+
+| Madde | Durum | Kanıt |
+|---|---|---|
+| Çevrimdışı medya: tablolar (35) ve klipler (757) için boyut, ilerleme, boş alan, duraklat/devam, indirme sonrası doğrulama, cihazdan kaldırma; kayıtlı tablolar ağ yokken gösteriliyor | ✓ | `tests/media117.py`. Ağ simüle edildi: bu ortamdan Wikimedia'ya ve klip sunucusuna erişilemiyor. Gerçek sunucuların CORS izni cihazda görülecek; izin vermeyen dosya "sunucuya ulaşılamadı veya izin vermedi" diye listelenir ve saklanmaz |
+| AI koç alttan (telefon) / yandan (geniş ekran) panel: "Neyi kaçırdım?", "Karşı kanıt bul", "Bu adımı sadeleştir", "Aynı fikirde yeni örnek", "Seviyemi değerlendir"; Gözlem Lab., Sherlock vakaları, Bayes alıştırması, kalibrasyon, Gözlem Salonu sonuçları | ✓ | `tests/coach117.py` (API simüle edildi). İstek ekranın verisini, cevap anahtarını ve kuralları taşıyor. Anahtar yokken yalnızca yerel veriden cevaplanabilen işlemler açık ve "Yerel açıklama" etiketli. Esc ile kapanıyor, odak düğmeye dönüyor |
+| Kitap testleri | Değişmedi | Bu ekranda kartlara dayalı "AI tutor" zaten var |
+| Bugün: 5 / 10 / 20 / 30 / 45 / 60 dakikalık esnek plan; vadesi gelenler önce; hiçbir zaman seçilen süreyi aşmıyor; Bell günü ayrı | ✓ | `tests/plan117.py` |
+
+## 8. Kalanlar
 
 | Madde | Durum |
 |---|---|
-| Medya için çevrimdışı indirme yöneticisi (boyut, ilerleme, durdur/devam, doğrulama, kaldırma) | Yapılmadı. Bu ortamdan Commons'a ve klip sunucusuna erişilemediği için gerçek indirmeler sınanamıyor |
-| AI koçun alttan/yandan açılan panel olarak her modüle yerleşmesi ("Karşı kanıt bul", "Bu adımı sadeleştir" vb.) | Kısmen var: Gözlem Laboratuvarı'nda "AI hocaya sor" var. Diğer modüller bu sürümde yok |
-| Esnek 5–60 dakikalık plan ile Bell gününün ayrı ilerlemesi | Değişmedi (mevcut Antrenman planı ekranı duruyor) |
-| İkili sorularda Y/N tuşları | Gözlem Laboratuvarı'nda evet/hayır sorusu yok; uygulanacak yer kalmadı |
+| İkili sorularda Y/N tuşları | Uygulamada evet/hayır biçiminde soru yok; çoktan seçmeli sorular 1–4 tuşlarıyla zaten cevaplanıyor |
 | Fiziksel Galaxy Z Fold testi | **Denenmedi.** Yalnızca ekran simülasyonu yapıldı |
 | Gerçek Windows bilgisayarda (Edge uygulama kipi) test | **Denenmedi.** Yalnızca Chromium simülasyonu yapıldı |
+| Gerçek medya sunucularından indirme | **Denenmedi.** Bu ortamdan erişilemiyor; yalnızca simülasyonla test edildi |

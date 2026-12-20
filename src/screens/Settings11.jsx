@@ -8,7 +8,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { useStore, update, replaceAll, resetAll, getState } from '../store.js';
 import { Icon, go, toast } from '../components/ui.jsx';
 import { MODULES } from '../modules/index.js';
-import { preloadPaintings } from '../components/PaintingView.jsx';
+import { OfflineMedia } from '../components/OfflineMedia.jsx';
 import { validate, census, SCHEMA } from '../migrate.js';
 import { DataSafety, copyText, IS_ANDROID } from './More.jsx';
 import { THEMES, ACCENTS, themeId, themeOfId, applyAppearance } from '../prefs11.js';
@@ -212,7 +212,6 @@ export default function Settings11() {
   const [backup, setBackup] = useState('');
   const [encPass, setEncPass] = useState('');
   const [armed, setArmed] = useState(false);
-  const [dl, setDl] = useState({ busy: false, msg: '' });
   useEffect(() => () => applyAppearance(getState().settings), []);
   const shown = (id) => { if (!q.trim()) return true; const c = CATS.find((x) => x[0] === id); const n = q.toLocaleLowerCase(tr ? 'tr' : 'en'); return (c[1] + ' ' + c[3]).toLowerCase().includes(n); };
   const cur = themeId(st.tone || (st.theme === 'light' ? 'light' : st.theme === 'system' ? 'system' : 'dark'));
@@ -333,16 +332,8 @@ export default function Settings11() {
       </>)}
 
       {sec('offline', <>
-        <h3>Paintings</h3>
-        <p class="small muted">Paintings download the first time you open them and stay cached. On Wi-Fi, download the whole week now so the drills work offline.</p>
-        <button class="btn ghost" disabled={dl.busy} onClick={() => {
-          const list = MODULES.flatMap((m) => m.days.map((d) => d.painting).filter(Boolean));
-          setDl({ busy: true, msg: `0 / ${list.length}` });
-          preloadPaintings(list, (done) => setDl({ busy: true, msg: `${done} / ${list.length}` })).then(({ ok, total }) => setDl({ busy: false, msg: ok === total ? `All ${total} paintings saved` : `${ok} of ${total} saved — try again on a better connection` }));
-        }}>{dl.busy ? `Downloading… ${dl.msg}` : 'Download all paintings'}</button>
-        {!dl.busy && dl.msg && <p class="small muted">{dl.msg}</p>}
-        <h3>Videos</h3>
-        <p class="small muted">Videos stream from the internet. Save whole sections for offline use in the Clip library.</p>
+        <OfflineMedia bare />
+        <p class="small muted">Single clips can also be saved from the Clip library.</p>
         <button class="btn ghost sm" onClick={() => go('/videos')}>Open clip library</button>
       </>)}
 

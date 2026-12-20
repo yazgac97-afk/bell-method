@@ -74,6 +74,7 @@ async def flow(pg, label, fold):
     await pg.keyboard.press('Enter'); await pg.wait_for_timeout(500)
     s4 = await sess(pg)
     check(s4['phase'] == 'solution', f'{label}: the review opens')
+    check(await pg.locator('.obs-sol-list li .coach-btn').count() == 4, f'{label}: every reviewed question has an AI coach button')
     expl = (await pg.evaluate("() => { const e = document.querySelector('.obs-sol-list li .obs-sol-e').cloneNode(true); e.querySelectorAll('.obs-local').forEach((x) => x.remove()); return e.textContent; }")).strip()
     check(await pg.locator('.obs-sol-list li').first.locator('.obs-local').count() == 1, f'{label}: without an API key the explanation is labelled “Yerel açıklama”')
     check(expl == EXPECT, f'{label}: explanation “{expl}”')

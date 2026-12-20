@@ -5,6 +5,7 @@ import { Header, go, toast, Icon } from '../components/ui.jsx';
 import { Tex } from '../components/Tex.jsx';
 import { exportText } from '../exportfile.js';
 import { openPredictions, duePredictions, decompose, confidenceGap, multiReads, validatePrediction, brierBinary, brierMulti, vagueness, brierTrend, predictionsCSV } from '../calib.js';
+import { CoachButton } from '../components/CoachSheet.jsx';
 
 function resolve(id, patch) {
   update((st) => { const p = st.predictions.find((x) => x.id === id); Object.assign(p, patch, { resolvedAt: new Date().toISOString() }); });
@@ -212,6 +213,15 @@ function Stats() {
             <div><span class="big-num">{Math.round(dc.base * 100)}%</span><small>base rate of YES</small></div>
           </div>
           <Reliability table={dc.table} onPick={setBin} />
+          <CoachButton ctx={{
+            module: 'calibration', title: 'Calibration',
+            data: { resolved_reads: dc.n, brier: dc.brier, reliability: dc.reliability, resolution: dc.resolution, uncertainty: dc.uncertainty, bins: dc.table.filter((r) => r.n).map((r) => ({ bin: `${r.k * 10}-${r.k * 10 + 10}%`, n: r.n, mean_forecast: r.f, observed: r.o })), confidence_gap: gap.gap },
+            records: { n: dc.n },
+            local: {
+              level: { en: `${dc.n} resolved reads. Brier ${dc.brier.toFixed(3)}. ${gap.gap == null ? gap.verdict : `Average confidence ${Math.round(gap.conf * 100)}%, hit rate ${Math.round(gap.acc * 100)}%: ${gap.verdict}.`}`, tr: `${dc.n} sonuçlanmış okuma. Brier ${dc.brier.toFixed(3).replace('.', ',')}. ${gap.gap == null ? `Henüz yeterli sonuçlanmış tahmin yok (10 gerekiyor, ${gap.n} var).` : `Ortalama güvenin %${Math.round(gap.conf * 100)}, isabet oranın %${Math.round(gap.acc * 100)}: ${gap.gap > 0.05 ? 'aşırı güvenlisin; uç sayıları %50\'ye doğru çek' : gap < -0.05 ? 'yetersiz güvenlisin; kanıt iyiyse daha güçlü sayılar ver' : 'ortalamada iyi kalibre'}.`}` },
+              missed: (() => { const w = dc.table.filter((r) => r.n >= 3).map((r) => ({ r, d: Math.abs(r.f - r.o) })).sort((a, b) => b.d - a.d)[0]; return w ? { en: `Largest gap: the ${w.r.k * 10}–${w.r.k * 10 + 10}% bin (n=${w.r.n}) — you said ${Math.round(w.r.f * 100)}% on average, ${Math.round(w.r.o * 100)}% happened.`, tr: `En büyük fark: %${w.r.k * 10}–${w.r.k * 10 + 10} dilimi (n=${w.r.n}) — ortalama %${Math.round(w.r.f * 100)} dedin, %${Math.round(w.r.o * 100)} gerçekleşti.` } : null; })(),
+            },
+          }} />
           <p class="small muted" style={{ textAlign: 'center' }}>Dots on the dashed line = perfectly calibrated. Above the line: things happened more often than you said. Tap a dot or a row to see the predictions in it.</p>
           {dc.n < 20 && <p class="small sg-state">{`Only ${dc.n} resolved reads: too few to read a trend into the diagram. Each dot shows its n.`}</p>}
           <h3 class="kicker brass">Calibration over time</h3>

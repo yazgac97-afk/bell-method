@@ -20,7 +20,8 @@ import {
   settingsOf, setSettings, build, startSession, getSession, saveSession, nextExercise, observeSeconds, recordResult,
   exId, parseId, baseId, drillExercise, OBS_TIMES, SCENE_MODES, TABLE_MODES, CATS,
 } from '../obs/session.js';
-import { ACTIONS, askProfessor, hasKey } from '../obs/ai.js';
+import { ACTIONS, askProfessor, hasKey, evidenceData } from '../obs/ai.js';
+import { CoachButton } from '../components/CoachSheet.jsx';
 import { openAiSettings } from '../ai11.js';
 
 const U = (en, trs) => (isTR() ? trs : en);
@@ -507,6 +508,7 @@ function Run() {
 // ------------------------------------------------------------------ answer review
 function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat, onDrill, onReplay, embedded = false }) {
   const qs = model.questions;
+  const st0 = getState();
   const rec = sess.rec;
   const [left, setLeft] = useState(st.cont === 'auto' && !embedded ? st.autoDelay : null);
   const [paused, setPaused] = useState(false);
@@ -563,6 +565,13 @@ function Solution({ ex, model, sess, lang, st, onWhere, onFull, onNext, onRepeat
               {((q.evidence || []).length || (q.cells || []).length) ? <button class="btn ghost sm" onClick={() => onWhere(q)}><Icon name="target" size={15} /> {U('Show me where', 'Nerede olduğunu göster')}</button> : null}
               {!embedded && !res[i].ok && onDrill && q.tpl && !(sess.cfg && sess.cfg.drill) && <button class="btn ghost sm" onClick={() => onDrill(q)}><Icon name="refresh" size={15} /> {U('Practise the same skill', 'Aynı beceriyi çalış')}</button>}
               {!embedded && !res[i].ok && onReplay && q.tpl && !(sess.cfg && (sess.cfg.replay || sess.cfg.drill)) && <button class="btn ghost sm" onClick={() => onReplay(q)}><Icon name="eye" size={15} /> {U('Review the first question', 'İlk soruyu incele')}</button>}
+              {!embedded && <CoachButton ctx={{
+                module: 'observation-lab', title: tx(q.q, lang),
+                data: { exercise: { kind: ex.kind, mode: ex.mode, level: ex.level }, question: tx(q.q, 'en'), user_answer: fmtAnswer(q, sess.answers[q.id], 'en'), evidence: evidenceData(model, q, ex) },
+                key: { correct: fmtCorrect(q, 'en'), explanation: tx(miss[i] ? miss[i].text : q.explain, 'en') },
+                records: (() => { const a = skillAdvice(st0.obs); return { new_questions: a.n, mistakes: (a.wrong || []).length, top_confusion: a.conf || null }; })(),
+                local: { missed: res[i].ok ? null : (miss[i] ? miss[i].text : q.explain), simplify: q.explain, level: levelLocal(st0.obs, lang) },
+              }} />}
               {hasKey() && <select class="obs-ai" value="" onChange={(e) => { const v = e.currentTarget.value; e.currentTarget.value = ''; v && ask(q, v); }} aria-label={U('Ask the AI professor', 'AI hocaya sor')}>
                 <option value="">{U('Ask the AI professor…', 'AI hocaya sor…')}</option>
                 {ACTIONS.map(([k, en, trs]) => <option value={k}>{U(en, trs)}</option>)}
@@ -683,6 +692,15 @@ function Mistakes() {
       </ul>
     </div>
   );
+}
+
+// the coach's local "assess my level" text: counts from the records, nothing else
+function levelLocal(obs, lang) {
+  const a = skillAdvice(obs);
+  const lv = ((obs && obs.settings) || {}).level;
+  if (a.kind === 'start') return lang === 'tr' ? `Değerlendirme için en az 8 yeni soru gerekiyor; şimdilik ${a.n} var.` : `An assessment needs at least 8 new questions; you have ${a.n}.`;
+  const ok = a.n - (a.wrong || []).length;
+  return lang === 'tr' ? `Seviye ${lv}. Son ${a.n} yeni sorunun ${ok} tanesi doğru.${a.info ? ` En sık hata: ${a.info.what.tr}.` : ''}` : `Level ${lv}. ${ok} of your last ${a.n} new questions were right.${a.info ? ` Most frequent mistake: ${a.info.what.en}.` : ''}`;
 }
 
 // ------------------------------------------------------------------ one skill suggestion from the records

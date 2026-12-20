@@ -47,6 +47,7 @@ async def run(pg, label, lang):
     check(rec.get('dists') == [[40, 30, 20, 10], [50, 25, 15, 10], [50, 25, 15, 10], [70, 10, 10, 10], [80, 10, 5, 5], [80, 10, 5, 5]], f'{label}: all splits are saved with the case')
     check(abs(sum(rec['probs']) - 1) < 1e-9, f'{label}: probabilities saved sum to 1')
     check(await pg.locator('.hyp-tbl').count() == 1, f'{label}: the case report shows the shift table')
+    check(await pg.locator('.coach-btn').count() == 1, f'{label}: the case report has an AI coach button')
     check(not errs, f'{label}: no page errors {errs[:2]}')
 async def main():
     async with async_playwright() as p:

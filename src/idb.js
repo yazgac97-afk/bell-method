@@ -21,3 +21,5 @@ export function shrink(file, max = 1600) {
     im.src = url;
   });
 }
+// 11.7: keys under a prefix (offline media packs: 'pnt:' paintings, 'vid:' clips)
+export const keysWith = (prefix) => tx('readonly', (s) => s.getAllKeys(IDBKeyRange.bound(prefix, prefix + '\uffff')));

@@ -1,5 +1,10 @@
 // 11.0 Turkish strings (shell, navigation, settings, shared states). English source = key.
 export const TR11 = {
+  // 11.7 offline media
+  'Offline media': 'Çevrimdışı medya', 'Store paintings and clips on this device so drills work without a connection. Each file is checked after download; files that fail the check are not kept.': 'Tabloları ve klipleri bu cihaza kaydet; alıştırmalar bağlantı olmadan da çalışsın. Her dosya indirildikten sonra kontrol edilir; kontrolden geçmeyen dosya saklanmaz.',
+  'Paintings (Art Studio and daily drills)': 'Tablolar (Sanat Atölyesi ve günlük tatbikatlar)', 'Behaviour clips (library, tests, Ekman)': 'Davranış klipleri (arşiv, testler, Ekman)',
+  'How much time do you have today?': 'Bugün ne kadar vaktin var?', Minutes: 'Dakika', '{n} min': '{n} dk',
+  'Single clips can also be saved from the Clip library.': 'Tek tek klipler Klip arşivinden de kaydedilebilir.', Pause: 'Duraklat', 'Resume download': 'İndirmeye devam et', 'All on this device': 'Hepsi bu cihazda', Download: 'İndir', 'Remove from device': 'Cihazdan kaldır',
   // 11.6 calibration bins
   'Dots on the dashed line = perfectly calibrated. Above the line: things happened more often than you said. Tap a dot or a row to see the predictions in it.': 'Kesikli çizgi üzerindeki noktalar = mükemmel kalibrasyon. Çizginin üstü: olaylar söylediğinden daha sık gerçekleşti. İçindeki tahminleri görmek için bir noktaya veya satıra dokun.',
   'Only {n} resolved reads: too few to read a trend into the diagram. Each dot shows its n.': 'Yalnızca {n} sonuçlanmış okuma var: diyagramdan eğilim çıkarmak için çok az. Her nokta kendi n değerini gösteriyor.',

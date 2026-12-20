@@ -1,7 +1,7 @@
 // 11.1 home: the Bell Method day comes first again — today's painting, today's
 // assignment and the four daily drills on one calm page, with the week at a glance
 // and a few optional extras underneath. Everything links to the existing day/drill routes.
-import { useStore, dayRec, fmtDate, streak, todayISO } from '../store.js';
+import { useStore, update, dayRec, fmtDate, streak, todayISO } from '../store.js';
 import { MODULES, getModule, CORE, tagLabel } from '../modules/index.js';
 import { Icon, go } from '../components/ui.jsx';
 import PaintingView from '../components/PaintingView.jsx';
@@ -12,6 +12,7 @@ import { CARDS } from '../okuma_data.js';
 import { dueClips, nextCase, CASES, lab } from '../lab.js';
 import { duePredictions } from '../calib.js';
 import { getSession, startSession } from '../obs/session.js';
+import { buildPlan, PLAN_MINUTES } from '../plan.js';
 
 // short timed Observation Lab sessions offered on Today (the same list feeds the command palette)
 export const QUICK = [
@@ -101,6 +102,8 @@ export default function Today() {
         </div>
       </section>
 
+      <PlanCard s={s} />
+
       {pos.before && <p class="sg-state small">The programme starts on your start date; until then you can try Day 1. You can change the date in Settings → Training.</p>}
       {pos.behind > 0 && !pos.after && <p class="small muted td-behind"><Icon name="info" size={14} /> {`You are ${pos.behind} day${pos.behind === 1 ? '' : 's'} behind the calendar — that is fine: the programme waits for you and no day is skipped.`}</p>}
       {pos.after && <p class="sg-state small">{`You have finished all ${lastWeek} weeks of the programme. Today repeats the last day — open any earlier day from Weeks & days, or practise a painting in the Art Studio.`}</p>}
@@ -186,5 +189,38 @@ export default function Today() {
         <button class="link-btn td-overview" onClick={() => go('/cc')}>Overview, progress and all reviews <Icon name="chevron" size={14} /></button>
       </section>
     </div>
+  );
+}
+
+// 11.7 flexible practice for the time available today; separate from the Bell programme day
+function PlanCard({ s }) {
+  const minutes = (s.settings || {}).planMin || null;
+  const today = todayISO();
+  const done = ((s.planDone || {})[today]) || [];
+  const plan = minutes ? buildPlan(s, minutes) : null;
+  const tr = (s.settings || {}).lang === 'tr';
+  const L = (x) => (tr ? x.tr : x.en);
+  const launch = (it) => {
+    update((st) => { st.planDone = { [today]: [...new Set([...((st.planDone || {})[today] || []), it.id])] }; });
+    if (it.obs) { startSession(it.obs); go('/obs/run'); } else go(it.route);
+  };
+  return (
+    <section class="td-plan" aria-labelledby="td-plan-h">
+      <div class="td-plan-h"><b id="td-plan-h">How much time do you have today?</b>
+        <div class="seg-group" role="group" aria-label="Minutes">{PLAN_MINUTES.map((m) => <button class={`chip ${minutes === m ? 'on' : ''}`} aria-pressed={minutes === m} onClick={() => update((st) => { st.settings.planMin = minutes === m ? null : m; })}>{`${m} min`}</button>)}</div>
+      </div>
+      {plan && (
+        <>
+          <ol class="td-plan-list">
+            {plan.items.map((it) => (
+              <li class={done.includes(it.id) ? 'done' : ''}>
+                <button class="row-link" onClick={() => launch(it)}><span data-notr>{L(it.label)}</span><small data-notr>{done.includes(it.id) ? (tr ? 'başlatıldı ✓' : 'started ✓') : `${it.min} ${tr ? 'dk' : 'min'}`}</small></button>
+              </li>
+            ))}
+          </ol>
+          <p class="small muted" data-notr>{tr ? `Plan ${plan.used} / ${plan.minutes} dakika. Bu ek pratik; Bell programındaki günün ilerlemesini değiştirmez.` : `Plan ${plan.used} / ${plan.minutes} minutes. This is extra practice; it does not change your Bell programme day.`}</p>
+        </>
+      )}
+    </section>
   );
 }

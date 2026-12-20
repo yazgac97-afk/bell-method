@@ -5,6 +5,7 @@ import { createPortal } from 'preact/compat';
 import { useStore, update } from '../store.js';
 import { Icon, buzz, toast } from './ui.jsx';
 import { paintingUrl } from './PaintingView.jsx';
+import { usePaintingSrc } from '../media.js';
 
 const W = 1000;
 export const COLORS = ['#ff4d4f', '#ff9f1a', '#ffd60a', '#34c759', '#14b8a6', '#3b82f6', '#a855f7', '#ec4899', '#ffffff', '#111111'];
@@ -101,6 +102,7 @@ function move(sh, dx, dy) {
 }
 
 export function Editor({ p, onClose }) {
+  const psrc = usePaintingSrc(p);
   const s = useStore();
   const saved = annoOf(s, p);
   const prefs0 = (() => { try { return JSON.parse(localStorage.getItem(PREF) || '{}'); } catch (e) { return {}; } })();
@@ -232,7 +234,7 @@ export function Editor({ p, onClose }) {
       <div class="anno-main">
       <div ref={stageRef} class={`anno-stage tool-${tool}`} onPointerDown={(e) => { if (tool === 'select' && e.target === svg.current && !e.defaultPrevented) setSel(null); }}>
         <div class="anno-wrap" style={{ width: fit ? `${Math.round(fit * z)}px` : `${z * 100}%` }}>
-          <img src={imgSrc(p)} alt={p.title} draggable={false}
+          <img src={psrc || imgSrc(p)} alt={p.title} draggable={false}
             onLoad={(e) => { if (!ar) setAr(e.currentTarget.naturalHeight / e.currentTarget.naturalWidth); }} />
           {ar ? (
             <svg ref={svg} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" class="anno-svg"

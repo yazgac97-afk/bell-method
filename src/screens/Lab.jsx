@@ -9,6 +9,7 @@ import { CARD } from './Videos.jsx';
 import { CLIPS } from '../videos.js';
 import { topicOf, shuffle, CARDS, dueCards } from '../okuma.js';
 import { xpBreakdown, rankOf, RANKS } from '../extras.js';
+import { CoachButton } from '../components/CoachSheet.jsx';
 import {
   BRANCHES, branchMastery, topicCriteria, branchOfTopic, tierOf, topicPerf, topicMastery, logAnswer, dueClips, weakTopics, reviewQueue,
   optionsFor, saveBest, lab, CASES, caseClips, verdictOptions, caseRec, caseOpen, saveCase, nextCase, daily, answers, VERDICTS,
@@ -301,6 +302,24 @@ function HypBoard({ vopts, value, onChange, prev, title }) {
     </section>
   );
 }
+// the coach gets the case file as data: evidence names, the user's picks and splits, the verified verdict
+function caseCoach(cs, clips, ev, vopts, rec) {
+  const wrong = (ev || []).map((e, i) => ({ i: i + 1, ...e })).filter((e) => e && e.ok === false);
+  const sh = rec.dists ? shiftsOf(rec.dists) : [];
+  const top = rec.probs ? rec.probs.indexOf(Math.max(...rec.probs)) : null;
+  const against = top == null ? [] : sh.filter((x) => x.deltas[top] < 0);
+  return {
+    module: 'sherlock-case', title: cs.title,
+    data: { evidence: (ev || []).map((e, i) => ({ n: i + 1, clip: e && e.n, user_pick_ok: e && e.ok })), explanations: vopts.map((o) => o.label), user_splits: rec.dists || null, final_split: rec.probs || null, rubric: rec.rubric || null },
+    key: { verdict: cs.verdict },
+    records: { stars: rec.stars || null },
+    local: {
+      missed: wrong.length ? { en: `Evidence you read wrongly: ${wrong.map((e) => `${e.i} (${e.n})`).join(', ')}.`, tr: `Yanlış okuduğun kanıtlar: ${wrong.map((e) => `${e.i} (${e.n})`).join(', ')}.` } : { en: 'You read every piece of evidence correctly.', tr: 'Kanıtların hepsini doğru okudun.' },
+      counter: top == null ? null : against.length ? { en: `Evidence that lowered “${vopts[top].label}” in your own splits: ${against.map((x) => `${x.ev} (${x.deltas[top]})`).join(', ')}.`, tr: `Kendi dağılımlarında “${vopts[top].label}” açıklamasını düşüren kanıtlar: ${against.map((x) => `${x.ev} (${x.deltas[top]})`).join(', ')}.` } : { en: `No evidence lowered “${vopts[top].label}” in your splits.`, tr: `Dağılımlarında hiçbir kanıt “${vopts[top].label}” açıklamasını düşürmedi.` },
+      level: rec.rubric ? { en: `Case report: ${rec.rubric.filter((x) => x.ok).length}/8 criteria met.`, tr: `Vaka raporu: 8 ölçütten ${rec.rubric.filter((x) => x.ok).length} tanesi karşılandı.` } : null,
+    },
+  };
+}
 // which evidence moved which explanation, and by how much (from the user's own splits)
 export function shiftsOf(dists) {
   const out = [];
@@ -552,6 +571,7 @@ function Case({ id }) {
             <ul>{caseRec(s, cs.id).rubric.map((x, k) => <li class={x.ok ? 'ok' : 'no'}>{x.ok ? '✓' : '○'} {k + 1}. {x.l}</li>)}</ul></div>
         )}
         {(caseRec(s, cs.id) || {}).dists && <ShiftTable vopts={vopts} dists={caseRec(s, cs.id).dists} ev={ev} />}
+        <CoachButton ctx={caseCoach(cs, clips, ev, vopts, caseRec(s, cs.id) || {})} />
         {(caseRec(s, cs.id) || {}).brier != null && <p class="small"><span>Your probability split · Brier score:</span> <b data-notr>{caseRec(s, cs.id).brier.toFixed(3)}</b> <span>(0 is perfect; 0.75 is like giving 100% to a random option; lower is better).</span></p>}
         {(caseRec(s, cs.id) || {}).alt && <p class="small"><b>Your alternative explanation:</b> {caseRec(s, cs.id).alt}</p>}
         <p class="small muted">This is a training file: practice in recognising the sign clusters from the books. Behaviour seen in a real person is not proof of a hidden intention or feeling; you need a baseline, context and asking.</p>

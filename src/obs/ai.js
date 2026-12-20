@@ -13,7 +13,7 @@ export const ACTIONS = [
   ['alt', 'Alternative interpretations?', 'Başka yorumlar?'],
 ];
 
-function evidenceData(model, q, ex) {
+export function evidenceData(model, q, ex) {
   if (ex.fam === 'scene') {
     const sc = ex.mode === 'compare' ? model.B : model;
     const ids = q.evidence || [];
